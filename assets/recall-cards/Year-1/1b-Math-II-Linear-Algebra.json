@@ -1,0 +1,3831 @@
+{
+ "schemaVersion": 1,
+ "course": "Year-1/1b-Math-II-Linear-Algebra",
+ "cards": [
+  {
+   "id": "m2la-2-argument-arctangent-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/2-argument-arctangent.html"
+   ],
+   "week": 1,
+   "q": "How is the 2-argument arctangent $\\operatorname{atan2}(y,x)$ defined when $x<0$?",
+   "a": "$\\operatorname{atan2}(y,x)=\\arctan(y/x)+\\pi$ if $y\\geq 0$, and $\\operatorname{atan2}(y,x)=\\arctan(y/x)-\\pi$ if $y<0$."
+  },
+  {
+   "id": "m2la-2-argument-arctangent-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/2-argument-arctangent.html"
+   ],
+   "week": 1,
+   "q": "What is the range of the 2-argument arctangent $\\operatorname{atan2}(y,x)$?",
+   "a": "$(-\\pi,\\pi]$, covering all four quadrants. For $(x,y)\\neq(0,0)$, $\\operatorname{atan2}(y,x)$ is the principal argument of $x+\\mathrm{i}y$."
+  },
+  {
+   "id": "m2la-2-argument-arctangent-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/2-argument-arctangent.html"
+   ],
+   "week": 1,
+   "q": "Compute $\\operatorname{atan2}(1,-1)$, where $\\operatorname{atan2}$ is the 2-argument arctangent.",
+   "a": "$3\\pi/4$: the point $(-1,1)$ lies in the second quadrant, so $\\arctan(1/(-1))+\\pi=-\\pi/4+\\pi=3\\pi/4$."
+  },
+  {
+   "id": "m2la-abelian-group-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/abelian-group.html"
+   ],
+   "week": 1,
+   "q": "What is an Abelian group?",
+   "a": "A group whose operation $\\star$ is commutative: $a\\star b=b\\star a$ for all elements $a,b$."
+  },
+  {
+   "id": "m2la-abelian-group-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/abelian-group.html"
+   ],
+   "week": 1,
+   "q": "In a group with identity $e$, suppose $x\\star x=e$ for every element $x$. Why is the group Abelian?",
+   "a": "Every element is its own inverse, so $a\\star b=(a\\star b)^{-1}=b^{-1}\\star a^{-1}=b\\star a$."
+  },
+  {
+   "id": "m2la-aleph-null-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/aleph-null.html"
+   ],
+   "week": 1,
+   "q": "What is $\\aleph_0$ (aleph null), and which sets have this cardinality?",
+   "a": "$\\aleph_0=\\operatorname{card}(\\mathbb{N})$. A set has cardinality $\\aleph_0$ exactly when it is countably infinite: its elements can be listed as a sequence $a_0,a_1,a_2,\\ldots$ in which every element appears exactly once."
+  },
+  {
+   "id": "m2la-aleph-null-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/aleph-null.html"
+   ],
+   "week": 1,
+   "q": "Why is $\\aleph_0+1=\\aleph_0$, where $\\aleph_0=\\operatorname{card}(\\mathbb{N})$?",
+   "a": "Adding one element $x$ to $\\mathbb{N}$ still gives a list $x,0,1,2,\\ldots$ in which every element appears exactly once, so the enlarged set is still countably infinite."
+  },
+  {
+   "id": "m2la-aleph-null-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/aleph-null.html"
+   ],
+   "week": 1,
+   "q": "How can the set of all finite subsets of $\\mathbb{N}$ be listed, showing that it has cardinality $\\aleph_0$?",
+   "a": "List $\\varnothing$ first, then the $2^{n}$ subsets whose largest element is $n$, for $n=0,1,2,\\ldots$ in turn. Each group is finite, so every finite subset appears exactly once."
+  },
+  {
+   "id": "m2la-algebraic-structure-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/algebraic-structure.html"
+   ],
+   "week": 1,
+   "q": "What is an algebraic structure?",
+   "a": "A set together with one or more operations on that set."
+  },
+  {
+   "id": "m2la-algebraically-closed-field-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/algebraically-closed-field.html"
+   ],
+   "week": 1,
+   "q": "When is a field $\\mathbb{F}$ algebraically closed?",
+   "a": "When every nonconstant polynomial with coefficients in $\\mathbb{F}$ has a root in $\\mathbb{F}$."
+  },
+  {
+   "id": "m2la-algebraically-closed-field-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/algebraically-closed-field.html"
+   ],
+   "week": 1,
+   "q": "In the term **algebraically closed field**, what does ‘closed’ refer to?",
+   "a": "Solving polynomial equations: they never force us to leave the field. It does not refer to the field operations, since every field is closed under addition and multiplication."
+  },
+  {
+   "id": "m2la-algebraically-closed-field-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/algebraically-closed-field.html"
+   ],
+   "week": 1,
+   "q": "Why is no finite field algebraically closed?",
+   "a": "If $a_1,\\ldots,a_n$ are all its elements, then $p(x)=(x-a_1)\\cdots(x-a_n)+1$ is nonconstant and $p(a_i)=1\\neq0$ for every $i$, so $p$ has no root in the field."
+  },
+  {
+   "id": "m2la-argument-of-a-complex-number-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/argument-of-a-complex-number.html"
+   ],
+   "week": 1,
+   "q": "What is the principal argument $\\operatorname{Arg} z$ of a nonzero complex number $z$?",
+   "a": "$\\operatorname{Arg} z$ is the unique argument (angle from the positive real axis) in $(-\\pi,\\pi]$. The other arguments are $\\operatorname{Arg} z+2\\pi k$ for integers $k$."
+  },
+  {
+   "id": "m2la-argument-of-a-complex-number-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/argument-of-a-complex-number.html"
+   ],
+   "week": 1,
+   "q": "Why is it wrong in general to compute the principal argument $\\operatorname{Arg}(a+\\mathrm{i}b)$, with $a,b$ real, as $\\arctan(b/a)$? Illustrate with $-1-\\mathrm{i}$.",
+   "a": "It is correct only for $a>0$. For $-1-\\mathrm{i}$ it gives $\\pi/4$, the direction of $1+\\mathrm{i}$, but $\\operatorname{Arg}(-1-\\mathrm{i})=-3\\pi/4$. The 2-argument arctangent $\\operatorname{atan2}(b,a)$ handles all quadrants."
+  },
+  {
+   "id": "m2la-argument-of-a-complex-number-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/argument-of-a-complex-number.html"
+   ],
+   "week": 1,
+   "q": "What is the principal argument of a negative real number, and why is it not $-\\pi$?",
+   "a": "It is $\\pi$. The principal argument is the value in the half-open interval $(-\\pi,\\pi]$, chosen so that every direction gets exactly one value; $-\\pi$ is excluded."
+  },
+  {
+   "id": "m2la-associativity-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/associativity.html"
+   ],
+   "week": 1,
+   "q": "When is a binary operation $\\star$ on a set $A$ associative?",
+   "a": "When $(a\\star b)\\star c=a\\star(b\\star c)$ for all $a,b,c\\in A$."
+  },
+  {
+   "id": "m2la-associativity-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/associativity.html"
+   ],
+   "week": 1,
+   "q": "What does associativity allow you to do with an expression $a_1\\star a_2\\star\\cdots\\star a_n$?",
+   "a": "Drop the brackets: every way of placing brackets gives the same element. It does not allow the elements to be reordered."
+  },
+  {
+   "id": "m2la-associativity-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/associativity.html"
+   ],
+   "week": 1,
+   "q": "Give an operation that is associative but not commutative.",
+   "a": "Composition of functions. For $f(x)=x+1$ and $g(x)=2x$: $(g\\circ f)(x)=2x+2$ but $(f\\circ g)(x)=2x+1$."
+  },
+  {
+   "id": "m2la-binary-operation-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/binary-operation.html"
+   ],
+   "week": 1,
+   "q": "What is a binary operation $\\star$ on a set $A$?",
+   "a": "A function $\\star\\colon A\\times A\\to A$: every ordered pair $(a,b)$ of elements of $A$ gets exactly one result $a\\star b$, which lies in $A$."
+  },
+  {
+   "id": "m2la-binary-operation-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/binary-operation.html"
+   ],
+   "week": 1,
+   "q": "Why is subtraction not a binary operation on $\\mathbb{N}$?",
+   "a": "The result may be negative, so it leaves $\\mathbb{N}$: closure ($a\\star b\\in A$ for all $a,b\\in A$) fails. On $\\mathbb{Z}$ subtraction is a binary operation."
+  },
+  {
+   "id": "m2la-binary-operation-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/binary-operation.html"
+   ],
+   "week": 1,
+   "q": "Why is division not a binary operation on $\\mathbb{Q}$, and on which set of rational numbers is it one?",
+   "a": "$a/0$ has no value, so not every ordered pair has an output. On the nonzero rational numbers division is a binary operation."
+  },
+  {
+   "id": "m2la-cantors-diagonal-argument-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cantors-diagonal-argument.html"
+   ],
+   "week": 1,
+   "q": "What does Cantor's diagonal argument prove?",
+   "a": "There is no bijection between $\\mathbb{N}$ and $[0,1]$: the interval $[0,1]$ is uncountable, so $\\mathbb{R}$ has strictly larger cardinality than $\\mathbb{N}$."
+  },
+  {
+   "id": "m2la-cantors-diagonal-argument-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cantors-diagonal-argument.html"
+   ],
+   "week": 1,
+   "q": "Given a list $s_1,s_2,s_3,\\ldots$ of 0-1 sequences, how does the diagonal argument build a sequence that is not on the list?",
+   "a": "Define $s^*$ by making its $i$th digit different from the $i$th digit of $s_i$ (flip the diagonal). Then $s^*$ differs from every $s_i$ in position $i$."
+  },
+  {
+   "id": "m2la-cantors-diagonal-argument-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cantors-diagonal-argument.html"
+   ],
+   "week": 1,
+   "q": "In the decimal version of Cantor's diagonal argument, why should the new digits avoid $0$ and $9$, for instance by always choosing $1$ or $2$?",
+   "a": "So that the new expansion is neither eventually all $0$ nor eventually all $9$. Only such expansions have a second decimal representation, so the new number really differs from every listed number."
+  },
+  {
+   "id": "m2la-cantors-theorem-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cantors-theorem.html"
+   ],
+   "week": 1,
+   "q": "State Cantor's theorem.",
+   "a": "For every set $A$, $\\operatorname{card}(A)<\\operatorname{card}(2^A)$, where $2^A$ is the power set of $A$: no function $A\\to2^A$ is surjective."
+  },
+  {
+   "id": "m2la-cantors-theorem-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cantors-theorem.html"
+   ],
+   "week": 1,
+   "q": "Given any function $f\\colon A\\to2^A$ into the power set of $A$, which subset of $A$ is missed by $f$, and why?",
+   "a": "$D=\\{x\\in A\\colon x\\notin f(x)\\}$. If $D=f(d)$, then $d\\in D$ exactly when $d\\notin f(d)=D$, a contradiction."
+  },
+  {
+   "id": "m2la-cantors-theorem-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cantors-theorem.html"
+   ],
+   "week": 1,
+   "q": "Why is there no largest infinite cardinality?",
+   "a": "By Cantor's theorem every set is strictly smaller than its power set, so with $\\aleph_0=\\operatorname{card}(\\mathbb{N})$ the chain $\\aleph_0<2^{\\aleph_0}<2^{2^{\\aleph_0}}<\\cdots$ never ends."
+  },
+  {
+   "id": "m2la-cardinality-of-the-continuum-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cardinality-of-the-continuum.html"
+   ],
+   "week": 1,
+   "q": "What is the cardinality of the continuum $\\mathfrak{c}$, and how does it compare with $\\aleph_0=\\operatorname{card}(\\mathbb{N})$?",
+   "a": "$\\mathfrak{c}=\\operatorname{card}(\\mathbb{R})$. It is strictly larger than $\\aleph_0$: by Cantor's diagonal argument $\\mathbb{R}$ cannot be listed as a sequence."
+  },
+  {
+   "id": "m2la-cardinality-of-the-continuum-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cardinality-of-the-continuum.html"
+   ],
+   "week": 1,
+   "q": "Why does the interval $(-\\tfrac{\\pi}{2},\\tfrac{\\pi}{2})$ have the same cardinality as $\\mathbb{R}$?",
+   "a": "$\\tan\\colon(-\\tfrac{\\pi}{2},\\tfrac{\\pi}{2})\\to\\mathbb{R}$ is a bijection: continuous, increasing, with vertical asymptotes at both ends, so every real height is reached exactly once. Length plays no role in cardinality."
+  },
+  {
+   "id": "m2la-cardinality-of-the-continuum-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cardinality-of-the-continuum.html"
+   ],
+   "week": 1,
+   "q": "Which power of $2$ equals the cardinality of the continuum $\\mathfrak{c}$, and what correspondence suggests it?",
+   "a": "$\\mathfrak{c}=2^{\\aleph_0}=\\operatorname{card}(2^{\\mathbb{N}})$, with $\\aleph_0=\\operatorname{card}(\\mathbb{N})$ and $2^{\\mathbb{N}}$ the power set of $\\mathbb{N}$. A number in $[0,1]$ with binary expansion $0.b_1b_2b_3\\ldots$ corresponds to the set $\\{n\\colon b_n=1\\}$ of positions with digit $1$."
+  },
+  {
+   "id": "m2la-cardinality-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cardinality.html"
+   ],
+   "week": 1,
+   "q": "When do two sets $A$ and $B$ have the same cardinality?",
+   "a": "When there exists a bijection $f\\colon A\\to B$."
+  },
+  {
+   "id": "m2la-cardinality-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cardinality.html"
+   ],
+   "week": 1,
+   "q": "Give an example of an infinite set that has the same cardinality as one of its proper subsets, with the bijection that shows it.",
+   "a": "$\\mathbb{N}$ and the even natural numbers: $n\\mapsto2n$ is a bijection from $\\mathbb{N}$ onto the even natural numbers, a proper subset of $\\mathbb{N}$."
+  },
+  {
+   "id": "m2la-cardinality-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cardinality.html"
+   ],
+   "week": 1,
+   "q": "What does $\\operatorname{card}(A)<\\operatorname{card}(B)$ mean for sets $A$ and $B$?",
+   "a": "There is an injection $A\\to B$ but no bijection between $A$ and $B$."
+  },
+  {
+   "id": "m2la-cardinality-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cardinality.html"
+   ],
+   "week": 1,
+   "q": "To show that two sets do **not** have the same cardinality, what must be shown?",
+   "a": "That no bijection between them exists at all. One failed attempt at a bijection is not enough."
+  },
+  {
+   "id": "m2la-cartesian-product-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cartesian-product.html"
+   ],
+   "week": 1,
+   "q": "What is the Cartesian product $A\\times B$ of sets $A$ and $B$?",
+   "a": "The set of all ordered pairs with first component from $A$ and second from $B$: $A\\times B=\\{(a,b)\\colon a\\in A,\\ b\\in B\\}$."
+  },
+  {
+   "id": "m2la-cartesian-product-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cartesian-product.html"
+   ],
+   "week": 1,
+   "q": "For finite sets $A$ and $B$, what is $\\operatorname{card}(A\\times B)$?",
+   "a": "$\\operatorname{card}(A)\\operatorname{card}(B)$: one pair for each choice of an element of $A$ and an element of $B$."
+  },
+  {
+   "id": "m2la-cartesian-product-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cartesian-product.html"
+   ],
+   "week": 1,
+   "q": "When is $A\\times B=B\\times A$?",
+   "a": "Only when $A=B$ or one of the sets is empty. Otherwise $A\\times B$ contains some pair $(a,b)$ that is not in $B\\times A$."
+  },
+  {
+   "id": "m2la-commutativity-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/commutativity.html"
+   ],
+   "week": 1,
+   "q": "When is a binary operation $\\star$ on a set $A$ commutative?",
+   "a": "When $a\\star b=b\\star a$ for all $a,b\\in A$."
+  },
+  {
+   "id": "m2la-commutativity-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/commutativity.html"
+   ],
+   "week": 1,
+   "q": "Give an operation on $\\mathbb{R}$ that is commutative but not associative.",
+   "a": "The average $a\\star b=\\tfrac{1}{2}(a+b)$: $(0\\star0)\\star4=2$, while $0\\star(0\\star4)=1$."
+  },
+  {
+   "id": "m2la-commutativity-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/commutativity.html"
+   ],
+   "week": 1,
+   "q": "For a non-commutative operation $\\star$, why must the equations $a\\star x=b$ and $x\\star a=b$ be treated separately?",
+   "a": "They may have different solutions, since $a\\star x$ and $x\\star a$ can differ. The matrix product is a later example."
+  },
+  {
+   "id": "m2la-complex-absolute-value-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-absolute-value.html"
+   ],
+   "week": 1,
+   "q": "What is the modulus $|z|$ of a complex number $z=a+\\mathrm{i}b$ with $a,b\\in\\mathbb{R}$, and what does it measure?",
+   "a": "$|z|=\\sqrt{a^2+b^2}$, the nonnegative root. It is the distance of $z$ from $0$ in the complex plane (Pythagoras)."
+  },
+  {
+   "id": "m2la-complex-absolute-value-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-absolute-value.html"
+   ],
+   "week": 1,
+   "q": "Why is computing $|z|^2$ as $z^2$ a slip for a complex number $z$? What is the correct identity?",
+   "a": "$z^2$ is in general not even real: for $z=\\mathrm{i}$, $z^2=-1$ but $|z|^2=1$. The correct identity is $|z|^2=z\\overline{z}$, with $\\overline{z}$ the conjugate of $z$."
+  },
+  {
+   "id": "m2la-complex-addition-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-addition.html"
+   ],
+   "week": 1,
+   "q": "How are $z=a+\\mathrm{i}b$ and $w=c+\\mathrm{i}d$ added, with $a,b,c,d\\in\\mathbb{R}$?",
+   "a": "Part by part: $z+w=(a+c)+\\mathrm{i}(b+d)$."
+  },
+  {
+   "id": "m2la-complex-addition-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-addition.html"
+   ],
+   "week": 1,
+   "q": "What does complex addition look like in the complex plane?",
+   "a": "With $z$ and $w$ drawn as arrows from $0$, $z+w$ is the diagonal of the parallelogram they span (place $w$ at the tip of $z$). Adding a fixed $w$ shifts every point by the same arrow."
+  },
+  {
+   "id": "m2la-complex-conjugate-root-theorem-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-conjugate-root-theorem.html"
+   ],
+   "week": 1,
+   "q": "State the complex conjugate root theorem.",
+   "a": "If $P$ is a polynomial in one variable with real coefficients and $a+\\mathrm{i}b$ (with $a,b$ real) is a root of $P$, then $a-\\mathrm{i}b$ is also a root of $P$."
+  },
+  {
+   "id": "m2la-complex-conjugate-root-theorem-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-conjugate-root-theorem.html"
+   ],
+   "week": 1,
+   "q": "In the proof of the complex conjugate root theorem, why does $P(\\lambda)=0$ give $P(\\overline{\\lambda})=0$, and where are real coefficients needed?",
+   "a": "Conjugation respects sums and products, so $P(\\overline{\\lambda})=\\overline{P(\\lambda)}=\\overline{0}=0$. This uses $\\overline{c_k}=c_k$ for each coefficient $c_k$, which needs real coefficients; $x-\\mathrm{i}$ has root $\\mathrm{i}$ but not $-\\mathrm{i}$."
+  },
+  {
+   "id": "m2la-complex-conjugate-root-theorem-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-conjugate-root-theorem.html"
+   ],
+   "week": 1,
+   "q": "For a polynomial $P$ with real coefficients and a non-real root $\\lambda$, which real quadratic factor does the conjugate pair give?",
+   "a": "$(z-\\lambda)(z-\\overline{\\lambda})=z^2-2\\operatorname{Re}(\\lambda)z+|\\lambda|^2$, a quadratic with real coefficients."
+  },
+  {
+   "id": "m2la-complex-conjugate-root-theorem-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-conjugate-root-theorem.html"
+   ],
+   "week": 1,
+   "q": "Why must a polynomial with real coefficients and odd degree have a real root?",
+   "a": "Non-real roots split off in conjugate pairs as real quadratic factors, so the polynomial is a product of real linear and real quadratic factors. Quadratic factors give even degree, so an odd degree needs a real linear factor, hence a real root."
+  },
+  {
+   "id": "m2la-complex-conjugate-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-conjugate.html"
+   ],
+   "week": 1,
+   "q": "What is the conjugate $\\overline{z}$ of $z=a+\\mathrm{i}b$, with $a,b\\in\\mathbb{R}$, and what does conjugation do geometrically?",
+   "a": "$\\overline{z}=a-\\mathrm{i}b$. It reflects $z$ in the real axis."
+  },
+  {
+   "id": "m2la-complex-conjugate-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-conjugate.html"
+   ],
+   "week": 1,
+   "q": "How does conjugation change the modulus and the argument of a complex number $z$?",
+   "a": "The modulus stays the same, $|\\overline{z}|=|z|$; an argument $\\varphi$ becomes $-\\varphi$, since a reflection keeps lengths and reverses angles."
+  },
+  {
+   "id": "m2la-complex-conjugate-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-conjugate.html"
+   ],
+   "week": 1,
+   "q": "How can the conjugate be used to test whether a complex number $z$ is real?",
+   "a": "$z$ is real if and only if $\\overline{z}=z$."
+  },
+  {
+   "id": "m2la-complex-division-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-division.html"
+   ],
+   "week": 1,
+   "q": "How is $z/w$ computed in Cartesian form for complex numbers $z$ and $w\\neq0$?",
+   "a": "Multiply numerator and denominator by the conjugate $\\overline{w}$: $z/w=\\dfrac{z\\overline{w}}{|w|^2}$, whose denominator is the real number $w\\overline{w}=|w|^2$."
+  },
+  {
+   "id": "m2la-complex-division-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-division.html"
+   ],
+   "week": 1,
+   "q": "In polar form, what happens to the moduli and arguments when a complex number $z$ is divided by $w\\neq0$?",
+   "a": "The moduli divide, $|z/w|=|z|/|w|$, and the arguments subtract (modulo $2\\pi$)."
+  },
+  {
+   "id": "m2la-complex-division-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-division.html"
+   ],
+   "week": 1,
+   "q": "Compute $(1+\\mathrm{i})/(2-\\mathrm{i})$.",
+   "a": "Multiply by $(2+\\mathrm{i})/(2+\\mathrm{i})$: $\\dfrac{(1+\\mathrm{i})(2+\\mathrm{i})}{5}=\\dfrac{1+3\\mathrm{i}}{5}$."
+  },
+  {
+   "id": "m2la-complex-exponential-function-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-exponential-function.html"
+   ],
+   "week": 1,
+   "q": "How is the complex exponential $\\mathrm{e}^{z}$ defined for $z\\in\\mathbb{C}$?",
+   "a": "By the power series $\\mathrm{e}^{z}=\\sum_{n=0}^{\\infty}\\frac{z^n}{n!}=1+z+\\frac{z^2}{2!}+\\cdots$, which converges for every $z\\in\\mathbb{C}$."
+  },
+  {
+   "id": "m2la-complex-exponential-function-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-exponential-function.html"
+   ],
+   "week": 1,
+   "q": "For real $x$ and $y$, what are the modulus and an argument of $\\mathrm{e}^{x+\\mathrm{i}y}$?",
+   "a": "Modulus $\\mathrm{e}^{x}$ and argument $y$, since $\\mathrm{e}^{x+\\mathrm{i}y}=\\mathrm{e}^{x}(\\cos y+\\mathrm{i}\\sin y)$."
+  },
+  {
+   "id": "m2la-complex-exponential-function-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-exponential-function.html"
+   ],
+   "week": 1,
+   "q": "What is the period of the complex exponential function, and can $\\mathrm{e}^{z}$ be $0$?",
+   "a": "It is $2\\pi\\mathrm{i}$-periodic: $\\mathrm{e}^{z+2\\pi\\mathrm{i}}=\\mathrm{e}^{z}$. It is never $0$, since $|\\mathrm{e}^{x+\\mathrm{i}y}|=\\mathrm{e}^{x}>0$."
+  },
+  {
+   "id": "m2la-complex-exponentiation-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-exponentiation.html"
+   ],
+   "week": 1,
+   "q": "How is the complex power $z^w$ defined for complex $z\\neq0$ and $w$, and what is its principal value?",
+   "a": "$z^w=\\mathrm{e}^{w\\log z}$, multivalued because the complex logarithm $\\log z$ is. The principal value is $\\mathrm{e}^{w\\operatorname{Log}z}$, with $\\operatorname{Log}$ the principal logarithm."
+  },
+  {
+   "id": "m2la-complex-exponentiation-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-exponentiation.html"
+   ],
+   "week": 1,
+   "q": "How many different values does the complex power $z^w$ (with $z\\neq0$) have when $w$ is an integer, when $w=1/n$ for a positive integer $n$, and when $w$ is irrational or non-real?",
+   "a": "Values differ by factors $\\mathrm{e}^{2\\pi\\mathrm{i}kw}$, $k\\in\\mathbb{Z}$. Integer $w$: one value. $w=1/n$: $n$ values (the $n$-th roots). Irrational or non-real $w$: infinitely many."
+  },
+  {
+   "id": "m2la-complex-exponentiation-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-exponentiation.html"
+   ],
+   "week": 1,
+   "q": "What are the values of $\\mathrm{i}^{\\mathrm{i}}$?",
+   "a": "$\\mathrm{i}^{\\mathrm{i}}=\\big(\\mathrm{e}^{\\mathrm{i}(\\pi/2+2\\pi k)}\\big)^{\\mathrm{i}}=\\mathrm{e}^{-\\pi/2-2k\\pi}$ for $k\\in\\mathbb{Z}$: infinitely many values, all real."
+  },
+  {
+   "id": "m2la-complex-exponentiation-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-exponentiation.html"
+   ],
+   "week": 1,
+   "q": "Show with an example that $(z^a)^b=z^{ab}$ can fail for principal values of complex powers.",
+   "a": "Take $z=-1$, $a=2$, $b=\\tfrac{1}{2}$: $(z^a)^b=1^{1/2}=1$, but $z^{ab}=(-1)^1=-1$."
+  },
+  {
+   "id": "m2la-complex-logarithm-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-logarithm.html"
+   ],
+   "week": 1,
+   "q": "For $z=r\\mathrm{e}^{\\mathrm{i}\\varphi}$ with $r>0$ and $\\varphi$ real, what are all the complex logarithms of $z$?",
+   "a": "The numbers $\\ln r+\\mathrm{i}(\\varphi+2\\pi k)$ for integers $k$: all $w$ with $\\mathrm{e}^{w}=z$. There are infinitely many because $\\mathrm{e}^{w}$ is $2\\pi\\mathrm{i}$-periodic."
+  },
+  {
+   "id": "m2la-complex-logarithm-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-logarithm.html"
+   ],
+   "week": 1,
+   "q": "What is the principal logarithm $\\operatorname{Log}z$ of a nonzero complex number $z$, and what is $\\operatorname{Log}(-1)$?",
+   "a": "The logarithm with imaginary part in $(-\\pi,\\pi]$: $\\operatorname{Log}z=\\ln|z|+\\mathrm{i}\\operatorname{Arg}z$, with $\\operatorname{Arg}$ the principal argument. $\\operatorname{Log}(-1)=\\mathrm{i}\\pi$."
+  },
+  {
+   "id": "m2la-complex-logarithm-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-logarithm.html"
+   ],
+   "week": 1,
+   "q": "Why can $\\operatorname{Log}(zw)=\\operatorname{Log}z+\\operatorname{Log}w$ fail for nonzero complex $z,w$, with $\\operatorname{Log}$ the principal logarithm? Give an example.",
+   "a": "The sum of the principal arguments may leave $(-\\pi,\\pi]$. For $z=w=-1$: $\\operatorname{Log}(zw)=\\operatorname{Log}1=0$, but $\\operatorname{Log}z+\\operatorname{Log}w=2\\pi\\mathrm{i}$. For positive real $z,w$ the identity holds."
+  },
+  {
+   "id": "m2la-complex-multiplication-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-multiplication.html"
+   ],
+   "week": 1,
+   "q": "What is the product of $z=a+\\mathrm{i}b$ and $w=c+\\mathrm{i}d$, with $a,b,c,d\\in\\mathbb{R}$?",
+   "a": "$zw=(ac-bd)+\\mathrm{i}(ad+bc)$: expand and replace $\\mathrm{i}^2$ by $-1$, so $\\mathrm{i}b\\cdot\\mathrm{i}d=-bd$ moves into the real part."
+  },
+  {
+   "id": "m2la-complex-multiplication-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-multiplication.html"
+   ],
+   "week": 1,
+   "q": "In polar form, what does multiplying two nonzero complex numbers do to their moduli and arguments?",
+   "a": "The moduli multiply, $|zw|=|z|\\,|w|$, and the arguments add (modulo $2\\pi$): multiplying by $w$ stretches by $|w|$ and rotates by the angle of $w$."
+  },
+  {
+   "id": "m2la-complex-multiplication-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-multiplication.html"
+   ],
+   "week": 1,
+   "q": "Why is $(a+\\mathrm{i}b)(c+\\mathrm{i}d)=ac+\\mathrm{i}bd$ a slip? Check it on $(1+\\mathrm{i})^2$.",
+   "a": "Multiplication is not part by part like addition. The slip gives $(1+\\mathrm{i})^2=1+\\mathrm{i}$, but $(1+\\mathrm{i})^2=1+2\\mathrm{i}+\\mathrm{i}^2=2\\mathrm{i}$."
+  },
+  {
+   "id": "m2la-complex-negation-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-negation.html"
+   ],
+   "week": 1,
+   "q": "What is the negation $-z$ of $z=a+\\mathrm{i}b$, with $a,b\\in\\mathbb{R}$, and where does it lie in the complex plane?",
+   "a": "$-z=-a-\\mathrm{i}b$. It is the mirror image of $z$ through the origin: a half-turn, same length, opposite direction."
+  },
+  {
+   "id": "m2la-complex-negation-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-negation.html"
+   ],
+   "week": 1,
+   "q": "How does the negation $-z$ differ from the conjugate $\\overline{z}$? Illustrate with $z=1-\\mathrm{i}$.",
+   "a": "Negation changes the sign of both parts (point reflection through $0$); conjugation changes only the imaginary part (reflection in the real axis). For $z=1-\\mathrm{i}$: $-z=-1+\\mathrm{i}$, $\\overline{z}=1+\\mathrm{i}$."
+  },
+  {
+   "id": "m2la-complex-negation-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-negation.html"
+   ],
+   "week": 1,
+   "q": "For a complex number $w\\neq0$, what are all solutions $z$ of $z^2=w^2$, and why?",
+   "a": "Exactly $z=w$ and $z=-w$: $z^2-w^2=(z-w)(z+w)=0$, and a product of complex numbers is $0$ only when a factor is $0$."
+  },
+  {
+   "id": "m2la-complex-number-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-number.html"
+   ],
+   "week": 1,
+   "q": "What are the real part and the imaginary part of $2-3\\mathrm{i}$?",
+   "a": "Real part $2$, imaginary part $-3$. Both parts are real numbers: the imaginary part is $-3$, not $-3\\mathrm{i}$."
+  },
+  {
+   "id": "m2la-complex-number-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-number.html"
+   ],
+   "week": 1,
+   "q": "When are two complex numbers equal?",
+   "a": "When their real parts are equal and their imaginary parts are equal."
+  },
+  {
+   "id": "m2la-complex-number-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-number.html"
+   ],
+   "week": 1,
+   "q": "Why can the complex numbers not be ordered by a rule that behaves like the order on $\\mathbb{R}$?",
+   "a": "In such an order every square would be at least $0$, while $\\mathrm{i}^2=-1$. Complex sizes are compared through the modulus instead."
+  },
+  {
+   "id": "m2la-complex-plane-cartesian-coordinate-system-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-plane-cartesian-coordinate-system.html"
+   ],
+   "week": 1,
+   "q": "In the complex plane, where is $a+\\mathrm{i}b$ (with $a,b\\in\\mathbb{R}$) drawn, and which numbers form the real axis and the imaginary axis?",
+   "a": "At the point $(a,b)$. The horizontal real axis holds the numbers with $b=0$ (the real numbers); the vertical imaginary axis holds those with $a=0$ (the purely imaginary numbers)."
+  },
+  {
+   "id": "m2la-complex-plane-cartesian-coordinate-system-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-plane-cartesian-coordinate-system.html"
+   ],
+   "week": 1,
+   "q": "Which form of a complex number suits addition and which suits multiplication: the Cartesian form $a+\\mathrm{i}b$ or the polar form?",
+   "a": "Cartesian form for addition, which works part by part as a shift by an arrow. Polar form for multiplication, where lengths multiply and angles add."
+  },
+  {
+   "id": "m2la-complex-plane-polar-coordinate-system-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-plane-polar-coordinate-system.html"
+   ],
+   "week": 1,
+   "q": "What is the polar form of a complex number $z$?",
+   "a": "$z=r(\\cos\\varphi+\\mathrm{i}\\sin\\varphi)$, where $r=|z|$ is the modulus and $\\varphi$ an argument (angle with the positive real axis); by Euler's formula also $z=r\\mathrm{e}^{\\mathrm{i}\\varphi}$."
+  },
+  {
+   "id": "m2la-complex-plane-polar-coordinate-system-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-plane-polar-coordinate-system.html"
+   ],
+   "week": 1,
+   "q": "What are the polar coordinates $(r,\\varphi)$ of $1+\\mathrm{i}$?",
+   "a": "$r=\\sqrt{2}$ and $\\varphi=\\pi/4$."
+  },
+  {
+   "id": "m2la-complex-plane-polar-coordinate-system-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-plane-polar-coordinate-system.html"
+   ],
+   "week": 1,
+   "q": "Which polar coordinate of a complex number is unique and which is not?",
+   "a": "For $z\\neq0$ the modulus $r$ is unique, but the angle is determined only up to adding $2\\pi k$, $k\\in\\mathbb{Z}$; the principal argument picks the value in $(-\\pi,\\pi]$. For $z=0$, $r=0$ and no angle is singled out."
+  },
+  {
+   "id": "m2la-complex-reciprocal-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-reciprocal.html"
+   ],
+   "week": 1,
+   "q": "What is the reciprocal $z^{-1}$ of a complex number $z\\neq0$, and why does it work?",
+   "a": "$z^{-1}=\\overline{z}/|z|^2$, with $\\overline{z}$ the conjugate. It works because $z\\overline{z}=|z|^2$ is a positive real number, so $z\\cdot\\overline{z}/|z|^2=1$."
+  },
+  {
+   "id": "m2la-complex-reciprocal-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-reciprocal.html"
+   ],
+   "week": 1,
+   "q": "Where does $1/z$ lie in the complex plane, compared with a nonzero complex number $z$?",
+   "a": "On the ray of the conjugate $\\overline{z}$, with modulus $1/|z|$. So points outside the unit circle go inside and nonzero points inside go outside."
+  },
+  {
+   "id": "m2la-complex-subtraction-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-subtraction.html"
+   ],
+   "week": 1,
+   "q": "How is $z-w$ defined for complex numbers $z$ and $w$, and what is it in parts for $z=a+\\mathrm{i}b$, $w=c+\\mathrm{i}d$ with $a,b,c,d\\in\\mathbb{R}$?",
+   "a": "$z-w=z+(-w)$, adding the negation of $w$. In parts: $(a-c)+\\mathrm{i}(b-d)$."
+  },
+  {
+   "id": "m2la-complex-subtraction-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-subtraction.html"
+   ],
+   "week": 1,
+   "q": "In the complex plane, which arrow represents $z-w$, and what does $|z-w|$ measure?",
+   "a": "The arrow from the tip of $w$ to the tip of $z$, since $w+(z-w)=z$. Its length $|z-w|$ is the distance between the points $z$ and $w$."
+  },
+  {
+   "id": "m2la-complex-trigonometric-functions-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-trigonometric-functions.html"
+   ],
+   "week": 1,
+   "q": "How is the complex sine $\\sin z$ defined for $z\\in\\mathbb{C}$?",
+   "a": "By the series $\\sin z=\\sum_{n=0}^{\\infty}\\frac{(-1)^n z^{2n+1}}{(2n+1)!}=z-\\frac{z^3}{3!}+\\frac{z^5}{5!}-\\cdots$, which converges for every $z$: only odd powers, alternating signs."
+  },
+  {
+   "id": "m2la-complex-trigonometric-functions-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-trigonometric-functions.html"
+   ],
+   "week": 1,
+   "q": "Express $\\cos z$ and $\\sin z$ for complex $z$ in terms of the complex exponential.",
+   "a": "$\\cos z=\\dfrac{\\mathrm{e}^{\\mathrm{i}z}+\\mathrm{e}^{-\\mathrm{i}z}}{2}$ and $\\sin z=\\dfrac{\\mathrm{e}^{\\mathrm{i}z}-\\mathrm{e}^{-\\mathrm{i}z}}{2\\mathrm{i}}$."
+  },
+  {
+   "id": "m2la-complex-trigonometric-functions-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-trigonometric-functions.html"
+   ],
+   "week": 1,
+   "q": "The real sine satisfies $|\\sin x|\\leq1$. What happens to this bound for the complex sine? Give an example.",
+   "a": "It is lost: $\\sin z$ is unbounded on $\\mathbb{C}$. For example $\\sin\\mathrm{i}=\\mathrm{i}\\,\\frac{\\mathrm{e}-\\mathrm{e}^{-1}}{2}\\approx1.1752\\,\\mathrm{i}$, so $|\\sin\\mathrm{i}|>1$."
+  },
+  {
+   "id": "m2la-complex-trigonometric-functions-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/complex-trigonometric-functions.html"
+   ],
+   "week": 1,
+   "q": "Euler's formula $\\mathrm{e}^{\\mathrm{i}z}=\\cos z+\\mathrm{i}\\sin z$ holds for every complex $z$. For which $z$ are $\\cos z$ and $\\sin z$ the real and imaginary parts of $\\mathrm{e}^{\\mathrm{i}z}$, and what goes wrong otherwise?",
+   "a": "For real $z$. For non-real $z$, $\\cos z$ and $\\sin z$ are in general not real: for $z=\\mathrm{i}$, $\\mathrm{e}^{\\mathrm{i}\\cdot\\mathrm{i}}=\\mathrm{e}^{-1}$ is real, yet $\\sin\\mathrm{i}\\approx1.1752\\,\\mathrm{i}\\neq0$."
+  },
+  {
+   "id": "m2la-continuum-hypothesis-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/continuum-hypothesis.html"
+   ],
+   "week": 1,
+   "q": "What does the continuum hypothesis state?",
+   "a": "There is no set whose cardinality lies strictly between $\\aleph_0=\\operatorname{card}(\\mathbb{N})$ and $\\mathfrak{c}=\\operatorname{card}(\\mathbb{R})$."
+  },
+  {
+   "id": "m2la-continuum-hypothesis-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/continuum-hypothesis.html"
+   ],
+   "week": 1,
+   "q": "What is the status of the continuum hypothesis with respect to the standard axioms of set theory (Zermelo–Fraenkel with the axiom of choice)?",
+   "a": "Assuming these axioms are consistent, they can neither prove nor refute the hypothesis (Gödel 1940, Cohen 1963)."
+  },
+  {
+   "id": "m2la-countable-and-uncountable-sets-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/countable-and-uncountable-sets.html"
+   ],
+   "week": 1,
+   "q": "When is a set countable, countably infinite or uncountable (with the convention that countable includes finite)?",
+   "a": "Countably infinite: there is a bijection with $\\mathbb{N}$. Countable: finite or countably infinite. Uncountable: not countable."
+  },
+  {
+   "id": "m2la-countable-and-uncountable-sets-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/countable-and-uncountable-sets.html"
+   ],
+   "week": 1,
+   "q": "Why is $\\mathbb{N}\\times\\mathbb{N}$ countably infinite?",
+   "a": "List the pairs along the finite diagonals on which $i+j$ is constant ($i+j=0,1,2,\\ldots$). Each diagonal is finite, so every pair receives exactly one number."
+  },
+  {
+   "id": "m2la-countable-and-uncountable-sets-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/countable-and-uncountable-sets.html"
+   ],
+   "week": 1,
+   "q": "Why is the set $\\mathbb{R}\\setminus\\mathbb{Q}$ of irrational numbers uncountable?",
+   "a": "If it were countable, $\\mathbb{R}=\\mathbb{Q}\\cup(\\mathbb{R}\\setminus\\mathbb{Q})$ would be a union of two countable sets, which can be listed together by alternating, so $\\mathbb{R}$ would be countable, which it is not."
+  },
+  {
+   "id": "m2la-de-moivres-formula-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/de-moivres-formula.html"
+   ],
+   "week": 1,
+   "q": "State De Moivre's formula, including the conditions on $n$ and $z$.",
+   "a": "For every integer $n$ and nonzero $z=r(\\cos\\varphi+\\mathrm{i}\\sin\\varphi)$ with $r>0$: $z^n=r^n(\\cos(n\\varphi)+\\mathrm{i}\\sin(n\\varphi))$. For positive $n$ it also holds at $z=0$."
+  },
+  {
+   "id": "m2la-de-moivres-formula-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/de-moivres-formula.html"
+   ],
+   "week": 1,
+   "q": "Why can De Moivre's formula not be used for $n=\\tfrac{1}{2}$?",
+   "a": "It would give different answers for different angles of the same number: $1$ has angles $0$ and $2\\pi$, and halving gives $1$ and $-1$. Fractional powers have several values; the formula is for integers only."
+  },
+  {
+   "id": "m2la-de-moivres-formula-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/de-moivres-formula.html"
+   ],
+   "week": 1,
+   "q": "Use De Moivre's formula to compute $(-1+\\mathrm{i})^4$.",
+   "a": "$-1+\\mathrm{i}$ has modulus $\\sqrt{2}$ and angle $3\\pi/4$, so $(-1+\\mathrm{i})^4=(\\sqrt{2})^4(\\cos3\\pi+\\mathrm{i}\\sin3\\pi)=-4$."
+  },
+  {
+   "id": "m2la-de-moivres-formula-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/de-moivres-formula.html"
+   ],
+   "week": 1,
+   "q": "How does De Moivre's formula with $n=2$ give the double-angle formulas?",
+   "a": "Expand $(\\cos\\varphi+\\mathrm{i}\\sin\\varphi)^2=\\cos^2\\varphi-\\sin^2\\varphi+2\\mathrm{i}\\sin\\varphi\\cos\\varphi$ and compare with $\\cos2\\varphi+\\mathrm{i}\\sin2\\varphi$: $\\cos2\\varphi=\\cos^2\\varphi-\\sin^2\\varphi$, $\\sin2\\varphi=2\\sin\\varphi\\cos\\varphi$."
+  },
+  {
+   "id": "m2la-distributivity-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/distributivity.html"
+   ],
+   "week": 1,
+   "q": "For binary operations $\\star$ and $\\circ$ on a set $A$, when is $\\star$ left distributive over $\\circ$?",
+   "a": "When $a\\star(b\\circ c)=(a\\star b)\\circ(a\\star c)$ for all $a,b,c\\in A$."
+  },
+  {
+   "id": "m2la-distributivity-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/distributivity.html"
+   ],
+   "week": 1,
+   "q": "How does distributivity show that $a\\cdot0=0$ in any ring?",
+   "a": "$a\\cdot0=a\\cdot(0+0)=a\\cdot0+a\\cdot0$; adding $-(a\\cdot0)$ to both sides leaves $0=a\\cdot0$."
+  },
+  {
+   "id": "m2la-distributivity-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/distributivity.html"
+   ],
+   "week": 1,
+   "q": "On which side is division of real numbers distributive over addition, and on which side does it fail?",
+   "a": "Right distributive: $(a+b)/c=a/c+b/c$ for $c\\neq0$. Not left distributive: $1/(1+1)=\\tfrac{1}{2}$, whereas $1/1+1/1=2$."
+  },
+  {
+   "id": "m2la-equivalence-relation-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/equivalence-relation.html"
+   ],
+   "week": 1,
+   "q": "Which three properties must a relation $\\sim$ on a set $A$ have to be an equivalence relation?",
+   "a": "For all $a,b,c\\in A$: reflexive, $a\\sim a$; symmetric, $a\\sim b$ implies $b\\sim a$; transitive, $a\\sim b$ and $b\\sim c$ imply $a\\sim c$."
+  },
+  {
+   "id": "m2la-equivalence-relation-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/equivalence-relation.html"
+   ],
+   "week": 1,
+   "q": "Give a relation on $\\mathbb{R}$ that is reflexive and symmetric but not transitive.",
+   "a": "‘differ by at most $1$’: $0$ is related to $1$ and $1$ to $2$, but $0$ is not related to $2$."
+  },
+  {
+   "id": "m2la-equivalence-relation-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/equivalence-relation.html"
+   ],
+   "week": 1,
+   "q": "What do the equivalence classes $[x]=\\{y\\in A\\colon y\\sim x\\}$ of an equivalence relation $\\sim$ on $A$ form?",
+   "a": "A partition of $A$: every element lies in exactly one class, and $[x]=[y]$ if and only if $x\\sim y$."
+  },
+  {
+   "id": "m2la-eulers-formula-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/eulers-formula.html"
+   ],
+   "week": 1,
+   "q": "State Euler's formula.",
+   "a": "For every complex number $z$: $\\mathrm{e}^{\\mathrm{i}z}=\\cos z+\\mathrm{i}\\sin z$."
+  },
+  {
+   "id": "m2la-eulers-formula-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/eulers-formula.html"
+   ],
+   "week": 1,
+   "q": "For a real angle $\\theta$, where does $\\mathrm{e}^{\\mathrm{i}\\theta}$ lie, and what does multiplying by it do?",
+   "a": "On the unit circle at angle $\\theta$ from the positive real axis, with real part $\\cos\\theta$ and imaginary part $\\sin\\theta$. Multiplying by $\\mathrm{e}^{\\mathrm{i}\\theta}$ is a rotation by $\\theta$, not a stretch."
+  },
+  {
+   "id": "m2la-eulers-formula-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/eulers-formula.html"
+   ],
+   "week": 1,
+   "q": "Why does substituting $\\mathrm{i}z$ into the exponential series give Euler's formula?",
+   "a": "The powers of $\\mathrm{i}$ cycle $1,\\mathrm{i},-1,-\\mathrm{i}$. The even terms contain no $\\mathrm{i}$ and alternate in sign, giving the cosine series; the odd terms all carry a factor $\\mathrm{i}$ and give $\\mathrm{i}$ times the sine series."
+  },
+  {
+   "id": "m2la-eulers-identity-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/eulers-identity.html"
+   ],
+   "week": 1,
+   "q": "State Euler's identity and derive it from Euler's formula.",
+   "a": "$\\mathrm{e}^{\\mathrm{i}\\pi}+1=0$. Euler's formula at $\\pi$: $\\mathrm{e}^{\\mathrm{i}\\pi}=\\cos\\pi+\\mathrm{i}\\sin\\pi=-1$."
+  },
+  {
+   "id": "m2la-eulers-identity-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/eulers-identity.html"
+   ],
+   "week": 1,
+   "q": "Geometrically, what does multiplying a complex number by $\\mathrm{e}^{\\mathrm{i}\\pi}$ do?",
+   "a": "A half-turn about $0$, which is negation: $z\\mapsto-z$. Two half-turns give $\\mathrm{e}^{2\\pi\\mathrm{i}}=1$."
+  },
+  {
+   "id": "m2la-field-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/field.html"
+   ],
+   "week": 1,
+   "q": "What conditions make $(F,+,\\cdot)$ a field?",
+   "a": "$(F,+)$ is an Abelian group; multiplication is associative and commutative with identity $1\\neq0$; every nonzero element has a multiplicative inverse; multiplication distributes over addition."
+  },
+  {
+   "id": "m2la-field-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/field.html"
+   ],
+   "week": 1,
+   "q": "Why is $\\mathbb{Z}$ with ordinary addition and multiplication not a field?",
+   "a": "Most nonzero integers have no integer multiplicative inverse: $2x=1$ has no integer solution."
+  },
+  {
+   "id": "m2la-field-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/field.html"
+   ],
+   "week": 1,
+   "q": "Why is $\\{0,1,2,3\\}$ with sums and products taken as remainders after division by $4$ not a field?",
+   "a": "$2$ has no multiplicative inverse: $2\\cdot x$ leaves remainder $0$ or $2$ for every integer $x$, never $1$."
+  },
+  {
+   "id": "m2la-field-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/field.html"
+   ],
+   "week": 1,
+   "q": "In the field $\\{0,1,2,3,4\\}$ with sums and products taken as remainders after division by $5$, what is $2^{-1}$?",
+   "a": "$2^{-1}=3$, since $2\\cdot3=6$ leaves remainder $1$."
+  },
+  {
+   "id": "m2la-fundamental-theorem-of-algebra-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/fundamental-theorem-of-algebra.html"
+   ],
+   "week": 1,
+   "q": "State the fundamental theorem of algebra.",
+   "a": "Every nonconstant polynomial with complex coefficients has at least one root in $\\mathbb{C}$."
+  },
+  {
+   "id": "m2la-fundamental-theorem-of-algebra-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/fundamental-theorem-of-algebra.html"
+   ],
+   "week": 1,
+   "q": "How many roots does a complex polynomial of degree $n\\geq1$ have, and how does this follow from the fundamental theorem of algebra?",
+   "a": "Exactly $n$, counted with multiplicity. Each root $\\lambda$ splits off a factor $z-\\lambda$ by long division, and the quotient again has a root while nonconstant, giving $n$ linear factors."
+  },
+  {
+   "id": "m2la-fundamental-theorem-of-algebra-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/fundamental-theorem-of-algebra.html"
+   ],
+   "week": 1,
+   "q": "Describe the roots of $z^5-1$ in $\\mathbb{C}$.",
+   "a": "Five points on the unit circle, $2\\pi/5$ apart, starting at $1$: modulus $1$ and angle $\\varphi$ with $5\\varphi$ a multiple of $2\\pi$. Only $z=1$ is real."
+  },
+  {
+   "id": "m2la-group-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/group.html"
+   ],
+   "week": 1,
+   "q": "What conditions make a set $A$ with a binary operation $\\star$ a group?",
+   "a": "$\\star$ is associative, $\\star$ has an identity element, and every element has an inverse element."
+  },
+  {
+   "id": "m2la-group-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/group.html"
+   ],
+   "week": 1,
+   "q": "Why is $(\\mathbb{N},+)$, with $\\mathbb{N}=\\{0,1,2,\\ldots\\}$, not a group?",
+   "a": "Addition is associative with identity $0$, but the positive natural numbers have no additive inverse in $\\mathbb{N}$: for example $1+x=0$ has no solution $x\\in\\mathbb{N}$."
+  },
+  {
+   "id": "m2la-identity-element-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/identity-element.html"
+   ],
+   "week": 1,
+   "q": "What is an identity element for a binary operation $\\star$ on a set $A$?",
+   "a": "An element $e\\in A$ with $a\\star e=e\\star a=a$ for all $a\\in A$."
+  },
+  {
+   "id": "m2la-identity-element-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/identity-element.html"
+   ],
+   "week": 1,
+   "q": "Why does subtraction on $\\mathbb{Z}$ have no identity element?",
+   "a": "$0$ works only on the right: $a-0=a$, but $0-a=-a$. An identity must work on both sides, and no other integer works on the right."
+  },
+  {
+   "id": "m2la-identity-element-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/identity-element.html"
+   ],
+   "week": 1,
+   "q": "Why is an identity element of a binary operation $\\star$ unique, if one exists?",
+   "a": "If $e$ and $e'$ are identities, then $e\\star e'=e$ because $e'$ is an identity, and $e\\star e'=e'$ because $e$ is one, so $e=e'$."
+  },
+  {
+   "id": "m2la-imaginary-unit-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/imaginary-unit.html"
+   ],
+   "week": 1,
+   "q": "Using $\\mathrm{i}^2=-1$, compute $\\mathrm{i}^7$.",
+   "a": "Powers of $\\mathrm{i}$ repeat with period $4$ ($\\mathrm{i}^4=1$), so $\\mathrm{i}^7=\\mathrm{i}^4\\cdot\\mathrm{i}^3=-\\mathrm{i}$."
+  },
+  {
+   "id": "m2la-imaginary-unit-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/imaginary-unit.html"
+   ],
+   "week": 1,
+   "q": "Why is the imaginary unit $\\mathrm{i}$ called ‘a’ solution rather than ‘the’ solution of $x^2+1=0$?",
+   "a": "$-\\mathrm{i}$ is also a solution. Choosing $\\mathrm{i}$ rather than $-\\mathrm{i}$ is a convention, like taking the positive square root of a positive number."
+  },
+  {
+   "id": "m2la-imaginary-unit-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/imaginary-unit.html"
+   ],
+   "week": 1,
+   "q": "What does multiplying a complex number by $\\mathrm{i}$ do geometrically?",
+   "a": "It rotates the number by $90^\\circ$ about $0$, so four multiplications return to the start: $\\mathrm{i}^4=1$."
+  },
+  {
+   "id": "m2la-inverse-element-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/inverse-element.html"
+   ],
+   "week": 1,
+   "q": "Let $\\star$ be a binary operation on $A$ with identity element $e$. What is an inverse element of $a\\in A$?",
+   "a": "An element $a^{-1}\\in A$ with $a\\star a^{-1}=a^{-1}\\star a=e$."
+  },
+  {
+   "id": "m2la-inverse-element-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/inverse-element.html"
+   ],
+   "week": 1,
+   "q": "Why is the inverse of an element unique when the operation $\\star$ is associative?",
+   "a": "If $b$ and $c$ are both inverses of $a$ (with identity $e$), then $b=b\\star(a\\star c)=(b\\star a)\\star c=c$."
+  },
+  {
+   "id": "m2la-inverse-element-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/inverse-element.html"
+   ],
+   "week": 1,
+   "q": "For an associative operation $\\star$, what is the inverse of $a\\star b$ in terms of the inverses of $a$ and $b$?",
+   "a": "$(a\\star b)^{-1}=b^{-1}\\star a^{-1}$, with the order reversed, as when undoing ‘socks, then shoes’."
+  },
+  {
+   "id": "m2la-monoid-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/monoid.html"
+   ],
+   "week": 1,
+   "q": "What is a monoid, and which group requirement does it drop?",
+   "a": "A set with a binary operation that is associative and has an identity element. Inverses are not required."
+  },
+  {
+   "id": "m2la-monoid-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/monoid.html"
+   ],
+   "week": 1,
+   "q": "Give a monoid built on $\\mathbb{Z}$ that is not a group, and say why.",
+   "a": "$(\\mathbb{Z},\\cdot)$, with identity $1$: multiplication is associative, but $2$ has no multiplicative inverse in $\\mathbb{Z}$."
+  },
+  {
+   "id": "m2la-monoid-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/monoid.html"
+   ],
+   "week": 1,
+   "q": "Why are the functions from a set $A$ with at least two elements to itself, under composition, a monoid but not a group?",
+   "a": "Composition is associative with the identity function $x\\mapsto x$, but a constant function is not bijective and so has no inverse."
+  },
+  {
+   "id": "m2la-permutation-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/permutation.html"
+   ],
+   "week": 1,
+   "q": "What is a permutation of a set $A$?",
+   "a": "A bijective function $\\pi\\colon A\\to A$: every element is moved to a place in $A$, and every place receives exactly one element."
+  },
+  {
+   "id": "m2la-permutation-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/permutation.html"
+   ],
+   "week": 1,
+   "q": "How many permutations does a set with $n$ elements have, and why?",
+   "a": "$n!$: the image of the first element can be chosen in $n$ ways, that of the second in $n-1$ ways, and so on."
+  },
+  {
+   "id": "m2la-permutation-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/permutation.html"
+   ],
+   "week": 1,
+   "q": "The permutation $\\pi=(1\\,3\\,4\\,2)$ of $\\{1,2,3,4\\}$ sends $1\\mapsto3\\mapsto4\\mapsto2\\mapsto1$. What is $\\pi^{-1}$ in cycle notation?",
+   "a": "$\\pi^{-1}=(1\\,2\\,4\\,3)$: reverse every arrow, so $1\\mapsto2\\mapsto4\\mapsto3\\mapsto1$."
+  },
+  {
+   "id": "m2la-permutation-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/permutation.html"
+   ],
+   "week": 1,
+   "q": "Why is $f(n)=2n$ not a permutation of $\\mathbb{N}$?",
+   "a": "It is injective but not surjective: the odd numbers are never reached. On a finite set injective and surjective are equivalent, but not on an infinite set."
+  },
+  {
+   "id": "m2la-polar-coordinate-system-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/polar-coordinate-system.html"
+   ],
+   "week": 1,
+   "q": "How are polar coordinates $(r,\\theta)$ converted to Cartesian coordinates $(x,y)$?",
+   "a": "$x=r\\cos\\theta$ and $y=r\\sin\\theta$."
+  },
+  {
+   "id": "m2la-polar-coordinate-system-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/polar-coordinate-system.html"
+   ],
+   "week": 1,
+   "q": "How are Cartesian coordinates $(x,y)\\neq(0,0)$ converted to polar coordinates $(r,\\theta)$?",
+   "a": "$r=\\sqrt{x^2+y^2}$ and $\\theta=\\operatorname{atan2}(y,x)$, the 2-argument arctangent; adding a multiple of $2\\pi$ gives the other angles of the same point."
+  },
+  {
+   "id": "m2la-polar-coordinate-system-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/polar-coordinate-system.html"
+   ],
+   "week": 1,
+   "q": "In polar coordinates $(r,\\theta)$, what sets are described by a constant $r$ and by a constant $\\theta$?",
+   "a": "Constant $r>0$: a circle centred at the pole. Constant $\\theta$ (with $r\\geq0$): a ray from the pole."
+  },
+  {
+   "id": "m2la-polynomial-greatest-common-divisor-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/polynomial-greatest-common-divisor.html"
+   ],
+   "week": 1,
+   "q": "What is a greatest common divisor (GCD) of two polynomials $a(x)$ and $b(x)$, not both zero?",
+   "a": "A polynomial of greatest possible degree that divides both $a(x)$ and $b(x)$."
+  },
+  {
+   "id": "m2la-polynomial-greatest-common-divisor-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/polynomial-greatest-common-divisor.html"
+   ],
+   "week": 1,
+   "q": "In the Euclidean algorithm for polynomials $a$ and $b$, why can the pair $(a,b)$ be replaced by $(b,r)$, where $a=qb+r$ with quotient $q$ and remainder $r$?",
+   "a": "Both pairs have the same common divisors: a common divisor of $a$ and $b$ divides $r=a-qb$, and a common divisor of $b$ and $r$ divides $a=qb+r$. So the last nonzero remainder is a greatest common divisor."
+  },
+  {
+   "id": "m2la-polynomial-greatest-common-divisor-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/polynomial-greatest-common-divisor.html"
+   ],
+   "week": 1,
+   "q": "In what sense is a greatest common divisor of two polynomials not unique, and how is it made unique? Illustrate with $x^2-1$ and $x-1$.",
+   "a": "Any nonzero constant multiple of a greatest common divisor is again one: $x-1$ and $2x-2$ both qualify. Choosing the monic one (leading coefficient $1$) makes it unique."
+  },
+  {
+   "id": "m2la-polynomial-greatest-common-divisor-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/polynomial-greatest-common-divisor.html"
+   ],
+   "week": 1,
+   "q": "How are the common roots of two polynomials related to their greatest common divisor (GCD)?",
+   "a": "The common roots are exactly the roots of the GCD, because $\\lambda$ is a root exactly when $x-\\lambda$ divides the polynomial."
+  },
+  {
+   "id": "m2la-polynomial-long-division-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/polynomial-long-division.html"
+   ],
+   "week": 1,
+   "q": "What does the division algorithm for polynomials guarantee for nonzero $a(x),b(x)$ with coefficients in a field?",
+   "a": "Unique polynomials $q(x)$ and $r(x)$ with $a(x)=q(x)b(x)+r(x)$ and either $r(x)=0$ or $\\deg(r)<\\deg(b)$."
+  },
+  {
+   "id": "m2la-polynomial-long-division-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/polynomial-long-division.html"
+   ],
+   "week": 1,
+   "q": "Why does polynomial long division of $a(x)$ by $b(x)$ need coefficients in a field?",
+   "a": "Each step divides by the leading coefficient of $b(x)$, which needs its inverse. With integer coefficients, dividing $x$ by $2x$ would already need the quotient $\\tfrac{1}{2}$."
+  },
+  {
+   "id": "m2la-polynomial-long-division-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/polynomial-long-division.html"
+   ],
+   "week": 1,
+   "q": "When a polynomial $a(x)$ is divided by $x-\\lambda$, what is the remainder?",
+   "a": "The constant $a(\\lambda)$: substitute $x=\\lambda$ into $a(x)=q(x)(x-\\lambda)+r$. So $\\lambda$ is a root of $a$ exactly when the remainder is $0$."
+  },
+  {
+   "id": "m2la-polynomial-long-division-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/polynomial-long-division.html"
+   ],
+   "week": 1,
+   "q": "Divide $x^3+2x+1$ by $x^2+1$: what are the quotient and remainder?",
+   "a": "Quotient $x$, remainder $x+1$: $x^3+2x+1=x\\,(x^2+1)+(x+1)$, with $\\deg(x+1)=1<2$."
+  },
+  {
+   "id": "m2la-power-set-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/power-set.html"
+   ],
+   "week": 1,
+   "q": "What is the power set $2^A$ of a set $A$?",
+   "a": "The set of all subsets of $A$, including $\\varnothing$ and $A$ itself: $2^A=\\{B\\colon B\\subseteq A\\}$. Its elements are sets."
+  },
+  {
+   "id": "m2la-power-set-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/power-set.html"
+   ],
+   "week": 1,
+   "q": "If $A$ is finite with $n$ elements, how many elements does the power set $2^A$ have, and why?",
+   "a": "$2^n$: for each of the $n$ elements one decides independently whether it is in the subset or out."
+  },
+  {
+   "id": "m2la-power-set-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/power-set.html"
+   ],
+   "week": 1,
+   "q": "How does the power set of $A\\cup B$ compare with $2^A\\cup2^B$, where $2^A$ is the power set of $A$?",
+   "a": "Only $2^A\\cup2^B\\subseteq2^{A\\cup B}$ holds in general. With $A=\\{a\\}$, $B=\\{b\\}$, the subset $\\{a,b\\}$ of $A\\cup B$ lies in neither $2^A$ nor $2^B$."
+  },
+  {
+   "id": "m2la-ring-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/ring.html"
+   ],
+   "week": 1,
+   "q": "What conditions make $(A,+,\\cdot)$ a ring?",
+   "a": "$(A,+)$ is a commutative group, $(A,\\cdot)$ is a semigroup (multiplication is associative), and multiplication distributes over addition on both sides: $a(b+c)=ab+ac$ and $(a+b)c=ac+bc$."
+  },
+  {
+   "id": "m2la-ring-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/ring.html"
+   ],
+   "week": 1,
+   "q": "Which properties of multiplication does a ring not require, compared with a field?",
+   "a": "Commutativity, an identity element, and multiplicative inverses. Division is not part of the definition."
+  },
+  {
+   "id": "m2la-ring-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/ring.html"
+   ],
+   "week": 1,
+   "q": "Why does the definition of a ring state both distributive laws, $a(b+c)=ab+ac$ and $(a+b)c=ac+bc$?",
+   "a": "Multiplication need not be commutative, so $a\\cdot b$ and $b\\cdot a$ may differ and one law does not imply the other; square matrices of size $n\\geq2$ are an example."
+  },
+  {
+   "id": "m2la-root-of-a-polynomial-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/root-of-a-polynomial.html"
+   ],
+   "week": 1,
+   "q": "When is a scalar $\\lambda$ in a field $\\mathbb{F}$ a root of a polynomial $p$ with coefficients in $\\mathbb{F}$?",
+   "a": "When $p(\\lambda)=0$."
+  },
+  {
+   "id": "m2la-root-of-a-polynomial-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/root-of-a-polynomial.html"
+   ],
+   "week": 1,
+   "q": "At most how many roots can a nonzero polynomial $p$ of degree $n$ over a field have, and why?",
+   "a": "At most $n$: $\\lambda$ is a root exactly when $x-\\lambda$ divides $p$, and each root splits off a factor of degree one."
+  },
+  {
+   "id": "m2la-root-of-a-polynomial-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/root-of-a-polynomial.html"
+   ],
+   "week": 1,
+   "q": "What is the multiplicity of a root $\\lambda$ of a nonzero polynomial $p$?",
+   "a": "The largest $m$ such that $(x-\\lambda)^m$ divides $p$."
+  },
+  {
+   "id": "m2la-semigroup-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/semigroup.html"
+   ],
+   "week": 1,
+   "q": "What is a semigroup?",
+   "a": "A set together with an associative binary operation. Nothing else is required: no identity element and no inverses."
+  },
+  {
+   "id": "m2la-semigroup-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/semigroup.html"
+   ],
+   "week": 1,
+   "q": "Give a semigroup that is not a monoid.",
+   "a": "The positive integers $\\{1,2,3,\\ldots\\}$ under addition: addition is associative, but there is no identity element since $0$ is missing."
+  },
+  {
+   "id": "m2la-symmetric-group-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/symmetric-group.html"
+   ],
+   "week": 1,
+   "q": "What is the symmetric group $S_n$?",
+   "a": "The set of all permutations of an $n$-element set, with composition of permutations as the operation."
+  },
+  {
+   "id": "m2la-symmetric-group-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/symmetric-group.html"
+   ],
+   "week": 1,
+   "q": "For which $n$ is the symmetric group $S_n$ Abelian (commutative)?",
+   "a": "Only for $n\\leq2$. For $n\\geq3$ the swaps $(1\\,2)$ and $(1\\,3)$ do not commute: composing right to left, $(1\\,2)(1\\,3)$ sends $1$ to $3$, while $(1\\,3)(1\\,2)$ sends $1$ to $2$."
+  },
+  {
+   "id": "m2la-symmetric-group-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/symmetric-group.html"
+   ],
+   "week": 1,
+   "q": "Viewing $S_3$ as the ways to relabel the corners of a triangle, what are its six elements?",
+   "a": "The identity, the two cycles $(1\\,2\\,3)$ and $(1\\,3\\,2)$, which turn the triangle, and the three swaps $(1\\,2)$, $(1\\,3)$, $(2\\,3)$, which act like reflections."
+  },
+  {
+   "id": "m2la-basis-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/basis.html"
+   ],
+   "week": 2,
+   "q": "What is a basis of a vector space $V$?",
+   "a": "A list of vectors in $V$ that is linearly independent and spans $V$."
+  },
+  {
+   "id": "m2la-basis-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/basis.html"
+   ],
+   "week": 2,
+   "q": "What do the two basis conditions together guarantee for every vector of a vector space $V$?",
+   "a": "Every vector of $V$ is a linear combination of the basis vectors in exactly one way: spanning gives existence, linear independence gives uniqueness. The coefficients are its coordinates."
+  },
+  {
+   "id": "m2la-basis-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/basis.html"
+   ],
+   "week": 2,
+   "q": "Describe a basis in terms of shortening or extending lists of vectors.",
+   "a": "A basis is a spanning list that cannot be shortened (without losing spanning), and a linearly independent list that cannot be extended (without losing independence)."
+  },
+  {
+   "id": "m2la-coordinate-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/coordinate.html"
+   ],
+   "week": 2,
+   "q": "In a general vector space with a basis $\\mathcal{B}$, what are the coordinates $[\\boldsymbol{v}]_{\\mathcal{B}}$ of a vector $\\boldsymbol{v}$?",
+   "a": "The coefficients of the unique linear combination of the basis vectors of $\\mathcal{B}$ that gives $\\boldsymbol{v}$. They depend on the chosen basis."
+  },
+  {
+   "id": "m2la-coordinate-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/coordinate.html"
+   ],
+   "week": 2,
+   "q": "What are the coordinates of the polynomial $3-x+4x^2$ in the basis $(1,x,x^2)$ of the polynomials of degree at most $2$?",
+   "a": "$(3,-1,4)$, since $3-x+4x^2=3\\cdot1+(-1)\\cdot x+4\\cdot x^2$."
+  },
+  {
+   "id": "m2la-dimension-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/dimension.html"
+   ],
+   "week": 2,
+   "q": "What is the dimension $\\dim(V)$ of a finite-dimensional vector space $V$, and why is it well defined?",
+   "a": "The length of any basis of $V$. It is well defined because all bases of a finite-dimensional vector space have the same length."
+  },
+  {
+   "id": "m2la-dimension-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/dimension.html"
+   ],
+   "week": 2,
+   "q": "Why are any three vectors in $\\mathbb{R}^2$ linearly dependent?",
+   "a": "The dimension $2$ is the largest number of linearly independent vectors in $\\mathbb{R}^2$."
+  },
+  {
+   "id": "m2la-dimension-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/dimension.html"
+   ],
+   "week": 2,
+   "q": "What is the dimension of the vector space of polynomials of degree at most $2$?",
+   "a": "$3$, with basis $(1,x,x^2)$."
+  },
+  {
+   "id": "m2la-direct-sum-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/direct-sum.html"
+   ],
+   "week": 2,
+   "q": "When is the sum $W=V_1+\\cdots+V_m$ of subspaces of a vector space a direct sum $V_1\\oplus\\cdots\\oplus V_m$?",
+   "a": "When every $\\boldsymbol{w}\\in W$ can be written in exactly one way as $\\boldsymbol{w}=\\boldsymbol{v}_1+\\cdots+\\boldsymbol{v}_m$ with $\\boldsymbol{v}_i\\in V_i$."
+  },
+  {
+   "id": "m2la-direct-sum-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/direct-sum.html"
+   ],
+   "week": 2,
+   "q": "For two subspaces $V_1$ and $V_2$, what is a simple test for the sum $V_1+V_2$ to be direct?",
+   "a": "$V_1\\cap V_2=\\{\\boldsymbol{0}\\}$: the sum is direct exactly when the two subspaces meet only in the zero vector."
+  },
+  {
+   "id": "m2la-direct-sum-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/direct-sum.html"
+   ],
+   "week": 2,
+   "q": "For three or more subspaces, why is meeting pairwise only in $\\boldsymbol{0}$ not enough for their sum to be direct? Give an example in $\\mathbb{R}^2$.",
+   "a": "The lines spanned by $(1,0)$, $(0,1)$ and $(1,1)$ meet pairwise only in $\\boldsymbol{0}$, yet $(1,1)=(1,0)+(0,1)+\\boldsymbol{0}=\\boldsymbol{0}+\\boldsymbol{0}+(1,1)$ has two decompositions."
+  },
+  {
+   "id": "m2la-finite-dimensional-vector-space-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/finite-dimensional-vector-space.html"
+   ],
+   "week": 2,
+   "q": "When is a vector space $V$ finite-dimensional?",
+   "a": "When it has a finite spanning list: vectors $\\boldsymbol{v}_1,\\ldots,\\boldsymbol{v}_n$ with $V=\\operatorname{span}(\\boldsymbol{v}_1,\\ldots,\\boldsymbol{v}_n)$. It may still contain infinitely many vectors, like $\\mathbb{R}^2$."
+  },
+  {
+   "id": "m2la-finite-dimensional-vector-space-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/finite-dimensional-vector-space.html"
+   ],
+   "week": 2,
+   "q": "Why is the vector space of all real polynomials infinite-dimensional?",
+   "a": "The polynomials in a finite list have degree at most some $d$, and so has every linear combination of them; $x^{d+1}$ is never reached. So no finite list spans the space."
+  },
+  {
+   "id": "m2la-linear-combination-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/linear-combination.html"
+   ],
+   "week": 2,
+   "q": "What is a linear combination of vectors $\\boldsymbol{v}_1,\\ldots,\\boldsymbol{v}_k$?",
+   "a": "A vector $\\alpha_1\\boldsymbol{v}_1+\\cdots+\\alpha_k\\boldsymbol{v}_k$ with scalars $\\alpha_1,\\ldots,\\alpha_k$, which may be zero or negative."
+  },
+  {
+   "id": "m2la-linear-combination-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/linear-combination.html"
+   ],
+   "week": 2,
+   "q": "Write $(3,5)$ as a linear combination of $(1,1)$ and $(1,2)$.",
+   "a": "$(3,5)=1\\cdot(1,1)+2\\cdot(1,2)$: solve $\\alpha_1+\\alpha_2=3$ and $\\alpha_1+2\\alpha_2=5$, one equation per coordinate."
+  },
+  {
+   "id": "m2la-linear-independence-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/linear-independence.html"
+   ],
+   "week": 2,
+   "q": "When is a list $(\\boldsymbol{v}_1,\\ldots,\\boldsymbol{v}_k)$ of vectors linearly independent?",
+   "a": "When $\\alpha_1\\boldsymbol{v}_1+\\cdots+\\alpha_k\\boldsymbol{v}_k=\\boldsymbol{0}$ only for $\\alpha_1=\\cdots=\\alpha_k=0$."
+  },
+  {
+   "id": "m2la-linear-independence-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/linear-independence.html"
+   ],
+   "week": 2,
+   "q": "A linearly dependent list contains a vector that is a linear combination of the others. Give an example showing that not every vector in such a list need be one.",
+   "a": "$((1,0),(2,0),(0,1))$ is dependent because $(2,0)=2(1,0)$, yet $(0,1)$ is not a combination of the others. Dependence says at least one vector is redundant, not all."
+  },
+  {
+   "id": "m2la-linear-independence-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/linear-independence.html"
+   ],
+   "week": 2,
+   "q": "How does the linear independence of the list $(1,\\mathrm{i})$ in $\\mathbb{C}$ depend on the field of scalars?",
+   "a": "Over $\\mathbb{R}$ it is independent: $a\\cdot1+b\\cdot\\mathrm{i}=0$ with real $a,b$ forces $a=b=0$. Over $\\mathbb{C}$ it is dependent: $\\mathrm{i}\\cdot1+(-1)\\cdot\\mathrm{i}=0$."
+  },
+  {
+   "id": "m2la-linear-independence-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/linear-independence.html"
+   ],
+   "week": 2,
+   "q": "When are two vectors linearly dependent?",
+   "a": "When one of them is a scalar multiple of the other."
+  },
+  {
+   "id": "m2la-linear-span-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/linear-span.html"
+   ],
+   "week": 2,
+   "q": "What is the linear span of vectors $\\boldsymbol{v}_1,\\ldots,\\boldsymbol{v}_k$ in a vector space over a field $\\mathbb{F}$?",
+   "a": "The set of all their linear combinations: $\\operatorname{span}(\\boldsymbol{v}_1,\\ldots,\\boldsymbol{v}_k)=\\{\\sum_{i=1}^{k}\\alpha_i\\boldsymbol{v}_i\\colon\\alpha_i\\in\\mathbb{F}\\}$."
+  },
+  {
+   "id": "m2la-linear-span-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/linear-span.html"
+   ],
+   "week": 2,
+   "q": "Why is $\\operatorname{span}(\\boldsymbol{v}_1,\\ldots,\\boldsymbol{v}_k)$ the smallest subspace containing $\\boldsymbol{v}_1,\\ldots,\\boldsymbol{v}_k$?",
+   "a": "The span is a subspace, and any subspace containing these vectors is closed under addition and scalar multiplication, so it contains all their linear combinations."
+  },
+  {
+   "id": "m2la-linear-span-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/linear-span.html"
+   ],
+   "week": 2,
+   "q": "Why can a line in $\\mathbb{R}^2$ that misses the origin never be a span?",
+   "a": "Every span contains $\\boldsymbol{0}$, the linear combination with all coefficients zero."
+  },
+  {
+   "id": "m2la-origin-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/origin.html"
+   ],
+   "week": 2,
+   "q": "What is the origin of $\\mathbb{R}^n$?",
+   "a": "The vector $\\boldsymbol{0}=(0,0,\\ldots,0)$ with all coordinates zero: the point where the coordinate axes cross, and the zero vector of $\\mathbb{R}^n$."
+  },
+  {
+   "id": "m2la-origin-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/origin.html"
+   ],
+   "week": 2,
+   "q": "Which vector is the arrow from the point $P=(1,2)$ to the point $Q=(4,6)$?",
+   "a": "$Q-P=(3,4)$, since $(1,2)+(3,4)=(4,6)$. It equals the position vector of $Q$ only when $P$ is the origin."
+  },
+  {
+   "id": "m2la-real-coordinate-space-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/real-coordinate-space.html"
+   ],
+   "week": 2,
+   "q": "What is the real coordinate space $\\mathbb{R}^n$?",
+   "a": "The set of all ordered $n$-tuples $(x_1,\\ldots,x_n)$ of real numbers; with coordinate-wise addition and scalar multiplication it is a real vector space."
+  },
+  {
+   "id": "m2la-real-coordinate-space-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/real-coordinate-space.html"
+   ],
+   "week": 2,
+   "q": "When are two elements of $\\mathbb{R}^n$ equal, and what does this mean for $(1,2)$ and $(2,1)$?",
+   "a": "When they agree in every position. Order matters, so $(1,2)\\neq(2,1)$."
+  },
+  {
+   "id": "m2la-real-coordinate-space-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/real-coordinate-space.html"
+   ],
+   "week": 2,
+   "q": "Why does $\\mathbb{R}^n$ have dimension $n$?",
+   "a": "The $n$ vectors with one coordinate $1$ and all others $0$ form a basis."
+  },
+  {
+   "id": "m2la-scalar-multiplication-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/scalar-multiplication.html"
+   ],
+   "week": 2,
+   "q": "How is the scalar multiple $\\alpha\\boldsymbol{v}$ computed for $\\boldsymbol{v}=(v_1,\\ldots,v_n)\\in\\mathbb{R}^n$ and $\\alpha\\in\\mathbb{R}$?",
+   "a": "Every coordinate is multiplied by $\\alpha$: $\\alpha(v_1,\\ldots,v_n)=(\\alpha v_1,\\ldots,\\alpha v_n)$."
+  },
+  {
+   "id": "m2la-scalar-multiplication-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/scalar-multiplication.html"
+   ],
+   "week": 2,
+   "q": "Geometrically, what does multiplying a vector $\\boldsymbol{v}\\neq\\boldsymbol{0}$ in $\\mathbb{R}^n$ by a real scalar do, and what do all multiples $\\alpha\\boldsymbol{v}$ form?",
+   "a": "It stretches or shrinks $\\boldsymbol{v}$, and a negative scalar also reverses its direction. As $\\alpha$ runs over $\\mathbb{R}$, the multiples fill the line through the origin and $\\boldsymbol{v}$."
+  },
+  {
+   "id": "m2la-scalar-multiplication-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/scalar-multiplication.html"
+   ],
+   "week": 2,
+   "q": "In any vector space, what are $0\\boldsymbol{v}$ and $(-1)\\boldsymbol{v}$ for a vector $\\boldsymbol{v}$?",
+   "a": "$0\\boldsymbol{v}=\\boldsymbol{0}$, the zero vector, and $(-1)\\boldsymbol{v}=-\\boldsymbol{v}$, the additive inverse of $\\boldsymbol{v}$; both follow from the vector space axioms."
+  },
+  {
+   "id": "m2la-spanning-list-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/spanning-list.html"
+   ],
+   "week": 2,
+   "q": "What is a spanning list for a vector space $V$?",
+   "a": "A finite list $(\\boldsymbol{v}_1,\\ldots,\\boldsymbol{v}_k)$ of vectors with $V=\\operatorname{span}(\\boldsymbol{v}_1,\\ldots,\\boldsymbol{v}_k)$: every vector of $V$ is a linear combination of them."
+  },
+  {
+   "id": "m2la-spanning-list-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/spanning-list.html"
+   ],
+   "week": 2,
+   "q": "How can a spanning list of a vector space be turned into a basis?",
+   "a": "Remove redundant vectors one at a time, as long as some vector is a linear combination of the others. The span does not change, and the process ends with a linearly independent spanning list, a basis."
+  },
+  {
+   "id": "m2la-spanning-list-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/spanning-list.html"
+   ],
+   "week": 2,
+   "q": "At least how many vectors does a spanning list of $\\mathbb{R}^n$ contain, and why?",
+   "a": "At least $n$: a spanning list can be reduced to a basis, and every basis of $\\mathbb{R}^n$ has $n$ vectors."
+  },
+  {
+   "id": "m2la-subspace-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/subspace.html"
+   ],
+   "week": 2,
+   "q": "State the subspace test for a subset $U$ of a vector space $V$ over a field $\\mathbb{F}$.",
+   "a": "$U$ is a subspace if and only if $U$ is nonempty and $\\alpha\\boldsymbol{u}_1+\\beta\\boldsymbol{u}_2\\in U$ for all $\\boldsymbol{u}_1,\\boldsymbol{u}_2\\in U$ and all $\\alpha,\\beta\\in\\mathbb{F}$."
+  },
+  {
+   "id": "m2la-subspace-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/subspace.html"
+   ],
+   "week": 2,
+   "q": "Why must every subspace contain the zero vector, and what does this rule out?",
+   "a": "$U$ is nonempty, so take any $\\boldsymbol{u}\\in U$ and $\\alpha=\\beta=0$ in the closure condition: $\\boldsymbol{0}\\in U$. This rules out shifted lines and planes, such as $\\{(x,y)\\colon x+y=1\\}$."
+  },
+  {
+   "id": "m2la-subspace-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/subspace.html"
+   ],
+   "week": 2,
+   "q": "Why is containing $\\boldsymbol{0}$ not enough for a subset of $\\mathbb{R}^2$ to be a subspace? Give an example.",
+   "a": "The subset must also be closed under addition and scalar multiplication. The union of the two coordinate axes contains $\\boldsymbol{0}$, but $(1,0)+(0,1)=(1,1)$ lies on neither axis."
+  },
+  {
+   "id": "m2la-sum-of-subspaces-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/sum-of-subspaces.html"
+   ],
+   "week": 2,
+   "q": "What is the sum $V_1+\\cdots+V_m$ of subspaces $V_1,\\ldots,V_m$ of a vector space?",
+   "a": "$\\{\\boldsymbol{v}_1+\\cdots+\\boldsymbol{v}_m\\colon\\boldsymbol{v}_i\\in V_i\\}$: all vectors obtained by adding one vector from each subspace."
+  },
+  {
+   "id": "m2la-sum-of-subspaces-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/sum-of-subspaces.html"
+   ],
+   "week": 2,
+   "q": "For finite-dimensional subspaces $V_1$ and $V_2$, how is $\\dim(V_1+V_2)$ computed?",
+   "a": "$\\dim(V_1+V_2)=\\dim V_1+\\dim V_2-\\dim(V_1\\cap V_2)$; the intersection is subtracted because it is counted in both."
+  },
+  {
+   "id": "m2la-sum-of-subspaces-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/sum-of-subspaces.html"
+   ],
+   "week": 2,
+   "q": "Why are subspaces combined with the sum $V_1+V_2$ rather than the union $V_1\\cup V_2$?",
+   "a": "The union is usually not a subspace. The sum is a subspace, and it is the smallest subspace containing both $V_1$ and $V_2$."
+  },
+  {
+   "id": "m2la-vector-addition-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/vector-addition.html"
+   ],
+   "week": 2,
+   "q": "How are two vectors of $\\mathbb{R}^n$ added, and when does the sum make sense?",
+   "a": "Coordinate by coordinate: $(u_1,\\ldots,u_n)+(v_1,\\ldots,v_n)=(u_1+v_1,\\ldots,u_n+v_n)$. It only makes sense for vectors with the same number of coordinates."
+  },
+  {
+   "id": "m2la-vector-addition-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/vector-addition.html"
+   ],
+   "week": 2,
+   "q": "Geometrically, how is $\\boldsymbol{u}+\\boldsymbol{v}$ found from the arrows $\\boldsymbol{u}$ and $\\boldsymbol{v}$?",
+   "a": "Tip to tail: draw $\\boldsymbol{v}$ again at the tip of $\\boldsymbol{u}$; the sum runs from the origin to the end of this path, the diagonal of the parallelogram with sides $\\boldsymbol{u}$ and $\\boldsymbol{v}$."
+  },
+  {
+   "id": "m2la-vector-space-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/vector-space.html"
+   ],
+   "week": 2,
+   "q": "State the two distributive axioms of a vector space over a field $\\mathbb{F}$.",
+   "a": "For $\\alpha,\\beta\\in\\mathbb{F}$ and vectors $\\boldsymbol{x},\\boldsymbol{y}$: $\\alpha(\\boldsymbol{x}+\\boldsymbol{y})=\\alpha\\boldsymbol{x}+\\alpha\\boldsymbol{y}$ and $(\\alpha+\\beta)\\boldsymbol{x}=\\alpha\\boldsymbol{x}+\\beta\\boldsymbol{x}$."
+  },
+  {
+   "id": "m2la-vector-space-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/vector-space.html"
+   ],
+   "week": 2,
+   "q": "Which vector space axioms involve only vector addition, and what structure do they give $(V,+)$?",
+   "a": "Closure, associativity, a zero vector, commutativity and additive inverses. Together they make $(V,+)$ an Abelian group."
+  },
+  {
+   "id": "m2la-vector-space-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/vector-space.html"
+   ],
+   "week": 2,
+   "q": "In a vector space, what follows from $\\boldsymbol{x}+\\boldsymbol{y}=\\boldsymbol{x}+\\boldsymbol{z}$?",
+   "a": "$\\boldsymbol{y}=\\boldsymbol{z}$: the cancellation law."
+  },
+  {
+   "id": "m2la-vector-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/vector.html"
+   ],
+   "week": 2,
+   "q": "What is a vector, in general?",
+   "a": "An element of a vector space: something that can be added to vectors of the same space and multiplied by a scalar. Besides lists of numbers, matrices and polynomials are vectors too."
+  },
+  {
+   "id": "m2la-vector-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/vector.html"
+   ],
+   "week": 2,
+   "q": "What is the difference between a column vector and a row vector in $\\mathbb{R}^n$?",
+   "a": "A column vector is written vertically as an $n\\times1$ matrix, a row vector horizontally as a $1\\times n$ matrix. The transpose turns one into the other."
+  },
+  {
+   "id": "m2la-vector-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/vector.html"
+   ],
+   "week": 2,
+   "q": "An arrow starts at $(1,\\tfrac{1}{2})$ and goes $3$ steps along the first axis and $2$ along the second. Which vector does it represent?",
+   "a": "$\\boldsymbol{v}=(3,2)$, the same as the arrow from the origin to $(3,2)$: an arrow is fixed by its direction and length, not by where it starts."
+  },
+  {
+   "id": "m2la-zero-vector-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/zero-vector.html"
+   ],
+   "week": 2,
+   "q": "What is the zero vector $\\boldsymbol{0}$ of a vector space $V$?",
+   "a": "The additive identity of $V$: $\\boldsymbol{v}+\\boldsymbol{0}=\\boldsymbol{v}$ for every $\\boldsymbol{v}\\in V$. It is unique; in $\\mathbb{R}^n$ it is $(0,\\ldots,0)$."
+  },
+  {
+   "id": "m2la-zero-vector-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/zero-vector.html"
+   ],
+   "week": 2,
+   "q": "Why is a list of vectors that contains $\\boldsymbol{0}$ never linearly independent?",
+   "a": "$1\\cdot\\boldsymbol{0}=\\boldsymbol{0}$ (all other coefficients zero) is a linear combination with a nonzero coefficient that gives $\\boldsymbol{0}$."
+  },
+  {
+   "id": "m2la-zero-vector-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/zero-vector.html"
+   ],
+   "week": 2,
+   "q": "On $V=(0,\\infty)$ with addition $x\\oplus y=xy$ and scalar multiplication $\\alpha\\odot x=x^{\\alpha}$, a vector space, what is the zero vector?",
+   "a": "The number $1$, since $x\\oplus1=x\\cdot1=x$. The number $0$ is not even an element of $V$; the additive inverse of $x$ is $1/x$."
+  },
+  {
+   "id": "m2la-augmented-matrix-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/augmented-matrix.html"
+   ],
+   "week": 3,
+   "q": "What is the augmented matrix of a linear system $\\boldsymbol{A}\\boldsymbol{x}=\\boldsymbol{b}$?",
+   "a": "The matrix $(\\boldsymbol{A}\\mid\\boldsymbol{b})$ obtained by adjoining the right-hand side vector $\\boldsymbol{b}$ as an extra column to the coefficient matrix $\\boldsymbol{A}$. Each row is one equation; each column left of the bar belongs to one unknown."
+  },
+  {
+   "id": "m2la-augmented-matrix-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/augmented-matrix.html"
+   ],
+   "week": 3,
+   "q": "After row reduction, an augmented matrix contains a row $(0\\;\\cdots\\;0\\mid c)$ with $c\\neq0$. What does this say about the linear system?",
+   "a": "The row stands for the equation $0=c$, which is impossible, so the system has no solution."
+  },
+  {
+   "id": "m2la-augmented-matrix-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/augmented-matrix.html"
+   ],
+   "week": 3,
+   "q": "When you write down the augmented matrix of a linear system, what do you enter for an unknown that does not appear in one of the equations, and why?",
+   "a": "A $0$ in that unknown's column for that row, so that every column keeps belonging to exactly one unknown."
+  },
+  {
+   "id": "m2la-composition-of-linear-maps-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/composition-of-linear-maps.html"
+   ],
+   "week": 3,
+   "q": "Let $\\boldsymbol{A}\\colon V\\to W$ and $\\boldsymbol{B}\\colon U\\to V$ be linear maps. How is the product $\\boldsymbol{A}\\boldsymbol{B}$ defined, and which map acts first?",
+   "a": "$\\boldsymbol{A}\\boldsymbol{B}\\colon U\\to W$ is the composition $(\\boldsymbol{A}\\boldsymbol{B})(\\boldsymbol{u})=\\boldsymbol{A}(\\boldsymbol{B}\\boldsymbol{u})$: the right-hand map $\\boldsymbol{B}$ acts first, then $\\boldsymbol{A}$."
+  },
+  {
+   "id": "m2la-composition-of-linear-maps-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/composition-of-linear-maps.html"
+   ],
+   "week": 3,
+   "q": "What must hold for the product $\\boldsymbol{A}\\boldsymbol{B}$ of two linear maps to be defined, and what does this condition become for matrices?",
+   "a": "$\\boldsymbol{B}$ must land in the space on which $\\boldsymbol{A}$ is defined (the middle spaces match). For matrices: $\\boldsymbol{A}$ is $m\\times n$ and $\\boldsymbol{B}$ is $n\\times k$."
+  },
+  {
+   "id": "m2la-composition-of-linear-maps-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/composition-of-linear-maps.html"
+   ],
+   "week": 3,
+   "q": "Why is the product $\\boldsymbol{A}\\boldsymbol{B}$ of two compatible linear maps again linear?",
+   "a": "$\\boldsymbol{B}$ turns $\\boldsymbol{u}+\\boldsymbol{v}$ into $\\boldsymbol{B}\\boldsymbol{u}+\\boldsymbol{B}\\boldsymbol{v}$, and $\\boldsymbol{A}$ turns that into $\\boldsymbol{A}\\boldsymbol{B}\\boldsymbol{u}+\\boldsymbol{A}\\boldsymbol{B}\\boldsymbol{v}$; scalar multiples pass through both maps in the same way."
+  },
+  {
+   "id": "m2la-elementary-row-operation-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/elementary-row-operation.html"
+   ],
+   "week": 3,
+   "q": "Name the three elementary row operations.",
+   "a": "- Add a multiple of one row to another row.\n- Interchange two rows.\n- Multiply a row by a nonzero scalar."
+  },
+  {
+   "id": "m2la-elementary-row-operation-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/elementary-row-operation.html"
+   ],
+   "week": 3,
+   "q": "Why do elementary row operations not change the solution set of a linear system?",
+   "a": "Each can be undone by an operation of the same kind (the same swap, scaling by $1/c$, adding $-k$ times the row back), so the old and new systems are equivalent."
+  },
+  {
+   "id": "m2la-elementary-row-operation-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/elementary-row-operation.html"
+   ],
+   "week": 3,
+   "q": "Why must the scalar be nonzero in the row operation that multiplies a row by a scalar?",
+   "a": "Multiplying a row by $0$ turns that equation into $0=0$. This cannot be undone and can add solutions."
+  },
+  {
+   "id": "m2la-elementary-row-operation-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/elementary-row-operation.html"
+   ],
+   "week": 3,
+   "q": "What goes wrong if you replace $\\boldsymbol{R}_1$ by $\\boldsymbol{R}_1-\\boldsymbol{R}_2$ and, at the same time and from the old rows, $\\boldsymbol{R}_2$ by $\\boldsymbol{R}_2-\\boldsymbol{R}_1$?",
+   "a": "The two new rows are negatives of each other, so one equation is lost and the solution set can grow. Row operations must be done one at a time."
+  },
+  {
+   "id": "m2la-equivalent-systems-of-equations-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/equivalent-systems-of-equations.html"
+   ],
+   "week": 3,
+   "q": "When are two systems of equations equivalent?",
+   "a": "When they have the same solution set. The number of equations, their order and their coefficients may all differ."
+  },
+  {
+   "id": "m2la-equivalent-systems-of-equations-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/equivalent-systems-of-equations.html"
+   ],
+   "week": 3,
+   "q": "Two linear systems both have no solution and share no equation. Why are they nevertheless equivalent?",
+   "a": "Systems are equivalent when their solution sets are equal, and both have the empty set $\\varnothing$ as solution set."
+  },
+  {
+   "id": "m2la-equivalent-systems-of-equations-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/equivalent-systems-of-equations.html"
+   ],
+   "week": 3,
+   "q": "Give an operation on an equation that does not always produce an equivalent system, with an example.",
+   "a": "Squaring both sides: $x=1$ has solution set $\\{1\\}$, but $x^2=1$ has solution set $\\{-1,1\\}$. Steps that cannot be undone may change the solution set."
+  },
+  {
+   "id": "m2la-gauss-jordan-elimination-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/gauss-jordan-elimination.html"
+   ],
+   "week": 3,
+   "q": "At which form does Gauss-Jordan elimination stop, and how does Gaussian elimination differ?",
+   "a": "Gauss-Jordan applies elementary row operations to the augmented matrix until reduced row echelon form, where the solution is read off. Gaussian elimination stops at row echelon form and finishes by back substitution."
+  },
+  {
+   "id": "m2la-gauss-jordan-elimination-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/gauss-jordan-elimination.html"
+   ],
+   "week": 3,
+   "q": "A consistent linear system has been brought to reduced row echelon form. What do coefficient columns without a pivot mean, and when is the solution unique?",
+   "a": "Each coefficient column without a pivot gives a free variable that can be chosen as a parameter. The solution is unique if and only if every column of the coefficient part has a pivot."
+  },
+  {
+   "id": "m2la-gauss-jordan-elimination-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/gauss-jordan-elimination.html"
+   ],
+   "week": 3,
+   "q": "During Gauss-Jordan elimination the entry in the next pivot position is $0$. What do you do?",
+   "a": "Swap up a lower row with a nonzero entry in that column. If there is none, that column gets no pivot and you move on to the next column."
+  },
+  {
+   "id": "m2la-identity-matrix-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/identity-matrix.html"
+   ],
+   "week": 3,
+   "q": "What is the identity matrix $\\boldsymbol{I}_n$, and what are its columns?",
+   "a": "The $n\\times n$ matrix with $1$ on the main diagonal and $0$ everywhere else. Its columns are the standard basis vectors $\\boldsymbol{e}_1,\\ldots,\\boldsymbol{e}_n$ of $\\mathbb{R}^n$."
+  },
+  {
+   "id": "m2la-identity-matrix-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/identity-matrix.html"
+   ],
+   "week": 3,
+   "q": "Let $\\boldsymbol{A}$ be an $m\\times n$ matrix with $m\\neq n$. Which identity matrices satisfy $\\boldsymbol{I}\\boldsymbol{A}=\\boldsymbol{A}$ and $\\boldsymbol{A}\\boldsymbol{I}=\\boldsymbol{A}$?",
+   "a": "$\\boldsymbol{I}_m\\boldsymbol{A}=\\boldsymbol{A}$ on the left and $\\boldsymbol{A}\\boldsymbol{I}_n=\\boldsymbol{A}$ on the right: the two identity matrices have different sizes."
+  },
+  {
+   "id": "m2la-linear-map-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/linear-map.html"
+   ],
+   "week": 3,
+   "q": "Let $V$ and $W$ be vector spaces over a field $\\mathbb{F}$. Which two conditions make a function $\\boldsymbol{A}\\colon V\\to W$ a linear map?",
+   "a": "Additivity $\\boldsymbol{A}(\\boldsymbol{u}+\\boldsymbol{v})=\\boldsymbol{A}\\boldsymbol{u}+\\boldsymbol{A}\\boldsymbol{v}$ and homogeneity $\\boldsymbol{A}(\\lambda\\boldsymbol{u})=\\lambda\\boldsymbol{A}\\boldsymbol{u}$, for all $\\boldsymbol{u},\\boldsymbol{v}\\in V$ and $\\lambda\\in\\mathbb{F}$."
+  },
+  {
+   "id": "m2la-linear-map-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/linear-map.html"
+   ],
+   "week": 3,
+   "q": "For real numbers $a$ and $b$, when is $f(x)=ax+b$ a linear map $\\mathbb{R}\\to\\mathbb{R}$, and what quick test shows this?",
+   "a": "Only when $b=0$. Every linear map sends $0$ to $0$, but $f(0)=b$; for $b\\neq0$ the map is affine, not linear."
+  },
+  {
+   "id": "m2la-linear-map-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/linear-map.html"
+   ],
+   "week": 3,
+   "q": "A function $\\boldsymbol{f}\\colon\\mathbb{R}^n\\to\\mathbb{R}^k$ is linear. Which matrix represents it, and what is its $j$-th column?",
+   "a": "The unique $k\\times n$ matrix $\\boldsymbol{A}$ with $\\boldsymbol{f}(\\boldsymbol{x})=\\boldsymbol{A}\\boldsymbol{x}$. Its $j$-th column is $\\boldsymbol{f}(\\boldsymbol{e}_j)$, the image of the $j$-th standard basis vector."
+  },
+  {
+   "id": "m2la-linear-map-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/linear-map.html"
+   ],
+   "week": 3,
+   "q": "Give a function $f\\colon\\mathbb{R}\\to\\mathbb{R}$ with $f(0)=0$ that is not linear, and say which condition fails.",
+   "a": "$f(x)=x^2$: $f(0)=0$, but $f(1+1)=4\\neq f(1)+f(1)=2$, so additivity fails. Sending $0$ to $0$ is necessary for linearity, not sufficient."
+  },
+  {
+   "id": "m2la-linear-operator-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/linear-operator.html"
+   ],
+   "week": 3,
+   "q": "What is a linear operator, and how is a linear operator on $\\mathbb{R}^n$ represented by a matrix?",
+   "a": "A linear map from a vector space to itself, $\\boldsymbol{A}\\colon V\\to V$. On $\\mathbb{R}^n$ it is given by a square $n\\times n$ matrix."
+  },
+  {
+   "id": "m2la-linear-operator-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/linear-operator.html"
+   ],
+   "week": 3,
+   "q": "Why can a linear operator $\\boldsymbol{A}$ be applied repeatedly ($\\boldsymbol{A}^2$, $\\boldsymbol{A}^3$, and so on), while for a general linear map $\\boldsymbol{A}\\colon V\\to W$ the product $\\boldsymbol{A}\\boldsymbol{A}$ may be undefined?",
+   "a": "An operator's outputs lie in its domain $V$ again, so it can be applied to them. For a general $\\boldsymbol{A}\\colon V\\to W$ the outputs lie in $W$, which need not be contained in $V$."
+  },
+  {
+   "id": "m2la-matrix-addition-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/matrix-addition.html"
+   ],
+   "week": 3,
+   "q": "When is the sum $\\boldsymbol{A}+\\boldsymbol{B}$ of two matrices defined, and how is it computed?",
+   "a": "Only when $\\boldsymbol{A}$ and $\\boldsymbol{B}$ have the same size. It is computed entry by entry: $(\\boldsymbol{A}+\\boldsymbol{B})_{ij}=a_{ij}+b_{ij}$."
+  },
+  {
+   "id": "m2la-matrix-addition-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/matrix-addition.html"
+   ],
+   "week": 3,
+   "q": "Which algebraic structure do the $m\\times n$ matrices form under matrix addition, and why?",
+   "a": "An abelian group: addition is associative and commutative, the zero matrix is neutral, and $-\\boldsymbol{A}$ cancels $\\boldsymbol{A}$, because each entry is an ordinary sum in the field."
+  },
+  {
+   "id": "m2la-matrix-product-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/matrix-product.html"
+   ],
+   "week": 3,
+   "q": "Let $\\boldsymbol{A}=(a_{ij})$ be $m\\times n$ and $\\boldsymbol{B}=(b_{ij})$ be $n\\times k$. What is the size of $\\boldsymbol{A}\\boldsymbol{B}$, and what is its entry $(\\boldsymbol{A}\\boldsymbol{B})_{ij}$?",
+   "a": "$\\boldsymbol{A}\\boldsymbol{B}$ is $m\\times k$, with $(\\boldsymbol{A}\\boldsymbol{B})_{ij}=\\sum_{r=1}^{n}a_{ir}b_{rj}$: row $i$ of $\\boldsymbol{A}$ times column $j$ of $\\boldsymbol{B}$."
+  },
+  {
+   "id": "m2la-matrix-product-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/matrix-product.html"
+   ],
+   "week": 3,
+   "q": "Let $\\boldsymbol{a}_1,\\ldots,\\boldsymbol{a}_n$ be the columns of a matrix $\\boldsymbol{A}$ and $\\boldsymbol{x}=(x_1,\\ldots,x_n)$. How can $\\boldsymbol{A}\\boldsymbol{x}$ be written in terms of these columns?",
+   "a": "$\\boldsymbol{A}\\boldsymbol{x}=x_1\\boldsymbol{a}_1+\\cdots+x_n\\boldsymbol{a}_n$, a linear combination of the columns of $\\boldsymbol{A}$ with the entries of $\\boldsymbol{x}$ as weights."
+  },
+  {
+   "id": "m2la-matrix-product-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/matrix-product.html"
+   ],
+   "week": 3,
+   "q": "Give two $2\\times2$ matrices $\\boldsymbol{A}$ and $\\boldsymbol{B}$ with $\\boldsymbol{A}\\boldsymbol{B}\\neq\\boldsymbol{B}\\boldsymbol{A}$.",
+   "a": "$\\boldsymbol{A}=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}$ and $\\boldsymbol{B}=\\begin{pmatrix}0&0\\\\1&0\\end{pmatrix}$ give $\\boldsymbol{A}\\boldsymbol{B}=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$ but $\\boldsymbol{B}\\boldsymbol{A}=\\begin{pmatrix}0&0\\\\0&1\\end{pmatrix}$."
+  },
+  {
+   "id": "m2la-matrix-scalar-multiplication-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/matrix-scalar-multiplication.html"
+   ],
+   "week": 3,
+   "q": "Let $\\alpha,\\beta$ be scalars and $\\boldsymbol{A}$, $\\boldsymbol{B}$ matrices with $\\boldsymbol{A}\\boldsymbol{B}$ defined. What is $(\\alpha\\boldsymbol{A})(\\beta\\boldsymbol{B})$, and why?",
+   "a": "$\\alpha\\beta\\,\\boldsymbol{A}\\boldsymbol{B}$, because every term $(\\alpha a_{ir})(\\beta b_{rj})$ of an entry carries the factor $\\alpha\\beta$. So $(2\\boldsymbol{A})(2\\boldsymbol{B})=4\\boldsymbol{A}\\boldsymbol{B}$."
+  },
+  {
+   "id": "m2la-matrix-scalar-multiplication-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/matrix-scalar-multiplication.html"
+   ],
+   "week": 3,
+   "q": "How does the scalar multiple $\\alpha\\boldsymbol{A}$ of a matrix differ from the elementary row operation that multiplies a row by $\\alpha$?",
+   "a": "$\\alpha\\boldsymbol{A}$ multiplies every entry, so all rows at once, by $\\alpha$; the row operation scales a single row only."
+  },
+  {
+   "id": "m2la-matrix-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/matrix.html"
+   ],
+   "week": 3,
+   "q": "When are two matrices equal?",
+   "a": "If and only if they have the same size and all corresponding entries are equal. Matrices of different sizes are never equal."
+  },
+  {
+   "id": "m2la-matrix-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/matrix.html"
+   ],
+   "week": 3,
+   "q": "In an $m\\times n$ matrix with entries $a_{ij}$, what do $m$, $n$, $i$ and $j$ refer to?",
+   "a": "$m$ is the number of rows and $n$ the number of columns (rows always first); $a_{ij}$ is the entry in row $i$ and column $j$."
+  },
+  {
+   "id": "m2la-pivot-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/pivot.html"
+   ],
+   "week": 3,
+   "q": "What is the pivot of a nonzero row of a matrix?",
+   "a": "The first nonzero entry in that row."
+  },
+  {
+   "id": "m2la-pivot-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/pivot.html"
+   ],
+   "week": 3,
+   "q": "Why are the pivot positions of a matrix read from an echelon form rather than from the original matrix? Give an example.",
+   "a": "Before elimination several rows can start in the same column. In $\\begin{pmatrix}2&1&4\\\\4&2&9\\end{pmatrix}$ both rows start in column $1$, but the echelon form $\\begin{pmatrix}2&1&4\\\\0&0&1\\end{pmatrix}$ has pivots in columns $1$ and $3$."
+  },
+  {
+   "id": "m2la-pivot-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/pivot.html"
+   ],
+   "week": 3,
+   "q": "How do the pivot columns of a matrix depend on which row operations are used to reach an echelon form?",
+   "a": "Not at all: every echelon form of a matrix has its pivots in the same columns, and the number of pivots is the rank."
+  },
+  {
+   "id": "m2la-row-echelon-form-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/row-echelon-form.html"
+   ],
+   "week": 3,
+   "q": "When is a matrix in row echelon form?",
+   "a": "When all zero rows are at the bottom and each pivot (first nonzero entry of a row) lies to the right of the pivot in every row above it."
+  },
+  {
+   "id": "m2la-row-echelon-form-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/row-echelon-form.html"
+   ],
+   "week": 3,
+   "q": "Which two extra conditions make a matrix in row echelon form be in reduced row echelon form?",
+   "a": "Each pivot equals $1$, and each pivot column has zeros in all its other entries, above as well as below the pivot."
+  },
+  {
+   "id": "m2la-row-echelon-form-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/row-echelon-form.html"
+   ],
+   "week": 3,
+   "q": "Which is unique for a given matrix, its row echelon form or its reduced row echelon form, and why is the other one not?",
+   "a": "The reduced row echelon form is unique. A row echelon form is not: scaling a nonzero row gives another one, although the pivot positions stay the same."
+  },
+  {
+   "id": "m2la-solution-set-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/solution-set.html"
+   ],
+   "week": 3,
+   "q": "What is the solution set of a system of equations, and how is it related to the solution sets of the individual equations?",
+   "a": "The set of all values of the unknowns that satisfy every equation. It is the intersection of the solution sets of the individual equations."
+  },
+  {
+   "id": "m2la-solution-set-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/solution-set.html"
+   ],
+   "week": 3,
+   "q": "Why can a linear system $\\boldsymbol{A}\\boldsymbol{x}=\\boldsymbol{b}$ over $\\mathbb{R}$ never have exactly two solutions?",
+   "a": "If $\\boldsymbol{x}_1\\neq\\boldsymbol{x}_2$ both solve it, then $\\boldsymbol{A}(\\boldsymbol{x}_2-\\boldsymbol{x}_1)=\\boldsymbol{0}$, so every $\\boldsymbol{x}_1+t(\\boldsymbol{x}_2-\\boldsymbol{x}_1)$ with $t\\in\\mathbb{R}$ is a solution: there are infinitely many."
+  },
+  {
+   "id": "m2la-solution-set-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/solution-set.html"
+   ],
+   "week": 3,
+   "q": "A linear system has infinitely many solutions. Why is giving one solution not enough, and how is its solution set described instead?",
+   "a": "The solution set consists of all solutions, so one example does not describe it. All solutions are given with parameters, for example $x=10-t$, $y=t$ with $t\\in\\mathbb{R}$ for $x+y=10$."
+  },
+  {
+   "id": "m2la-standard-form-of-a-linear-system-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/standard-form-of-a-linear-system.html"
+   ],
+   "week": 3,
+   "q": "What is the standard form of a linear system with $m$ equations in the unknowns $x_1,\\ldots,x_n$, and how is it written in matrix form?",
+   "a": "$a_{i1}x_1+a_{i2}x_2+\\cdots+a_{in}x_n=b_i$ for $i=1,\\ldots,m$: unknowns on the left in a fixed order, a constant on the right. In matrix form $\\boldsymbol{A}\\boldsymbol{x}=\\boldsymbol{b}$, with coefficient matrix $\\boldsymbol{A}=(a_{ij})$ and right-hand side vector $\\boldsymbol{b}$."
+  },
+  {
+   "id": "m2la-standard-form-of-a-linear-system-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/standard-form-of-a-linear-system.html"
+   ],
+   "week": 3,
+   "q": "Write the equation $x_2=3-2x_1$ in standard form in the unknowns $x_1,x_2,x_3$.",
+   "a": "$2x_1+x_2+0x_3=3$: move $-2x_1$ across with a sign change and give the missing unknown $x_3$ coefficient $0$."
+  },
+  {
+   "id": "m2la-symmetric-matrix-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/symmetric-matrix.html"
+   ],
+   "week": 3,
+   "q": "When is a real square matrix $\\boldsymbol{A}=(a_{ij})$ symmetric?",
+   "a": "When $\\boldsymbol{A}=\\boldsymbol{A}^{\\top}$, that is, $a_{ij}=a_{ji}$ for all $i,j$. Entries mirror across the main diagonal; the diagonal entries themselves can be anything."
+  },
+  {
+   "id": "m2la-symmetric-matrix-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/symmetric-matrix.html"
+   ],
+   "week": 3,
+   "q": "Let $\\boldsymbol{A}$ and $\\boldsymbol{B}$ be symmetric $n\\times n$ matrices. Which of $\\boldsymbol{A}+\\boldsymbol{B}$ and $\\boldsymbol{A}\\boldsymbol{B}$ must be symmetric?",
+   "a": "$\\boldsymbol{A}+\\boldsymbol{B}$ is always symmetric; $\\boldsymbol{A}\\boldsymbol{B}$ need not be."
+  },
+  {
+   "id": "m2la-system-of-linear-equations-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/system-of-linear-equations.html"
+   ],
+   "week": 3,
+   "q": "When is an equation in the unknowns $x_1,\\ldots,x_n$ linear? Give a non-example.",
+   "a": "When each unknown appears only to the first power, multiplied by a constant, so it can be written as $a_1x_1+\\cdots+a_nx_n=b$. Non-examples: $x_1x_2=1$, $x_1^2+x_2=3$, $\\sin x_1=0$."
+  },
+  {
+   "id": "m2la-system-of-linear-equations-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/system-of-linear-equations.html"
+   ],
+   "week": 3,
+   "q": "State the rank condition for a linear system $\\boldsymbol{A}\\boldsymbol{x}=\\boldsymbol{b}$ to be consistent (to have at least one solution).",
+   "a": "The system is consistent if and only if $\\operatorname{rank}(\\boldsymbol{A})=\\operatorname{rank}(\\boldsymbol{A}\\mid\\boldsymbol{b})$, where $(\\boldsymbol{A}\\mid\\boldsymbol{b})$ is the augmented matrix."
+  },
+  {
+   "id": "m2la-system-of-linear-equations-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/system-of-linear-equations.html"
+   ],
+   "week": 3,
+   "q": "Give a linear system with more unknowns than equations that does not have infinitely many solutions.",
+   "a": "$x_1+x_2+x_3=1$, $x_1+x_2+x_3=2$: three unknowns, two equations, and no solution at all. More unknowns than equations does not guarantee infinitely many solutions."
+  },
+  {
+   "id": "m2la-transpose-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/transpose.html"
+   ],
+   "week": 3,
+   "q": "What is the transpose $\\boldsymbol{A}^{\\top}$ of an $m\\times n$ matrix $\\boldsymbol{A}=(a_{ij})$?",
+   "a": "The $n\\times m$ matrix with $(\\boldsymbol{A}^{\\top})_{ij}=a_{ji}$: row $i$ of $\\boldsymbol{A}$ becomes column $i$ of $\\boldsymbol{A}^{\\top}$."
+  },
+  {
+   "id": "m2la-transpose-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/transpose.html"
+   ],
+   "week": 3,
+   "q": "What is $(\\boldsymbol{A}\\boldsymbol{B})^{\\top}$ for an $m\\times n$ matrix $\\boldsymbol{A}$ and an $n\\times k$ matrix $\\boldsymbol{B}$, and why is the order forced by the sizes?",
+   "a": "$(\\boldsymbol{A}\\boldsymbol{B})^{\\top}=\\boldsymbol{B}^{\\top}\\boldsymbol{A}^{\\top}$. This is a $(k\\times n)(n\\times m)$ product, whereas $\\boldsymbol{A}^{\\top}\\boldsymbol{B}^{\\top}$ is $(n\\times m)(k\\times n)$, undefined unless $m=k$."
+  },
+  {
+   "id": "m2la-adjugate-matrix-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/adjugate-matrix.html"
+   ],
+   "week": 4,
+   "q": "How is the adjugate $\\operatorname{adj}(\\boldsymbol{A})$ of a square matrix $\\boldsymbol{A}$ defined?",
+   "a": "It is the transpose of the cofactor matrix: entry $(i,j)$ of $\\operatorname{adj}(\\boldsymbol{A})$ is the cofactor $C_{ji}=(-1)^{j+i}\\det(\\boldsymbol{A}_{ji})$, where $\\boldsymbol{A}_{ji}$ is $\\boldsymbol{A}$ with row $j$ and column $i$ deleted."
+  },
+  {
+   "id": "m2la-adjugate-matrix-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/adjugate-matrix.html"
+   ],
+   "week": 4,
+   "q": "How is the inverse of a nonsingular square matrix $\\boldsymbol{A}$ expressed with its adjugate $\\operatorname{adj}(\\boldsymbol{A})$, and which identity is behind it?",
+   "a": "$\\boldsymbol{A}^{-1}=\\frac{1}{\\det(\\boldsymbol{A})}\\operatorname{adj}(\\boldsymbol{A})$, which follows from $\\boldsymbol{A}\\operatorname{adj}(\\boldsymbol{A})=\\det(\\boldsymbol{A})\\boldsymbol{I}$."
+  },
+  {
+   "id": "m2la-adjugate-matrix-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/adjugate-matrix.html"
+   ],
+   "week": 4,
+   "q": "What is the adjugate of $\\boldsymbol{A}=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$?",
+   "a": "$\\operatorname{adj}(\\boldsymbol{A})=\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$: swap the diagonal entries and negate the other two. Forgetting the transpose gives the cofactor matrix $\\begin{pmatrix}d&-c\\\\-b&a\\end{pmatrix}$ instead."
+  },
+  {
+   "id": "m2la-cofactor-expansion-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cofactor-expansion.html"
+   ],
+   "week": 4,
+   "q": "Define the minor and the cofactor $C_{ij}$ of entry $(i,j)$ of a square matrix $\\boldsymbol{A}$.",
+   "a": "Let $\\boldsymbol{A}_{ij}$ be $\\boldsymbol{A}$ with row $i$ and column $j$ deleted. The minor is $\\det(\\boldsymbol{A}_{ij})$ and the cofactor is $C_{ij}=(-1)^{i+j}\\det(\\boldsymbol{A}_{ij})$."
+  },
+  {
+   "id": "m2la-cofactor-expansion-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cofactor-expansion.html"
+   ],
+   "week": 4,
+   "q": "State the cofactor expansion of $\\det(\\boldsymbol{A})$ along row $i$ of an $n\\times n$ matrix $\\boldsymbol{A}=(a_{ij})$ with cofactors $C_{ij}$. Along which rows or columns may you expand?",
+   "a": "$\\det(\\boldsymbol{A})=\\sum_{k=1}^{n}a_{ik}C_{ik}$. Any row or any column gives the same value; along column $j$ it is $\\sum_{k=1}^{n}a_{kj}C_{kj}$."
+  },
+  {
+   "id": "m2la-cofactor-expansion-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cofactor-expansion.html"
+   ],
+   "week": 4,
+   "q": "How do you make a cofactor expansion of a large determinant short?",
+   "a": "Expand along a row or column with many zeros, since a zero entry removes its term. First create zeros by adding a multiple of one row to another, which does not change the determinant."
+  },
+  {
+   "id": "m2la-cofactor-expansion-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cofactor-expansion.html"
+   ],
+   "week": 4,
+   "q": "For a square matrix with entries $a_{ij}$ and cofactors $C_{ij}$, what is $a_{11}C_{12}+a_{21}C_{22}+\\cdots+a_{n1}C_{n2}$, and why?",
+   "a": "$0$. It is the expansion along column $2$ of the matrix obtained by replacing column $2$ with column $1$; that matrix has two equal columns, so its determinant is $0$."
+  },
+  {
+   "id": "m2la-cramers-rule-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cramers-rule.html"
+   ],
+   "week": 4,
+   "q": "State Cramer's rule for a linear system $\\boldsymbol{A}\\boldsymbol{x}=\\boldsymbol{b}$ with $\\boldsymbol{A}$ an $n\\times n$ matrix.",
+   "a": "If $\\boldsymbol{A}$ is nonsingular, the unique solution has $x_j=\\det(\\boldsymbol{B}_j)/\\det(\\boldsymbol{A})$, where $\\boldsymbol{B}_j$ is $\\boldsymbol{A}$ with column $j$ replaced by $\\boldsymbol{b}$."
+  },
+  {
+   "id": "m2la-cramers-rule-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cramers-rule.html"
+   ],
+   "week": 4,
+   "q": "Why can Cramer's rule not be used for $\\boldsymbol{A}\\boldsymbol{x}=\\boldsymbol{b}$ when $\\det(\\boldsymbol{A})=0$?",
+   "a": "Then the system has no solution or infinitely many, so there is no single value of $x_j$ to give; elimination is needed to decide which case occurs."
+  },
+  {
+   "id": "m2la-cramers-rule-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cramers-rule.html"
+   ],
+   "week": 4,
+   "q": "Let $\\boldsymbol{a}_1,\\ldots,\\boldsymbol{a}_n$ be the columns of $\\boldsymbol{A}$ and $\\boldsymbol{A}\\boldsymbol{x}=\\boldsymbol{b}$. Why does replacing column $j$ of $\\boldsymbol{A}$ by $\\boldsymbol{b}$ give a matrix with determinant $x_j\\det(\\boldsymbol{A})$?",
+   "a": "$\\boldsymbol{b}=x_1\\boldsymbol{a}_1+\\cdots+x_n\\boldsymbol{a}_n$. The determinant is linear in each column and zero when two columns are equal, so only the term $x_j\\det(\\boldsymbol{A})$ survives."
+  },
+  {
+   "id": "m2la-cramers-rule-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cramers-rule.html"
+   ],
+   "week": 4,
+   "q": "When is Cramer's rule a sensible choice compared with Gauss-Jordan elimination?",
+   "a": "For $2\\times2$ and small $3\\times3$ systems, or when only one unknown is needed. An $n\\times n$ system needs $n+1$ determinants, whereas Gauss-Jordan elimination needs one reduction."
+  },
+  {
+   "id": "m2la-determinant-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/determinant.html"
+   ],
+   "week": 4,
+   "q": "For a real $2\\times2$ matrix $\\boldsymbol{A}$, what do $|\\det(\\boldsymbol{A})|$ and the sign of $\\det(\\boldsymbol{A})$ say about the map $\\boldsymbol{x}\\mapsto\\boldsymbol{A}\\boldsymbol{x}$?",
+   "a": "$|\\det(\\boldsymbol{A})|$ is the factor by which areas are scaled: the unit square goes to a parallelogram of that area. A negative sign means the orientation is reversed; $\\det(\\boldsymbol{A})=0$ collapses the plane to zero area."
+  },
+  {
+   "id": "m2la-determinant-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/determinant.html"
+   ],
+   "week": 4,
+   "q": "How does the determinant tell whether a square matrix $\\boldsymbol{A}$ is invertible?",
+   "a": "$\\boldsymbol{A}$ is invertible if and only if $\\det(\\boldsymbol{A})\\neq0$."
+  },
+  {
+   "id": "m2la-determinant-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/determinant.html"
+   ],
+   "week": 4,
+   "q": "What is $\\det(\\boldsymbol{A}\\boldsymbol{B})$ for square matrices $\\boldsymbol{A}$, $\\boldsymbol{B}$ of the same size, and how does it fit the area-scaling picture?",
+   "a": "$\\det(\\boldsymbol{A}\\boldsymbol{B})=\\det(\\boldsymbol{A})\\det(\\boldsymbol{B})$: applying $\\boldsymbol{B}$ and then $\\boldsymbol{A}$ scales areas first by one factor and then by the other."
+  },
+  {
+   "id": "m2la-determinant-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/determinant.html"
+   ],
+   "week": 4,
+   "q": "What is $\\det(c\\boldsymbol{A})$ for a scalar $c$ and an $n\\times n$ matrix $\\boldsymbol{A}$?",
+   "a": "$\\det(c\\boldsymbol{A})=c^n\\det(\\boldsymbol{A})$, not $c\\det(\\boldsymbol{A})$. For example $\\det(2\\boldsymbol{I}_2)=4$."
+  },
+  {
+   "id": "m2la-fundamental-theorem-of-linear-maps-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/fundamental-theorem-of-linear-maps.html"
+   ],
+   "week": 4,
+   "q": "State the fundamental theorem of linear maps (rank-nullity theorem) for a linear map $\\boldsymbol{A}\\colon V\\to W$, including its condition.",
+   "a": "If $V$ is finite-dimensional, then $\\dim(\\ker\\boldsymbol{A})+\\dim(\\operatorname{range}\\boldsymbol{A})=\\dim V$."
+  },
+  {
+   "id": "m2la-fundamental-theorem-of-linear-maps-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/fundamental-theorem-of-linear-maps.html"
+   ],
+   "week": 4,
+   "q": "Why does a homogeneous linear system with more unknowns than equations always have a nonzero solution?",
+   "a": "For an $m\\times n$ coefficient matrix $\\boldsymbol{A}$ with $n>m$, $\\dim(\\operatorname{range}\\boldsymbol{A})\\le m<n$, so by rank-nullity $\\dim(\\ker\\boldsymbol{A})\\ge n-m>0$."
+  },
+  {
+   "id": "m2la-fundamental-theorem-of-linear-maps-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/fundamental-theorem-of-linear-maps.html"
+   ],
+   "week": 4,
+   "q": "Let $\\boldsymbol{A}\\colon V\\to W$ be linear with $V$, $W$ finite-dimensional and $\\dim V=\\dim W$. How are injectivity and surjectivity of $\\boldsymbol{A}$ related?",
+   "a": "$\\boldsymbol{A}$ is injective if and only if it is surjective: a kernel of dimension $0$ leaves a range of dimension $\\dim V=\\dim W$, and conversely."
+  },
+  {
+   "id": "m2la-homogeneous-system-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/homogeneous-system.html"
+   ],
+   "week": 4,
+   "q": "When is a linear system $\\boldsymbol{A}\\boldsymbol{x}=\\boldsymbol{b}$ homogeneous, and which solution does a homogeneous system always have?",
+   "a": "When $\\boldsymbol{b}=\\boldsymbol{0}$. It always has the trivial solution $\\boldsymbol{x}=\\boldsymbol{0}$."
+  },
+  {
+   "id": "m2la-homogeneous-system-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/homogeneous-system.html"
+   ],
+   "week": 4,
+   "q": "Let $\\boldsymbol{x}_p$ be one solution of $\\boldsymbol{A}\\boldsymbol{x}=\\boldsymbol{b}$. What is the whole solution set?",
+   "a": "$\\boldsymbol{x}_p+\\ker\\boldsymbol{A}$: every solution is $\\boldsymbol{x}_p$ plus a solution of the homogeneous system $\\boldsymbol{A}\\boldsymbol{x}=\\boldsymbol{0}$."
+  },
+  {
+   "id": "m2la-homogeneous-system-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/homogeneous-system.html"
+   ],
+   "week": 4,
+   "q": "Let $\\boldsymbol{x}$ and $\\boldsymbol{y}$ be solutions of the homogeneous linear system $\\boldsymbol{A}\\boldsymbol{x}=\\boldsymbol{0}$ over $\\mathbb{R}$. Which other vectors are then certainly solutions, and what is this set of solutions called?",
+   "a": "Every linear combination $s\\boldsymbol{x}+t\\boldsymbol{y}$ with $s,t\\in\\mathbb{R}$: the solutions form a subspace, the kernel of $\\boldsymbol{A}$. So one nonzero solution already gives infinitely many."
+  },
+  {
+   "id": "m2la-inverse-matrix-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/inverse-matrix.html"
+   ],
+   "week": 4,
+   "q": "When is a square matrix $\\boldsymbol{A}$ invertible (nonsingular)?",
+   "a": "When there is a matrix $\\boldsymbol{A}^{-1}$ with $\\boldsymbol{A}^{-1}\\boldsymbol{A}=\\boldsymbol{A}\\boldsymbol{A}^{-1}=\\boldsymbol{I}$; this inverse is then unique. Otherwise $\\boldsymbol{A}$ is singular."
+  },
+  {
+   "id": "m2la-inverse-matrix-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/inverse-matrix.html"
+   ],
+   "week": 4,
+   "q": "What is $(\\boldsymbol{A}\\boldsymbol{B})^{-1}$ for invertible $n\\times n$ matrices $\\boldsymbol{A}$ and $\\boldsymbol{B}$, and why in that order?",
+   "a": "$(\\boldsymbol{A}\\boldsymbol{B})^{-1}=\\boldsymbol{B}^{-1}\\boldsymbol{A}^{-1}$. The product $\\boldsymbol{A}\\boldsymbol{B}$ means first $\\boldsymbol{B}$, then $\\boldsymbol{A}$, so to undo it you undo $\\boldsymbol{A}$ first."
+  },
+  {
+   "id": "m2la-inverse-matrix-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/inverse-matrix.html"
+   ],
+   "week": 4,
+   "q": "How do you compute the inverse of an $n\\times n$ matrix $\\boldsymbol{A}$ with Gauss-Jordan elimination?",
+   "a": "Row-reduce the augmented matrix $(\\boldsymbol{A}\\mid\\boldsymbol{I})$. When the left block has become $\\boldsymbol{I}$, the result is $(\\boldsymbol{I}\\mid\\boldsymbol{A}^{-1})$: the right block is the inverse."
+  },
+  {
+   "id": "m2la-inverse-matrix-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/inverse-matrix.html"
+   ],
+   "week": 4,
+   "q": "Why is a square matrix $\\boldsymbol{A}$ that sends some nonzero vector $\\boldsymbol{v}$ to $\\boldsymbol{0}$ singular?",
+   "a": "Then $\\boldsymbol{A}\\boldsymbol{v}=\\boldsymbol{A}\\boldsymbol{0}=\\boldsymbol{0}$ with $\\boldsymbol{v}\\neq\\boldsymbol{0}$: two different inputs share an output, so no matrix can undo the action of $\\boldsymbol{A}$."
+  },
+  {
+   "id": "m2la-kernel-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/kernel.html"
+   ],
+   "week": 4,
+   "q": "Define the kernel of a linear map $\\boldsymbol{A}\\colon V\\to W$. Is it a subspace of $V$ or of $W$?",
+   "a": "$\\ker\\boldsymbol{A}=\\{\\boldsymbol{v}\\in V\\colon\\boldsymbol{A}\\boldsymbol{v}=\\boldsymbol{0}\\}$, the inputs sent to the zero vector. It is a subspace of the domain $V$."
+  },
+  {
+   "id": "m2la-kernel-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/kernel.html"
+   ],
+   "week": 4,
+   "q": "How is injectivity of a linear map $\\boldsymbol{A}$ read off from its kernel, and why?",
+   "a": "$\\boldsymbol{A}$ is injective if and only if $\\ker\\boldsymbol{A}=\\{\\boldsymbol{0}\\}$, because $\\boldsymbol{A}\\boldsymbol{u}=\\boldsymbol{A}\\boldsymbol{v}$ exactly when $\\boldsymbol{A}(\\boldsymbol{u}-\\boldsymbol{v})=\\boldsymbol{0}$."
+  },
+  {
+   "id": "m2la-kernel-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/kernel.html"
+   ],
+   "week": 4,
+   "q": "How do you find the kernel of a matrix $\\boldsymbol{A}$, and how do you read off its dimension?",
+   "a": "Solve the homogeneous system $\\boldsymbol{A}\\boldsymbol{x}=\\boldsymbol{0}$ by row reduction. Each free variable contributes one basis vector, so the dimension of the kernel is the number of free variables."
+  },
+  {
+   "id": "m2la-main-diagonal-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/main-diagonal.html"
+   ],
+   "week": 4,
+   "q": "Which entries form the main diagonal of an $m\\times n$ matrix $\\boldsymbol{A}=(a_{ij})$, also when $m\\neq n$?",
+   "a": "The entries $a_{ii}$ with $i\\le\\min(m,n)$, running from the top-left entry downwards to the right. For a non-square matrix it stops after $\\min(m,n)$ entries, not in the bottom-right corner."
+  },
+  {
+   "id": "m2la-main-diagonal-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/main-diagonal.html"
+   ],
+   "week": 4,
+   "q": "Which entries form the anti-diagonal of an $n\\times n$ matrix $\\boldsymbol{A}=(a_{ij})$?",
+   "a": "The entries $a_{n+1-i,i}$ for $i=1,\\ldots,n$, running from bottom-left to top-right. In $\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$ it is $(3,2)$."
+  },
+  {
+   "id": "m2la-range-of-a-linear-map-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/range-of-a-linear-map.html"
+   ],
+   "week": 4,
+   "q": "Define the range (image) of a linear map $\\boldsymbol{A}\\colon V\\to W$.",
+   "a": "$\\operatorname{range}\\boldsymbol{A}=\\{\\boldsymbol{A}\\boldsymbol{v}\\colon\\boldsymbol{v}\\in V\\}$, the set of outputs actually reached. It is a subspace of the codomain $W$."
+  },
+  {
+   "id": "m2la-range-of-a-linear-map-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/range-of-a-linear-map.html"
+   ],
+   "week": 4,
+   "q": "For a matrix $\\boldsymbol{A}$, what is the range of $\\boldsymbol{v}\\mapsto\\boldsymbol{A}\\boldsymbol{v}$, and what does it say about the equation $\\boldsymbol{A}\\boldsymbol{v}=\\boldsymbol{b}$?",
+   "a": "The span of the columns of $\\boldsymbol{A}$ (the column space). The equation $\\boldsymbol{A}\\boldsymbol{v}=\\boldsymbol{b}$ has a solution exactly when $\\boldsymbol{b}$ lies in it."
+  },
+  {
+   "id": "m2la-range-of-a-linear-map-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/range-of-a-linear-map.html"
+   ],
+   "week": 4,
+   "q": "What is the range of the map $\\boldsymbol{v}\\mapsto\\begin{pmatrix}1&1\\\\0&0\\end{pmatrix}\\boldsymbol{v}$ on $\\mathbb{R}^2$, and why is the span of its rows the wrong answer?",
+   "a": "The $x_1$-axis, since every output is $(v_1+v_2,0)$. The range is spanned by the columns; the rows span the line through $(1,1)$, which contains outputs that are never reached."
+  },
+  {
+   "id": "m2la-rank-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/rank.html"
+   ],
+   "week": 4,
+   "q": "How is the rank of a matrix defined, and what slip should you avoid when counting it?",
+   "a": "The number of nonzero rows in its reduced row echelon form (the number of pivots). Count rows of the echelon form, not of the matrix itself: $\\begin{pmatrix}1&2\\\\2&4\\end{pmatrix}$ has two nonzero rows but rank $1$."
+  },
+  {
+   "id": "m2la-rank-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/rank.html"
+   ],
+   "week": 4,
+   "q": "An $m\\times n$ matrix $\\boldsymbol{A}$ has full row rank, $\\operatorname{rank}(\\boldsymbol{A})=m$. What does this guarantee for $\\boldsymbol{A}\\boldsymbol{x}=\\boldsymbol{b}$?",
+   "a": "At least one solution for every right-hand side $\\boldsymbol{b}\\in\\mathbb{R}^m$. The rows of $\\boldsymbol{A}$ are linearly independent."
+  },
+  {
+   "id": "m2la-rank-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/rank.html"
+   ],
+   "week": 4,
+   "q": "An $m\\times n$ matrix $\\boldsymbol{A}$ has full column rank, $\\operatorname{rank}(\\boldsymbol{A})=n$. What does this guarantee for $\\boldsymbol{A}\\boldsymbol{x}=\\boldsymbol{b}$?",
+   "a": "At most one solution for every right-hand side $\\boldsymbol{b}$. The columns of $\\boldsymbol{A}$ are linearly independent."
+  },
+  {
+   "id": "m2la-rank-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/rank.html"
+   ],
+   "week": 4,
+   "q": "A consistent linear system $\\boldsymbol{A}\\boldsymbol{x}=\\boldsymbol{b}$ has $n$ unknowns. How many free variables does its solution have?",
+   "a": "$n-\\operatorname{rank}(\\boldsymbol{A})$, which is the dimension of the kernel of $\\boldsymbol{A}$."
+  },
+  {
+   "id": "m2la-sarrus-rule-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/sarrus-rule.html"
+   ],
+   "week": 4,
+   "q": "How does Sarrus' rule compute the determinant of a $3\\times3$ matrix?",
+   "a": "Copy the first two columns to the right of the matrix. Add the products along the three falling diagonals and subtract the products along the three rising diagonals."
+  },
+  {
+   "id": "m2la-sarrus-rule-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/sarrus-rule.html"
+   ],
+   "week": 4,
+   "q": "Why does Sarrus' rule give the correct determinant of a $3\\times3$ matrix?",
+   "a": "It is cofactor expansion along the first row written out: multiplying out gives the same six products, each with one entry from every row and every column, with the same signs."
+  },
+  {
+   "id": "m2la-sarrus-rule-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/sarrus-rule.html"
+   ],
+   "week": 4,
+   "q": "Why can Sarrus' rule not be used for a $4\\times4$ matrix?",
+   "a": "Copying columns in the same way gives only $8$ diagonal products, while a $4\\times4$ determinant consists of $24$ products."
+  },
+  {
+   "id": "m2la-angle-between-vectors-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/angle-between-vectors.html"
+   ],
+   "week": 5,
+   "q": "State the formula that links the dot product of nonzero vectors $\\boldsymbol{x},\\boldsymbol{y}\\in\\mathbb{R}^n$ with the angle $\\theta$ between them.",
+   "a": "$\\boldsymbol{x}\\cdot\\boldsymbol{y}=\\|\\boldsymbol{x}\\|\\|\\boldsymbol{y}\\|\\cos\\theta$, with $\\theta\\in[0,\\pi]$."
+  },
+  {
+   "id": "m2la-angle-between-vectors-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/angle-between-vectors.html"
+   ],
+   "week": 5,
+   "q": "How can you tell from the dot product alone whether the angle between nonzero vectors $\\boldsymbol{x}$ and $\\boldsymbol{y}$ is acute, right or obtuse?",
+   "a": "$\\boldsymbol{x}\\cdot\\boldsymbol{y}>0$: acute; $\\boldsymbol{x}\\cdot\\boldsymbol{y}=0$: right (orthogonal); $\\boldsymbol{x}\\cdot\\boldsymbol{y}<0$: obtuse. The norms are positive, so $\\boldsymbol{x}\\cdot\\boldsymbol{y}$ has the sign of $\\cos\\theta$."
+  },
+  {
+   "id": "m2la-angle-between-vectors-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/angle-between-vectors.html"
+   ],
+   "week": 5,
+   "q": "In $\\mathbb{R}^n$ with $n>3$, how is the angle $\\theta$ between nonzero vectors $\\boldsymbol{x},\\boldsymbol{y}$ defined, and why does the definition make sense?",
+   "a": "$\\theta=\\arccos\\dfrac{\\boldsymbol{x}\\cdot\\boldsymbol{y}}{\\|\\boldsymbol{x}\\|\\|\\boldsymbol{y}\\|}\\in[0,\\pi]$. The Cauchy-Schwarz inequality guarantees that the quotient lies between $-1$ and $1$."
+  },
+  {
+   "id": "m2la-angle-between-vectors-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/angle-between-vectors.html"
+   ],
+   "week": 5,
+   "q": "Let $\\theta$ be the angle between nonzero vectors $\\boldsymbol{x}$ and $\\boldsymbol{y}$. What is the angle after replacing $\\boldsymbol{x}$ by $2\\boldsymbol{x}$, and after replacing it by $-\\boldsymbol{x}$?",
+   "a": "With $2\\boldsymbol{x}$ it is still $\\theta$, since $\\boldsymbol{x}\\cdot\\boldsymbol{y}$ and $\\|\\boldsymbol{x}\\|$ both double. With $-\\boldsymbol{x}$, $\\cos\\theta$ changes sign, so the angle becomes $\\pi-\\theta$."
+  },
+  {
+   "id": "m2la-block-matrix-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/block-matrix.html"
+   ],
+   "week": 5,
+   "q": "Let $\\boldsymbol{A}=\\begin{pmatrix}\\boldsymbol{A}_{11}&\\boldsymbol{A}_{12}\\\\\\boldsymbol{A}_{21}&\\boldsymbol{A}_{22}\\end{pmatrix}$ and $\\boldsymbol{B}=\\begin{pmatrix}\\boldsymbol{B}_{11}&\\boldsymbol{B}_{12}\\\\\\boldsymbol{B}_{21}&\\boldsymbol{B}_{22}\\end{pmatrix}$, with the column partition of $\\boldsymbol{A}$ matching the row partition of $\\boldsymbol{B}$. What is the top-left block of $\\boldsymbol{A}\\boldsymbol{B}$?",
+   "a": "$\\boldsymbol{A}_{11}\\boldsymbol{B}_{11}+\\boldsymbol{A}_{12}\\boldsymbol{B}_{21}$, by the row-by-column rule. The order of the factors must be kept, since the blocks are matrices."
+  },
+  {
+   "id": "m2la-block-matrix-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/block-matrix.html"
+   ],
+   "week": 5,
+   "q": "What is the determinant of a block diagonal matrix with square diagonal blocks $\\boldsymbol{A}_1,\\ldots,\\boldsymbol{A}_k$?",
+   "a": "The product of the blocks' determinants: $\\det(\\boldsymbol{A}_1)\\det(\\boldsymbol{A}_2)\\cdots\\det(\\boldsymbol{A}_k)$."
+  },
+  {
+   "id": "m2la-block-matrix-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/block-matrix.html"
+   ],
+   "week": 5,
+   "q": "What is the transpose of the block matrix $\\begin{pmatrix}\\boldsymbol{A}&\\boldsymbol{B}\\\\\\boldsymbol{C}&\\boldsymbol{D}\\end{pmatrix}$?",
+   "a": "$\\begin{pmatrix}\\boldsymbol{A}^{\\top}&\\boldsymbol{C}^{\\top}\\\\\\boldsymbol{B}^{\\top}&\\boldsymbol{D}^{\\top}\\end{pmatrix}$: each block moves to the mirrored block position and is itself transposed."
+  },
+  {
+   "id": "m2la-cauchy-schwarz-inequality-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cauchy-schwarz-inequality.html"
+   ],
+   "week": 5,
+   "q": "State the Cauchy-Schwarz inequality for vectors $\\boldsymbol{x},\\boldsymbol{y}$ in a real inner product space with inner product $\\langle\\cdot,\\cdot\\rangle$.",
+   "a": "$|\\langle\\boldsymbol{x},\\boldsymbol{y}\\rangle|\\le\\|\\boldsymbol{x}\\|\\|\\boldsymbol{y}\\|$, where $\\|\\boldsymbol{x}\\|=\\sqrt{\\langle\\boldsymbol{x},\\boldsymbol{x}\\rangle}$. In $\\mathbb{R}^n$ with the dot product: $|\\boldsymbol{x}\\cdot\\boldsymbol{y}|\\le\\|\\boldsymbol{x}\\|\\|\\boldsymbol{y}\\|$."
+  },
+  {
+   "id": "m2la-cauchy-schwarz-inequality-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cauchy-schwarz-inequality.html"
+   ],
+   "week": 5,
+   "q": "When does equality hold in the Cauchy-Schwarz inequality $|\\boldsymbol{x}\\cdot\\boldsymbol{y}|\\le\\|\\boldsymbol{x}\\|\\|\\boldsymbol{y}\\|$?",
+   "a": "If and only if one vector is a multiple of the other, so that both lie on one line through the origin (this includes the case that one of them is $\\boldsymbol{0}$)."
+  },
+  {
+   "id": "m2la-cauchy-schwarz-inequality-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/cauchy-schwarz-inequality.html"
+   ],
+   "week": 5,
+   "q": "Give the geometric reason for the Cauchy-Schwarz inequality $|\\boldsymbol{x}\\cdot\\boldsymbol{y}|\\le\\|\\boldsymbol{x}\\|\\|\\boldsymbol{y}\\|$ in the plane, for nonzero $\\boldsymbol{x}$.",
+   "a": "The projection of $\\boldsymbol{y}$ onto the line of $\\boldsymbol{x}$ has length $|\\boldsymbol{x}\\cdot\\boldsymbol{y}|/\\|\\boldsymbol{x}\\|$. It is a leg of a right triangle with hypotenuse $\\boldsymbol{y}$, so it is at most $\\|\\boldsymbol{y}\\|$; multiply by $\\|\\boldsymbol{x}\\|$."
+  },
+  {
+   "id": "m2la-diagonal-matrix-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/diagonal-matrix.html"
+   ],
+   "week": 5,
+   "q": "What is a diagonal matrix, and may its diagonal entries be zero?",
+   "a": "A square matrix whose off-diagonal entries are all zero. Zeros on the diagonal are allowed, so the zero matrix is diagonal too."
+  },
+  {
+   "id": "m2la-diagonal-matrix-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/diagonal-matrix.html"
+   ],
+   "week": 5,
+   "q": "What is $\\boldsymbol{D}^k$ for a diagonal matrix $\\boldsymbol{D}=\\operatorname{diag}(d_1,\\ldots,d_n)$ and a positive integer $k$?",
+   "a": "$\\boldsymbol{D}^k=\\operatorname{diag}(d_1^k,\\ldots,d_n^k)$: products and powers of diagonal matrices are taken entry by entry on the diagonal."
+  },
+  {
+   "id": "m2la-diagonal-matrix-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/diagonal-matrix.html"
+   ],
+   "week": 5,
+   "q": "When is a diagonal matrix $\\boldsymbol{D}=\\operatorname{diag}(d_1,\\ldots,d_n)$ invertible, and what is its inverse?",
+   "a": "If and only if no $d_i$ is $0$ (its determinant is $d_1d_2\\cdots d_n$). Then $\\boldsymbol{D}^{-1}=\\operatorname{diag}(1/d_1,\\ldots,1/d_n)$."
+  },
+  {
+   "id": "m2la-distance-between-point-and-line-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/distance-between-point-and-line.html"
+   ],
+   "week": 5,
+   "q": "Which point of a line is closest to a given point $\\boldsymbol{A}$, and why?",
+   "a": "The foot $\\boldsymbol{F}$ of the perpendicular from $\\boldsymbol{A}$. For any other point $\\boldsymbol{P}$ of the line, Pythagoras gives $\\|\\boldsymbol{A}-\\boldsymbol{P}\\|^2=\\|\\boldsymbol{A}-\\boldsymbol{F}\\|^2+\\|\\boldsymbol{F}-\\boldsymbol{P}\\|^2>\\|\\boldsymbol{A}-\\boldsymbol{F}\\|^2$."
+  },
+  {
+   "id": "m2la-distance-between-point-and-line-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/distance-between-point-and-line.html"
+   ],
+   "week": 5,
+   "q": "A line passes through the point $\\boldsymbol{B}$ with nonzero direction vector $\\boldsymbol{v}$. What is the foot $\\boldsymbol{F}$ of the perpendicular from a point $\\boldsymbol{A}$, and what is the distance from $\\boldsymbol{A}$ to the line?",
+   "a": "$\\boldsymbol{F}=\\boldsymbol{B}+\\dfrac{(\\boldsymbol{A}-\\boldsymbol{B})\\cdot\\boldsymbol{v}}{\\boldsymbol{v}\\cdot\\boldsymbol{v}}\\,\\boldsymbol{v}$, and the distance is $d=\\|\\boldsymbol{A}-\\boldsymbol{F}\\|$."
+  },
+  {
+   "id": "m2la-distance-between-point-and-line-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/distance-between-point-and-line.html"
+   ],
+   "week": 5,
+   "q": "A line passes through the point $\\boldsymbol{B}$. Why is $\\|\\boldsymbol{A}-\\boldsymbol{B}\\|$ in general not the distance from a point $\\boldsymbol{A}$ to the line?",
+   "a": "It is the distance to one particular point of the line, so only an upper bound. It equals the distance only when $\\boldsymbol{B}$ happens to be the foot of the perpendicular from $\\boldsymbol{A}$."
+  },
+  {
+   "id": "m2la-euclidean-distance-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/euclidean-distance.html"
+   ],
+   "week": 5,
+   "q": "What is the Euclidean distance between $\\boldsymbol{x}=(x_1,\\ldots,x_n)$ and $\\boldsymbol{y}=(y_1,\\ldots,y_n)$ in $\\mathbb{R}^n$?",
+   "a": "$d(\\boldsymbol{x},\\boldsymbol{y})=\\|\\boldsymbol{x}-\\boldsymbol{y}\\|=\\sqrt{(x_1-y_1)^2+\\cdots+(x_n-y_n)^2}$, the length of the vector from one point to the other."
+  },
+  {
+   "id": "m2la-euclidean-distance-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/euclidean-distance.html"
+   ],
+   "week": 5,
+   "q": "State the triangle inequality for the Euclidean distance $d$ between points $\\boldsymbol{x},\\boldsymbol{y},\\boldsymbol{z}\\in\\mathbb{R}^n$, and say what it means.",
+   "a": "$d(\\boldsymbol{x},\\boldsymbol{z})\\le d(\\boldsymbol{x},\\boldsymbol{y})+d(\\boldsymbol{y},\\boldsymbol{z})$: a detour via $\\boldsymbol{y}$ is never shorter than the direct route."
+  },
+  {
+   "id": "m2la-euclidean-space-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/euclidean-space.html"
+   ],
+   "week": 5,
+   "q": "What is a Euclidean space?",
+   "a": "A pair $(V,\\langle\\cdot,\\cdot\\rangle)$ of a finite-dimensional real vector space $V$ and an inner product on $V$. The standard example is $\\mathbb{R}^n$ with the dot product."
+  },
+  {
+   "id": "m2la-euclidean-space-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/euclidean-space.html"
+   ],
+   "week": 5,
+   "q": "Why is the set $\\mathbb{R}^n$ on its own not yet the Euclidean space $\\mathbb{R}^n$?",
+   "a": "The set carries no lengths, distances or angles; these come from the inner product. It becomes the Euclidean space together with the dot product, and another inner product, such as $2x_1y_1+x_2y_2$ on $\\mathbb{R}^2$, gives different lengths and angles."
+  },
+  {
+   "id": "m2la-euclidean-space-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/euclidean-space.html"
+   ],
+   "week": 5,
+   "q": "In an $n$-dimensional Euclidean space with inner product $\\langle\\cdot,\\cdot\\rangle$, coordinates with respect to which kind of basis turn the inner product into the dot product?",
+   "a": "An orthonormal basis $(\\boldsymbol{b}_1,\\ldots,\\boldsymbol{b}_n)$, of mutually orthogonal unit vectors: if $\\boldsymbol{v}=\\sum_i c_i\\boldsymbol{b}_i$ and $\\boldsymbol{w}=\\sum_i d_i\\boldsymbol{b}_i$, then $\\langle\\boldsymbol{v},\\boldsymbol{w}\\rangle=c_1d_1+\\cdots+c_nd_n$. For other bases this fails."
+  },
+  {
+   "id": "m2la-hyperplane-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/hyperplane.html"
+   ],
+   "week": 5,
+   "q": "Describe the hyperplanes of $\\mathbb{R}^n$ by an equation. When is such a hyperplane linear?",
+   "a": "Sets $\\{\\boldsymbol{x}\\in\\mathbb{R}^n\\colon a_1x_1+\\cdots+a_nx_n=d\\}$ with $\\boldsymbol{a}=(a_1,\\ldots,a_n)\\neq\\boldsymbol{0}$. It is linear (a subspace of dimension $n-1$) exactly when $d=0$, that is, when it passes through the origin."
+  },
+  {
+   "id": "m2la-hyperplane-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/hyperplane.html"
+   ],
+   "week": 5,
+   "q": "Why does $H=\\{\\boldsymbol{x}\\in\\mathbb{R}^n\\colon\\boldsymbol{a}\\cdot\\boldsymbol{x}=0\\}$ with $\\boldsymbol{a}\\neq\\boldsymbol{0}$ have dimension $n-1$?",
+   "a": "$H$ is the kernel of the linear map $\\boldsymbol{x}\\mapsto\\boldsymbol{a}\\cdot\\boldsymbol{x}$ from $\\mathbb{R}^n$ to $\\mathbb{R}$, whose range is all of $\\mathbb{R}$ since $\\boldsymbol{a}\\neq\\boldsymbol{0}$. By the rank-nullity theorem, $\\dim H=n-1$."
+  },
+  {
+   "id": "m2la-hyperplane-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/hyperplane.html"
+   ],
+   "week": 5,
+   "q": "Why is the condition $\\boldsymbol{a}\\neq\\boldsymbol{0}$ needed for $\\{\\boldsymbol{x}\\in\\mathbb{R}^n\\colon\\boldsymbol{a}\\cdot\\boldsymbol{x}=d\\}$ to be a hyperplane?",
+   "a": "For $\\boldsymbol{a}=\\boldsymbol{0}$ the equation reads $0=d$, which describes all of $\\mathbb{R}^n$ (if $d=0$) or the empty set (if $d\\neq0$)."
+  },
+  {
+   "id": "m2la-hyperplane-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/hyperplane.html"
+   ],
+   "week": 5,
+   "q": "What does the inequality $\\boldsymbol{a}\\cdot\\boldsymbol{x}\\le d$ with $\\boldsymbol{a}\\neq\\boldsymbol{0}$ describe in $\\mathbb{R}^n$, and where does this appear in linear programming?",
+   "a": "A closed half-space: the hyperplane $\\boldsymbol{a}\\cdot\\boldsymbol{x}=d$ together with one side of it. The constraints of a linear program are half-spaces and hyperplanes, so its feasible region is an intersection of them."
+  },
+  {
+   "id": "m2la-idempotent-matrix-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/idempotent-matrix.html"
+   ],
+   "week": 5,
+   "q": "When is a square matrix $\\boldsymbol{P}$ idempotent, and what does it do geometrically?",
+   "a": "When $\\boldsymbol{P}^2=\\boldsymbol{P}$. It is a projection: it maps every vector into $\\operatorname{range}\\boldsymbol{P}$ and leaves the vectors of that subspace unchanged, so applying it twice has the same effect as applying it once."
+  },
+  {
+   "id": "m2la-idempotent-matrix-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/idempotent-matrix.html"
+   ],
+   "week": 5,
+   "q": "Which eigenvalues can an idempotent matrix $\\boldsymbol{P}$ ($\\boldsymbol{P}^2=\\boldsymbol{P}$) have, and why?",
+   "a": "Only $0$ and $1$. If $\\boldsymbol{P}\\boldsymbol{v}=\\lambda\\boldsymbol{v}$ with $\\boldsymbol{v}\\neq\\boldsymbol{0}$, then $\\lambda^2\\boldsymbol{v}=\\boldsymbol{P}^2\\boldsymbol{v}=\\boldsymbol{P}\\boldsymbol{v}=\\lambda\\boldsymbol{v}$, so $\\lambda^2=\\lambda$."
+  },
+  {
+   "id": "m2la-idempotent-matrix-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/idempotent-matrix.html"
+   ],
+   "week": 5,
+   "q": "An idempotent matrix $\\boldsymbol{P}$ ($\\boldsymbol{P}^2=\\boldsymbol{P}$) is invertible. What is $\\boldsymbol{P}$?",
+   "a": "The identity matrix: multiplying $\\boldsymbol{P}^2=\\boldsymbol{P}$ by $\\boldsymbol{P}^{-1}$ gives $\\boldsymbol{P}=\\boldsymbol{I}$."
+  },
+  {
+   "id": "m2la-idempotent-matrix-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/idempotent-matrix.html"
+   ],
+   "week": 5,
+   "q": "What distinguishes an orthogonal projection matrix from an oblique one? Give an oblique example.",
+   "a": "An orthogonal projection matrix is idempotent and symmetric, $\\boldsymbol{P}^{\\top}=\\boldsymbol{P}$; an oblique one is idempotent but not symmetric. Example: $\\begin{pmatrix}1&1\\\\0&0\\end{pmatrix}$ projects onto the $x$-axis along the line spanned by $(1,-1)$."
+  },
+  {
+   "id": "m2la-inner-product-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/inner-product.html"
+   ],
+   "week": 5,
+   "q": "State the three defining properties of an inner product $\\langle\\cdot,\\cdot\\rangle$ on a real vector space $V$.",
+   "a": "- Symmetric: $\\langle\\boldsymbol{x},\\boldsymbol{y}\\rangle=\\langle\\boldsymbol{y},\\boldsymbol{x}\\rangle$.\n- Linear in the first argument: $\\langle\\alpha\\boldsymbol{x}+\\beta\\boldsymbol{y},\\boldsymbol{z}\\rangle=\\alpha\\langle\\boldsymbol{x},\\boldsymbol{z}\\rangle+\\beta\\langle\\boldsymbol{y},\\boldsymbol{z}\\rangle$.\n- Positive definite: $\\langle\\boldsymbol{x},\\boldsymbol{x}\\rangle>0$ for every $\\boldsymbol{x}\\neq\\boldsymbol{0}$."
+  },
+  {
+   "id": "m2la-inner-product-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/inner-product.html"
+   ],
+   "week": 5,
+   "q": "Give an inner product on $\\mathbb{R}^2$ that is different from the dot product.",
+   "a": "$\\langle\\boldsymbol{x},\\boldsymbol{y}\\rangle=2x_1y_1+x_2y_2$ for $\\boldsymbol{x}=(x_1,x_2)$, $\\boldsymbol{y}=(y_1,y_2)$: it is symmetric, linear and positive definite."
+  },
+  {
+   "id": "m2la-lu-decomposition-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/lu-decomposition.html"
+   ],
+   "week": 5,
+   "q": "What is a lower-upper (LU) decomposition of a matrix $\\boldsymbol{A}$?",
+   "a": "A factorization $\\boldsymbol{P}\\boldsymbol{A}=\\boldsymbol{L}\\boldsymbol{U}$ with $\\boldsymbol{P}$ a permutation matrix (row swaps), $\\boldsymbol{L}$ lower triangular and $\\boldsymbol{U}$ upper triangular. Without row swaps, $\\boldsymbol{A}=\\boldsymbol{L}\\boldsymbol{U}$."
+  },
+  {
+   "id": "m2la-lu-decomposition-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/lu-decomposition.html"
+   ],
+   "week": 5,
+   "q": "When a lower-upper factorization $\\boldsymbol{A}=\\boldsymbol{L}\\boldsymbol{U}$ is obtained from Gaussian elimination, what are $\\boldsymbol{U}$ and $\\boldsymbol{L}$?",
+   "a": "$\\boldsymbol{U}$ is the row echelon form that elimination produces. $\\boldsymbol{L}$ has ones on its diagonal and, below it, the multipliers $m$ of the steps \"subtract $m$ times row $j$ from row $i$\"."
+  },
+  {
+   "id": "m2la-lu-decomposition-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/lu-decomposition.html"
+   ],
+   "week": 5,
+   "q": "Given $\\boldsymbol{P}\\boldsymbol{A}=\\boldsymbol{L}\\boldsymbol{U}$ (permutation $\\boldsymbol{P}$, lower triangular $\\boldsymbol{L}$, upper triangular $\\boldsymbol{U}$), how do you solve $\\boldsymbol{A}\\boldsymbol{x}=\\boldsymbol{b}$, and why is this efficient?",
+   "a": "Solve $\\boldsymbol{L}\\boldsymbol{y}=\\boldsymbol{P}\\boldsymbol{b}$ by forward substitution, then $\\boldsymbol{U}\\boldsymbol{x}=\\boldsymbol{y}$ by back substitution. The elimination is done once, so each new right-hand side costs only two triangular solves."
+  },
+  {
+   "id": "m2la-lu-decomposition-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/lu-decomposition.html"
+   ],
+   "week": 5,
+   "q": "Why does $\\boldsymbol{A}=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}$ have no factorization $\\boldsymbol{A}=\\boldsymbol{L}\\boldsymbol{U}$ (lower times upper triangular) without row swaps?",
+   "a": "Its first pivot would be $0$, so elimination needs a row swap. With the permutation matrix $\\boldsymbol{P}$ that swaps the rows, $\\boldsymbol{P}\\boldsymbol{A}=\\boldsymbol{I}=\\boldsymbol{I}\\boldsymbol{I}$."
+  },
+  {
+   "id": "m2la-normal-vector-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/normal-vector.html"
+   ],
+   "week": 5,
+   "q": "What is a normal vector to a plane?",
+   "a": "A nonzero vector perpendicular to every direction vector in the plane."
+  },
+  {
+   "id": "m2la-normal-vector-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/normal-vector.html"
+   ],
+   "week": 5,
+   "q": "A plane has linearly independent direction vectors $\\boldsymbol{v}$ and $\\boldsymbol{w}$. Why is $\\boldsymbol{n}\\cdot\\boldsymbol{v}=\\boldsymbol{n}\\cdot\\boldsymbol{w}=0$ enough for a nonzero $\\boldsymbol{n}$ to be normal to the plane?",
+   "a": "Every displacement in the plane is $s\\boldsymbol{v}+t\\boldsymbol{w}$, and $\\boldsymbol{n}\\cdot(s\\boldsymbol{v}+t\\boldsymbol{w})=s\\,\\boldsymbol{n}\\cdot\\boldsymbol{v}+t\\,\\boldsymbol{n}\\cdot\\boldsymbol{w}=0$."
+  },
+  {
+   "id": "m2la-normal-vector-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/normal-vector.html"
+   ],
+   "week": 5,
+   "q": "To which vectors is a normal vector $\\boldsymbol{n}$ of a plane orthogonal, and what can be said about $\\boldsymbol{n}\\cdot\\boldsymbol{B}$ for a point $\\boldsymbol{B}$ of the plane?",
+   "a": "To the differences of two points of the plane, not to the points themselves. $\\boldsymbol{n}\\cdot\\boldsymbol{B}$ has the same value for every point $\\boldsymbol{B}$ of the plane, and it is $0$ only when the plane passes through the origin."
+  },
+  {
+   "id": "m2la-normal-vector-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/normal-vector.html"
+   ],
+   "week": 5,
+   "q": "How can you tell from their normal vectors whether two planes in $\\mathbb{R}^3$ are parallel or equal?",
+   "a": "Two planes are parallel or equal exactly when their normal vectors are multiples of each other."
+  },
+  {
+   "id": "m2la-orthogonal-vectors-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/orthogonal-vectors.html"
+   ],
+   "week": 5,
+   "q": "When are two vectors $\\boldsymbol{x},\\boldsymbol{y}\\in\\mathbb{R}^n$ orthogonal?",
+   "a": "When $\\boldsymbol{x}\\cdot\\boldsymbol{y}=0$. For nonzero vectors this means a $90^\\circ$ angle; the zero vector is orthogonal to every vector and is the only vector orthogonal to itself."
+  },
+  {
+   "id": "m2la-orthogonal-vectors-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/orthogonal-vectors.html"
+   ],
+   "week": 5,
+   "q": "For vectors $\\boldsymbol{x},\\boldsymbol{y}\\in\\mathbb{R}^n$, when does $\\|\\boldsymbol{x}+\\boldsymbol{y}\\|^2=\\|\\boldsymbol{x}\\|^2+\\|\\boldsymbol{y}\\|^2$ hold, and why?",
+   "a": "Exactly when $\\boldsymbol{x}\\cdot\\boldsymbol{y}=0$, because $\\|\\boldsymbol{x}+\\boldsymbol{y}\\|^2=\\|\\boldsymbol{x}\\|^2+2\\,\\boldsymbol{x}\\cdot\\boldsymbol{y}+\\|\\boldsymbol{y}\\|^2$ (Pythagoras)."
+  },
+  {
+   "id": "m2la-orthogonal-vectors-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/orthogonal-vectors.html"
+   ],
+   "week": 5,
+   "q": "How are \"orthogonal\" and \"linearly independent\" related for vectors in $\\mathbb{R}^n$?",
+   "a": "Nonzero pairwise orthogonal vectors are always linearly independent, but independent vectors need not be orthogonal: $(1,0)$ and $(1,1)$ are independent with inner product $1$."
+  },
+  {
+   "id": "m2la-orthogonal-vectors-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/orthogonal-vectors.html"
+   ],
+   "week": 5,
+   "q": "Give a vector in $\\mathbb{R}^2$ orthogonal to $(a,b)$.",
+   "a": "$(-b,a)$, the vector turned a quarter turn: $a\\cdot(-b)+b\\cdot a=0$."
+  },
+  {
+   "id": "m2la-parametric-representation-of-a-line-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/parametric-representation-of-a-line.html"
+   ],
+   "week": 5,
+   "q": "Write down a parametric representation of a line in $\\mathbb{R}^n$ and the conditions on its ingredients.",
+   "a": "$\\boldsymbol{\\ell}(t)=\\boldsymbol{A}+t\\boldsymbol{v}$, $t\\in\\mathbb{R}$, where $\\boldsymbol{A}$ is a point on the line and $\\boldsymbol{v}\\neq\\boldsymbol{0}$ is a direction vector."
+  },
+  {
+   "id": "m2la-parametric-representation-of-a-line-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/parametric-representation-of-a-line.html"
+   ],
+   "week": 5,
+   "q": "Write down a parametric representation of a plane, and state the condition on its direction vectors.",
+   "a": "$\\boldsymbol{P}(s,t)=\\boldsymbol{A}+s\\boldsymbol{v}+t\\boldsymbol{w}$, $s,t\\in\\mathbb{R}$, where $\\boldsymbol{A}$ is a point on the plane and $\\boldsymbol{v},\\boldsymbol{w}$ are linearly independent direction vectors."
+  },
+  {
+   "id": "m2la-parametric-representation-of-a-line-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/parametric-representation-of-a-line.html"
+   ],
+   "week": 5,
+   "q": "In which two ways can the parametric representation $\\boldsymbol{\\ell}(t)=\\boldsymbol{A}+t\\boldsymbol{v}$ of a line be changed without changing the line?",
+   "a": "Replace $\\boldsymbol{A}$ by another point of the line, or $\\boldsymbol{v}$ by a nonzero multiple of itself. So the representation of a line is not unique."
+  },
+  {
+   "id": "m2la-permutation-matrix-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/permutation-matrix.html"
+   ],
+   "week": 5,
+   "q": "What is a permutation matrix?",
+   "a": "A square matrix with exactly one entry $1$ in each row and each column and all other entries $0$: the identity matrix with its rows put in a different order."
+  },
+  {
+   "id": "m2la-permutation-matrix-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/permutation-matrix.html"
+   ],
+   "week": 5,
+   "q": "Let $\\boldsymbol{P}$ be an $n\\times n$ permutation matrix and $\\boldsymbol{A}$ an $n\\times n$ matrix. What do $\\boldsymbol{P}\\boldsymbol{A}$ and $\\boldsymbol{A}\\boldsymbol{P}$ do to $\\boldsymbol{A}$?",
+   "a": "$\\boldsymbol{P}\\boldsymbol{A}$ reorders the rows of $\\boldsymbol{A}$ and $\\boldsymbol{A}\\boldsymbol{P}$ reorders its columns; no value is changed."
+  },
+  {
+   "id": "m2la-permutation-matrix-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/permutation-matrix.html"
+   ],
+   "week": 5,
+   "q": "What is the inverse of a permutation matrix $\\boldsymbol{P}$, and when does it equal $\\boldsymbol{P}$ itself?",
+   "a": "$\\boldsymbol{P}^{-1}=\\boldsymbol{P}^{\\top}$, since $\\boldsymbol{P}^{\\top}\\boldsymbol{P}=\\boldsymbol{I}$. It equals $\\boldsymbol{P}$ only for special reorderings such as a single swap; in general applying $\\boldsymbol{P}$ twice does not restore the original order."
+  },
+  {
+   "id": "m2la-permutation-matrix-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/permutation-matrix.html"
+   ],
+   "week": 5,
+   "q": "What is the determinant of a permutation matrix?",
+   "a": "$1$ if its reordering can be made with an even number of swaps, and $-1$ otherwise."
+  },
+  {
+   "id": "m2la-plane-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/plane.html"
+   ],
+   "week": 5,
+   "q": "Why must the direction vectors $\\boldsymbol{v},\\boldsymbol{w}$ in $\\boldsymbol{P}(s,t)=\\boldsymbol{A}+s\\boldsymbol{v}+t\\boldsymbol{w}$ be linearly independent to describe a plane?",
+   "a": "If they are linearly dependent, the formula describes at most a line; if both are zero, it gives only the point $\\boldsymbol{A}$."
+  },
+  {
+   "id": "m2la-plane-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/plane.html"
+   ],
+   "week": 5,
+   "q": "When is a plane $\\{\\boldsymbol{A}+s\\boldsymbol{v}+t\\boldsymbol{w}\\colon s,t\\in\\mathbb{R}\\}$, with $\\boldsymbol{v},\\boldsymbol{w}$ linearly independent, a subspace?",
+   "a": "When it passes through the origin; then it is $\\operatorname{span}(\\boldsymbol{v},\\boldsymbol{w})$, a two-dimensional subspace. Any other plane is such a subspace shifted by $\\boldsymbol{A}$."
+  },
+  {
+   "id": "m2la-plane-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/plane.html"
+   ],
+   "week": 5,
+   "q": "Give a parametric representation of the plane through three non-collinear points $\\boldsymbol{A}$, $\\boldsymbol{B}$, $\\boldsymbol{C}$.",
+   "a": "$\\boldsymbol{P}(s,t)=\\boldsymbol{A}+s(\\boldsymbol{B}-\\boldsymbol{A})+t(\\boldsymbol{C}-\\boldsymbol{A})$, with $s,t\\in\\mathbb{R}$."
+  },
+  {
+   "id": "m2la-plane-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/plane.html"
+   ],
+   "week": 5,
+   "q": "In $\\boldsymbol{P}(s,t)=\\boldsymbol{A}+s\\boldsymbol{v}+t\\boldsymbol{w}$ with $\\boldsymbol{v},\\boldsymbol{w}$ linearly independent, when do the direction vectors $\\boldsymbol{v}$ and $\\boldsymbol{w}$ themselves lie on the plane?",
+   "a": "Only when the plane passes through the origin. They are directions, not points: in general it is $\\boldsymbol{A}+\\boldsymbol{v}$ and $\\boldsymbol{A}+\\boldsymbol{w}$ that lie on the plane."
+  },
+  {
+   "id": "m2la-point-normal-equation-of-a-plane-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/point-normal-equation-of-a-plane.html"
+   ],
+   "week": 5,
+   "q": "State the point-normal equation of the plane through $(x_0,y_0,z_0)$ with normal vector $\\boldsymbol{n}=(a,b,c)$, and say what it expresses.",
+   "a": "$a(x-x_0)+b(y-y_0)+c(z-z_0)=0$. A point $\\boldsymbol{P}=(x,y,z)$ lies on the plane exactly when $\\boldsymbol{P}-\\boldsymbol{P}_0$ is orthogonal to $\\boldsymbol{n}$, where $\\boldsymbol{P}_0=(x_0,y_0,z_0)$."
+  },
+  {
+   "id": "m2la-point-normal-equation-of-a-plane-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/point-normal-equation-of-a-plane.html"
+   ],
+   "week": 5,
+   "q": "A plane in $\\mathbb{R}^3$ is given by $ax+by+cz=d$. What is a normal vector, and what happens when $d$ changes while $a,b,c$ stay fixed?",
+   "a": "$(a,b,c)$, read off from the coefficients of $x,y,z$. Changing $d$ shifts the plane parallel to itself."
+  },
+  {
+   "id": "m2la-point-normal-equation-of-a-plane-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/point-normal-equation-of-a-plane.html"
+   ],
+   "week": 5,
+   "q": "Why is the equation $ax+by+cz=d$ of a given plane in $\\mathbb{R}^3$ not unique?",
+   "a": "Multiplying it by a nonzero number describes the same plane, for example $3x-7y+z=0$ and $6x-14y+2z=0$, because the normal vector is fixed only up to a nonzero multiple."
+  },
+  {
+   "id": "m2la-skew-lines-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/skew-lines.html"
+   ],
+   "week": 5,
+   "q": "What are skew lines, and in which dimensions can they occur?",
+   "a": "Two lines that do not intersect and are not parallel. They need dimension at least $3$; in a plane, two non-parallel lines always meet."
+  },
+  {
+   "id": "m2la-skew-lines-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/skew-lines.html"
+   ],
+   "week": 5,
+   "q": "Two lines are given as $\\boldsymbol{A}+t\\boldsymbol{v}$ and $\\boldsymbol{B}+s\\boldsymbol{w}$. What must hold for them to be skew?",
+   "a": "The directions $\\boldsymbol{v}$ and $\\boldsymbol{w}$ are not parallel, and the system $\\boldsymbol{A}+t\\boldsymbol{v}=\\boldsymbol{B}+s\\boldsymbol{w}$ has no solution $(s,t)$."
+  },
+  {
+   "id": "m2la-triangle-inequality-vector-norm-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/triangle-inequality-vector-norm.html"
+   ],
+   "week": 5,
+   "q": "State the triangle inequality for vectors $\\boldsymbol{x},\\boldsymbol{y}\\in\\mathbb{R}^n$. When does equality hold for nonzero vectors?",
+   "a": "$\\|\\boldsymbol{x}+\\boldsymbol{y}\\|\\le\\|\\boldsymbol{x}\\|+\\|\\boldsymbol{y}\\|$. For nonzero vectors, equality holds exactly when $\\boldsymbol{y}=c\\boldsymbol{x}$ with $c>0$, so both point the same way."
+  },
+  {
+   "id": "m2la-triangle-inequality-vector-norm-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/triangle-inequality-vector-norm.html"
+   ],
+   "week": 5,
+   "q": "How does the triangle inequality $\\|\\boldsymbol{x}+\\boldsymbol{y}\\|\\le\\|\\boldsymbol{x}\\|+\\|\\boldsymbol{y}\\|$ follow from the Cauchy-Schwarz inequality?",
+   "a": "$\\|\\boldsymbol{x}+\\boldsymbol{y}\\|^2=\\|\\boldsymbol{x}\\|^2+2\\,\\boldsymbol{x}\\cdot\\boldsymbol{y}+\\|\\boldsymbol{y}\\|^2$, and Cauchy-Schwarz gives $\\boldsymbol{x}\\cdot\\boldsymbol{y}\\le\\|\\boldsymbol{x}\\|\\|\\boldsymbol{y}\\|$, so $\\|\\boldsymbol{x}+\\boldsymbol{y}\\|^2\\le(\\|\\boldsymbol{x}\\|+\\|\\boldsymbol{y}\\|)^2$."
+  },
+  {
+   "id": "m2la-triangle-inequality-vector-norm-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/triangle-inequality-vector-norm.html"
+   ],
+   "week": 5,
+   "q": "Give a lower bound for $\\|\\boldsymbol{x}+\\boldsymbol{y}\\|$ in terms of $\\|\\boldsymbol{x}\\|$ and $\\|\\boldsymbol{y}\\|$.",
+   "a": "$\\big|\\|\\boldsymbol{x}\\|-\\|\\boldsymbol{y}\\|\\big|\\le\\|\\boldsymbol{x}+\\boldsymbol{y}\\|$, reached when $\\boldsymbol{x}$ and $\\boldsymbol{y}$ point in opposite directions. It follows from the triangle inequality applied to $\\boldsymbol{x}=(\\boldsymbol{x}+\\boldsymbol{y})+(-\\boldsymbol{y})$."
+  },
+  {
+   "id": "m2la-upper-triangular-matrix-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/upper-triangular-matrix.html"
+   ],
+   "week": 5,
+   "q": "When is an $n\\times n$ matrix $(a_{ij})$ upper triangular, and when is it lower triangular?",
+   "a": "Upper triangular: $a_{ij}=0$ for $i>j$, all entries below the main diagonal are zero. Lower triangular: $a_{ij}=0$ for $i<j$, all entries above it are zero."
+  },
+  {
+   "id": "m2la-upper-triangular-matrix-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/upper-triangular-matrix.html"
+   ],
+   "week": 5,
+   "q": "What is the determinant of a triangular matrix?",
+   "a": "The product of its main diagonal entries."
+  },
+  {
+   "id": "m2la-upper-triangular-matrix-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/upper-triangular-matrix.html"
+   ],
+   "week": 5,
+   "q": "How are \"upper triangular\" and \"in row echelon form\" related for square matrices? Give an example that separates them.",
+   "a": "A square matrix in row echelon form is upper triangular, but not conversely: $\\begin{pmatrix}0&1\\\\0&1\\end{pmatrix}$ is upper triangular, yet both rows have their pivot in column $2$."
+  },
+  {
+   "id": "m2la-vector-norm-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/vector-norm.html"
+   ],
+   "week": 5,
+   "q": "Define the Euclidean norm of $\\boldsymbol{x}=(x_1,\\ldots,x_n)\\in\\mathbb{R}^n$.",
+   "a": "$\\|\\boldsymbol{x}\\|=\\sqrt{\\boldsymbol{x}\\cdot\\boldsymbol{x}}=\\sqrt{x_1^2+\\cdots+x_n^2}$, the length of $\\boldsymbol{x}$: the distance from the origin to its tip."
+  },
+  {
+   "id": "m2la-vector-norm-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/vector-norm.html"
+   ],
+   "week": 5,
+   "q": "How do you normalize a nonzero vector $\\boldsymbol{x}\\in\\mathbb{R}^n$? Normalize $(3,4)$.",
+   "a": "Divide by its Euclidean norm: $\\frac{1}{\\|\\boldsymbol{x}\\|}\\boldsymbol{x}$ is the unit vector in the direction of $\\boldsymbol{x}$. Since $\\|(3,4)\\|=5$, this gives $\\left(\\frac{3}{5},\\frac{4}{5}\\right)$."
+  },
+  {
+   "id": "m2la-vector-norm-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/vector-norm.html"
+   ],
+   "week": 5,
+   "q": "What is $\\|\\alpha\\boldsymbol{x}\\|$ for a scalar $\\alpha$ and a vector $\\boldsymbol{x}\\in\\mathbb{R}^n$?",
+   "a": "$\\|\\alpha\\boldsymbol{x}\\|=|\\alpha|\\|\\boldsymbol{x}\\|$; in particular $-\\boldsymbol{x}$ is as long as $\\boldsymbol{x}$."
+  },
+  {
+   "id": "m2la-vector-norm-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/vector-norm.html"
+   ],
+   "week": 5,
+   "q": "What is the Euclidean norm of the vector $(1,\\ldots,1)\\in\\mathbb{R}^n$?",
+   "a": "$\\sqrt{n}$, not $n$: the norm is not the sum of the entries."
+  },
+  {
+   "id": "m2la-algebraic-multiplicity-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/algebraic-multiplicity.html"
+   ],
+   "week": 6,
+   "q": "What is the algebraic multiplicity $\\operatorname{am}(\\lambda_i)$ of an eigenvalue $\\lambda_i$ of a square matrix $\\boldsymbol{A}$?",
+   "a": "Its multiplicity as a root of the characteristic polynomial: if $\\det(\\boldsymbol{A}-\\lambda\\boldsymbol{I})=c(\\lambda-\\lambda_1)^{k_1}\\cdots(\\lambda-\\lambda_l)^{k_l}$ with distinct $\\lambda_1,\\ldots,\\lambda_l$, then $\\operatorname{am}(\\lambda_i)=k_i$."
+  },
+  {
+   "id": "m2la-algebraic-multiplicity-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/algebraic-multiplicity.html"
+   ],
+   "week": 6,
+   "q": "What is the geometric multiplicity $\\operatorname{gm}(\\lambda)$ of an eigenvalue $\\lambda$ of an $n\\times n$ matrix $\\boldsymbol{A}$, and how do you compute it?",
+   "a": "The maximal number of linearly independent eigenvectors for $\\lambda$: $\\operatorname{gm}(\\lambda)=\\dim\\ker(\\boldsymbol{A}-\\lambda\\boldsymbol{I})=n-\\operatorname{rank}(\\boldsymbol{A}-\\lambda\\boldsymbol{I})$."
+  },
+  {
+   "id": "m2la-algebraic-multiplicity-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/algebraic-multiplicity.html"
+   ],
+   "week": 6,
+   "q": "For an eigenvalue $\\lambda$ of an $n\\times n$ matrix, how are its geometric multiplicity $\\operatorname{gm}(\\lambda)$, its algebraic multiplicity $\\operatorname{am}(\\lambda)$ and $n$ ordered?",
+   "a": "$1\\le\\operatorname{gm}(\\lambda)\\le\\operatorname{am}(\\lambda)\\le n$."
+  },
+  {
+   "id": "m2la-algebraic-multiplicity-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/algebraic-multiplicity.html"
+   ],
+   "week": 6,
+   "q": "Give a $2\\times2$ matrix with an eigenvalue whose algebraic multiplicity is $2$ but whose geometric multiplicity is $1$.",
+   "a": "The shear $\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}$: its characteristic polynomial is $(1-\\lambda)^2$, but $\\boldsymbol{A}-\\boldsymbol{I}$ has rank $1$, so there is only one independent eigenvector."
+  },
+  {
+   "id": "m2la-characteristic-polynomial-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/characteristic-polynomial.html"
+   ],
+   "week": 6,
+   "q": "What is the characteristic polynomial of an $n\\times n$ matrix $\\boldsymbol{A}$, and what is its degree?",
+   "a": "$\\det(\\boldsymbol{A}-\\lambda\\boldsymbol{I})$, viewed as a polynomial in $\\lambda$; it has degree $n$. The equation $\\det(\\boldsymbol{A}-\\lambda\\boldsymbol{I})=0$ is the characteristic equation."
+  },
+  {
+   "id": "m2la-characteristic-polynomial-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/characteristic-polynomial.html"
+   ],
+   "week": 6,
+   "q": "Express the characteristic polynomial $\\det(\\boldsymbol{A}-\\lambda\\boldsymbol{I})$ of a $2\\times2$ matrix $\\boldsymbol{A}$ in terms of its trace and determinant.",
+   "a": "$\\lambda^2-\\operatorname{tr}(\\boldsymbol{A})\\lambda+\\det\\boldsymbol{A}$."
+  },
+  {
+   "id": "m2la-characteristic-polynomial-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/characteristic-polynomial.html"
+   ],
+   "week": 6,
+   "q": "When forming $\\det(\\boldsymbol{A}-\\lambda\\boldsymbol{I})$ for a square matrix $\\boldsymbol{A}$, which entries of $\\boldsymbol{A}$ is $\\lambda$ subtracted from?",
+   "a": "Only the diagonal entries, since $\\lambda\\boldsymbol{I}$ is zero off the diagonal. The determinant is taken after this shift; $\\det\\boldsymbol{A}-\\lambda$ is a different (wrong) expression."
+  },
+  {
+   "id": "m2la-characteristic-polynomial-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/characteristic-polynomial.html"
+   ],
+   "week": 6,
+   "q": "Some texts define the characteristic polynomial of an $n\\times n$ matrix $\\boldsymbol{A}$ as $\\det(\\lambda\\boldsymbol{I}-\\boldsymbol{A})$ instead of $\\det(\\boldsymbol{A}-\\lambda\\boldsymbol{I})$. How do the two compare?",
+   "a": "They differ by the factor $(-1)^n$, so they have the same roots and give the same eigenvalues."
+  },
+  {
+   "id": "m2la-definite-matrix-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/definite-matrix.html"
+   ],
+   "week": 6,
+   "q": "When is a real symmetric matrix $\\boldsymbol{A}$ positive definite, and when is it positive semidefinite?",
+   "a": "Positive definite: $\\boldsymbol{x}^{\\top}\\boldsymbol{A}\\boldsymbol{x}>0$ for every nonzero vector $\\boldsymbol{x}$. Positive semidefinite: $\\boldsymbol{x}^{\\top}\\boldsymbol{A}\\boldsymbol{x}\\ge0$ for every vector $\\boldsymbol{x}$."
+  },
+  {
+   "id": "m2la-definite-matrix-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/definite-matrix.html"
+   ],
+   "week": 6,
+   "q": "What do positive diagonal entries tell you about whether a real symmetric matrix $\\boldsymbol{A}=(a_{ij})$ is positive definite?",
+   "a": "They are necessary but not sufficient. With the standard basis vector $\\boldsymbol{e}_i$, positive definiteness forces $a_{ii}=\\boldsymbol{e}_i^{\\top}\\boldsymbol{A}\\boldsymbol{e}_i>0$, but $\\begin{pmatrix}1&2\\\\2&1\\end{pmatrix}$ gives $1-4+1=-2$ at $\\boldsymbol{x}=(1,-1)$, so it is indefinite."
+  },
+  {
+   "id": "m2la-definite-matrix-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/definite-matrix.html"
+   ],
+   "week": 6,
+   "q": "Why is $\\boldsymbol{B}^{\\top}\\boldsymbol{B}$ positive semidefinite for every real $m\\times n$ matrix $\\boldsymbol{B}$, and when is it positive definite?",
+   "a": "It is symmetric, and $\\boldsymbol{x}^{\\top}\\boldsymbol{B}^{\\top}\\boldsymbol{B}\\boldsymbol{x}=\\|\\boldsymbol{B}\\boldsymbol{x}\\|^2\\ge0$. It is positive definite if and only if $\\ker\\boldsymbol{B}=\\{\\boldsymbol{0}\\}$."
+  },
+  {
+   "id": "m2la-definiteness-and-eigenvalues-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/definiteness-and-eigenvalues.html"
+   ],
+   "week": 6,
+   "q": "How do the eigenvalues of a real symmetric matrix $\\boldsymbol{A}$ determine its definiteness?",
+   "a": "- Positive definite: all eigenvalues $>0$.\n- Positive semidefinite: all $\\ge0$.\n- Negative definite: all $<0$.\n- Negative semidefinite: all $\\le0$.\n- Indefinite: both positive and negative eigenvalues."
+  },
+  {
+   "id": "m2la-definiteness-and-eigenvalues-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/definiteness-and-eigenvalues.html"
+   ],
+   "week": 6,
+   "q": "Why must the eigenvalue test for definiteness be applied to a symmetric matrix? Give a counterexample.",
+   "a": "For a non-symmetric matrix the eigenvalues do not decide the sign of $\\boldsymbol{x}^{\\top}\\boldsymbol{A}\\boldsymbol{x}$: $\\boldsymbol{A}=\\begin{pmatrix}1&4\\\\0&1\\end{pmatrix}$ has only the eigenvalue $1$, yet $\\boldsymbol{x}=(1,-1)$ gives $-2$. The symmetric matrix of the same form, $\\begin{pmatrix}1&2\\\\2&1\\end{pmatrix}$, has eigenvalues $3$ and $-1$."
+  },
+  {
+   "id": "m2la-definiteness-and-eigenvalues-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/definiteness-and-eigenvalues.html"
+   ],
+   "week": 6,
+   "q": "How can you test a $2\\times2$ real symmetric matrix $\\boldsymbol{A}$ for positive definiteness without computing its eigenvalues?",
+   "a": "$\\boldsymbol{A}$ is positive definite if and only if $\\det\\boldsymbol{A}>0$ and $\\operatorname{tr}(\\boldsymbol{A})>0$, since the determinant is the product and the trace the sum of the two eigenvalues."
+  },
+  {
+   "id": "m2la-definiteness-and-eigenvalues-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/definiteness-and-eigenvalues.html"
+   ],
+   "week": 6,
+   "q": "Let $\\boldsymbol{p}$ be a unit eigenvector of a real symmetric matrix $\\boldsymbol{A}$ with eigenvalue $\\lambda$. What is $\\boldsymbol{p}^{\\top}\\boldsymbol{A}\\boldsymbol{p}$, and what does this show?",
+   "a": "$\\boldsymbol{p}^{\\top}\\boldsymbol{A}\\boldsymbol{p}=\\lambda\\,\\boldsymbol{p}^{\\top}\\boldsymbol{p}=\\lambda$. So a negative eigenvalue rules out positive definiteness (and semidefiniteness)."
+  },
+  {
+   "id": "m2la-diagonalizable-matrix-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/diagonalizable-matrix.html"
+   ],
+   "week": 6,
+   "q": "When is a square matrix $\\boldsymbol{A}$ diagonalizable over a field $\\mathbb{F}$?",
+   "a": "When there is an invertible matrix $\\boldsymbol{P}$ with entries in $\\mathbb{F}$ such that $\\boldsymbol{P}^{-1}\\boldsymbol{A}\\boldsymbol{P}$ is diagonal; equivalently, when $\\boldsymbol{A}$ has a basis of eigenvectors (an eigenbasis) over $\\mathbb{F}$."
+  },
+  {
+   "id": "m2la-diagonalizable-matrix-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/diagonalizable-matrix.html"
+   ],
+   "week": 6,
+   "q": "State the criterion for diagonalizability in terms of algebraic multiplicity $\\operatorname{am}$ and geometric multiplicity $\\operatorname{gm}$.",
+   "a": "A matrix is diagonalizable if and only if $\\operatorname{gm}(\\lambda)=\\operatorname{am}(\\lambda)$ for every eigenvalue $\\lambda$, taken in $\\mathbb{C}$. A real matrix is diagonalizable over $\\mathbb{R}$ only if, in addition, all its eigenvalues are real."
+  },
+  {
+   "id": "m2la-diagonalizable-matrix-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/diagonalizable-matrix.html"
+   ],
+   "week": 6,
+   "q": "How does having $n$ distinct eigenvalues relate to diagonalizability of an $n\\times n$ matrix? Give an example.",
+   "a": "It is sufficient but not necessary: $\\boldsymbol{I}_n$ has the single eigenvalue $1$ and is diagonal already."
+  },
+  {
+   "id": "m2la-diagonalizable-matrix-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/diagonalizable-matrix.html"
+   ],
+   "week": 6,
+   "q": "Give a matrix that is diagonalizable but singular, and one that is invertible but not diagonalizable.",
+   "a": "$\\operatorname{diag}(1,0)$ is diagonalizable but singular; the shear $\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}$ is invertible (determinant $1$) but not diagonalizable. The two properties are unrelated."
+  },
+  {
+   "id": "m2la-diagonalization-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/diagonalization.html"
+   ],
+   "week": 6,
+   "q": "How do you diagonalize a diagonalizable $n\\times n$ matrix $\\boldsymbol{A}$, that is, find $\\boldsymbol{P}$ and a diagonal $\\boldsymbol{D}$ with $\\boldsymbol{A}=\\boldsymbol{P}\\boldsymbol{D}\\boldsymbol{P}^{-1}$?",
+   "a": "Find the eigenvalues as roots of the characteristic polynomial and a basis of each $\\ker(\\boldsymbol{A}-\\lambda\\boldsymbol{I})$. Put these eigenvectors as the columns of $\\boldsymbol{P}$ and the matching eigenvalues, in the same order, on the diagonal of $\\boldsymbol{D}$."
+  },
+  {
+   "id": "m2la-diagonalization-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/diagonalization.html"
+   ],
+   "week": 6,
+   "q": "If $\\boldsymbol{A}=\\boldsymbol{P}\\boldsymbol{D}\\boldsymbol{P}^{-1}$ with $\\boldsymbol{D}$ diagonal, what is $\\boldsymbol{A}^k$, and why?",
+   "a": "$\\boldsymbol{A}^k=\\boldsymbol{P}\\boldsymbol{D}^k\\boldsymbol{P}^{-1}$: the inner factors $\\boldsymbol{P}^{-1}\\boldsymbol{P}$ cancel, and $\\boldsymbol{D}^k$ raises each eigenvalue on the diagonal to the power $k$."
+  },
+  {
+   "id": "m2la-diagonalization-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/diagonalization.html"
+   ],
+   "week": 6,
+   "q": "With the eigenvectors of $\\boldsymbol{A}$ as the columns of $\\boldsymbol{P}$ and the eigenvalues on the diagonal of $\\boldsymbol{D}$, which is right: $\\boldsymbol{A}=\\boldsymbol{P}\\boldsymbol{D}\\boldsymbol{P}^{-1}$ or $\\boldsymbol{A}=\\boldsymbol{P}^{-1}\\boldsymbol{D}\\boldsymbol{P}$? How do you check?",
+   "a": "$\\boldsymbol{A}=\\boldsymbol{P}\\boldsymbol{D}\\boldsymbol{P}^{-1}$. Check $\\boldsymbol{A}\\boldsymbol{P}=\\boldsymbol{P}\\boldsymbol{D}$ column by column: it says $\\boldsymbol{A}\\boldsymbol{p}_i=\\lambda_i\\boldsymbol{p}_i$ for each column $\\boldsymbol{p}_i$ of $\\boldsymbol{P}$."
+  },
+  {
+   "id": "m2la-diagonalization-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/diagonalization.html"
+   ],
+   "week": 6,
+   "q": "Let $\\boldsymbol{A}=\\boldsymbol{P}\\boldsymbol{D}\\boldsymbol{P}^{-1}$ with $\\boldsymbol{D}=\\operatorname{diag}(\\lambda_1,\\ldots,\\lambda_n)$ and no $\\lambda_i$ equal to $0$. What is $\\boldsymbol{A}^{-1}$?",
+   "a": "$\\boldsymbol{A}^{-1}=\\boldsymbol{P}\\boldsymbol{D}^{-1}\\boldsymbol{P}^{-1}$ with $\\boldsymbol{D}^{-1}=\\operatorname{diag}(1/\\lambda_1,\\ldots,1/\\lambda_n)$: the same eigenvectors, with reciprocal eigenvalues."
+  },
+  {
+   "id": "m2la-distinct-eigenvalues-theorem-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/distinct-eigenvalues-theorem.html"
+   ],
+   "week": 6,
+   "q": "State the distinct eigenvalues theorem.",
+   "a": "If a linear operator $\\boldsymbol{A}$ has distinct eigenvalues $\\lambda_1,\\ldots,\\lambda_n$ with corresponding eigenvectors $\\boldsymbol{v}_1,\\ldots,\\boldsymbol{v}_n$, then $(\\boldsymbol{v}_1,\\ldots,\\boldsymbol{v}_n)$ is linearly independent."
+  },
+  {
+   "id": "m2la-distinct-eigenvalues-theorem-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/distinct-eigenvalues-theorem.html"
+   ],
+   "week": 6,
+   "q": "Let $\\boldsymbol{v}_1,\\boldsymbol{v}_2$ be eigenvectors of $\\boldsymbol{A}$ with eigenvalues $\\lambda_1\\neq\\lambda_2$. Why are they linearly independent?",
+   "a": "From $c_1\\boldsymbol{v}_1+c_2\\boldsymbol{v}_2=\\boldsymbol{0}$, applying $\\boldsymbol{A}$ gives $c_1\\lambda_1\\boldsymbol{v}_1+c_2\\lambda_2\\boldsymbol{v}_2=\\boldsymbol{0}$. Subtracting $\\lambda_2$ times the first equation leaves $c_1(\\lambda_1-\\lambda_2)\\boldsymbol{v}_1=\\boldsymbol{0}$, so $c_1=0$, and then $c_2=0$."
+  },
+  {
+   "id": "m2la-distinct-eigenvalues-theorem-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/distinct-eigenvalues-theorem.html"
+   ],
+   "week": 6,
+   "q": "What does the distinct eigenvalues theorem give for an $n\\times n$ matrix with $n$ distinct eigenvalues in a field $\\mathbb{F}$?",
+   "a": "$n$ linearly independent eigenvectors, which form a basis of $\\mathbb{F}^n$ (an eigenbasis), so the matrix is diagonalizable over $\\mathbb{F}$."
+  },
+  {
+   "id": "m2la-eigenbasis-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/eigenbasis.html"
+   ],
+   "week": 6,
+   "q": "What is an eigenbasis of a linear operator, and what does the operator's matrix look like in it?",
+   "a": "A basis consisting entirely of eigenvectors of the operator. In this basis the matrix is diagonal, with the eigenvalues on the diagonal."
+  },
+  {
+   "id": "m2la-eigenbasis-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/eigenbasis.html"
+   ],
+   "week": 6,
+   "q": "Let $\\boldsymbol{p}_1,\\ldots,\\boldsymbol{p}_n$ be an eigenbasis of $\\boldsymbol{A}$ with eigenvalues $\\lambda_1,\\ldots,\\lambda_n$, and $\\boldsymbol{v}=c_1\\boldsymbol{p}_1+\\cdots+c_n\\boldsymbol{p}_n$. What is $\\boldsymbol{A}\\boldsymbol{v}$?",
+   "a": "$\\boldsymbol{A}\\boldsymbol{v}=\\lambda_1c_1\\boldsymbol{p}_1+\\cdots+\\lambda_nc_n\\boldsymbol{p}_n$: each coordinate is multiplied by its own eigenvalue."
+  },
+  {
+   "id": "m2la-eigenbasis-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/eigenbasis.html"
+   ],
+   "week": 6,
+   "q": "Why is the eigenbasis of a diagonalizable matrix not unique?",
+   "a": "Eigenvectors may be rescaled and reordered, and for the identity matrix $\\boldsymbol{I}_n$ every basis is an eigenbasis."
+  },
+  {
+   "id": "m2la-eigenvalue-and-eigenvector-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/eigenvalue-and-eigenvector.html"
+   ],
+   "week": 6,
+   "q": "When are $\\lambda$ an eigenvalue and $\\boldsymbol{p}$ a corresponding eigenvector of a square matrix $\\boldsymbol{A}$?",
+   "a": "When $\\boldsymbol{p}\\neq\\boldsymbol{0}$ and $\\boldsymbol{A}\\boldsymbol{p}=\\lambda\\boldsymbol{p}$: $\\boldsymbol{A}$ only rescales $\\boldsymbol{p}$, by the factor $\\lambda$."
+  },
+  {
+   "id": "m2la-eigenvalue-and-eigenvector-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/eigenvalue-and-eigenvector.html"
+   ],
+   "week": 6,
+   "q": "Let $\\boldsymbol{p}$ be a real eigenvector of $\\boldsymbol{A}$ with real eigenvalue $\\lambda$. What does $\\boldsymbol{A}$ do to the line spanned by $\\boldsymbol{p}$, depending on the sign of $\\lambda$?",
+   "a": "The line is mapped into itself. For $\\lambda>0$ the direction of $\\boldsymbol{p}$ is kept, for $\\lambda<0$ it is reversed, and for $\\lambda=0$ the vector $\\boldsymbol{p}$ goes to the zero vector."
+  },
+  {
+   "id": "m2la-eigenvalue-and-eigenvector-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/eigenvalue-and-eigenvector.html"
+   ],
+   "week": 6,
+   "q": "What are the eigenvalues of a triangular or diagonal matrix?",
+   "a": "Its diagonal entries."
+  },
+  {
+   "id": "m2la-eigenvalue-and-eigenvector-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/eigenvalue-and-eigenvector.html"
+   ],
+   "week": 6,
+   "q": "How do nonreal eigenvalues and eigenvectors of a real square matrix occur?",
+   "a": "In complex conjugate pairs: if $\\lambda$ is a nonreal eigenvalue with eigenvector $\\boldsymbol{p}$, then $\\bar{\\lambda}$ is an eigenvalue with eigenvector $\\bar{\\boldsymbol{p}}$."
+  },
+  {
+   "id": "m2la-eigenvalue-root-theorem-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/eigenvalue-root-theorem.html"
+   ],
+   "week": 6,
+   "q": "State the eigenvalue-root theorem for a square matrix $\\boldsymbol{A}$ with entries in a field $\\mathbb{F}$.",
+   "a": "The eigenvalues of $\\boldsymbol{A}$ are exactly the roots in $\\mathbb{F}$ of its characteristic polynomial $\\det(\\boldsymbol{A}-\\lambda\\boldsymbol{I})$."
+  },
+  {
+   "id": "m2la-eigenvalue-root-theorem-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/eigenvalue-root-theorem.html"
+   ],
+   "week": 6,
+   "q": "Give the chain of equivalences showing that $\\lambda$ is an eigenvalue of a square matrix $\\boldsymbol{A}$ if and only if $\\det(\\boldsymbol{A}-\\lambda\\boldsymbol{I})=0$.",
+   "a": "$\\boldsymbol{A}\\boldsymbol{p}=\\lambda\\boldsymbol{p}$ for some $\\boldsymbol{p}\\neq\\boldsymbol{0}$ $\\iff$ $(\\boldsymbol{A}-\\lambda\\boldsymbol{I})\\boldsymbol{p}=\\boldsymbol{0}$ has a nonzero solution $\\iff$ $\\ker(\\boldsymbol{A}-\\lambda\\boldsymbol{I})\\neq\\{\\boldsymbol{0}\\}$ $\\iff$ $\\boldsymbol{A}-\\lambda\\boldsymbol{I}$ is singular $\\iff$ $\\det(\\boldsymbol{A}-\\lambda\\boldsymbol{I})=0$."
+  },
+  {
+   "id": "m2la-eigenvalue-root-theorem-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/eigenvalue-root-theorem.html"
+   ],
+   "week": 6,
+   "q": "Why do the words \"roots in $\\mathbb{F}$\" matter in the eigenvalue-root theorem? Give an example.",
+   "a": "$\\begin{pmatrix}1&-2\\\\2&1\\end{pmatrix}$ has characteristic polynomial $\\lambda^2-2\\lambda+5$ with roots $1\\pm2\\mathrm{i}$. Over $\\mathbb{C}$ these are eigenvalues; over $\\mathbb{R}$ the matrix has no eigenvalues."
+  },
+  {
+   "id": "m2la-eigenvalue-root-theorem-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/eigenvalue-root-theorem.html"
+   ],
+   "week": 6,
+   "q": "Once an eigenvalue $\\lambda$ of $\\boldsymbol{A}$ is found as a root of the characteristic polynomial, how do you find its eigenvectors?",
+   "a": "Solve the homogeneous system $(\\boldsymbol{A}-\\lambda\\boldsymbol{I})\\boldsymbol{p}=\\boldsymbol{0}$, for instance by Gauss-Jordan elimination. The nonzero solutions are the eigenvectors; $\\boldsymbol{p}=\\boldsymbol{0}$ does not count."
+  },
+  {
+   "id": "m2la-generalized-eigenvector-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/generalized-eigenvector.html"
+   ],
+   "week": 6,
+   "q": "What is a generalized eigenvector of a square matrix $\\boldsymbol{A}$ for an eigenvalue $\\lambda$?",
+   "a": "A nonzero vector $\\boldsymbol{v}$ with $(\\boldsymbol{A}-\\lambda\\boldsymbol{I})^k\\boldsymbol{v}=\\boldsymbol{0}$ for some positive integer $k$."
+  },
+  {
+   "id": "m2la-generalized-eigenvector-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/generalized-eigenvector.html"
+   ],
+   "week": 6,
+   "q": "Why are generalized eigenvectors needed?",
+   "a": "A defective matrix has too few ordinary eigenvectors to form a basis. Chains $\\boldsymbol{v}_k\\to\\cdots\\to\\boldsymbol{v}_1\\to\\boldsymbol{0}$ under $\\boldsymbol{A}-\\lambda\\boldsymbol{I}$ supply the missing basis vectors; they are used to build the Jordan normal form."
+  },
+  {
+   "id": "m2la-generalized-eigenvector-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/generalized-eigenvector.html"
+   ],
+   "week": 6,
+   "q": "How are the eigenvectors and the generalized eigenvectors of a square matrix $\\boldsymbol{A}$ for an eigenvalue $\\lambda$ related? Describe a generalized eigenvector that is not an eigenvector.",
+   "a": "Every eigenvector is a generalized eigenvector, the case $k=1$ of $(\\boldsymbol{A}-\\lambda\\boldsymbol{I})^k\\boldsymbol{v}=\\boldsymbol{0}$. A vector $\\boldsymbol{v}$ with $(\\boldsymbol{A}-\\lambda\\boldsymbol{I})^2\\boldsymbol{v}=\\boldsymbol{0}$ but $(\\boldsymbol{A}-\\lambda\\boldsymbol{I})\\boldsymbol{v}\\neq\\boldsymbol{0}$ is generalized but not an eigenvector."
+  },
+  {
+   "id": "m2la-invariant-subspace-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/invariant-subspace.html"
+   ],
+   "week": 6,
+   "q": "When is a subspace $U$ of $V$ invariant under a linear operator $\\boldsymbol{A}\\colon V\\to V$?",
+   "a": "When $\\boldsymbol{A}\\boldsymbol{u}\\in U$ for every $\\boldsymbol{u}\\in U$: the operator never sends vectors of $U$ outside $U$."
+  },
+  {
+   "id": "m2la-invariant-subspace-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/invariant-subspace.html"
+   ],
+   "week": 6,
+   "q": "Which one-dimensional subspaces are invariant under a linear operator $\\boldsymbol{A}$?",
+   "a": "Exactly the eigenvector lines: $\\operatorname{span}(\\boldsymbol{p})$ with $\\boldsymbol{p}\\neq\\boldsymbol{0}$ is invariant if and only if $\\boldsymbol{A}\\boldsymbol{p}=\\lambda\\boldsymbol{p}$ for some scalar $\\lambda$."
+  },
+  {
+   "id": "m2la-invariant-subspace-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/invariant-subspace.html"
+   ],
+   "week": 6,
+   "q": "Name four subspaces of $V$ that are invariant under every linear operator $\\boldsymbol{A}\\colon V\\to V$.",
+   "a": "$\\{\\boldsymbol{0}\\}$, $V$, $\\ker\\boldsymbol{A}$ and $\\operatorname{range}\\boldsymbol{A}$."
+  },
+  {
+   "id": "m2la-invariant-subspace-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/invariant-subspace.html"
+   ],
+   "week": 6,
+   "q": "A subspace $U$ is invariant under a linear operator $\\boldsymbol{A}$. What may $\\boldsymbol{A}$ still do to the vectors of $U$? Give an example.",
+   "a": "Move them within $U$: $\\boldsymbol{A}\\boldsymbol{u}$ must stay in $U$ but may differ from $\\boldsymbol{u}$. For example $\\begin{pmatrix}2&1\\\\0&3\\end{pmatrix}$ keeps the $x_1$-axis invariant but sends each $\\boldsymbol{u}$ on it to $2\\boldsymbol{u}$."
+  },
+  {
+   "id": "m2la-jordan-block-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/jordan-block.html"
+   ],
+   "week": 6,
+   "q": "What is a Jordan block $\\boldsymbol{J}(\\lambda)$?",
+   "a": "A square matrix with $\\lambda$ on the main diagonal, $1$s immediately above the diagonal, and $0$s everywhere else."
+  },
+  {
+   "id": "m2la-jordan-block-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/jordan-block.html"
+   ],
+   "week": 6,
+   "q": "What are the algebraic and the geometric multiplicity of $\\lambda$ for a $k\\times k$ Jordan block $\\boldsymbol{J}(\\lambda)$?",
+   "a": "Algebraic multiplicity $k$, geometric multiplicity $1$: $\\boldsymbol{J}(\\lambda)-\\lambda\\boldsymbol{I}$ keeps only the $1$s above the diagonal, so it sends each standard basis vector to the previous one and the first to $\\boldsymbol{0}$. Its kernel is one-dimensional."
+  },
+  {
+   "id": "m2la-jordan-block-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/jordan-block.html"
+   ],
+   "week": 6,
+   "q": "What is a Jordan chain for an eigenvalue $\\lambda$ of a square matrix $\\boldsymbol{A}$?",
+   "a": "A sequence of generalized eigenvectors with $\\boldsymbol{v}_{r-1}=(\\boldsymbol{A}-\\lambda\\boldsymbol{I})\\boldsymbol{v}_r$, ending with an ordinary eigenvector $\\boldsymbol{v}_1$, which $\\boldsymbol{A}-\\lambda\\boldsymbol{I}$ sends to $\\boldsymbol{0}$."
+  },
+  {
+   "id": "m2la-jordan-block-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/jordan-block.html"
+   ],
+   "week": 6,
+   "q": "Let $(\\boldsymbol{v}_1,\\boldsymbol{v}_2,\\boldsymbol{v}_3)$ be a Jordan chain of $\\boldsymbol{A}$ for $\\lambda$, with $\\boldsymbol{v}_1$ the eigenvector. Why is the matrix of $\\boldsymbol{A}$ in this basis the Jordan block $\\boldsymbol{J}(\\lambda)$?",
+   "a": "$\\boldsymbol{A}\\boldsymbol{v}_1=\\lambda\\boldsymbol{v}_1$, $\\boldsymbol{A}\\boldsymbol{v}_2=\\lambda\\boldsymbol{v}_2+\\boldsymbol{v}_1$, $\\boldsymbol{A}\\boldsymbol{v}_3=\\lambda\\boldsymbol{v}_3+\\boldsymbol{v}_2$, so the coordinate columns are $(\\lambda,0,0)$, $(1,\\lambda,0)$, $(0,1,\\lambda)$. Each $1$ above the diagonal records one step along the chain."
+  },
+  {
+   "id": "m2la-jordan-normal-form-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/jordan-normal-form.html"
+   ],
+   "week": 6,
+   "q": "What is a Jordan normal form of a square matrix $\\boldsymbol{A}$, and when does it exist?",
+   "a": "A block diagonal matrix $\\boldsymbol{P}^{-1}\\boldsymbol{A}\\boldsymbol{P}$, with $\\boldsymbol{P}$ invertible, whose diagonal blocks are Jordan blocks. Over $\\mathbb{C}$ every square matrix has one, unique up to the order of the blocks."
+  },
+  {
+   "id": "m2la-jordan-normal-form-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/jordan-normal-form.html"
+   ],
+   "week": 6,
+   "q": "In the Jordan normal form of a matrix, how are the number and the total size of the Jordan blocks for an eigenvalue $\\lambda$ related to the multiplicities of $\\lambda$?",
+   "a": "The number of blocks for $\\lambda$ is its geometric multiplicity; their total size is its algebraic multiplicity."
+  },
+  {
+   "id": "m2la-jordan-normal-form-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/jordan-normal-form.html"
+   ],
+   "week": 6,
+   "q": "When is the Jordan normal form of a square matrix diagonal?",
+   "a": "Exactly when the matrix is diagonalizable, so that every Jordan block has size $1$."
+  },
+  {
+   "id": "m2la-jordan-normal-form-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/jordan-normal-form.html"
+   ],
+   "week": 6,
+   "q": "Give values of the algebraic multiplicity $\\operatorname{am}(\\lambda)$ and the geometric multiplicity $\\operatorname{gm}(\\lambda)$ that do not determine the sizes of the Jordan blocks for $\\lambda$.",
+   "a": "$\\operatorname{am}(\\lambda)=4$ and $\\operatorname{gm}(\\lambda)=2$: the block sizes can be $2+2$ or $3+1$; the lengths of the Jordan chains decide."
+  },
+  {
+   "id": "m2la-quadratic-form-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/quadratic-form.html"
+   ],
+   "week": 6,
+   "q": "What is a quadratic form on $\\mathbb{R}^n$?",
+   "a": "A function $Q(\\boldsymbol{v})=\\boldsymbol{v}^{\\top}\\boldsymbol{A}\\boldsymbol{v}=\\sum_{i=1}^{n}\\sum_{j=1}^{n}a_{ij}v_iv_j$ for a real $n\\times n$ matrix $\\boldsymbol{A}=(a_{ij})$; equivalently, a polynomial in $v_1,\\ldots,v_n$ whose terms all have degree exactly two."
+  },
+  {
+   "id": "m2la-quadratic-form-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/quadratic-form.html"
+   ],
+   "week": 6,
+   "q": "What is the symmetric matrix of the quadratic form $3x^2+4xy+5y^2$?",
+   "a": "$\\begin{pmatrix}3&2\\\\2&5\\end{pmatrix}$: the diagonal holds the coefficients of the squares, and each off-diagonal entry carries half of the mixed-term coefficient. Putting $4$ in both places would give $8xy$."
+  },
+  {
+   "id": "m2la-quadratic-form-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/quadratic-form.html"
+   ],
+   "week": 6,
+   "q": "For a real square matrix $\\boldsymbol{A}$, which symmetric matrix gives the same quadratic form $\\boldsymbol{v}^{\\top}\\boldsymbol{A}\\boldsymbol{v}$, and why?",
+   "a": "$\\bar{\\boldsymbol{A}}=\\tfrac{1}{2}(\\boldsymbol{A}+\\boldsymbol{A}^{\\top})$, the only symmetric matrix with this form. It works because $\\boldsymbol{v}^{\\top}\\boldsymbol{A}\\boldsymbol{v}=\\boldsymbol{v}^{\\top}\\boldsymbol{A}^{\\top}\\boldsymbol{v}$."
+  },
+  {
+   "id": "m2la-quadratic-form-4",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/quadratic-form.html"
+   ],
+   "week": 6,
+   "q": "For a quadratic form $Q$ on $\\mathbb{R}^n$ and a scalar $c$, what is $Q(c\\boldsymbol{v})$, and what does this imply for the sign of $Q$?",
+   "a": "$Q(c\\boldsymbol{v})=c^2Q(\\boldsymbol{v})$, so $Q$ has the same sign along each line through the origin, apart from the origin itself."
+  },
+  {
+   "id": "m2la-trace-1",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/trace.html"
+   ],
+   "week": 6,
+   "q": "Define the trace of an $n\\times n$ matrix $\\boldsymbol{A}=(a_{ij})$.",
+   "a": "$\\operatorname{tr}(\\boldsymbol{A})=\\sum_{i=1}^{n}a_{ii}$, the sum of the diagonal entries."
+  },
+  {
+   "id": "m2la-trace-2",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/trace.html"
+   ],
+   "week": 6,
+   "q": "How are the trace and the determinant of a square matrix related to its eigenvalues?",
+   "a": "The trace is the sum and the determinant the product of the complex eigenvalues, each counted with its algebraic multiplicity."
+  },
+  {
+   "id": "m2la-trace-3",
+   "concepts": [
+    "Year-1/1b-Math-II-Linear-Algebra/trace.html"
+   ],
+   "week": 6,
+   "q": "Which product rule does the trace satisfy for $n\\times n$ matrices $\\boldsymbol{A}$ and $\\boldsymbol{B}$, and what follows for $\\operatorname{tr}(\\boldsymbol{P}^{-1}\\boldsymbol{A}\\boldsymbol{P})$ with $\\boldsymbol{P}$ invertible?",
+   "a": "$\\operatorname{tr}(\\boldsymbol{A}\\boldsymbol{B})=\\operatorname{tr}(\\boldsymbol{B}\\boldsymbol{A})$, even when $\\boldsymbol{A}\\boldsymbol{B}\\neq\\boldsymbol{B}\\boldsymbol{A}$. Hence $\\operatorname{tr}(\\boldsymbol{P}^{-1}\\boldsymbol{A}\\boldsymbol{P})=\\operatorname{tr}(\\boldsymbol{A})$. The trace is not multiplicative: $\\operatorname{tr}(\\boldsymbol{I}_2\\boldsymbol{I}_2)=2\\neq4$."
+  }
+ ]
+}

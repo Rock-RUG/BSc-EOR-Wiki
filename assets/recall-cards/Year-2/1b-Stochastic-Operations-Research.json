@@ -1,0 +1,2886 @@
+{
+ "schemaVersion": 1,
+ "course": "Year-2/1b-Stochastic-Operations-Research",
+ "cards": [
+  {
+   "id": "sor-arrival-average-state-probability-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/arrival-average-state-probability.html"
+   ],
+   "week": 1,
+   "q": "Let $L(t)$ be the number of jobs in a system at time $t$ and $A_k$ the arrival time of job $k$. Define the arrival-average state probability $\\pi(n)$.",
+   "a": "$$\n\\pi(n)=\\lim_{N\\to\\infty}\\frac{1}{N}\\sum_{k=1}^{N}\\mathbf{1}\\{L(A_k-)=n\\},\n$$\n\nthe long-run fraction of arriving jobs that find $n$ jobs in the system just before they enter."
+  },
+  {
+   "id": "sor-arrival-average-state-probability-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/arrival-average-state-probability.html"
+   ],
+   "week": 1,
+   "q": "Why does the arrival-average state probability use the left limit $L(A_k-)$ rather than $L(A_k)$, where $L(t)$ is the number of jobs at time $t$ and $A_k$ the arrival time of job $k$?",
+   "a": "$L$ jumps up at $A_k$, so $L(A_k)$ already counts the arriving job itself and shifts every observation up by one. $L(A_k-)$ is the number of jobs the arriving job actually finds."
+  },
+  {
+   "id": "sor-arrival-average-state-probability-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/arrival-average-state-probability.html"
+   ],
+   "week": 1,
+   "q": "Give a simple deterministic queue in which the fraction of arrivals that find the system empty, $\\pi(0)$, differs sharply from the fraction of time it is empty, $p(0)$.",
+   "a": "Jobs arrive at times $10,20,30,\\ldots$ and each needs $9$ time units of service. Every arrival finds an empty system, so $\\pi(0)=1$, while the server is busy $90\\%$ of the time, so $p(0)=0.1$."
+  },
+  {
+   "id": "sor-arrival-time-recursion-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/arrival-time-recursion.html"
+   ],
+   "week": 1,
+   "q": "Given inter-arrival times $X_1,X_2,\\ldots\\geq0$, how does the arrival-time recursion build the arrival times $A_k$, and how do you read off the number of arrivals $A(t)$ in $[0,t]$?",
+   "a": "$A_0=0$ and $A_k=A_{k-1}+X_k$ for $k\\geq1$, so $A_k=\\sum_{i=1}^kX_i$. Then $A(t)=k$ exactly when $A_k\\leq t<A_{k+1}$."
+  },
+  {
+   "id": "sor-arrival-time-recursion-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/arrival-time-recursion.html"
+   ],
+   "week": 1,
+   "q": "If the inter-arrival times $X_1,X_2,\\ldots$ are independent and identically distributed $\\operatorname{Exp}(\\lambda)$, what is the distribution of the $k$th arrival time $A_k=X_1+\\dots+X_k$?",
+   "a": "$A_k\\sim\\operatorname{Gamma}(k,\\lambda)$, with density $\\lambda\\frac{(\\lambda t)^{k-1}}{(k-1)!}\\mathrm{e}^{-\\lambda t}$ for $t\\geq0$."
+  },
+  {
+   "id": "sor-arrival-time-recursion-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/arrival-time-recursion.html"
+   ],
+   "week": 1,
+   "q": "How do you simulate exponential inter-arrival times $X_k\\sim\\operatorname{Exp}(\\lambda)$ from uniform random numbers?",
+   "a": "Set $X_k=-\\lambda^{-1}\\log U_k$ with $U_k$ independent and uniform on $(0,1)$; every gap needs a new $U_k$."
+  },
+  {
+   "id": "sor-arrival-time-recursion-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/arrival-time-recursion.html"
+   ],
+   "week": 1,
+   "q": "Patients plan each next visit after an independent gap $X_i$ with variance $\\sigma^2$, so the $k$th visit is at $A_k=X_1+\\dots+X_k$. Why do appointments drift away from the planned dates after many visits?",
+   "a": "$\\operatorname{Var}(A_k)=k\\sigma^2$, so the standard deviation of the $k$th visit time grows like $\\sqrt{k}$: small gap variations accumulate."
+  },
+  {
+   "id": "sor-closure-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/closure.html"
+   ],
+   "week": 1,
+   "q": "What is a closure in programming?",
+   "a": "An inner function, returned by an outer function, that retains the values of the variables of the outer call and keeps access to them after that call has finished. For example, if $\\operatorname{power}(e)$ returns $b\\mapsto b^{e}$, then $\\operatorname{power}(2)$ is $b\\mapsto b^2$ with the exponent $2$ retained."
+  },
+  {
+   "id": "sor-closure-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/closure.html"
+   ],
+   "week": 1,
+   "q": "Let $\\operatorname{subtract}(b)$ return the function $a\\mapsto a-b$, and let $g=\\operatorname{subtract}(3)$. What is $g(5)$, and which value is retained?",
+   "a": "$g(5)=5-3=2$. The retained value is $b=3$ from the outer call; $5$ is the new argument $a$ of the inner function."
+  },
+  {
+   "id": "sor-closure-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/closure.html"
+   ],
+   "week": 1,
+   "q": "Why does a cache's membership test $\\operatorname{InCache?}$, created together with the cache, see every value stored in it, while two separately created caches do not interfere?",
+   "a": "Closures created in the same outer call share that call's variables, so both see one dictionary. Each new call of the outer function creates fresh variables, so separate caches have separate stores."
+  },
+  {
+   "id": "sor-conditional-uniform-arrival-times-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/conditional-uniform-arrival-times.html"
+   ],
+   "week": 1,
+   "q": "Let $N(t)$ count the arrivals of a Poisson process with rate $\\lambda$ in $[0,t]$. Given $N(t)=n$, what is the joint distribution of the arrival times $A_1<\\dots<A_n$?",
+   "a": "They are distributed as the order statistics of $n$ independent $\\operatorname{Unif}([0,t])$ random variables, with joint density $n!/t^n$ on $0<t_1<\\dots<t_n<t$, whatever $\\lambda$."
+  },
+  {
+   "id": "sor-conditional-uniform-arrival-times-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/conditional-uniform-arrival-times.html"
+   ],
+   "week": 1,
+   "q": "For a Poisson process with $N(s)$ arrivals in $[0,s]$, what is the distribution of $N(s)$ given $N(t)=n$, for $0\\leq s\\leq t$?",
+   "a": "$\\operatorname{Bin}(n,s/t)$: each of the $n$ arrivals is an independent uniform point on $[0,t]$ and lands in $[0,s]$ with probability $s/t$."
+  },
+  {
+   "id": "sor-conditional-uniform-arrival-times-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/conditional-uniform-arrival-times.html"
+   ],
+   "week": 1,
+   "q": "For a Poisson process with $N(t)$ arrivals in $[0,t]$ and arrival times $A_1<A_2<\\cdots$, what is $\\mathbb{E}[A_k\\mid N(t)=n]$ for $k\\leq n$?",
+   "a": "$kt/(n+1)$, the mean of the $k$th smallest of $n$ uniforms on $[0,t]$. It does not depend on the rate."
+  },
+  {
+   "id": "sor-conditional-uniform-arrival-times-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/conditional-uniform-arrival-times.html"
+   ],
+   "week": 1,
+   "q": "How can you simulate the arrival times of a Poisson process with rate $\\lambda$ on $[0,t]$ without generating gaps one by one?",
+   "a": "Draw $n$ from $\\operatorname{Pois}(\\lambda t)$, draw $n$ independent uniforms on $[0,t]$, and sort them."
+  },
+  {
+   "id": "sor-exponential-limit-of-uniform-spacings-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/exponential-limit-of-uniform-spacings.html"
+   ],
+   "week": 1,
+   "q": "Let $U_1,\\dots,U_n$ be independent $\\operatorname{Unif}([0,1])$ and $X_k^n$ the gaps (spacings) between consecutive sorted points, including the gaps at $0$ and $1$. What happens to $nX_k^n$ as $n\\to\\infty$?",
+   "a": "$nX_k^n$ converges in distribution to $\\operatorname{Exp}(1)$ for every $k$: $\\mathbb{P}(nX_k^n\\leq x)\\to1-\\mathrm{e}^{-x}$."
+  },
+  {
+   "id": "sor-exponential-limit-of-uniform-spacings-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/exponential-limit-of-uniform-spacings.html"
+   ],
+   "week": 1,
+   "q": "With $n$ independent $\\operatorname{Unif}([0,1])$ points, why does the first spacing $A_1^n=\\min\\{U_1,\\dots,U_n\\}$, scaled by $n$, become exponential?",
+   "a": "$A_1^n>x/n$ exactly when all $n$ points miss $[0,x/n]$, which has probability $(1-x/n)^n\\to\\mathrm{e}^{-x}$."
+  },
+  {
+   "id": "sor-exponential-limit-of-uniform-spacings-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/exponential-limit-of-uniform-spacings.html"
+   ],
+   "week": 1,
+   "q": "What can you say about the distribution and the dependence of the $n+1$ spacings between $n$ sorted independent $\\operatorname{Unif}([0,1])$ points (including the gaps at $0$ and $1$)?",
+   "a": "They are identically distributed, each with density $n(1-r)^{n-1}$ on $(0,1)$, but not independent: the $n+1$ spacings add up to exactly $1$, for every $n$."
+  },
+  {
+   "id": "sor-exponential-limit-of-uniform-spacings-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/exponential-limit-of-uniform-spacings.html"
+   ],
+   "week": 1,
+   "q": "Why does the merged stream of many nearly periodic patients' visits look like a Poisson process?",
+   "a": "Each patient's phase within the cycle becomes uniform, so the merged and sorted visits are uniform points, and their gaps are uniform spacings: with $n$ patients per period they are approximately exponential with mean $1/n$."
+  },
+  {
+   "id": "sor-lambda-function-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/lambda-function.html"
+   ],
+   "week": 1,
+   "q": "What is a lambda function?",
+   "a": "An anonymous function $x\\mapsto h(x)$, written where it is used without a name. It is a value like any other: it can be named, passed to another function or returned by one."
+  },
+  {
+   "id": "sor-lambda-function-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/lambda-function.html"
+   ],
+   "week": 1,
+   "q": "The routine $\\operatorname{Accumulate}(L,f,\\mathit{start})$ sets $m\\gets\\mathit{start}$ and then $m\\gets f(m,x_k)$ for each entry $x_k$ of the list $L$. Which start values give the sum, product, minimum and maximum, and why?",
+   "a": "$0$, $1$, $+\\infty$ and $-\\infty$: the start must be neutral for the operation. Starting a product at $0$ would give $0$ for every list."
+  },
+  {
+   "id": "sor-lambda-function-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/lambda-function.html"
+   ],
+   "week": 1,
+   "q": "$\\operatorname{Expectation}(p_X,f)=\\sum_xf(x)\\,p_X(x)$ computes $\\mathbb{E}[f(X)]$ for a probability mass function $p_X$. Which lambda function $f$ makes it return the cumulative distribution function at $x$?",
+   "a": "$f=y\\mapsto\\mathbf{1}\\{y\\leq x\\}$, which gives $\\mathbb{E}[\\mathbf{1}\\{X\\leq x\\}]=\\mathbb{P}(X\\leq x)$."
+  },
+  {
+   "id": "sor-memoization-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/memoization.html"
+   ],
+   "week": 1,
+   "q": "How does memoization speed up a recursive function?",
+   "a": "It stores each computed result in a dictionary (the cache) keyed by the state. On each call: if the state is in the cache, return the stored value; otherwise compute it with the recursion, store it and return it."
+  },
+  {
+   "id": "sor-memoization-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/memoization.html"
+   ],
+   "week": 1,
+   "q": "When does memoization give wrong answers?",
+   "a": "When the result depends on something outside the key, such as a parameter that changes while the same cache is used: the cache then returns stale values. The key must contain everything the result depends on."
+  },
+  {
+   "id": "sor-memoization-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/memoization.html"
+   ],
+   "week": 1,
+   "q": "For the Fibonacci recursion $F_n=F_{n-1}+F_{n-2}$, how does a cache change the number of calls?",
+   "a": "Without a cache there are $2F_{n+1}-1$ calls, growing exponentially in $n$. With a cache each $F_k$ is computed once and there are $2n-1$ calls for $n\\geq2$, growing linearly. The values are unchanged."
+  },
+  {
+   "id": "sor-queueing-and-inventory-systems-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/queueing-and-inventory-systems.html"
+   ],
+   "week": 1,
+   "q": "Name the four key performance measures of a queueing system.",
+   "a": "- the fraction of time $p(n)$ with $n$ jobs in the system;\n- the fraction of jobs $\\pi(n)$ that find $n$ jobs upon arrival;\n- the mean, variance or distribution of the waiting time;\n- the mean, variance or distribution of the number of jobs in the system."
+  },
+  {
+   "id": "sor-queueing-and-inventory-systems-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/queueing-and-inventory-systems.html"
+   ],
+   "week": 1,
+   "q": "In what sense are items on a shelf a queue?",
+   "a": "An item in stock plays the role of a job waiting in queue, and its \\\"service time\\\" is the time until the next customer who buys it; demand acts as the server."
+  },
+  {
+   "id": "sor-queueing-and-inventory-systems-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/queueing-and-inventory-systems.html"
+   ],
+   "week": 1,
+   "q": "Which performance measures describe an inventory system?",
+   "a": "The average time items spend on the shelf, the fraction of demand served from stock, the fraction of lost sales and the fraction of items scrapped."
+  },
+  {
+   "id": "sor-quicksort-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/quicksort.html"
+   ],
+   "week": 1,
+   "q": "Describe the steps of quicksort $\\operatorname{QSort}(S)$ for a list $S$.",
+   "a": "If $|S|\\leq1$, return $S$. Otherwise choose a pivot $p$ uniformly at random, split $S$ into $L=[x<p]$, $M=[x=p]$, $R=[x>p]$, and return $\\operatorname{QSort}(L)+M+\\operatorname{QSort}(R)$."
+  },
+  {
+   "id": "sor-quicksort-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/quicksort.html"
+   ],
+   "week": 1,
+   "q": "In quicksort with pivot $p$, what goes wrong if the left part is defined as $L=[x\\in S\\colon x\\leq p]$?",
+   "a": "All copies of the pivot land in $L$, so $L$ need not be shorter than $S$. For $S=[2,2]$ we get $L=S$ and the recursion never terminates."
+  },
+  {
+   "id": "sor-quicksort-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/quicksort.html"
+   ],
+   "week": 1,
+   "q": "Several patients' visit streams are merged at a hospital. Which sequence must be sorted to get the inter-arrival times the hospital sees?",
+   "a": "Sort the merged arrival times $A_1\\leq A_2\\leq\\cdots$ and then take the differences $A_j-A_{j-1}$. Sorting the gaps instead destroys their chronological order."
+  },
+  {
+   "id": "sor-time-average-state-probability-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/time-average-state-probability.html"
+   ],
+   "week": 1,
+   "q": "Let $L(t)$ be the number of jobs in a system at time $t$. Define the time-average state probability $p(n)$.",
+   "a": "$$\np(n)=\\lim_{t\\to\\infty}\\frac{1}{t}\\int_0^t\\mathbf{1}\\{L(s)=n\\}\\,\\mathrm{d}s,\n$$\n\nthe long-run fraction of time during which exactly $n$ jobs are present, provided the limit exists."
+  },
+  {
+   "id": "sor-time-average-state-probability-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/time-average-state-probability.html"
+   ],
+   "week": 1,
+   "q": "Why can the time-average state probabilities $p(n)$ (long-run fractions of time with $n$ jobs) fail to sum to $1$?",
+   "a": "If jobs keep arriving faster than they are served, the number of jobs tends to infinity, each state is occupied for only a finite total time, and every $p(n)=0$: the mass escapes to infinity."
+  },
+  {
+   "id": "sor-time-average-state-probability-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/time-average-state-probability.html"
+   ],
+   "week": 1,
+   "q": "For a single-server queue, what do $p(0)$ and $1-p(0)$ measure, with $p(n)$ the long-run fraction of time with $n$ jobs present?",
+   "a": "$p(0)$ is the fraction of time the system is empty, and $1-p(0)$ is the fraction of time the server is busy."
+  },
+  {
+   "id": "sor-base-stock-policy-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/base-stock-policy.html"
+   ],
+   "week": 2,
+   "q": "In a periodic-review inventory system, what order does a base-stock policy with order-up-to level $S$ place at the start of period $k$, and what happens to the inventory position $P_k$?",
+   "a": "$Q_k=S-P'_{k-1}$, with $P'_{k-1}$ the end-of-period position. Then $P_k=S$ in every period and $Q_k=D_{k-1}$, the demand of period $k-1$: each unit demanded is reordered one for one."
+  },
+  {
+   "id": "sor-base-stock-policy-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/base-stock-policy.html"
+   ],
+   "week": 2,
+   "q": "Which items suit a base-stock inventory policy, and when should you prefer an $(s,S)$ policy instead?",
+   "a": "It orders in almost every period, so it suits expensive items with a small setup cost per order. A large setup cost calls for the $(s,S)$ policy, which bundles demand into fewer orders."
+  },
+  {
+   "id": "sor-base-stock-policy-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/base-stock-policy.html"
+   ],
+   "week": 2,
+   "q": "Under a base-stock policy, what does raising the order-up-to level $S$ do to the ready rate, the fill rate and the average cost $c(S)$ (holding plus backlog)?",
+   "a": "The ready rate and fill rate cannot decrease. The cost $c(S)$ is convex in $S$, so it falls and then rises again: a higher $S$ does not always lower the cost."
+  },
+  {
+   "id": "sor-cycle-service-level-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/cycle-service-level.html"
+   ],
+   "week": 2,
+   "q": "In a periodic-review inventory system, what is the cycle service level?",
+   "a": "The fraction of replenishment cycles (the time between the arrivals of two consecutive replenishments) that end without backlog, that is, with a non-negative inventory level just before the next delivery arrives."
+  },
+  {
+   "id": "sor-cycle-service-level-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/cycle-service-level.html"
+   ],
+   "week": 2,
+   "q": "Why does the cycle service level only check the inventory level in the last period of each replenishment cycle?",
+   "a": "No replenishment arrives within a cycle, so the level can only fall. The end-of-cycle level is the lowest one: if it is non-negative, there was no backlog anywhere in the cycle."
+  },
+  {
+   "id": "sor-cycle-service-level-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/cycle-service-level.html"
+   ],
+   "week": 2,
+   "q": "What does the cycle service level hide about shortages?",
+   "a": "How many units were short and for how long. A cycle that ends at $-1$ and one that builds a backlog of $10$ both count as one failed cycle; the fill rate or average backlog tells them apart."
+  },
+  {
+   "id": "sor-discrete-time-queue-recursion-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/discrete-time-queue-recursion.html"
+   ],
+   "week": 2,
+   "q": "In the discrete-time queue recursion with $L_{k-1}$ jobs at the start of period $k$, $a_k$ arrivals and capacity $c_k$, give the departures $d_k$ and $L_k$ when arrivals cannot be served in the period they arrive.",
+   "a": "$d_k=\\min\\{L_{k-1},c_k\\}$ and $L_k=L_{k-1}-d_k+a_k$."
+  },
+  {
+   "id": "sor-discrete-time-queue-recursion-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/discrete-time-queue-recursion.html"
+   ],
+   "week": 2,
+   "q": "In the discrete-time queue recursion with $L_{k-1}$ jobs at the start of period $k$, $a_k$ arrivals and capacity $c_k$, give $L_k$ when arrivals can be served in the period they arrive.",
+   "a": "$L_k=[L_{k-1}+a_k-c_k]^+$, with $x^+=\\max\\{x,0\\}$, since $d_k=\\min\\{L_{k-1}+a_k,c_k\\}$."
+  },
+  {
+   "id": "sor-discrete-time-queue-recursion-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/discrete-time-queue-recursion.html"
+   ],
+   "week": 2,
+   "q": "In the discrete-time queue recursion, which timing convention should you use to be on the safe side, and why?",
+   "a": "The one in which arrivals cannot be served in their arrival period: for the same arrivals and capacities its queue lengths are never below those of the other convention, so it overestimates rather than underestimates."
+  },
+  {
+   "id": "sor-fill-rate-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/fill-rate.html"
+   ],
+   "week": 2,
+   "q": "Define the fill rate $\\beta$ of a periodic-review inventory system over periods $1,\\dots,n$, with demand $D_k$ and start-of-period inventory level $I_k$.",
+   "a": "$$\n\\beta=\\frac{\\sum_{k=1}^{n}\\min\\{D_k,I_k^+\\}}{\\sum_{k=1}^{n}D_k},\n$$\n\nthe fraction of demand served at once from on-hand stock, with $I_k^+=\\max\\{I_k,0\\}$."
+  },
+  {
+   "id": "sor-fill-rate-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/fill-rate.html"
+   ],
+   "week": 2,
+   "q": "Describe a situation in which the fill rate (fraction of units served from stock) is lower than the ready rate (fraction of periods ending without backlog).",
+   "a": "When shortages fall in periods of heavy demand. With nine periods of demand $1$ served fully and one of demand $10$ with $5$ on hand, the ready rate is $0.9$ but the fill rate is $14/19\\approx0.74$."
+  },
+  {
+   "id": "sor-fill-rate-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/fill-rate.html"
+   ],
+   "week": 2,
+   "q": "Why is the fill rate a ratio of total served to total demand rather than the average of the per-period fractions $\\min\\{D_k,I_k^+\\}/D_k$, with $D_k$ the demand and $I_k^+$ the stock on hand?",
+   "a": "The ratio of totals weighs each period by its demand, so busy periods count more; the average of fractions is a different, unweighted measure and is undefined in periods with $D_k=0$."
+  },
+  {
+   "id": "sor-fill-rate-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/fill-rate.html"
+   ],
+   "week": 2,
+   "q": "Under a base-stock policy with level $S$ and independent and identically distributed demands $D$, how is the long-run fill rate computed, with $X$ the lead-time demand?",
+   "a": "$\\beta=\\mathbb{E}[\\min\\{D,I^+\\}]/\\mathbb{E}[D]$ with $I=S-X$ and $D$ independent of $X$. This uses that the start-of-period level is independent of that period's demand."
+  },
+  {
+   "id": "sor-inventory-level-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/inventory-level.html"
+   ],
+   "week": 2,
+   "q": "What are the inventory level $I_k$ and its parts $I_k^+$ and $I_k^-$ in a single-item inventory system?",
+   "a": "$I_k$ is the inventory on hand minus the backlogged demand at the start of period $k$. $I_k^+=\\max\\{I_k,0\\}$ is the stock on hand and $I_k^-=\\max\\{-I_k,0\\}$ the backlog; at most one is positive."
+  },
+  {
+   "id": "sor-inventory-level-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/inventory-level.html"
+   ],
+   "week": 2,
+   "q": "With demand $D_k$, orders $Q_k$ placed at the start of period $k$ and lead time $l$, how does the inventory level evolve from $I_{k-1}$ to $I_k$?",
+   "a": "$I_k=I_{k-1}-D_{k-1}+Q_{k-l}$: demand lowers the level at once, and an order raises it only $l$ periods after it was placed."
+  },
+  {
+   "id": "sor-inventory-level-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/inventory-level.html"
+   ],
+   "week": 2,
+   "q": "How does the inventory level recursion change with lost sales instead of backlogging?",
+   "a": "Only the accepted demand $\\min\\{I_k,D_k\\}$ is subtracted, so the level never becomes negative; the unmet demand is lost."
+  },
+  {
+   "id": "sor-inventory-position-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/inventory-position.html"
+   ],
+   "week": 2,
+   "q": "What is the inventory position $P_k$ in a single-item inventory system with a lead time?",
+   "a": "The inventory level plus the orders placed but not yet received: stock on hand minus backlog plus stock on order. With lead time $0$ it equals the inventory level."
+  },
+  {
+   "id": "sor-inventory-position-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/inventory-position.html"
+   ],
+   "week": 2,
+   "q": "In an inventory system with lead time $l$, what does placing an order of size $Q$ do to the inventory position and to the inventory level, and what does its arrival do?",
+   "a": "Placing it raises the position by $Q$ at once and leaves the level unchanged. Its arrival $l$ periods later raises the level by $Q$ and leaves the position unchanged: units only move from on order to on hand."
+  },
+  {
+   "id": "sor-inventory-position-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/inventory-position.html"
+   ],
+   "week": 2,
+   "q": "Why do inventory policies with a lead time trigger orders on the inventory position rather than the inventory level?",
+   "a": "The level sees an order only when it arrives, $l$ periods later, so a rule on the level orders the same units again while they are still under way. The position already counts them."
+  },
+  {
+   "id": "sor-q-r-policy-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/q-r-policy.html"
+   ],
+   "week": 2,
+   "q": "What order does a $(Q,r)$ inventory policy with lot size $Q$ and reorder level $r$ place when the end-of-period inventory position is $P'$?",
+   "a": "Nothing if $P'>r$. Otherwise the smallest number of lots of size $Q$ that brings the position into $\\{r+1,\\dots,r+Q\\}$:\n\n$$\nQ\\left\\lceil\\frac{r+1-P'}{Q}\\right\\rceil.\n$$"
+  },
+  {
+   "id": "sor-q-r-policy-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/q-r-policy.html"
+   ],
+   "week": 2,
+   "q": "How does a $(Q,r)$ inventory policy (lot size $Q$, reorder level $r$) differ from an $(s,S)$ policy with $s=r$ and $S=r+Q$?",
+   "a": "The $(s,S)$ policy always raises the position to exactly $S$; the $(Q,r)$ policy orders whole lots of $Q$, so the position lands anywhere in $\\{r+1,\\dots,r+Q\\}$."
+  },
+  {
+   "id": "sor-q-r-policy-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/q-r-policy.html"
+   ],
+   "week": 2,
+   "q": "What is a natural first choice for the lot size $Q$ of a $(Q,r)$ inventory policy?",
+   "a": "The economic order quantity $Q=\\sqrt{2\\,\\mathbb{E}[D]K/h}$, with $\\mathbb{E}[D]$ the mean demand per period, $K$ the cost per order and $h$ the holding cost per unit per period."
+  },
+  {
+   "id": "sor-queue-drift-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/queue-drift.html"
+   ],
+   "week": 2,
+   "q": "For a discrete-time queue with arrivals $a_k$ and capacity $c_k$ per period, $\\lambda=\\mathbb{E}[a_k]$ and $\\mu=\\mathbb{E}[c_k]$, what is the drift and when does it describe the queue's change?",
+   "a": "The drift is $\\lambda-\\mu$, the expected change of the queue length per period while the queue is long enough for the full capacity to be used; then $L_k-L_{k-1}=a_k-c_k$."
+  },
+  {
+   "id": "sor-queue-drift-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/queue-drift.html"
+   ],
+   "week": 2,
+   "q": "For a stochastic discrete-time queue with mean arrivals $\\lambda$ and mean capacity $\\mu$ per period, what happens in the long run when $\\lambda>\\mu$, $\\lambda<\\mu$ and $\\lambda=\\mu$?",
+   "a": "$\\lambda>\\mu$: the queue grows by about $\\lambda-\\mu$ per period. $\\lambda<\\mu$: a long queue drains by about $\\mu-\\lambda$ per period and then fluctuates near zero. $\\lambda=\\mu$: not stable."
+  },
+  {
+   "id": "sor-queue-drift-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/queue-drift.html"
+   ],
+   "week": 2,
+   "q": "A discrete-time queue has negative drift (mean arrivals below mean capacity per period). What does this not tell you about the queue length?",
+   "a": "Its size. The drift sets the direction, not the size: a small negative drift gives long, variable queues, and lumpy capacity with the same mean gives longer queues than steady capacity."
+  },
+  {
+   "id": "sor-ready-rate-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/ready-rate.html"
+   ],
+   "week": 2,
+   "q": "Define the ready rate $\\alpha$ of a periodic-review inventory system over periods $1,\\dots,n$, with end-of-period inventory level $I'_k$.",
+   "a": "$\\alpha=\\frac{1}{n}\\sum_{k=1}^{n}\\mathbf{1}\\{I'_k\\geq0\\}$, the fraction of periods that end without backlog."
+  },
+  {
+   "id": "sor-ready-rate-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/ready-rate.html"
+   ],
+   "week": 2,
+   "q": "Under a base-stock policy with level $S$ and independent and identically distributed demands, what is the long-run ready rate, with $X$ the lead-time demand and $D$ one period's demand?",
+   "a": "$\\alpha=\\mathbb{P}(X+D\\leq S)$, with $X$ independent of $D$: the distribution function of $X+D$ at $S$."
+  },
+  {
+   "id": "sor-ready-rate-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/ready-rate.html"
+   ],
+   "week": 2,
+   "q": "Why can a period without any demand still fail to count as ready in the ready rate (fraction of periods ending with non-negative inventory level)?",
+   "a": "If backlog is carried over from earlier periods, the level at the start is negative and the period ends below zero, so it is not ready even without new demand."
+  },
+  {
+   "id": "sor-s-s-policy-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/s-s-policy.html"
+   ],
+   "week": 2,
+   "q": "What order does an $(s,S)$ inventory policy place at the start of period $k$, with $P'_{k-1}$ the end-of-period inventory position?",
+   "a": "$Q_k=(S-P'_{k-1})\\,\\mathbf{1}\\{P'_{k-1}\\leq s\\}$: when the position has fallen to $s$ or below it is raised to $S$; otherwise nothing is ordered."
+  },
+  {
+   "id": "sor-s-s-policy-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/s-s-policy.html"
+   ],
+   "week": 2,
+   "q": "Why does an $(s,S)$ inventory policy test whether the position is at or below $s$, rather than equal to $s$?",
+   "a": "Demand of several units usually jumps past $s$. The order $S-P'\\geq S-s$ then also makes up the undershoot."
+  },
+  {
+   "id": "sor-s-s-policy-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/s-s-policy.html"
+   ],
+   "week": 2,
+   "q": "Why use an $(s,S)$ inventory policy instead of a base-stock policy?",
+   "a": "Each order carries a fixed setup cost $K$. The gap $S-s$ bundles several periods of demand into one order, whereas a base-stock policy (the case $s=S-1$) orders after almost every period."
+  },
+  {
+   "id": "sor-s-s-policy-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/s-s-policy.html"
+   ],
+   "week": 2,
+   "q": "How are good parameters $(s,S)$ found by simulation, and what makes the comparison fair?",
+   "a": "There is generally no closed formula, so each pair on a grid is simulated and the pair with the lowest average cost is taken. Every pair is run on the same demand list."
+  },
+  {
+   "id": "sor-single-item-inventory-system-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/single-item-inventory-system.html"
+   ],
+   "week": 2,
+   "q": "With lead time $l=2$, an order of $10$ units is placed at the start of period $3$. When does it enter the inventory position and when the inventory level?",
+   "a": "The position at once, at the start of period $3$. The level at the start of period $5$. During periods $3$ and $4$ the position exceeds the level by these $10$ units."
+  },
+  {
+   "id": "sor-single-item-inventory-system-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/single-item-inventory-system.html"
+   ],
+   "week": 2,
+   "q": "In the single-item inventory model, give the average cost per period over $n$ periods, with order cost $K$, holding cost $h$ and backlog cost $b$ per unit per period.",
+   "a": "$Kq+h\\overline{I^+}+b\\overline{I^-}$, where $q$ is the fraction of periods with an order and $\\overline{I^+}$, $\\overline{I^-}$ are the averages of the on-hand stock and the backlog at the start of each period."
+  },
+  {
+   "id": "sor-squared-coefficient-of-variation-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/squared-coefficient-of-variation.html"
+   ],
+   "week": 2,
+   "q": "Define the squared coefficient of variation (SCV) $C_X^2$ of a random variable $X$.",
+   "a": "$C_X^2=\\operatorname{Var}(X)/(\\mathbb{E}[X])^2$, for $X$ with finite variance and $\\mathbb{E}[X]\\neq0$. It measures spread relative to size."
+  },
+  {
+   "id": "sor-squared-coefficient-of-variation-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/squared-coefficient-of-variation.html"
+   ],
+   "week": 2,
+   "q": "What is the squared coefficient of variation (SCV) of an exponential time, and what does an SCV above that value mean?",
+   "a": "$C_X^2=1$ for any rate. An SCV above $1$ means the time is more variable than an exponential one."
+  },
+  {
+   "id": "sor-squared-coefficient-of-variation-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/squared-coefficient-of-variation.html"
+   ],
+   "week": 2,
+   "q": "How does the squared coefficient of variation (SCV) of $X$ change if $X$ is multiplied by a positive constant, or if a constant is added?",
+   "a": "Multiplying by a constant $\\alpha>0$ leaves it unchanged, $C_{\\alpha X}^2=C_X^2$, so it has no unit. Adding a constant changes it."
+  },
+  {
+   "id": "sor-squared-coefficient-of-variation-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/squared-coefficient-of-variation.html"
+   ],
+   "week": 2,
+   "q": "Arrivals form a Poisson process with $11.8$ arrivals per week. What is the squared coefficient of variation (SCV) of the weekly counts, and what is the SCV of the inter-arrival times, $C_a^2$?",
+   "a": "The weekly counts are $\\operatorname{Pois}(11.8)$ with SCV $1/11.8\\approx0.085$. The inter-arrival times are exponential, so $C_a^2=1$; $C_a^2$ refers to the times, not the counts."
+  },
+  {
+   "id": "sor-state-dependent-capacity-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/state-dependent-capacity.html"
+   ],
+   "week": 2,
+   "q": "What is a state-dependent capacity rule in a discrete-time queue with queue length $L_k$ at the end of period $k$?",
+   "a": "The capacity of period $k$ is set from the state at the end of the previous period, $c_k=g(L_{k-1})$, typically more capacity for long queues and less for short ones; the queue then follows the usual recursion."
+  },
+  {
+   "id": "sor-state-dependent-capacity-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/state-dependent-capacity.html"
+   ],
+   "week": 2,
+   "q": "How does a state-dependent capacity rule affect the total number of jobs served over $n$ periods, with $a_k$ arrivals, $d_k$ departures and queue length $L_k$?",
+   "a": "It does not change it beyond the difference in the final queue: summing the recursion gives $\\sum_{k=1}^nd_k=\\sum_{k=1}^na_k-(L_n-L_0)$ under any rule. Control changes when jobs are served, not how many."
+  },
+  {
+   "id": "sor-state-dependent-capacity-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/state-dependent-capacity.html"
+   ],
+   "week": 2,
+   "q": "A capacity rule gives $12+e$ when the queue is long, $12$ in a middle band and $12-e$ when it is short. What is the average capacity over $n$ periods, and when is it $12$?",
+   "a": "$12+e(H_n-D_n)/n$, with $H_n$ and $D_n$ the numbers of periods with a long and a short queue. It equals $12$ only when these are equal; equal steps $\\pm e$ do not guarantee that."
+  },
+  {
+   "id": "sor-state-dependent-capacity-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/state-dependent-capacity.html"
+   ],
+   "week": 2,
+   "q": "Why does a capacity rule $c_k=g(L_{k-1})$, with $L_{k-1}$ the queue length, keep the queue near a band, given mean arrivals $\\lambda$ per period?",
+   "a": "In each region the drift of a long queue is $\\lambda-g(L)$. With $g(L)<\\lambda$ for short queues and $g(L)>\\lambda$ for long queues, the drift pushes the queue towards the region in between."
+  },
+  {
+   "id": "sor-t-s-policy-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/t-s-policy.html"
+   ],
+   "week": 2,
+   "q": "What order does a $(T,S)$ inventory policy place at the start of period $k$, with $P'_{k-1}$ the end-of-period inventory position?",
+   "a": "$Q_k=(S-P'_{k-1})$ when $k$ is a multiple of the review period $T$, and nothing otherwise: once every $T$ periods the position is raised to $S$."
+  },
+  {
+   "id": "sor-t-s-policy-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/t-s-policy.html"
+   ],
+   "week": 2,
+   "q": "Under a $(T,S)$ inventory policy, how large is an order, given that the position was at $S$ after the previous order?",
+   "a": "It equals the demand since the previous review, so it varies from review to review; $S$ is the level ordered up to, not the order size."
+  },
+  {
+   "id": "sor-t-s-policy-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/t-s-policy.html"
+   ],
+   "week": 2,
+   "q": "What demand must the order-up-to level $S$ of a $(T,S)$ inventory policy protect against, and how does that depend on $T$?",
+   "a": "The demand over $T$ periods plus the lead time, since the policy cannot react between reviews. A larger $T$ means fewer orders but needs a higher $S$ for the same protection."
+  },
+  {
+   "id": "sor-arrival-and-departure-rates-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/arrival-and-departure-rates.html"
+   ],
+   "week": 3,
+   "q": "With $A(t)$ and $D(t)$ the numbers of arrivals and departures in $[0,t]$ on one sample path, define the arrival rate $\\lambda$ and the departure rate $\\delta$.",
+   "a": "$\\lambda=\\lim_{t\\to\\infty}A(t)/t$ and $\\delta=\\lim_{t\\to\\infty}D(t)/t$, the long-run numbers of arrivals and departures per unit time, assuming the limits exist."
+  },
+  {
+   "id": "sor-arrival-and-departure-rates-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/arrival-and-departure-rates.html"
+   ],
+   "week": 3,
+   "q": "How is the arrival rate $\\lambda=\\lim_{t\\to\\infty}A(t)/t$, with $A(t)$ the number of arrivals in $[0,t]$, related to the arrival times $A_k$?",
+   "a": "For $\\lambda\\in(0,\\infty)$, $A_k/k\\to1/\\lambda$ if and only if $A(t)/t\\to\\lambda$. With independent and identically distributed inter-arrival times $X$, this gives $\\lambda=1/\\mathbb{E}[X]$."
+  },
+  {
+   "id": "sor-arrival-and-departure-rates-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/arrival-and-departure-rates.html"
+   ],
+   "week": 3,
+   "q": "When is the departure rate $\\delta$ of a queue smaller than its arrival rate $\\lambda$, and what happens to the number of jobs $L(t)$ then?",
+   "a": "When a positive fraction of jobs is blocked, or when the queue is overloaded without blocking ($\\delta=\\mu<\\lambda$, with $\\mu$ the service rate). Without blocking, $L(t)/t\\to\\lambda-\\delta$, so the number in the system grows linearly."
+  },
+  {
+   "id": "sor-arrival-average-performance-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/arrival-average-performance.html"
+   ],
+   "week": 3,
+   "q": "For jobs with waiting times $W_1,W_2,\\ldots$, define the arrival-average mean waiting time $\\mathbb{E}[W]$ and waiting-time distribution $\\mathbb{P}(W\\leq x)$.",
+   "a": "$\\mathbb{E}[W]=\\lim_{n\\to\\infty}\\frac{1}{n}\\sum_{k=1}^nW_k$ and $\\mathbb{P}(W\\leq x)=\\lim_{n\\to\\infty}\\frac{1}{n}\\sum_{k=1}^n\\mathbf{1}\\{W_k\\leq x\\}$: one observation per job, the customer's perspective."
+  },
+  {
+   "id": "sor-arrival-average-performance-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/arrival-average-performance.html"
+   ],
+   "week": 3,
+   "q": "How are the arrival-average sojourn time $\\mathbb{E}[J]$, waiting time $\\mathbb{E}[W]$ and service time $\\mathbb{E}[S]$ related, and why?",
+   "a": "$\\mathbb{E}[J]=\\mathbb{E}[W]+\\mathbb{E}[S]$, because $J_k=W_k+S_k$ for every job; averaging over jobs keeps the sum (whenever two of the three averages exist)."
+  },
+  {
+   "id": "sor-arrival-average-performance-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/arrival-average-performance.html"
+   ],
+   "week": 3,
+   "q": "From a simulated path of $9$ minutes, $4$ of $5$ jobs waited at most $1$ minute. Why is $4/9$ not an estimate of $\\mathbb{P}(W\\leq1)$, with $W$ the waiting time?",
+   "a": "Dividing by time gives a rate, the number of such jobs per minute, which tends to $\\lambda\\,\\mathbb{P}(W\\leq1)$ with $\\lambda$ the arrival rate. The probability estimate divides by the number of jobs: $4/5$."
+  },
+  {
+   "id": "sor-busy-period-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/busy-period.html"
+   ],
+   "week": 3,
+   "q": "What are a busy period and an idle period of a single server?",
+   "a": "A busy period runs from an arrival that finds the system empty until the server next becomes idle; its length is the total service time of the jobs served in it. An idle period runs from the end of a busy period to the next arrival."
+  },
+  {
+   "id": "sor-busy-period-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/busy-period.html"
+   ],
+   "week": 3,
+   "q": "In the $M/G/1$ queue with arrival rate $\\lambda$, mean service time $\\mathbb{E}[S]$ and load $\\rho=\\lambda\\mathbb{E}[S]<1$, what are the mean busy period $\\mathbb{E}[U]$ and mean idle period $\\mathbb{E}[I]$?",
+   "a": "$\\mathbb{E}[U]=\\mathbb{E}[S]/(1-\\rho)$ and $\\mathbb{E}[I]=1/\\lambda$."
+  },
+  {
+   "id": "sor-busy-period-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/busy-period.html"
+   ],
+   "week": 3,
+   "q": "In the $M/G/1$ queue (Poisson arrivals at rate $\\lambda$, mean service time $\\mathbb{E}[S]$), why does the mean busy period $\\mathbb{E}[U]$ satisfy $\\mathbb{E}[U]=\\mathbb{E}[S]+\\lambda\\mathbb{E}[S]\\,\\mathbb{E}[U]$?",
+   "a": "During the first service on average $\\lambda\\mathbb{E}[S]$ jobs arrive, and each of them starts a busy period of its own with the same mean $\\mathbb{E}[U]$."
+  },
+  {
+   "id": "sor-busy-period-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/busy-period.html"
+   ],
+   "week": 3,
+   "q": "For a stable single-server queue, how is the load $\\rho$ (fraction of time busy) related to the mean busy period $\\mathbb{E}[U]$ and the mean idle period $\\mathbb{E}[I]$?",
+   "a": "$\\rho=\\mathbb{E}[U]/(\\mathbb{E}[U]+\\mathbb{E}[I])$, by the renewal reward theorem applied to the alternating busy and idle periods."
+  },
+  {
+   "id": "sor-counting-process-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/counting-process.html"
+   ],
+   "week": 3,
+   "q": "Given arrival epochs $0\\leq A_1\\leq A_2\\leq\\cdots$, define the counting process $A(t)$.",
+   "a": "$A(t)=\\sum_{k\\geq1}\\mathbf{1}\\{A_k\\leq t\\}=\\max\\{k\\colon A_k\\leq t\\}$, the number of arrivals in $[0,t]$. It is nondecreasing, right-continuous and jumps at the arrival epochs."
+  },
+  {
+   "id": "sor-counting-process-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/counting-process.html"
+   ],
+   "week": 3,
+   "q": "State the duality between a counting process $A(t)$ and its arrival epochs $A_k$.",
+   "a": "$A(t)\\geq k$ if and only if $A_k\\leq t$. Hence $A_{A(t)}\\leq t<A_{A(t)+1}$."
+  },
+  {
+   "id": "sor-counting-process-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/counting-process.html"
+   ],
+   "week": 3,
+   "q": "With arrival epochs $A_k$ and counting process $A(t)$, what is $A_{A(t)}$, and when does it equal $t$?",
+   "a": "The epoch of the last arrival in $[0,t]$, so $A_{A(t)}\\leq t$, with equality only when an arrival happens exactly at $t$. The epochs and the counting process are not inverse functions of each other."
+  },
+  {
+   "id": "sor-kendalls-notation-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/kendalls-notation.html"
+   ],
+   "week": 3,
+   "q": "What do the six entries of Kendall's notation $A^B/Y^C/c/K$ describe?",
+   "a": "$A$: inter-arrival time distribution; $B$: arrival batch size; $Y$: service time distribution; $C$: service batch size; $c$: number of servers; $K$: system size, the largest number of jobs present, waiting or in service."
+  },
+  {
+   "id": "sor-kendalls-notation-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/kendalls-notation.html"
+   ],
+   "week": 3,
+   "q": "In Kendall's notation, what do the letters $M$, $G$ and $D$ stand for?",
+   "a": "$M$ (Markov, memoryless): exponential; $G$: general; $D$: deterministic. $M$ for inter-arrival times means Poisson arrivals."
+  },
+  {
+   "id": "sor-kendalls-notation-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/kendalls-notation.html"
+   ],
+   "week": 3,
+   "q": "In an $M/M/c/K$ queue, what is $K$, and how many jobs can wait?",
+   "a": "$K$ is the system size: the maximum number of jobs present, waiting or in service. With $c$ servers, at most $K-c$ jobs wait."
+  },
+  {
+   "id": "sor-kendalls-notation-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/kendalls-notation.html"
+   ],
+   "week": 3,
+   "q": "What does a Kendall label such as $M/M/c$ not record, so that it cannot describe every queue?",
+   "a": "The service discipline: it assumes first in, first out and work-conserving servers. A system with priorities, such as a business desk that serves economy customers only when no business customer is present, is not described by the label."
+  },
+  {
+   "id": "sor-lindley-recursion-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/lindley-recursion.html"
+   ],
+   "week": 3,
+   "q": "State the Lindley recursion for the waiting times $W_k$ of a single first-in-first-out server, with inter-arrival times $X_k$ and service times $S_k$.",
+   "a": "$W_k=[W_{k-1}+S_{k-1}-X_k]^+$ for $k\\geq2$, with $W_1=0$ when job $1$ finds the system empty and $[x]^+=\\max\\{x,0\\}$."
+  },
+  {
+   "id": "sor-lindley-recursion-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/lindley-recursion.html"
+   ],
+   "week": 3,
+   "q": "Why does job $k$ wait $[W_{k-1}+S_{k-1}-X_k]^+$ at a single first-in-first-out server, with $W$ the waiting time, $S$ the service time and $X_k$ the inter-arrival time?",
+   "a": "Job $k-1$ finds $W_{k-1}$ of work and adds $S_{k-1}$. During the next $X_k$ time units the server works this off at rate one; what remains is job $k$'s wait, and if the server finishes earlier, job $k$ does not wait."
+  },
+  {
+   "id": "sor-lindley-recursion-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/lindley-recursion.html"
+   ],
+   "week": 3,
+   "q": "Under the Lindley recursion with independent inputs, why can the probability mass function of $W_k$ be computed step by step, while that of the departure time $D_k=A_k+W_k+S_k$ cannot be found by treating the three terms as independent?",
+   "a": "$W_{k-1}$ is independent of $S_{k-1}$ and $X_k$. But the arrival time $A_k$ and $W_k$ are negatively correlated: a long gap makes $A_k$ large and $W_k$ small."
+  },
+  {
+   "id": "sor-queue-length-conservation-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/queue-length-conservation.html"
+   ],
+   "week": 3,
+   "q": "State queue-length conservation, with $A(t)$ and $D(t)$ the numbers of jobs that enter and leave in $[0,t]$.",
+   "a": "$L(t)=A(t)-D(t)+L(0)$: the number in the system is the initial number plus entries minus departures, on every sample path."
+  },
+  {
+   "id": "sor-queue-length-conservation-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/queue-length-conservation.html"
+   ],
+   "week": 3,
+   "q": "For a system that starts empty, how do the number in queue $Q(t)$ and the number in service $L_s(t)$ follow from the counts of arrivals $A(t)$, service starts $\\tilde{A}(t)$ and departures $D(t)$?",
+   "a": "$Q(t)=A(t)-\\tilde{A}(t)$ and $L_s(t)=\\tilde{A}(t)-D(t)$, so $L(t)=Q(t)+L_s(t)$."
+  },
+  {
+   "id": "sor-queue-length-conservation-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/queue-length-conservation.html"
+   ],
+   "week": 3,
+   "q": "When jobs can be blocked, which arrivals must the count $A(t)$ in queue-length conservation $L(t)=A(t)-D(t)+L(0)$ include?",
+   "a": "Only the jobs that actually enter the system; blocked or rejected arrivals are left out."
+  },
+  {
+   "id": "sor-queue-sample-path-simulation-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/queue-sample-path-simulation.html"
+   ],
+   "week": 3,
+   "q": "A single-server queue simulation starting empty produces sojourn times $J_1,\\dots,J_n$ and last departure time $D_n$. How do you estimate the time-average number in the system $\\bar{L}$, and why is it exact on $[0,D_n]$?",
+   "a": "$\\bar{L}=\\frac{1}{D_n}\\sum_{k=1}^nJ_k$. All $n$ jobs have left by $D_n$, so the total of the sojourn times equals the area under the number in the system $L(t)$ on $[0,D_n]$."
+  },
+  {
+   "id": "sor-queue-sample-path-simulation-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/queue-sample-path-simulation.html"
+   ],
+   "week": 3,
+   "q": "To simulate a single-server queue model rather than replay data, how are the inputs of the sample-path recursions obtained?",
+   "a": "As independent draws $x_k$ of the inter-arrival time $X$ and $s_k$ of the service time $S$, for instance by inverse-transform sampling."
+  },
+  {
+   "id": "sor-queue-sample-path-simulation-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/queue-sample-path-simulation.html"
+   ],
+   "week": 3,
+   "q": "Why are averages from one simulated queue path a rough estimate of long-run performance?",
+   "a": "The path starts empty, so early jobs wait less than typical jobs, and at high load the averages vary a lot between paths: for an $M/M/1$ queue at load $0.91$, three seeds of $10\\,000$ jobs gave mean waits from about $7.1$ to $15.2$."
+  },
+  {
+   "id": "sor-queue-sample-path-simulation-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/queue-sample-path-simulation.html"
+   ],
+   "week": 3,
+   "q": "How does a queue sample-path simulation handle $c$ servers, where job $k$ need not wait for job $k-1$?",
+   "a": "It tracks the vector $w$ of remaining work at each server: subtract the inter-arrival time and cut at zero, send the job to the server with the least work, which is its wait, and add its service time to that server."
+  },
+  {
+   "id": "sor-rate-stability-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/rate-stability.html"
+   ],
+   "week": 3,
+   "q": "When is a queueing system with arrival rate $\\lambda$ and departure rate $\\delta$ rate-stable, and what does that say about the number of jobs $L(t)$?",
+   "a": "When $\\lambda=\\delta$: jobs leave as fast as they enter. Equivalently $L(t)/t\\to0$, since $L(t)/t\\to\\lambda-\\delta$."
+  },
+  {
+   "id": "sor-rate-stability-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/rate-stability.html"
+   ],
+   "week": 3,
+   "q": "How can a single-server queue with offered load $\\lambda\\mathbb{E}[S]>1$ ($\\lambda$ the arrival rate, $\\mathbb{E}[S]$ the mean service time) be made rate-stable?",
+   "a": "Only by blocking or rejecting jobs: the rate at which jobs actually enter then drops below the service rate, and the admitted stream can be rate-stable. Without blocking the queue grows without bound."
+  },
+  {
+   "id": "sor-rate-stability-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/rate-stability.html"
+   ],
+   "week": 3,
+   "q": "What does rate stability (departure rate equal to arrival rate) not tell you about queue lengths?",
+   "a": "That they are short. Rate stability concerns rates only; with load close to $1$ the queue can be long and very variable."
+  },
+  {
+   "id": "sor-server-load-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/server-load.html"
+   ],
+   "week": 3,
+   "q": "Define the load $\\rho$ of a single-server queue with arrival rate $\\lambda$, mean inter-arrival time $\\mathbb{E}[X]$ and mean service time $\\mathbb{E}[S]$.",
+   "a": "$\\rho=\\lambda\\mathbb{E}[S]=\\lambda/\\mu=\\mathbb{E}[S]/\\mathbb{E}[X]$, with $\\mu=1/\\mathbb{E}[S]$ the service rate."
+  },
+  {
+   "id": "sor-server-load-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/server-load.html"
+   ],
+   "week": 3,
+   "q": "What is the load $\\rho$ of a $G^B/G^C/c$ station, with batches arriving at rate $\\lambda$, mean batch size $\\mathbb{E}[B]$, mean service time $\\mathbb{E}[S]$, $c$ servers and mean service batch size $\\mathbb{E}[C]$?",
+   "a": "$$\n\\rho=\\frac{\\lambda\\,\\mathbb{E}[S]\\,\\mathbb{E}[B]}{c\\,\\mathbb{E}[C]}.\n$$\n\nThe batch size multiplies the work per arrival; $c$ and $\\mathbb{E}[C]$ multiply the capacity."
+  },
+  {
+   "id": "sor-server-load-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/server-load.html"
+   ],
+   "week": 3,
+   "q": "Interpret the load $\\rho=\\lambda\\mathbb{E}[S]$ of a single server ($\\lambda$ arrival rate, $\\mathbb{E}[S]$ mean service time) in terms of work.",
+   "a": "It is the offered work per unit time, per unit of capacity: the total service time brought in $[0,t]$, divided by $t$, tends to $\\lambda\\mathbb{E}[S]$, while one server clears one unit of work per unit time."
+  },
+  {
+   "id": "sor-server-utilization-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/server-utilization.html"
+   ],
+   "week": 3,
+   "q": "Define the utilization of a single server with departure rate $\\delta$ and mean service time $\\mathbb{E}[S]$, and say what it measures.",
+   "a": "$\\delta\\mathbb{E}[S]=\\delta/\\mu$, with $\\mu=1/\\mathbb{E}[S]$. It is the long-run fraction of time the server is busy, so it never exceeds $1$."
+  },
+  {
+   "id": "sor-server-utilization-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/server-utilization.html"
+   ],
+   "week": 3,
+   "q": "When do the load $\\lambda\\mathbb{E}[S]$ and the utilization $\\delta\\mathbb{E}[S]$ of a server differ ($\\lambda$ arrival rate, $\\delta$ departure rate, $\\mathbb{E}[S]$ mean service time)?",
+   "a": "When the system is not rate-stable: if $\\lambda$ exceeds the service rate without blocking (utilization $1$, load above $1$), or if jobs are blocked ($\\delta<\\lambda$). Under rate stability they are equal."
+  },
+  {
+   "id": "sor-server-utilization-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/server-utilization.html"
+   ],
+   "week": 3,
+   "q": "What is the utilization of an $M/M/1/K$ queue with arrival rate $\\lambda$, service rate $\\mu$ and stationary probability $p(K)$ that the system is full?",
+   "a": "$\\tilde\\rho=\\lambda(1-p(K))/\\mu$: only the accepted jobs, at rate $\\lambda(1-p(K))$, are served."
+  },
+  {
+   "id": "sor-server-utilization-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/server-utilization.html"
+   ],
+   "week": 3,
+   "q": "Why can the utilization formula $\\delta\\mathbb{E}[S]$ (departure rate times mean service time) overstate the utilization when jobs are rejected according to their service time?",
+   "a": "It presumes that served jobs have the same mean service time as all jobs. A rule that keeps the short jobs serves less work per job, so utilization is $\\delta$ times the mean service time of the served jobs."
+  },
+  {
+   "id": "sor-service-rate-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/service-rate.html"
+   ],
+   "week": 3,
+   "q": "What is the service rate $\\mu$ of a single server, and how does it relate to the mean service time $\\mathbb{E}[S]$?",
+   "a": "The long-run number of jobs per unit time the server would complete if it never stood idle; $\\mu=1/\\mathbb{E}[S]$."
+  },
+  {
+   "id": "sor-service-rate-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/service-rate.html"
+   ],
+   "week": 3,
+   "q": "How does the observed output rate (departure rate $\\delta$) of a server compare with its service rate $\\mu$, and when are they equal?",
+   "a": "$\\delta\\leq\\mu$, because each departure uses up a service time and the server may be idle part of the time. They are equal only in an overloaded queue without blocking, with a server that never idles while jobs are present."
+  },
+  {
+   "id": "sor-service-rate-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/service-rate.html"
+   ],
+   "week": 3,
+   "q": "A station has $c$ identical servers, each serving on average $\\mathbb{E}[C]$ jobs together per service time of mean $\\mathbb{E}[S]$. What is its capacity in jobs per unit time?",
+   "a": "$c\\,\\mathbb{E}[C]/\\mathbb{E}[S]$. For example two ovens with $4$ pizzas per $20$-minute cycle have capacity $24$ pizzas per hour."
+  },
+  {
+   "id": "sor-single-server-service-recursion-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/single-server-service-recursion.html"
+   ],
+   "week": 3,
+   "q": "For a single first-in-first-out server with arrival epochs $A_k$ and service times $S_k$, give the recursion for the start of service $\\tilde{A}_k$ and the departure epoch $D_k$.",
+   "a": "$\\tilde{A}_k=\\max\\{A_k,D_{k-1}\\}$ and $D_k=\\tilde{A}_k+S_k$, with $D_0=0$."
+  },
+  {
+   "id": "sor-single-server-service-recursion-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/single-server-service-recursion.html"
+   ],
+   "week": 3,
+   "q": "Why is $D_k=D_{k-1}+S_k$, or $D_k=A_k+S_k$, wrong as a general departure recursion for a single server ($A_k$ arrival epoch, $S_k$ service time)?",
+   "a": "The first is right only when job $k$ finds the server busy, the second only when it finds the system empty. Service starts at the later of arrival and previous departure, so $D_k=\\max\\{A_k,D_{k-1}\\}+S_k$."
+  },
+  {
+   "id": "sor-single-server-service-recursion-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/single-server-service-recursion.html"
+   ],
+   "week": 3,
+   "q": "At a single first-in-first-out server with arrival epochs $A_k$ and departure epochs $D_k$, when does job $k$ have a positive waiting time?",
+   "a": "Exactly when $A_k<D_{k-1}$: job $k-1$ has not yet left when job $k$ arrives."
+  },
+  {
+   "id": "sor-single-server-service-recursion-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/single-server-service-recursion.html"
+   ],
+   "week": 3,
+   "q": "For a single server that starts empty, give the unrolled form of the departure epoch $D_n$ in terms of arrival epochs $A_j$ and service times $S_j$.",
+   "a": "$D_n=\\max_{1\\leq j\\leq n}(A_j+S_j+\\dots+S_n)$; the maximum is attained by the job that opened the busy period in which job $n$ is served."
+  },
+  {
+   "id": "sor-sojourn-time-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/sojourn-time.html"
+   ],
+   "week": 3,
+   "q": "Define the sojourn time $J_k$ of job $k$, with arrival $A_k$, departure $D_k$, waiting time $W_k$ and service time $S_k$.",
+   "a": "$J_k=D_k-A_k=W_k+S_k$, the total time job $k$ spends in the system. So $J_k\\geq S_k$, with equality when the job does not wait."
+  },
+  {
+   "id": "sor-sojourn-time-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/sojourn-time.html"
+   ],
+   "week": 3,
+   "q": "For a sample path that starts empty with $n$ jobs, all gone by the last departure $D_n$, why is $\\sum_{k=1}^nJ_k=\\int_0^{D_n}L(s)\\,\\mathrm{d}s$, with $J_k$ the sojourn times and $L(s)$ the number in the system?",
+   "a": "$J_k=\\int I_k(s)\\,\\mathrm{d}s$ with the presence indicator $I_k(s)=\\mathbf{1}\\{A_k\\leq s<D_k\\}$, and $\\sum_kI_k(s)=L(s)$; summing over jobs and integrating over time count the same area."
+  },
+  {
+   "id": "sor-sojourn-time-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/sojourn-time.html"
+   ],
+   "week": 3,
+   "q": "Under first-in-first-out service, how do you read sojourn times and the number in the system from the graphs of the arrival and departure counting processes $A(t)$ and $D(t)$?",
+   "a": "The horizontal distance between the curves at height $k$ is $J_k$, because the $k$th departure is job $k$. The vertical distance at time $t$ is $L(t)$."
+  },
+  {
+   "id": "sor-time-average-performance-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/time-average-performance.html"
+   ],
+   "week": 3,
+   "q": "Define the time-average number of jobs $\\mathbb{E}[L]$ in a system with $L(t)$ jobs at time $t$.",
+   "a": "$\\mathbb{E}[L]=\\lim_{t\\to\\infty}\\frac{1}{t}\\int_0^tL(s)\\,\\mathrm{d}s$, assuming the limit exists: each state is weighted by how long it lasts."
+  },
+  {
+   "id": "sor-time-average-performance-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/time-average-performance.html"
+   ],
+   "week": 3,
+   "q": "Why is $L(t)/t$ not the time-average number of jobs, with $L(t)$ the number in the system at time $t$?",
+   "a": "$L(t)/t$ divides the current state by $t$ and tends to zero for any bounded path. The time average integrates the path first: $\\frac{1}{t}\\int_0^tL(s)\\,\\mathrm{d}s$."
+  },
+  {
+   "id": "sor-time-average-performance-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/time-average-performance.html"
+   ],
+   "week": 3,
+   "q": "How does the time-average number of jobs follow from the time-average state probabilities $p(n)$ (long-run fractions of time with $n$ jobs)?",
+   "a": "$\\mathbb{E}[L]=\\sum_nn\\,p(n)$, since $L(s)=\\sum_nn\\,\\mathbf{1}\\{L(s)=n\\}$, assuming limit and sum may be interchanged."
+  },
+  {
+   "id": "sor-waiting-time-admission-control-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/waiting-time-admission-control.html"
+   ],
+   "week": 3,
+   "q": "Under complete acceptance with threshold $T$ at a single first-in-first-out server, give the recursion for the candidate wait $W_k$ and the acceptance indicator $I_k$, with inter-arrival times $x_k$ and service times $s_k$.",
+   "a": "$W_k=[W_{k-1}+I_{k-1}s_{k-1}-x_k]^+$ and $I_k=\\mathbf{1}\\{W_k\\leq T\\}$. The factor $I_{k-1}$ makes a rejected job add no work."
+  },
+  {
+   "id": "sor-waiting-time-admission-control-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/waiting-time-admission-control.html"
+   ],
+   "week": 3,
+   "q": "What does each waiting-time admission rule with threshold $T$ guarantee: complete acceptance, complete rejection and partial acceptance?",
+   "a": "Complete acceptance: accepted jobs wait at most $T$. Complete rejection: accepted jobs stay (wait plus service) at most $T$, so jobs with service time above $T$ are rejected. Partial acceptance: every job stays at most $T$, but some are only partly served."
+  },
+  {
+   "id": "sor-waiting-time-admission-control-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/waiting-time-admission-control.html"
+   ],
+   "week": 3,
+   "q": "Why does rejecting a few arriving jobs shorten the waits of many later jobs in a single-server queue?",
+   "a": "The Lindley recursion carries work forward from job to job. A rejected job removes its whole service time from the work that every later job must wait behind."
+  },
+  {
+   "id": "sor-waiting-time-admission-control-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/waiting-time-admission-control.html"
+   ],
+   "week": 3,
+   "q": "With waiting-time admission control at threshold $T$, why can complete rejection (sojourn-time test) accept more jobs than complete acceptance (waiting-time test), although its test is stricter?",
+   "a": "It turns jobs away before their work enters the system and tends to reject long jobs, so the accepted work is smaller and later jobs wait less."
+  },
+  {
+   "id": "sor-waiting-time-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/waiting-time.html"
+   ],
+   "week": 3,
+   "q": "Define the waiting time $W_k$ of job $k$, and give it for a single first-in-first-out server with arrival $A_k$ and previous departure $D_{k-1}$.",
+   "a": "$W_k=\\tilde{A}_k-A_k$, the time from arrival to start of service $\\tilde{A}_k$, excluding service. For one first-in-first-out server, $W_k=[D_{k-1}-A_k]^+$."
+  },
+  {
+   "id": "sor-waiting-time-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/waiting-time.html"
+   ],
+   "week": 3,
+   "q": "Two arriving jobs each find exactly one job present at a single server. What determines how long each of them waits?",
+   "a": "The remaining work found on arrival, not the number of jobs: one may find $2$ minutes of service left and the other $1$ minute, so they need not wait equally long."
+  },
+  {
+   "id": "sor-workload-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/workload.html"
+   ],
+   "week": 3,
+   "q": "What is the workload $W(t)$ of a queue, and what is it for a single first-in-first-out server with arrival counting process $A(t)$ and departure epochs $D_k$?",
+   "a": "The time the server needs to finish all work present at $t$ if nothing else arrived. For one first-in-first-out server, $W(t)=[D_{A(t)}-t]^+$."
+  },
+  {
+   "id": "sor-workload-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/workload.html"
+   ],
+   "week": 3,
+   "q": "How does the workload $W(t)$ of a single server evolve over time?",
+   "a": "At each arrival it jumps up by that job's service time; between arrivals it falls with slope $-1$ while positive and stays at $0$ while the system is empty."
+  },
+  {
+   "id": "sor-workload-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/workload.html"
+   ],
+   "week": 3,
+   "q": "Why is the workload $W(t)$ of a single first-in-first-out server called the virtual waiting time?",
+   "a": "A job arriving at $t$ would wait $W(t)$ before its service starts: $W(A_k-)=W_k$, the waiting time of job $k$, and just after the arrival $W(A_k)=J_k$, its sojourn time."
+  },
+  {
+   "id": "sor-balance-equations-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/balance-equations.html"
+   ],
+   "week": 4,
+   "q": "For a system whose number of jobs moves up and down by one, with arrival rates $\\lambda(n)$, departure rates $\\mu(n)$ and time-average probabilities $p(n)$, state the balance equation for a state $n\\geq1$.",
+   "a": "$$\n\\lambda(n-1)p(n-1)+\\mu(n+1)p(n+1)=\\bigl(\\lambda(n)+\\mu(n)\\bigr)p(n),\n$$\n\nrate into state $n$ equals rate out of it."
+  },
+  {
+   "id": "sor-balance-equations-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/balance-equations.html"
+   ],
+   "week": 4,
+   "q": "Why does the long-run rate at which a system enters a state equal the rate at which it leaves that state?",
+   "a": "Entries into and exits from one state alternate, so up to any time their counts differ by at most one. Dividing by $t$ and letting $t\\to\\infty$ gives equal rates."
+  },
+  {
+   "id": "sor-balance-equations-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/balance-equations.html"
+   ],
+   "week": 4,
+   "q": "When are balance equations (one box around each state) needed instead of level-crossing equations (one cut between two levels)?",
+   "a": "When no single cut separates the states into two parts, for instance when the state is a vector, as in networks of stations. A box around one state always works."
+  },
+  {
+   "id": "sor-balking-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/balking.html"
+   ],
+   "week": 4,
+   "q": "How does balking differ from blocking in a queue with capacity $K$?",
+   "a": "Blocking is a system limit: everybody enters until $K$ jobs are present, $\\lambda^+(n)=\\lambda\\mathbf{1}\\{n<K\\}$. Balking is a customer decision: some arrivals already decline to join at levels below $K$, so the entry rate $\\lambda^+(n)$ falls gradually with the queue."
+  },
+  {
+   "id": "sor-balking-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/balking.html"
+   ],
+   "week": 4,
+   "q": "In a queue where customers balk, which arrival rate belongs in Little's law $\\mathbb{E}[L]=\\text{rate}\\times\\mathbb{E}[J]$, with $J$ the sojourn time?",
+   "a": "The mean entry rate $\\lambda^+=\\sum_n\\lambda^+(n)p(n)$, with $\\lambda^+(n)$ the entry rate and $p(n)$ the fraction of time with $n$ jobs. Customers who balk never spend time in the system, so the potential arrival rate understates $\\mathbb{E}[J]$."
+  },
+  {
+   "id": "sor-balking-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/balking.html"
+   ],
+   "week": 4,
+   "q": "Potential customers arrive as a Poisson process with rate $K\\lambda$, and one who finds $n<K$ jobs joins with probability $(K-n)/K$. With mean entry rate $\\lambda^+$, what fraction of potential customers balks, and why?",
+   "a": "$1-\\lambda^+/(K\\lambda)$: the fraction that joins is the entry rate over the potential arrival rate. Equivalently, by Poisson arrivals see time averages a customer finds $n$ jobs with the time-average probability $p(n)$ and then balks with probability $n/K$."
+  },
+  {
+   "id": "sor-birth-death-queue-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/birth-death-queue.html"
+   ],
+   "week": 4,
+   "q": "What is a birth-death queue?",
+   "a": "A model for the number of jobs $L(t)$ in which jobs arrive and leave one at a time and, given $L=n$, the times to the next entry and next departure are exponential with rates $\\lambda^+(n)$ and $\\mu(n)$. All modelling goes into these two rate functions."
+  },
+  {
+   "id": "sor-birth-death-queue-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/birth-death-queue.html"
+   ],
+   "week": 4,
+   "q": "Why are the two rate functions $\\lambda(n)$ and $\\mu(n)$ enough to describe a birth-death queue?",
+   "a": "The times are exponential, hence memoryless: given $L=n$, the remaining times to the next arrival and departure do not depend on the past, so the future depends on the past only through $n$."
+  },
+  {
+   "id": "sor-birth-death-queue-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/birth-death-queue.html"
+   ],
+   "week": 4,
+   "q": "Jobs arrive at rate $1.9$ per hour; one oven works at rate $2$ per hour, and a second oven with the same rate is switched on while $5$ or more jobs are present. Give the birth-death rates $\\lambda(n)$ and $\\mu(n)$.",
+   "a": "$\\lambda(n)=1.9$ for all $n$; $\\mu(n)=2$ for $1\\leq n<5$ and $\\mu(n)=4$ for $n\\geq5$."
+  },
+  {
+   "id": "sor-birth-death-queue-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/birth-death-queue.html"
+   ],
+   "week": 4,
+   "q": "In a birth-death queue with $c$ servers, each with exponential service rate $\\mu$, why is the departure rate $\\mu\\min\\{n,c\\}$ when $n$ jobs are present?",
+   "a": "With $k$ busy servers the next completion is the minimum of $k$ independent $\\operatorname{Exp}(\\mu)$ times, which has rate $k\\mu$, and at most $c$ servers can be busy."
+  },
+  {
+   "id": "sor-economic-production-quantity-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/economic-production-quantity.html"
+   ],
+   "week": 4,
+   "q": "In the economic production quantity model, demand has constant rate $d$, the machine produces at rate $r\\geq d$, and an $(s,S)$ rule switches it on at level $s$ and off at $S$. How long do the two phases of a cycle last?",
+   "a": "Draining from $S$ to $s$ with the machine off takes $t_1=(S-s)/d$; climbing back at net rate $r-d$ takes $t_2=(S-s)/(r-d)$."
+  },
+  {
+   "id": "sor-economic-production-quantity-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/economic-production-quantity.html"
+   ],
+   "week": 4,
+   "q": "In the economic production quantity model with demand rate $d$, production rate $r$, setup cost $K$, holding cost $h$ and backlog cost $b$, what is the minimal long-run cost rate $g^*$, and the optimal levels $s^*$ and $S^*$?",
+   "a": "$$\ng^*=\\sqrt{2Kd}\\sqrt{\\frac{hb}{h+b}}\\sqrt{1-\\frac{d}{r}},\n$$\n\nwith $s^*=-g^*/b$ and $S^*=g^*/h$."
+  },
+  {
+   "id": "sor-economic-production-quantity-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/economic-production-quantity.html"
+   ],
+   "week": 4,
+   "q": "In the economic production quantity model with demand rate $d$, production rate $r$ and levels $s<S$, how many units does one production run make, and why is it more than $S-s$?",
+   "a": "$rt_2=(S-s)/(1-d/r)$, with $t_2=(S-s)/(r-d)$ the run length, equal to the demand of one full cycle. Demand continues while the machine runs, so the run makes more than the range $S-s$."
+  },
+  {
+   "id": "sor-economic-production-quantity-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/economic-production-quantity.html"
+   ],
+   "week": 4,
+   "q": "How does the economic production quantity model (production rate $r$, backlog cost $b$) reduce to the economic order quantity model?",
+   "a": "Let $r\\to\\infty$ (instant replenishment) and $b\\to\\infty$ (no backlog). Then $s^*=0$, $g^*=\\sqrt{2Kdh}$ and $Q^*=\\sqrt{2Kd/h}$, with demand rate $d$, setup cost $K$ and holding cost $h$."
+  },
+  {
+   "id": "sor-erlang-b-model-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/erlang-b-model.html"
+   ],
+   "week": 4,
+   "q": "In the Erlang B model ($M/M/c/c$: Poisson arrivals at rate $\\lambda$, $c$ servers with exponential rate $\\mu$, no waiting room), what is the stationary distribution, with offered load $a=\\lambda/\\mu$?",
+   "a": "$p(n)=\\dfrac{a^n/n!}{\\sum_{k=0}^ca^k/k!}$ for $0\\leq n\\leq c$: a Poisson distribution with mean $a$ cut off at $c$. The blocking probability is $B(c,a)=p(c)$."
+  },
+  {
+   "id": "sor-erlang-b-model-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/erlang-b-model.html"
+   ],
+   "week": 4,
+   "q": "In the Erlang B model ($c$ servers, no waiting room, Poisson arrivals), why is the fraction of time all servers are busy also the fraction of arrivals that is lost?",
+   "a": "Poisson arrivals see time averages: an arrival finds all $c$ servers busy with probability $p(c)$, the time fraction."
+  },
+  {
+   "id": "sor-erlang-b-model-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/erlang-b-model.html"
+   ],
+   "week": 4,
+   "q": "In the Erlang B model with offered load $a=\\lambda/\\mu$ ($\\lambda$ arrival rate, $\\mu$ service rate) and blocking probability $B$, what is the mean number of busy servers?",
+   "a": "$a(1-B)$, not $a$: only admitted jobs occupy a server, and they arrive at rate $\\lambda(1-B)$ and stay $1/\\mu$ on average."
+  },
+  {
+   "id": "sor-erlang-b-model-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/erlang-b-model.html"
+   ],
+   "week": 4,
+   "q": "How do you find the number of servers $c$ that keeps the Erlang B blocking probability $B(c,a)$ below a target $\\beta$, with offered load $a$?",
+   "a": "Use the recursion $B(0,a)=1$, $B(c,a)=aB(c-1,a)/(c+aB(c-1,a))$, which avoids large factorials, and take the smallest $c$ with $B(c,a)\\leq\\beta$; $B$ decreases in $c$."
+  },
+  {
+   "id": "sor-finite-calling-population-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/finite-calling-population.html"
+   ],
+   "week": 4,
+   "q": "A factory has $N$ machines and $c$ mechanics; each working machine fails at rate $\\lambda$ and a repair takes an $\\operatorname{Exp}(\\mu)$ time. With $n$ machines in repair, what are the birth-death rates?",
+   "a": "$\\lambda(n)=\\lambda(N-n)$, since $N-n$ machines can fail, and $\\mu(n)=\\mu\\min\\{n,c\\}$, for $n=0,\\dots,N$."
+  },
+  {
+   "id": "sor-finite-calling-population-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/finite-calling-population.html"
+   ],
+   "week": 4,
+   "q": "In a finite calling population of $N$ machines that each fail at rate $\\lambda$ while working, why does a failing machine tend to find a shorter repair queue than the time average?",
+   "a": "With $n$ machines in repair the failure rate is $\\lambda(N-n)$, which falls as more machines are down. Failures are therefore not a Poisson process and do not see time averages: they come mostly when few machines are in repair."
+  },
+  {
+   "id": "sor-finite-calling-population-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/finite-calling-population.html"
+   ],
+   "week": 4,
+   "q": "In a repair shop with $N$ machines each failing at rate $\\lambda$ while working, which failure rate belongs in Little's law, with $\\mathbb{E}[L]$ the mean number of machines in repair?",
+   "a": "The actual rate $\\bar\\lambda=\\lambda(N-\\mathbb{E}[L])$, not $N\\lambda$, the rate of a fully working factory."
+  },
+  {
+   "id": "sor-finite-calling-population-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/finite-calling-population.html"
+   ],
+   "week": 4,
+   "q": "In a repair shop with $N$ machines and as many mechanics as machines ($c=N$), with failure rate $\\lambda$ and repair rate $\\mu$, what is the distribution of the number in repair?",
+   "a": "Binomial: $L\\sim\\operatorname{Bin}(N,\\rho/(1+\\rho))$ with $\\rho=\\lambda/\\mu$, because each machine alternates independently between working and repair."
+  },
+  {
+   "id": "sor-level-crossing-equation-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/level-crossing-equation.html"
+   ],
+   "week": 4,
+   "q": "State the level-crossing equation for a system with single-unit jumps, arrival rates $\\lambda(n)$, departure rates $\\mu(n)$ and time-average probabilities $p(n)$.",
+   "a": "$\\lambda(n)p(n)=\\mu(n+1)p(n+1)$. With blocking, $\\lambda(n)$ is replaced by the entry rate $\\lambda^+(n)$."
+  },
+  {
+   "id": "sor-level-crossing-equation-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/level-crossing-equation.html"
+   ],
+   "week": 4,
+   "q": "Why does the flow up across the level between $n$ and $n+1$ equal the flow down?",
+   "a": "The path goes up through that level only by an arrival in state $n$ and down only by a departure from state $n+1$. Up- and down-crossings alternate, so their counts differ by at most one and their long-run rates are equal."
+  },
+  {
+   "id": "sor-level-crossing-equation-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/level-crossing-equation.html"
+   ],
+   "week": 4,
+   "q": "When does the simple level-crossing equation $\\lambda(n)p(n)=\\mu(n+1)p(n+1)$ fail, and what do you do instead?",
+   "a": "When jumps can skip a level, as with batch arrivals or batch services. Then count every transition that crosses the cut, for example $\\lambda p(1)=\\mu p(2)+\\mu p(3)$ when a batch of two leaves from state $2$ or $3$."
+  },
+  {
+   "id": "sor-level-crossing-equation-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/level-crossing-equation.html"
+   ],
+   "week": 4,
+   "q": "In a rate-stable $G/G/c$ queue, how does the fraction $\\pi(n)$ of arrivals that find $n$ jobs relate to the fraction $\\delta(n)$ of departures that leave $n$ behind?",
+   "a": "$\\pi(n)=\\delta(n)$: departures leave behind what arrivals find, since $\\lambda\\pi(n)=\\delta\\,\\delta(n)$ with arrival rate $\\lambda$ equal to departure rate $\\delta$."
+  },
+  {
+   "id": "sor-littles-law-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/littles-law.html"
+   ],
+   "week": 4,
+   "q": "State Little's law and its conditions, with $\\lambda$ the arrival rate, $L$ the number in the system and $J$ the sojourn time.",
+   "a": "If the system is rate-stable (departure rate equals $\\lambda\\in(0,\\infty)$) and the average sojourn time $\\mathbb{E}[J]$ exists and is finite, then the time-average number in the system satisfies $\\mathbb{E}[L]=\\lambda\\,\\mathbb{E}[J]$."
+  },
+  {
+   "id": "sor-littles-law-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/littles-law.html"
+   ],
+   "week": 4,
+   "q": "Apply Little's law to the waiting room and to the servers of a queue with arrival rate $\\lambda$, waiting time $W$ and service time $S$.",
+   "a": "Waiting room: $\\mathbb{E}[Q]=\\lambda\\,\\mathbb{E}[W]$, with $Q$ the number in queue. Servers: $\\mathbb{E}[L_s]=\\lambda\\,\\mathbb{E}[S]$, the mean number of busy servers."
+  },
+  {
+   "id": "sor-littles-law-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/littles-law.html"
+   ],
+   "week": 4,
+   "q": "Little's law $\\mathbb{E}[L]=\\lambda\\,\\mathbb{E}[J]$ links which two kinds of averages?",
+   "a": "A time average, the mean number in the system $\\mathbb{E}[L]$, and an arrival average, the mean sojourn time per job $\\mathbb{E}[J]$; $\\lambda$ is the arrival rate."
+  },
+  {
+   "id": "sor-littles-law-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/littles-law.html"
+   ],
+   "week": 4,
+   "q": "One car per minute enters a $100$ km road and drives at $50$ km/h. How many cars are on the road on average?",
+   "a": "Each car stays $2$ hours $=120$ minutes, so by Little's law $\\mathbb{E}[L]=1\\cdot120=120$ cars."
+  },
+  {
+   "id": "sor-m-m-1-k-queue-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/m-m-1-k-queue.html"
+   ],
+   "week": 4,
+   "q": "Give the stationary distribution of the $M/M/1/K$ queue (Poisson arrivals at rate $\\lambda$, exponential service at rate $\\mu$, at most $K$ jobs), with $\\rho=\\lambda/\\mu\\neq1$. Is a stability condition needed?",
+   "a": "$p(n)=\\dfrac{1-\\rho}{1-\\rho^{K+1}}\\rho^n$ for $0\\leq n\\leq K$. No stability condition: the state space is finite, so it exists for every $\\rho$."
+  },
+  {
+   "id": "sor-m-m-1-k-queue-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/m-m-1-k-queue.html"
+   ],
+   "week": 4,
+   "q": "In the $M/M/1/K$ queue, what fraction of arrivals is blocked, and why does the level-crossing equation use entry rate $0$ in state $K$?",
+   "a": "$p(K)$, because Poisson arrivals see time averages. Blocked jobs still arrive but do not move the state up, so $\\lambda^+(K)=0$ in the level-crossing equation."
+  },
+  {
+   "id": "sor-m-m-1-k-queue-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/m-m-1-k-queue.html"
+   ],
+   "week": 4,
+   "q": "In the $M/M/1/K$ queue with arrival rate $\\lambda$ and blocking probability $p(K)$, how do you get the mean waiting time from the mean queue length $\\mathbb{E}[Q]$?",
+   "a": "By Little's law with the admitted rate: $\\mathbb{E}[W]=\\mathbb{E}[Q]/\\lambda^+$ with $\\lambda^+=\\lambda(1-p(K))$. Dividing by $\\lambda$ counts blocked jobs as if they joined with zero wait."
+  },
+  {
+   "id": "sor-m-m-1-queue-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/m-m-1-queue.html"
+   ],
+   "week": 4,
+   "q": "Give the stationary distribution of the number of jobs in the $M/M/1$ queue with arrival rate $\\lambda$, service rate $\\mu$ and $\\rho=\\lambda/\\mu$, and its condition.",
+   "a": "$p(n)=(1-\\rho)\\rho^n$ for $n\\geq0$, provided $\\rho<1$; for $\\rho\\geq1$ there is no stationary distribution."
+  },
+  {
+   "id": "sor-m-m-1-queue-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/m-m-1-queue.html"
+   ],
+   "week": 4,
+   "q": "What is the mean number of jobs $\\mathbb{E}[L]$ in the $M/M/1$ queue with load $\\rho$, and what happens when the load doubles from $0.4$ to $0.8$?",
+   "a": "$\\mathbb{E}[L]=\\rho/(1-\\rho)$. It rises from $2/3$ to $4$, six times as much: congestion grows much faster than the load."
+  },
+  {
+   "id": "sor-m-m-1-queue-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/m-m-1-queue.html"
+   ],
+   "week": 4,
+   "q": "In the $M/M/1$ queue with load $\\rho$ and mean number in the system $\\mathbb{E}[L]$, why is the mean number waiting $\\mathbb{E}[Q]=\\mathbb{E}[L]-\\rho$ and not $\\mathbb{E}[L]-1$?",
+   "a": "$\\rho$ is the mean number in service; an empty system has an empty queue, so one job is subtracted only when the server is busy. This gives $\\mathbb{E}[Q]=\\rho^2/(1-\\rho)$."
+  },
+  {
+   "id": "sor-m-m-1-queue-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/m-m-1-queue.html"
+   ],
+   "week": 4,
+   "q": "In the $M/M/1$ queue under first-come first-served, with arrival rate $\\lambda$, service rate $\\mu$ and $\\rho=\\lambda/\\mu$, what is $\\mathbb{P}(W>x)$ for the waiting time $W$ and $x>0$?",
+   "a": "$\\mathbb{P}(W>x)=\\rho\\,\\mathrm{e}^{-\\mu(1-\\rho)x}$; in particular an arrival does not wait with probability $1-\\rho$."
+  },
+  {
+   "id": "sor-m-m-c-queue-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/m-m-c-queue.html"
+   ],
+   "week": 4,
+   "q": "Give the birth-death rates and the stability condition of the $M/M/c$ queue with arrival rate $\\lambda$ and $c$ servers of rate $\\mu$.",
+   "a": "$\\lambda(n)=\\lambda$ and $\\mu(n)=\\mu\\min\\{n,c\\}$. Stable when $\\rho=\\lambda/(c\\mu)<1$: $c$ must exceed $\\lambda/\\mu$, not merely equal it."
+  },
+  {
+   "id": "sor-m-m-c-queue-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/m-m-c-queue.html"
+   ],
+   "week": 4,
+   "q": "In the $M/M/c$ queue with arrival rate $\\lambda$, service rate $\\mu$ and load $\\rho=\\lambda/(c\\mu)$, what is the mean number of busy servers?",
+   "a": "$\\lambda/\\mu=c\\rho$, by Little's law applied to the servers. $\\rho$ itself is the fraction of time one server is busy."
+  },
+  {
+   "id": "sor-m-m-c-queue-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/m-m-c-queue.html"
+   ],
+   "week": 4,
+   "q": "In the $M/M/c$ queue with arrival rate $\\lambda$ and service rate $\\mu$, for which states $n$ does $p(n)=p(0)(\\lambda/\\mu)^n/n!$ hold, and what happens beyond?",
+   "a": "Only for $n\\leq c$. Beyond $c$ all servers are busy, the departure rate stays $c\\mu$, and each step multiplies by $\\rho=\\lambda/(c\\mu)$."
+  },
+  {
+   "id": "sor-m-m-c-queue-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/m-m-c-queue.html"
+   ],
+   "week": 4,
+   "q": "Which gives the shorter mean waiting time and which the shorter mean sojourn time: two servers of rate $\\mu$ ($M/M/2$) or one server of rate $2\\mu$ ($M/M/1$) at the same load?",
+   "a": "Two slow servers give a shorter mean waiting time, but one fast server gives a shorter mean sojourn time, because its service is twice as quick. Which is better depends on the objective."
+  },
+  {
+   "id": "sor-m-m-infinity-queue-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/m-m-infinity-queue.html"
+   ],
+   "week": 4,
+   "q": "What is the stationary distribution of the number of jobs in the $M/M/\\infty$ queue with arrival rate $\\lambda$ and service rate $\\mu$?",
+   "a": "Poisson with mean $\\lambda/\\mu=\\lambda\\mathbb{E}[S]$: $p(n)=\\mathrm{e}^{-\\lambda/\\mu}(\\lambda/\\mu)^n/n!$, for all $\\lambda,\\mu>0$."
+  },
+  {
+   "id": "sor-m-m-infinity-queue-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/m-m-infinity-queue.html"
+   ],
+   "week": 4,
+   "q": "Why does the $M/M/\\infty$ queue need no stability condition?",
+   "a": "The departure rate $n\\mu$ grows with the number of jobs, so it keeps pace with any load; the normalizing sum is the exponential series $\\sum_na^n/n!=\\mathrm{e}^a$ with $a=\\lambda/\\mu$, which is always finite."
+  },
+  {
+   "id": "sor-m-m-infinity-queue-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/m-m-infinity-queue.html"
+   ],
+   "week": 4,
+   "q": "In the $M/M/\\infty$ queue, what happens to the mean number in the system and the mean sojourn time when the arrival rate doubles?",
+   "a": "The mean number $\\lambda/\\mu$ doubles, while the mean sojourn time stays the mean service time $1/\\mu$: nobody waits."
+  },
+  {
+   "id": "sor-pasta-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/pasta.html"
+   ],
+   "week": 4,
+   "q": "State the property Poisson arrivals see time averages (PASTA), with $\\pi(n)$ the fraction of arrivals that find $n$ jobs and $p(n)$ the fraction of time with $n$ jobs.",
+   "a": "If arrivals form a Poisson process, then $\\pi(n)=p(n)$ for every $n$: arriving jobs see the system as it is over time."
+  },
+  {
+   "id": "sor-pasta-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/pasta.html"
+   ],
+   "week": 4,
+   "q": "Why do Poisson arrivals see time averages, while regular arrivals need not?",
+   "a": "Poisson arrival moments are independent of the past, so they cannot favour quiet or busy periods; they sample like an inspector at random times. Regular arrivals can systematically fall just after the previous job has left."
+  },
+  {
+   "id": "sor-pasta-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/pasta.html"
+   ],
+   "week": 4,
+   "q": "Does the property Poisson arrivals see time averages apply to the $M/G/1$ queue and to the $G/M/1$ queue?",
+   "a": "It applies to $M/G/1$, whose arrivals are Poisson, but not to $G/M/1$: there only the service times are exponential, and the property concerns the arrival process."
+  },
+  {
+   "id": "sor-pasta-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/pasta.html"
+   ],
+   "week": 4,
+   "q": "In the $M/M/1$ queue, $\\mathbb{E}[W]=\\mathbb{E}[L]\\,\\mathbb{E}[S]$ (waiting time, number found, service time). Why does this fail for the $M/G/1$ queue, although Poisson arrivals see time averages there too?",
+   "a": "Poisson arrivals give the right number found, but the job in service has a remaining service time that is not distributed as a full service time unless service is exponential."
+  },
+  {
+   "id": "sor-renewal-reward-theorem-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/renewal-reward-theorem.html"
+   ],
+   "week": 4,
+   "q": "State the renewal reward theorem, with epochs $T_k$ occurring at long-run rate $\\alpha\\in(0,\\infty)$ and a nondecreasing cumulative reward $R(t)$ with increments $Z_k$ per cycle.",
+   "a": "The long-run reward rate $R=\\lim_{t\\to\\infty}R(t)/t$ exists exactly when the average reward per cycle $Z=\\lim_n\\frac{1}{n}\\sum_{k=1}^nZ_k$ exists, and then $R=\\alpha Z$."
+  },
+  {
+   "id": "sor-renewal-reward-theorem-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/renewal-reward-theorem.html"
+   ],
+   "week": 4,
+   "q": "Cycles alternate between length $1$ with reward $1$ and length $3$ with reward $9$. What is the long-run reward rate, and what is the common slip?",
+   "a": "$R=\\frac{1+9}{1+3}=2.5$: average reward divided by average cycle length. Averaging the per-cycle rates $1$ and $3$ gives the wrong value $2$."
+  },
+  {
+   "id": "sor-renewal-reward-theorem-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/renewal-reward-theorem.html"
+   ],
+   "week": 4,
+   "q": "A machine fails on average every $40$ hours, repairs are instantaneous and each costs $200$. What is the long-run repair cost per hour, and what must you know about the failure times?",
+   "a": "$200/40=5$ per hour, by the renewal reward theorem with the failures as epochs. Only the mean time between failures matters, not its distribution."
+  },
+  {
+   "id": "sor-state-dependent-arrival-rate-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/state-dependent-arrival-rate.html"
+   ],
+   "week": 4,
+   "q": "Define the state-dependent arrival rate $\\lambda(n)$, with $A(n,t)$ the number of arrivals up to $t$ that find $n$ jobs and $Y(n,t)$ the time spent in state $n$ during $[0,t]$.",
+   "a": "$\\lambda(n)=\\lim_{t\\to\\infty}A(n,t)/Y(n,t)$: the number of arrivals per unit of time spent in state $n$."
+  },
+  {
+   "id": "sor-state-dependent-arrival-rate-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/state-dependent-arrival-rate.html"
+   ],
+   "week": 4,
+   "q": "How are the overall arrival rate $\\lambda$, the state-dependent arrival rates $\\lambda(n)$, the arrival-average probabilities $\\pi(n)$ and the time-average probabilities $p(n)$ related?",
+   "a": "$\\lambda\\pi(n)=\\lambda(n)p(n)$ for every $n$, by counting the arrivals in state $n$ per unit time in two ways. Summing over $n$ gives $\\lambda=\\sum_n\\lambda(n)p(n)$."
+  },
+  {
+   "id": "sor-state-dependent-arrival-rate-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/state-dependent-arrival-rate.html"
+   ],
+   "week": 4,
+   "q": "Jobs arrive at times $0,2,4,\\ldots$ and each needs one unit of service at one server. What are the state-dependent arrival rates $\\lambda(0)$ and $\\lambda(1)$?",
+   "a": "The system is empty half the time and every arrival occurs in state $0$: one arrival per unit of time in state $0$ gives $\\lambda(0)=1$, and $\\lambda(1)=0$, while the overall rate is $1/2$."
+  },
+  {
+   "id": "sor-stationary-probability-recursion-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/stationary-probability-recursion.html"
+   ],
+   "week": 4,
+   "q": "How does the stationary-probability recursion find $p(n)$ for a system with single-unit jumps, arrival rates $\\lambda(n)$ and departure rates $\\mu(n)$?",
+   "a": "From $p(n+1)=\\frac{\\lambda(n)}{\\mu(n+1)}p(n)$, express every $p(n)$ as a product of rate ratios times $p(0)$, then fix $p(0)$ by requiring $\\sum_np(n)=1$."
+  },
+  {
+   "id": "sor-stationary-probability-recursion-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/stationary-probability-recursion.html"
+   ],
+   "week": 4,
+   "q": "In the stationary-probability recursion $p(n+1)=\\frac{\\lambda(n)}{\\mu(n+1)}p(n)$, why is the departure rate taken in state $n+1$ and not $n$?",
+   "a": "The departure that crosses the level between $n$ and $n+1$ starts in state $n+1$."
+  },
+  {
+   "id": "sor-stationary-probability-recursion-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/stationary-probability-recursion.html"
+   ],
+   "week": 4,
+   "q": "When does the stationary-probability recursion for arrival rates $\\lambda(n)$ and departure rates $\\mu(n)$ yield no stationary distribution?",
+   "a": "When the normalizing sum $1+\\sum_n\\frac{\\lambda(n)\\cdots\\lambda(0)}{\\mu(n+1)\\cdots\\mu(1)}$ diverges, as for constant rates with $\\lambda\\geq\\mu$. With blocking at a finite level the sum is always finite."
+  },
+  {
+   "id": "sor-stationary-probability-recursion-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/stationary-probability-recursion.html"
+   ],
+   "week": 4,
+   "q": "How is the stationary-probability recursion computed numerically, with arrival rates $\\lambda(n)$ and departure rates $\\mu(n)$?",
+   "a": "Set $q(0)=1$, compute $q(n+1)=q(n)\\lambda(n)/\\mu(n+1)$, and divide by $G=\\sum_nq(n)$, so $p(n)=q(n)/G$. An infinite state space is truncated where the remaining weights are negligible."
+  },
+  {
+   "id": "sor-base-stock-backlog-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/base-stock-backlog.html"
+   ],
+   "week": 5,
+   "q": "Under a base-stock policy with level $S\\geq0$ and integer lead-time demand $X$ with survivor function $G_X(j)=\\mathbb{P}(X>j)$, give the expected backlog $\\mathbb{E}[I^-]$ as a tail sum.",
+   "a": "$\\mathbb{E}[I^-]=\\mathbb{E}[(X-S)^+]=\\sum_{j\\geq S}G_X(j)$, because unit $j+1$ is short exactly when $X>j$."
+  },
+  {
+   "id": "sor-base-stock-backlog-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/base-stock-backlog.html"
+   ],
+   "week": 5,
+   "q": "Under a base-stock policy with lead-time demand $X$, holding cost $h$ and backlog cost $b$ per unit per period, how does the average cost change from level $S$ to $S+1$?",
+   "a": "$c(S+1)-c(S)=h-(h+b)G_X(S)$, with $G_X(S)=\\mathbb{P}(X>S)$: one more unit lowers the backlog by $G_X(S)$ and raises the on-hand stock by $1-G_X(S)$. The difference does not decrease in $S$, so $c$ is convex."
+  },
+  {
+   "id": "sor-base-stock-backlog-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/base-stock-backlog.html"
+   ],
+   "week": 5,
+   "q": "Under a base-stock policy with lead-time demand $X$ (distribution function $F_X$), holding cost $h>0$ and backlog cost $b>0$, which level $S$ minimizes the average cost?",
+   "a": "The smallest $S$ with $F_X(S)\\geq b/(h+b)$: the newsvendor quantile of the lead-time demand."
+  },
+  {
+   "id": "sor-base-stock-backlog-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/base-stock-backlog.html"
+   ],
+   "week": 5,
+   "q": "Under a base-stock policy with level $S$ and lead-time demand $X$, why is $(\\mathbb{E}[X]-S)^+$ a bad estimate of the expected backlog?",
+   "a": "It replaces $X$ by its mean. By Jensen's inequality it never exceeds the true backlog $\\mathbb{E}[(X-S)^+]$, and it can be $0$ while backlogs do occur, for instance when $S$ is well above the mean."
+  },
+  {
+   "id": "sor-base-stock-inventory-distribution-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/base-stock-inventory-distribution.html"
+   ],
+   "week": 5,
+   "q": "Under a base-stock policy with level $S$, lead time $l$, independent and identically distributed demands and backlogging, starting at $I_1=S$ with nothing on order, what is the distribution of the inventory level $I_k$ for $k\\geq l+1$?",
+   "a": "$I_k=S-(D_{k-l}+\\dots+D_{k-1})$, so $I_k$ is distributed as $S-X$ with $X$ the lead-time demand, and $\\mathbb{E}[I]=S-l\\,\\mathbb{E}[D]$."
+  },
+  {
+   "id": "sor-base-stock-inventory-distribution-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/base-stock-inventory-distribution.html"
+   ],
+   "week": 5,
+   "q": "Under a base-stock policy with inventory level $I$ at the start of a period, why is the ready rate not $\\mathbb{P}(I\\geq0)$?",
+   "a": "A period is ready only if it ends without backlog, so the period's own demand $D$ counts too: $\\alpha=\\mathbb{P}(I-D\\geq0)=\\mathbb{P}(X+D\\leq S)$, with $X$ the lead-time demand. $\\mathbb{P}(I\\geq0)$ overstates it."
+  },
+  {
+   "id": "sor-base-stock-inventory-distribution-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/base-stock-inventory-distribution.html"
+   ],
+   "week": 5,
+   "q": "Under a base-stock policy with lead time $l\\geq2$ and independent and identically distributed period demands, how are the inventory levels $I_k$ of consecutive periods related?",
+   "a": "They are identically distributed but not independent: each level is the base-stock level minus the demand of the last $l$ periods, and consecutive windows share $l-1$ demands. For $l=2$ the correlation is $1/2$."
+  },
+  {
+   "id": "sor-base-stock-inventory-distribution-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/base-stock-inventory-distribution.html"
+   ],
+   "week": 5,
+   "q": "Why does the result that the inventory level is $S$ minus the lead-time demand under a base-stock policy need backlogging?",
+   "a": "With lost sales the level cannot drop below zero, so it is not $S$ minus the full lead-time demand."
+  },
+  {
+   "id": "sor-batch-arrival-queue-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/batch-arrival-queue.html"
+   ],
+   "week": 5,
+   "q": "In the $M^B/M/1$ queue, batches arrive as a Poisson process with rate $\\lambda_B$, batch sizes are copies of $B$, and jobs have exponential service times $S$. What is the load?",
+   "a": "$\\rho=\\lambda_B\\,\\mathbb{E}[B]\\,\\mathbb{E}[S]$, with job arrival rate $\\lambda=\\lambda_B\\mathbb{E}[B]$; $\\rho<1$ is required."
+  },
+  {
+   "id": "sor-batch-arrival-queue-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/batch-arrival-queue.html"
+   ],
+   "week": 5,
+   "q": "In the $M^B/M/1$ queue (Poisson arrivals of batches, exponential service), who sees time averages, and why does an $M/M/1$ model with the same job arrival rate understate the queue?",
+   "a": "Arriving batches see time averages, because the batches form a Poisson process. Individual jobs do not arrive as a Poisson process: jobs of one batch arrive at the same moment and wait for each other, which makes queues longer than in the $M/M/1$ queue."
+  },
+  {
+   "id": "sor-batch-arrival-queue-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/batch-arrival-queue.html"
+   ],
+   "week": 5,
+   "q": "In the $M^B/M/1$ queue with batch rate $\\lambda_B$, batch survivor function $G(i)=\\mathbb{P}(B>i)$, service rate $\\mu$ and $\\pi(m)$ the fraction of batches that find $m$ jobs, state the level-crossing equation for level $n$.",
+   "a": "$$\n\\lambda_B\\sum_{m=0}^{n}\\pi(m)G(n-m)=\\mu\\,\\pi(n+1).\n$$\n\nA batch that finds $m\\leq n$ jobs crosses level $n$ upwards exactly when it holds more than $n-m$ jobs; jobs leave one at a time."
+  },
+  {
+   "id": "sor-batch-arrival-waiting-time-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/batch-arrival-waiting-time.html"
+   ],
+   "week": 5,
+   "q": "State the mean waiting time $\\mathbb{E}[W]$ of a job in the $M^B/M/1$ queue, with load $\\rho$, mean batch size $\\mathbb{E}[B]$, batch-size squared coefficient of variation $C_B^2$ and mean service time $\\mathbb{E}[S]$.",
+   "a": "$$\n\\mathbb{E}[W]=\\frac{1+C_B^2}{2}\\,\\frac{\\rho}{1-\\rho}\\,\\mathbb{E}[B]\\,\\mathbb{E}[S]+\\frac{1}{2}\\,\\frac{\\rho}{1-\\rho}\\,\\mathbb{E}[S].\n$$"
+  },
+  {
+   "id": "sor-batch-arrival-waiting-time-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/batch-arrival-waiting-time.html"
+   ],
+   "week": 5,
+   "q": "In the $M^B/M/1$ queue, why does a job wait on average $\\mathbb{E}[W]=\\mathbb{E}[L]\\,\\mathbb{E}[S]$, with $L$ the number of jobs in the system and $S$ the service time?",
+   "a": "Batches arrive as a Poisson process, so they see the time-average number of jobs, and by memorylessness the job in service still needs $\\mathbb{E}[S]$ on average, like every job waiting."
+  },
+  {
+   "id": "sor-batch-arrival-waiting-time-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/batch-arrival-waiting-time.html"
+   ],
+   "week": 5,
+   "q": "In the $M^B/M/1$ queue with fixed batch size $B\\equiv2$, the squared coefficient of variation $C_B^2$ of the batch size is $0$. Why does the mean waiting time still not reduce to the $M/M/1$ value at the same load $\\rho$?",
+   "a": "The formula contains the term $\\frac{1+C_B^2}{2}\\frac{\\rho}{1-\\rho}\\mathbb{E}[B]\\,\\mathbb{E}[S]$, which keeps the factor $\\mathbb{E}[B]=2$: jobs of one batch wait for each other. It reduces to the $M/M/1$ value $\\rho\\,\\mathbb{E}[S]/(1-\\rho)$ only when $B\\equiv1$."
+  },
+  {
+   "id": "sor-batch-rejection-policy-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/batch-rejection-policy.html"
+   ],
+   "week": 5,
+   "q": "In a batch-arrival queue with capacity level $K$, an arriving batch of $B$ jobs finds $m$ jobs. What do complete acceptance, partial acceptance and complete rejection do?",
+   "a": "Complete acceptance: admit the whole batch if $m\\leq K-1$, else none. Partial acceptance: admit $\\min\\{B,K-m\\}$ jobs. Complete rejection: admit the batch only if it fits entirely, $m+B\\leq K$."
+  },
+  {
+   "id": "sor-batch-rejection-policy-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/batch-rejection-policy.html"
+   ],
+   "week": 5,
+   "q": "Under which batch rejection policy can the number of jobs exceed the capacity level $K$, and by how much, with batch sizes at most $K_B$?",
+   "a": "Under complete acceptance, since a batch that finds $K-1$ jobs is admitted whole: the number in the system stays at most $K-1+K_B$. The other two policies keep it at most $K$."
+  },
+  {
+   "id": "sor-batch-rejection-policy-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/batch-rejection-policy.html"
+   ],
+   "week": 5,
+   "q": "Under complete rejection of batches with capacity $K$ and batch survivor function $G(i)=\\mathbb{P}(B>i)$, why does the up-crossing term for a batch that finds $m$ jobs use $G(n-m)-G(K-m)$?",
+   "a": "The batch crosses level $n$ only if it holds more than $n-m$ jobs and still fits, $B\\leq K-m$; that has probability $\\mathbb{P}(n-m<B\\leq K-m)=G(n-m)-G(K-m)$."
+  },
+  {
+   "id": "sor-batch-rejection-policy-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/batch-rejection-policy.html"
+   ],
+   "week": 5,
+   "q": "In a batch-arrival queue with rejection, batch rate $\\lambda_B$, mean batch size $\\mathbb{E}[B]$, service rate $\\mu$ and fraction $\\pi(0)$ of time empty, what fraction of the jobs is rejected?",
+   "a": "$1-\\mu(1-\\pi(0))/(\\lambda_B\\mathbb{E}[B])$: by rate stability accepted jobs enter at the departure rate $\\mu(1-\\pi(0))$."
+  },
+  {
+   "id": "sor-lead-time-demand-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/lead-time-demand.html"
+   ],
+   "week": 5,
+   "q": "Define the lead-time demand $X$ for a lead time of $l$ periods with independent and identically distributed period demands $D_i$, and give its mean and variance.",
+   "a": "$X=D_1+\\dots+D_l$, with $X=0$ if $l=0$. Then $\\mathbb{E}[X]=l\\,\\mathbb{E}[D]$ and $\\operatorname{Var}(X)=l\\operatorname{Var}(D)$."
+  },
+  {
+   "id": "sor-lead-time-demand-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/lead-time-demand.html"
+   ],
+   "week": 5,
+   "q": "Why is it wrong to model the lead-time demand over $l$ periods as $lD$, one period's demand $D$ scaled up?",
+   "a": "It has the right mean but too much spread: $\\operatorname{Var}(lD)=l^2\\operatorname{Var}(D)$ instead of $l\\operatorname{Var}(D)$, because it assumes all $l$ periods are equally high or low."
+  },
+  {
+   "id": "sor-lead-time-demand-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/lead-time-demand.html"
+   ],
+   "week": 5,
+   "q": "How do you compute the probability mass function of the lead-time demand over $l$ periods?",
+   "a": "As the $l$-fold convolution of the period demand's probability mass function, which uses that the period demands are independent."
+  },
+  {
+   "id": "sor-m-g-1-departure-epoch-chain-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/m-g-1-departure-epoch-chain.html"
+   ],
+   "week": 5,
+   "q": "With $L_k$ the number of jobs that job $k$ leaves behind and $Y_k$ the number of arrivals during its service, give the recursion for $L_k$ at a first-in-first-out single server.",
+   "a": "$L_k=[L_{k-1}-1]^++Y_k$: if job $k-1$ left jobs behind, one of them is served and leaves; if it left the system empty, job $k$ first arrives and $L_k=Y_k$."
+  },
+  {
+   "id": "sor-m-g-1-departure-epoch-chain-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/m-g-1-departure-epoch-chain.html"
+   ],
+   "week": 5,
+   "q": "Why is the $M/G/1$ queue analysed at departure epochs rather than at arbitrary times?",
+   "a": "With general service times the number of jobs does not determine the future; the remaining service time is also needed. Just after a departure that remaining time is zero, so the number of jobs alone suffices."
+  },
+  {
+   "id": "sor-m-g-1-departure-epoch-chain-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/m-g-1-departure-epoch-chain.html"
+   ],
+   "week": 5,
+   "q": "In the $M/G/1$ queue with arrival rate $\\lambda$, what is the distribution of the number $Y$ of arrivals during a service time $S$, and its mean?",
+   "a": "Given $S=s$, $Y\\sim\\operatorname{Pois}(\\lambda s)$, so $\\mathbb{P}(Y=j)=\\int_0^\\infty\\mathrm{e}^{-\\lambda s}\\frac{(\\lambda s)^j}{j!}\\,\\mathrm{d}F(s)$ with $F$ the service distribution, and $\\mathbb{E}[Y]=\\lambda\\mathbb{E}[S]=\\rho$."
+  },
+  {
+   "id": "sor-m-g-1-departure-epoch-chain-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/m-g-1-departure-epoch-chain.html"
+   ],
+   "week": 5,
+   "q": "In the $M/G/1$ queue, why are the fractions of departures leaving $n$ jobs behind equal to the time-average probabilities $p(n)$?",
+   "a": "Jobs arrive and leave one at a time, so departures leave behind what arrivals find; and Poisson arrivals see time averages, so what arrivals find equals $p(n)$."
+  },
+  {
+   "id": "sor-n-policy-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/n-policy.html"
+   ],
+   "week": 5,
+   "q": "What does an $N$-policy do in an $M/G/1$ queue, and why use it?",
+   "a": "The server switches off when the system empties and stays off until $N$ jobs are present, then serves until empty again. With an expensive setup per switch-on, it lets work pile up to save setups, at the cost of longer queues."
+  },
+  {
+   "id": "sor-n-policy-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/n-policy.html"
+   ],
+   "week": 5,
+   "q": "In an $M/G/1$ queue with load $\\rho<1$ and mean service time $\\mathbb{E}[S]$, how long does it take on average to clear $q$ jobs once the server starts?",
+   "a": "$T(q)=q\\,\\mathbb{E}[S]/(1-\\rho)$: $q$ mean busy periods, one started by each job present."
+  },
+  {
+   "id": "sor-n-policy-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/n-policy.html"
+   ],
+   "week": 5,
+   "q": "Under an $N$-policy with setup cost $K$, holding cost $h$ per job per unit time, arrival rate $\\lambda$ and load $\\rho$, what is the approximately optimal threshold, and does it depend on service variability?",
+   "a": "$N^*=\\sqrt{2\\lambda(1-\\rho)K/h}$, rounded. It does not depend on the squared coefficient of variation of the service time; the cost does."
+  },
+  {
+   "id": "sor-n-policy-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/n-policy.html"
+   ],
+   "week": 5,
+   "q": "How does the threshold $N$ of an $N$-policy affect the server utilization in an $M/G/1$ queue with load $\\rho<1$, and why?",
+   "a": "Not at all. The utilization is $\\rho$ for every $N$: the policy changes when work is done, not how much."
+  },
+  {
+   "id": "sor-pollaczek-khinchine-formula-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/pollaczek-khinchine-formula.html"
+   ],
+   "week": 5,
+   "q": "State the Pollaczek-Khinchine formula for the mean waiting time in queue of the $M/G/1$ queue, with load $\\rho<1$, mean service time $\\mathbb{E}[S]$ and service-time squared coefficient of variation $C_s^2$.",
+   "a": "$$\n\\mathbb{E}[W]=\\frac{1+C_s^2}{2}\\,\\frac{\\rho}{1-\\rho}\\,\\mathbb{E}[S]=\\frac{\\lambda\\,\\mathbb{E}[S^2]}{2(1-\\rho)},\n$$\n\nwith $\\lambda$ the arrival rate."
+  },
+  {
+   "id": "sor-pollaczek-khinchine-formula-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/pollaczek-khinchine-formula.html"
+   ],
+   "week": 5,
+   "q": "The Pollaczek-Khinchine formula is a product of three factors. Which three ways to reduce the mean waiting time in an $M/G/1$ queue does it show?",
+   "a": "Make services more regular (lower $C_s^2$ in $(1+C_s^2)/2$), reduce the load (factor $\\rho/(1-\\rho)$), or make services shorter (factor $\\mathbb{E}[S]$)."
+  },
+  {
+   "id": "sor-pollaczek-khinchine-formula-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/pollaczek-khinchine-formula.html"
+   ],
+   "week": 5,
+   "q": "Sketch why the $M/G/1$ waiting time satisfies $\\mathbb{E}[W]=\\mathbb{E}[S_r]/(1-\\rho)$, with $S_r$ the remaining service time and $\\rho$ the load.",
+   "a": "By Poisson arrivals see time averages, an arrival waits for the remaining service $\\mathbb{E}[S_r]$ plus $\\mathbb{E}[Q]$ queued jobs of $\\mathbb{E}[S]$ each. Little's law gives $\\mathbb{E}[Q]=\\lambda\\mathbb{E}[W]$, so $\\mathbb{E}[W]=\\mathbb{E}[S_r]+\\rho\\,\\mathbb{E}[W]$."
+  },
+  {
+   "id": "sor-pollaczek-khinchine-formula-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/pollaczek-khinchine-formula.html"
+   ],
+   "week": 5,
+   "q": "At the same load, how does the mean waiting time of the $M/D/1$ queue (deterministic service) compare with that of the $M/M/1$ queue?",
+   "a": "It is exactly half: $C_s^2=0$ instead of $1$, so the factor $(1+C_s^2)/2$ is $1/2$ instead of $1$."
+  },
+  {
+   "id": "sor-q-r-average-cost-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/q-r-average-cost.html"
+   ],
+   "week": 5,
+   "q": "Give the long-run average cost per period of a $(Q,r)$ inventory policy, with order cost $K$, mean period demand $\\mathbb{E}[D]$, holding cost $h$ and backlog cost $b$.",
+   "a": "$c(Q,r)=K\\,\\mathbb{E}[D]/Q+h\\,\\mathbb{E}[I^+]+b\\,\\mathbb{E}[I^-]$, where $\\mathbb{E}[I^{\\pm}]$ are the base-stock values averaged over the uniform positions $r+1,\\dots,r+Q$."
+  },
+  {
+   "id": "sor-q-r-average-cost-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/q-r-average-cost.html"
+   ],
+   "week": 5,
+   "q": "Why is the order frequency of a $(Q,r)$ inventory policy $\\mathbb{E}[D]/Q$ per period, with $\\mathbb{E}[D]$ the mean demand per period?",
+   "a": "In the long run everything demanded is reordered, in batches of $Q$. Writing $Q/\\mathbb{E}[D]$ instead would charge more for fewer orders."
+  },
+  {
+   "id": "sor-q-r-average-cost-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/q-r-average-cost.html"
+   ],
+   "week": 5,
+   "q": "For a $(Q,r)$ inventory policy with a given lot size $Q$, how do you meet a ready-rate or fill-rate target?",
+   "a": "Search for the smallest reorder level $r$ whose service level meets the target; a higher $r$ raises service and holding cost and lowers backlog cost."
+  },
+  {
+   "id": "sor-q-r-uniform-inventory-position-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/q-r-uniform-inventory-position.html"
+   ],
+   "week": 5,
+   "q": "Under a $(Q,r)$ inventory policy, what is the long-run distribution of the inventory position $P$, and how is the inventory level $I$ distributed?",
+   "a": "$P$ is uniform on $\\{r+1,\\dots,r+Q\\}$, each value with probability $1/Q$, provided demand can move the position to every level of this band. Then $I=P-X$ with the lead-time demand $X$ independent of $P$."
+  },
+  {
+   "id": "sor-q-r-uniform-inventory-position-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/q-r-uniform-inventory-position.html"
+   ],
+   "week": 5,
+   "q": "Why can every base-stock formula be reused for a $(Q,r)$ inventory policy?",
+   "a": "The $(Q,r)$ system behaves like $Q$ base-stock systems with levels $r+1,\\dots,r+Q$ taking turns equally often, so each base-stock measure (ready rate, backlog, on-hand stock) is averaged over these levels."
+  },
+  {
+   "id": "sor-q-r-uniform-inventory-position-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/q-r-uniform-inventory-position.html"
+   ],
+   "week": 5,
+   "q": "Give an example where the inventory position under a $(Q,r)$ policy is not uniform on $\\{r+1,\\dots,r+Q\\}$.",
+   "a": "Demand always $2$ with $Q=2$: the position never leaves $r+2$. It fails because every demand is a multiple of $Q$; a demand of one unit with positive probability is enough to reach every level."
+  },
+  {
+   "id": "sor-remaining-service-time-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/remaining-service-time.html"
+   ],
+   "week": 5,
+   "q": "In the $M/G/1$ queue with arrival rate $\\lambda$, load $\\rho<1$ and $\\mathbb{E}[S^2]<\\infty$, what is the time-average remaining service time $\\mathbb{E}[S_r]$, and why is it also what arrivals see?",
+   "a": "$\\mathbb{E}[S_r]=\\lambda\\,\\mathbb{E}[S^2]/2$. Arrivals are Poisson, so they see time averages."
+  },
+  {
+   "id": "sor-remaining-service-time-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/remaining-service-time.html"
+   ],
+   "week": 5,
+   "q": "Why does the mean remaining service time in the $M/G/1$ queue depend on $\\mathbb{E}[S^2]$ and not only on $\\mathbb{E}[S]$?",
+   "a": "An arrival that finds the server busy is more likely to land in a long service, which covers more of the time axis (the inspection paradox). Each service contributes a triangle of area $S^2/2$."
+  },
+  {
+   "id": "sor-remaining-service-time-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/remaining-service-time.html"
+   ],
+   "week": 5,
+   "q": "In the $M/G/1$ queue, what is the mean remaining service time of the job in service given that the server is busy, with service time $S$ and squared coefficient of variation $C_s^2$?",
+   "a": "$\\mathbb{E}[S^2]/(2\\mathbb{E}[S])=\\tfrac{1}{2}(1+C_s^2)\\mathbb{E}[S]$. It equals $\\mathbb{E}[S]/2$ only for deterministic services, and $\\mathbb{E}[S]$ for exponential ones."
+  },
+  {
+   "id": "sor-batch-formation-time-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/batch-formation-time.html"
+   ],
+   "week": 6,
+   "q": "Jobs of family $i$ arrive at rate $\\lambda_i$ and are collected into batches of fixed size $B$. What is the mean time from a job's arrival until its batch is complete, and why?",
+   "a": "$(B-1)/(2\\lambda_i)$. The $k$th job of a batch waits for the $B-k$ later arrivals, each taking $1/\\lambda_i$ on average; averaging $B-k$ over $k=1,\\dots,B$ gives $(B-1)/2$."
+  },
+  {
+   "id": "sor-batch-formation-time-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/batch-formation-time.html"
+   ],
+   "week": 6,
+   "q": "Two job families with arrival rates $\\lambda_r$ and $\\lambda_b$ form batches of size $B$. Which rate goes into the mean batch formation time of a red job, and why?",
+   "a": "Its own family's rate $\\lambda_r$, not the total rate $\\lambda_r+\\lambda_b$: only red jobs fill a red batch. A rare family waits much longer."
+  },
+  {
+   "id": "sor-hitting-time-recursion-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/hitting-time-recursion.html"
+   ],
+   "week": 6,
+   "q": "Under an $(s,S)$ inventory policy with independent period demands $D$, give the hitting-time recursion for the expected number of periods $T(s,x)$ until the inventory position $x$ enters $\\{x\\colon x\\leq s\\}$.",
+   "a": "$T(s,x)=1+\\mathbb{E}[T(s,x-D)]$ for $x>s$, and $T(s,x)=0$ for $x\\leq s$."
+  },
+  {
+   "id": "sor-hitting-time-recursion-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/hitting-time-recursion.html"
+   ],
+   "week": 6,
+   "q": "In the hitting-time recursion $T(s,x)=1+\\mathbb{E}[T(s,x-D)]$ for an inventory position $x$ with demand probabilities $f_k=\\mathbb{P}(D=k)$, why do you divide by $1-f_0$?",
+   "a": "Demand $0$ is possible, so $T(s,x)$ appears on both sides. Moving $f_0T(s,x)$ to the left gives $T(s,x)=\\big(1+\\sum_{k\\geq1}f_kT(s,x-k)\\big)/(1-f_0)$, which refers only to lower positions."
+  },
+  {
+   "id": "sor-hitting-time-recursion-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/hitting-time-recursion.html"
+   ],
+   "week": 6,
+   "q": "The expected time to clear $q$ jobs in an $M/G/1$ queue is linear in $q$. Why is the expected hitting time of an inventory position not linear in the position?",
+   "a": "A queue goes down one job at a time, so each level must be passed. Inventory demand can jump over several levels at once, so a linear guess fails."
+  },
+  {
+   "id": "sor-running-and-hitting-costs-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/running-and-hitting-costs.html"
+   ],
+   "week": 6,
+   "q": "In a hitting problem, what are the running cost $R(x)$ and the hitting cost $H(x)$, and what recursion does the expected total cost $V(x)$ satisfy?",
+   "a": "$R(x)$ is paid each period spent at a state $x$ outside the hitting set; $H(x)$ is paid once on entering the hitting set at $x$. $V(x)=R(x)+\\mathbb{E}[V(\\text{next state})]$ outside the set and $V(x)=H(x)$ in it."
+  },
+  {
+   "id": "sor-running-and-hitting-costs-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/running-and-hitting-costs.html"
+   ],
+   "week": 6,
+   "q": "For inventory control with lead-time demand $X$ and per-period cost $c(z)=hz^++bz^-$ ($h$ holding, $b$ backlog), why is the running cost at position $x$ equal to $L(x)=\\mathbb{E}[c(x-X)]$ rather than $c(x)$?",
+   "a": "With a lead time, the level that is charged is the position minus the demand still to come before orders arrive, $I=x-X$. Using $c(x)$ ignores that demand and hides backlog."
+  },
+  {
+   "id": "sor-running-and-hitting-costs-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/running-and-hitting-costs.html"
+   ],
+   "week": 6,
+   "q": "Which running cost $R$ and hitting cost $H$ make the hitting-cost recursion compute the expected hitting time, and why is $H=1$ wrong?",
+   "a": "$R\\equiv1$ and $H\\equiv0$. The clock stops on entering the hitting set, so no time passes there; $H=1$ counts one period too many."
+  },
+  {
+   "id": "sor-s-s-cost-recursion-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/s-s-cost-recursion.html"
+   ],
+   "week": 6,
+   "q": "How is the long-run average cost of an $(s,S)$ inventory policy computed from the hitting recursions, with $V(s,S)$ the expected cost and $T(s,S)$ the expected number of periods until the next order, starting from $S$?",
+   "a": "$V(s,S)/T(s,S)$, by the renewal reward theorem: every cycle restarts at position $S$, so cycles are independent and identically distributed."
+  },
+  {
+   "id": "sor-s-s-cost-recursion-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/s-s-cost-recursion.html"
+   ],
+   "week": 6,
+   "q": "Why does the $(s,S)$ cost recursion trick not give the average cost of a $(Q,r)$ inventory policy?",
+   "a": "For a $(Q,r)$ policy the stopping value is not a constant order cost: after ordering the position is $x+Q$, so $V(r,x)=V(r,x+Q)$ and the recursion does not close. Its cost follows from the uniform inventory position instead."
+  },
+  {
+   "id": "sor-sakasegawa-formula-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/sakasegawa-formula.html"
+   ],
+   "week": 6,
+   "q": "State Sakasegawa's approximation of the mean waiting time in a $G/G/c$ queue with load $\\rho$, inter-arrival and service squared coefficients of variation $C_a^2$, $C_s^2$, and mean service time $\\mathbb{E}[S]$.",
+   "a": "$$\n\\mathbb{E}[W]\\approx\\frac{C_a^2+C_s^2}{2}\\cdot\\frac{\\rho^{\\sqrt{2(c+1)}-1}}{1-\\rho}\\cdot\\frac{\\mathbb{E}[S]}{c},\n$$\n\nwith $\\rho=\\lambda\\mathbb{E}[S]/c$ and $\\lambda$ the arrival rate."
+  },
+  {
+   "id": "sor-sakasegawa-formula-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/sakasegawa-formula.html"
+   ],
+   "week": 6,
+   "q": "When is Sakasegawa's formula for the mean waiting time exact?",
+   "a": "For one server and Poisson arrivals, where it is the Pollaczek-Khinchine formula of the $M/G/1$ queue (and trivially for a stable deterministic $D/D/1$ queue). Other arrival processes with $C_a^2=1$ do not make it exact."
+  },
+  {
+   "id": "sor-sakasegawa-formula-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/sakasegawa-formula.html"
+   ],
+   "week": 6,
+   "q": "According to Sakasegawa's formula, what should you attack first to shorten a queue with load close to $1$, and what next?",
+   "a": "Reduce the load first, through fewer arrivals, shorter services or more servers, because near $\\rho=1$ waiting is very sensitive to $\\rho$. Then reduce variability, since $\\mathbb{E}[W]$ is proportional to $C_a^2+C_s^2$."
+  },
+  {
+   "id": "sor-sakasegawa-formula-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/sakasegawa-formula.html"
+   ],
+   "week": 6,
+   "q": "A fraction $p$ of jobs has service time $S_1$ and a fraction $q=1-p$ has $S_2$. What is $\\operatorname{Var}(S)$, and what does mixing do to the service squared coefficient of variation in Sakasegawa's formula?",
+   "a": "$\\operatorname{Var}(S)=p\\operatorname{Var}(S_1)+q\\operatorname{Var}(S_2)+pq(\\mathbb{E}[S_1]-\\mathbb{E}[S_2])^2$. Different means add the last term, so mixing raises $C_s^2$ and the wait."
+  },
+  {
+   "id": "sor-scv-estimation-from-counts-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/scv-estimation-from-counts.html"
+   ],
+   "week": 6,
+   "q": "Only the numbers of arrivals per period (all periods of equal length) are logged. How do you estimate the squared coefficient of variation $C_a^2$ of the inter-arrival times?",
+   "a": "By the variance of the counts divided by their mean: $C_a^2\\approx\\tilde{\\sigma}^2/\\tilde{\\lambda}$, since $\\operatorname{Var}(A(t))/\\mathbb{E}[A(t)]\\to C_a^2$ for the number of arrivals $A(t)$ in $[0,t]$."
+  },
+  {
+   "id": "sor-scv-estimation-from-counts-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/scv-estimation-from-counts.html"
+   ],
+   "week": 6,
+   "q": "When estimating the inter-arrival squared coefficient of variation from counts per period with mean $\\tilde{\\lambda}$ and variance $\\tilde{\\sigma}^2$, what goes wrong if you use $\\tilde{\\sigma}^2/\\tilde{\\lambda}^2$?",
+   "a": "That is the squared coefficient of variation of the counts, which shrinks as periods get longer and says nothing about the inter-arrival times. The estimate of $C_a^2$ is $\\tilde{\\sigma}^2/\\tilde{\\lambda}$."
+  },
+  {
+   "id": "sor-scv-estimation-from-counts-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/scv-estimation-from-counts.html"
+   ],
+   "week": 6,
+   "q": "Why must each counting period contain many arrivals when estimating the inter-arrival squared coefficient of variation from counts?",
+   "a": "The estimator is a limit for long periods. For example, arrivals exactly every $1.5$ hours counted per hour give the ratio $1/3$, although the true value is $0$; counted per three hours they give $0$."
+  },
+  {
+   "id": "sor-server-setup-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/server-setup.html"
+   ],
+   "week": 6,
+   "q": "In the setup model, jobs arrive at rate $\\lambda$, net service times have mean $\\mathbb{E}[S_0]$, and each batch of $B$ jobs needs a setup of mean $\\mathbb{E}[R]$. What is the load, and which batch sizes are stable?",
+   "a": "$\\rho=\\lambda\\mathbb{E}[S_0]+\\lambda\\mathbb{E}[R]/B$. It is below $1$ exactly when $B>B_m=\\lambda\\mathbb{E}[R]/(1-\\lambda\\mathbb{E}[S_0])$, which needs $\\lambda\\mathbb{E}[S_0]<1$."
+  },
+  {
+   "id": "sor-server-setup-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/server-setup.html"
+   ],
+   "week": 6,
+   "q": "In the setup model with batches of size $B$, name the three parts of a job's expected sojourn time, with family arrival rate $\\lambda_i$, setup time $R$ and net service time $S_0$.",
+   "a": "Batch formation $(B-1)/(2\\lambda_i)$; the batch's wait in the queue of batches, from Sakasegawa's formula; and the time at the server $\\mathbb{E}[R]+\\frac{B+1}{2}\\mathbb{E}[S_0]$."
+  },
+  {
+   "id": "sor-server-setup-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/server-setup.html"
+   ],
+   "week": 6,
+   "q": "In the setup model, why is a batch size slightly too small much worse than one somewhat too large?",
+   "a": "Just above the minimal stable batch size the load is close to $1$ and the batch queue time explodes like $(1-\\rho)^{-1}$. Larger batches only add formation and server time, which grow linearly in $B$."
+  },
+  {
+   "id": "sor-server-setup-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/server-setup.html"
+   ],
+   "week": 6,
+   "q": "In the setup model, what is the squared coefficient of variation of the batch inter-arrival times, with batch size $B$ and job inter-arrival squared coefficient of variation $C_a^2$?",
+   "a": "$C_a^2/B$: a batch inter-arrival time is the sum of $B$ independent job inter-arrival times, so its mean grows by $B$ and its variance by $B$."
+  },
+  {
+   "id": "sor-setup-effective-service-time-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/setup-effective-service-time.html"
+   ],
+   "week": 6,
+   "q": "A batch of $B$ jobs needs one setup $R$ and $B$ net service times distributed as $S_0$. Define the mean and variance of the effective service time $S$ per job.",
+   "a": "$\\mathbb{E}[S]=\\mathbb{E}[S_0]+\\mathbb{E}[R]/B$ and $\\operatorname{Var}(S)=\\operatorname{Var}(S_0)+\\operatorname{Var}(R)/B$: each job's own service plus a $1/B$ share of the setup."
+  },
+  {
+   "id": "sor-setup-effective-service-time-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/setup-effective-service-time.html"
+   ],
+   "week": 6,
+   "q": "Why is the variance of the setup effective service time $\\operatorname{Var}(S_B)/B$ and not $\\operatorname{Var}(S_B)/B^2$, with $S_B$ the batch service time of $B$ jobs?",
+   "a": "It is chosen so that $B$ independent effective service times have the same mean and variance as one batch. It is not the variance of $S_B/B$, which would be far too small."
+  },
+  {
+   "id": "sor-setup-effective-service-time-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/setup-effective-service-time.html"
+   ],
+   "week": 6,
+   "q": "What does the effective service time per job hide when used for a setup model with batches?",
+   "a": "It gives the correct load, but it hides the batch formation time and the waiting inside a batch, which grow with the batch size."
+  },
+  {
+   "id": "sor-t-s-cost-recursion-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/t-s-cost-recursion.html"
+   ],
+   "week": 6,
+   "q": "Under a $(T,S)$ inventory policy with running cost $L(x)$, order cost $K$ and period demand $D$, give the recursion for the expected cost $V(n,x)$ until the next order with $n$ periods to go, and the long-run average cost.",
+   "a": "$V(n,x)=L(x)+\\mathbb{E}[V(n-1,x-D)]$ for $n>0$ and $V(0,x)=K$. The average cost is $V(T,S)/T$, since every cycle lasts exactly $T$ periods."
+  },
+  {
+   "id": "sor-t-s-cost-recursion-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/t-s-cost-recursion.html"
+   ],
+   "week": 6,
+   "q": "Why does the $(T,S)$ cost recursion need no division by $1-\\mathbb{P}(D=0)$, unlike the $(s,S)$ recursion?",
+   "a": "Every step lowers the number of periods to go by one, so the right-hand side never refers to the same state, even when demand is zero; the recursion ends after $T$ steps."
+  },
+  {
+   "id": "sor-t-s-cost-recursion-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/t-s-cost-recursion.html"
+   ],
+   "week": 6,
+   "q": "Give the unrolled form of the expected $(T,S)$ cycle cost $V(T,S)$, with running cost $L$, order cost $K$ and independent demands $D_1,D_2,\\ldots$.",
+   "a": "$V(T,S)=K+\\sum_{j=0}^{T-1}\\mathbb{E}[L(S-D_1-\\dots-D_j)]$, where the term $j=0$ is $L(S)$."
+  },
+  {
+   "id": "sor-t-s-s-policy-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/t-s-s-policy.html"
+   ],
+   "week": 6,
+   "q": "What does a $(T,s,S)$ inventory policy do?",
+   "a": "It raises the inventory position to $S$ as soon as either the position is at or below $s$, or $T$ periods have passed since the last order, whichever comes first. No cycle lasts longer than $T$ periods."
+  },
+  {
+   "id": "sor-t-s-s-policy-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/t-s-s-policy.html"
+   ],
+   "week": 6,
+   "q": "Which policies are limits of the $(T,s,S)$ inventory policy?",
+   "a": "For $T\\to\\infty$ the level trigger almost always fires first and the cost tends to that of the $(s,S)$ policy; for $s\\to-\\infty$ the level trigger never fires and the $(T,S)$ policy remains."
+  },
+  {
+   "id": "sor-t-s-s-policy-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/t-s-s-policy.html"
+   ],
+   "week": 6,
+   "q": "For given $s$ and $S$, why is a $(T,s,S)$ inventory policy not automatically cheaper than the $(s,S)$ or the $(T,S)$ policy?",
+   "a": "An extra trigger also ends cycles that would have been cheap to continue. The advantage of the combined policy is the extra parameter that a search can tune."
+  },
+  {
+   "id": "sor-arrival-theorem-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/arrival-theorem.html"
+   ],
+   "week": 7,
+   "q": "State the arrival theorem for a closed network of $n$ circulating jobs at single-server first-come-first-served stations with exponential service times.",
+   "a": "A job arriving at a station sees the other $n-1$ jobs distributed as the stationary distribution of the same network with $n-1$ jobs."
+  },
+  {
+   "id": "sor-arrival-theorem-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/arrival-theorem.html"
+   ],
+   "week": 7,
+   "q": "In a closed network with $n$ jobs, give the mean time per visit $\\mathbb{E}[J_i(n)]$ at station $i$ from the arrival theorem, with $\\mathbb{E}[S_i]$ the mean service time and $\\mathbb{E}[L_i(\\cdot)]$ the mean number at station $i$.",
+   "a": "$\\mathbb{E}[J_i(n)]=\\bigl(1+\\mathbb{E}[L_i(n-1)]\\bigr)\\mathbb{E}[S_i]$: each job found and the job itself take one mean service time, the job in service too by memorylessness."
+  },
+  {
+   "id": "sor-arrival-theorem-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/arrival-theorem.html"
+   ],
+   "week": 7,
+   "q": "In the closed-network formula $\\mathbb{E}[J_i(n)]=(1+\\mathbb{E}[L_i(\\cdot)])\\mathbb{E}[S_i]$, what goes wrong if you use $\\mathbb{E}[L_i(n)]$ instead of $\\mathbb{E}[L_i(n-1)]$?",
+   "a": "The arriving job would be counted among the jobs it finds, so it queues behind itself. It never sees itself, only the other $n-1$ jobs."
+  },
+  {
+   "id": "sor-arrival-theorem-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/arrival-theorem.html"
+   ],
+   "week": 7,
+   "q": "How does the arrival theorem for closed networks differ from the property Poisson arrivals see time averages (PASTA)?",
+   "a": "It is not an instance of it. Arrivals at a station of a closed network with $n$ jobs are not Poisson, and what they see is not the time average of that network: it is the time average of the same network with $n-1$ jobs."
+  },
+  {
+   "id": "sor-availability-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/availability.html"
+   ],
+   "week": 7,
+   "q": "Define the availability $A$ of a server with failure rate $\\lambda_f$, mean time to fail $m_f=1/\\lambda_f$ and mean repair time $\\mathbb{E}[R]$.",
+   "a": "$A=\\dfrac{m_f}{m_f+\\mathbb{E}[R]}=\\dfrac{1}{1+\\lambda_f\\mathbb{E}[R]}$, the long-run fraction of time the server is up. Both times must be in the same unit."
+  },
+  {
+   "id": "sor-availability-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/availability.html"
+   ],
+   "week": 7,
+   "q": "With failures during service, how does the availability $A$ change the load and the stability condition of a single server with arrival rate $\\lambda$ and net service time $S_0$?",
+   "a": "Every job is stretched by $1/A$: $\\mathbb{E}[S]=\\mathbb{E}[S_0]/A$ and $\\rho=\\lambda\\mathbb{E}[S_0]/A$. Stable only if $\\lambda\\mathbb{E}[S_0]<A$, so the maximal throughput drops to $A/\\mathbb{E}[S_0]$."
+  },
+  {
+   "id": "sor-availability-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/availability.html"
+   ],
+   "week": 7,
+   "q": "Two machines have the same product $\\lambda_f\\mathbb{E}[R]$ of failure rate and mean repair time. What do they share, and what not?",
+   "a": "The same availability, mean effective service time and load. Not the same squared coefficient of variation of the effective service time, so their waiting times differ."
+  },
+  {
+   "id": "sor-closed-queueing-network-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/closed-queueing-network.html"
+   ],
+   "week": 7,
+   "q": "Why does a closed queueing network have no stability condition, and what is the output of the analysis?",
+   "a": "No job enters or leaves, so the fixed population $n$ cannot pile up without bound. The population is given and the throughput, the rate at which jobs pass the reference station, is the result."
+  },
+  {
+   "id": "sor-closed-queueing-network-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/closed-queueing-network.html"
+   ],
+   "week": 7,
+   "q": "Give the two upper bounds on the throughput $\\mathrm{TH}_1(n)$ of the reference station of a closed network with $n$ jobs, visit ratios $V_i$ and mean service times $\\mathbb{E}[S_i]$.",
+   "a": "$\\mathrm{TH}_1(n)\\leq\\min\\bigl\\{n/\\sum_iV_i\\mathbb{E}[S_i],\\ 1/\\max_iV_i\\mathbb{E}[S_i]\\bigr\\}$: no waiting at all, and the bottleneck's capacity."
+  },
+  {
+   "id": "sor-closed-queueing-network-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/closed-queueing-network.html"
+   ],
+   "week": 7,
+   "q": "Why can the stations of a closed queueing network not be analysed as separate $M/M/1$ queues?",
+   "a": "The numbers of jobs at the stations always sum to $n$, so they are dependent, and no station has an outside Poisson arrival stream."
+  },
+  {
+   "id": "sor-conwip-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/conwip.html"
+   ],
+   "week": 7,
+   "q": "What is constant work in process (CONWIP), and which queueing model does it give?",
+   "a": "A line with $n$ cards: a job enters only with a free card and releases it on leaving. With work always waiting, the line is a closed network with population $n$."
+  },
+  {
+   "id": "sor-conwip-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/conwip.html"
+   ],
+   "week": 7,
+   "q": "In a constant work in process (CONWIP) line with $n$ cards, how do you get the mean cycle time from the throughput $\\mathrm{TH}_1(n)$, and what does it exclude?",
+   "a": "$\\mathbb{E}[J(n)]=n/\\mathrm{TH}_1(n)$ by Little's law. It is time on the shop floor only; waiting for a card is not included."
+  },
+  {
+   "id": "sor-conwip-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/conwip.html"
+   ],
+   "week": 7,
+   "q": "Why does adding cards to a constant work in process (CONWIP) line not raise output without limit?",
+   "a": "The bottleneck caps the throughput at $1/\\max_iV_i\\mathbb{E}[S_i]$, with $V_i$ the visit ratios and $\\mathbb{E}[S_i]$ the mean service times. Extra cards then mainly add queueing in front of it."
+  },
+  {
+   "id": "sor-conwip-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/conwip.html"
+   ],
+   "week": 7,
+   "q": "What is the critical work in process $W_0$ of a production line, with bottleneck rate $r_b$ and total service time per cycle $T_0$?",
+   "a": "$W_0=r_bT_0$: in a deterministic line this many jobs keep the bottleneck fully busy without extra waiting. With random service times the throughput at $W_0$ stays well below $r_b$."
+  },
+  {
+   "id": "sor-departure-scv-approximation-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/departure-scv-approximation.html"
+   ],
+   "week": 7,
+   "q": "Give the approximation of the squared coefficient of variation $C_d^2$ of the inter-departure times of a single-server queue with load $\\rho$ and inter-arrival and service squared coefficients of variation $C_a^2$, $C_s^2$.",
+   "a": "$C_d^2\\approx(1-\\rho^2)C_a^2+\\rho^2C_s^2$, a weighted average, so it lies between $C_a^2$ and $C_s^2$. It is an interpolation, not exact."
+  },
+  {
+   "id": "sor-departure-scv-approximation-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/departure-scv-approximation.html"
+   ],
+   "week": 7,
+   "q": "In the departure approximation $C_d^2\\approx(1-\\rho^2)C_a^2+\\rho^2C_s^2$, why does $C_d^2$ approach $C_a^2$ for small load $\\rho$ and $C_s^2$ for load near $1$?",
+   "a": "At low load the server is usually idle, so jobs leave about one service time after arriving and gaps copy the arrivals. Near load $1$ it is rarely idle, so gaps are service times."
+  },
+  {
+   "id": "sor-departure-scv-approximation-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/departure-scv-approximation.html"
+   ],
+   "week": 7,
+   "q": "In a tandem line, which inter-arrival squared coefficient of variation should station $i+1$ use in Sakasegawa's formula?",
+   "a": "$C_{a,i+1}^2=C_{d,i}^2$, the departure squared coefficient of variation of station $i$. Feeding the original external $C_{a,1}^2$ to every station is a common slip."
+  },
+  {
+   "id": "sor-jackson-product-form-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/jackson-product-form.html"
+   ],
+   "week": 7,
+   "q": "State Jackson's theorem for an open network with Poisson external arrivals, exponential services and Markov routing, when every station is stable.",
+   "a": "The stationary joint law of the station contents is the product $\\prod_ip_i(n_i)$ of isolated $M/M/c_i$ distributions, each with the station arrival rate $\\lambda_i$ from the traffic equations. For one server, $p_i(n)=(1-\\rho_i)\\rho_i^{n}$ with $\\rho_i=\\lambda_i\\mathbb{E}[S_i]$."
+  },
+  {
+   "id": "sor-jackson-product-form-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/jackson-product-form.html"
+   ],
+   "week": 7,
+   "q": "What does the independence in Jackson's product form mean, and what does it not mean?",
+   "a": "At one moment the station contents are independent. Not over time: a departure from one station is an arrival at the next. With feedback the stream into a station need not even be Poisson."
+  },
+  {
+   "id": "sor-jackson-product-form-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/jackson-product-form.html"
+   ],
+   "week": 7,
+   "q": "Why do the stations of a tandem of $M/M/1$ queues decouple?",
+   "a": "The departures of a stationary $M/M/1$ queue with arrival rate $\\lambda$ form a Poisson process of rate $\\lambda$, so the next station is again $M/M/1$."
+  },
+  {
+   "id": "sor-mean-value-analysis-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/mean-value-analysis.html"
+   ],
+   "week": 7,
+   "q": "When does mean value analysis apply, and what are its inputs?",
+   "a": "Closed networks of single-server first-come-first-served stations with exponential service times; it is then exact. Inputs: mean service times $\\mathbb{E}[S_i]$ and visit ratios $V_i$ with $V_1=1$, starting from $\\mathbb{E}[L_i(0)]=0$."
+  },
+  {
+   "id": "sor-mean-value-analysis-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/mean-value-analysis.html"
+   ],
+   "week": 7,
+   "q": "Give one step of mean value analysis from population $n-1$ to $n$, with $V_i$ the visit ratios, $\\mathbb{E}[S_i]$ the mean service times, $\\mathbb{E}[L_i(n)]$ the mean number at station $i$ and $\\mathrm{TH}_1(n)$ the throughput of reference station 1.",
+   "a": "$\\mathbb{E}[J_i(n)]=(1+\\mathbb{E}[L_i(n-1)])\\mathbb{E}[S_i]$, cycle time $\\mathbb{E}[J(n)]=\\sum_iV_i\\mathbb{E}[J_i(n)]$, $\\mathrm{TH}_1(n)=n/\\mathbb{E}[J(n)]$, and $\\mathbb{E}[L_i(n)]=V_i\\mathrm{TH}_1(n)\\mathbb{E}[J_i(n)]$."
+  },
+  {
+   "id": "sor-mean-value-analysis-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/mean-value-analysis.html"
+   ],
+   "week": 7,
+   "q": "Which check confirms a mean value analysis step for population $n$, and how do you read the utilization of station $i$ from the throughput $\\mathrm{TH}_1(n)$ of reference station 1?",
+   "a": "The mean numbers at the stations must add up: $\\sum_i\\mathbb{E}[L_i(n)]=n$. The utilization is $V_i\\mathrm{TH}_1(n)\\mathbb{E}[S_i]\\leq1$, with $V_i$ the visit ratio and $\\mathbb{E}[S_i]$ the mean service time; no state probabilities are needed."
+  },
+  {
+   "id": "sor-non-preemptive-outage-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/non-preemptive-outage.html"
+   ],
+   "week": 7,
+   "q": "What distinguishes a non-preemptive outage of a server from a preemptive one?",
+   "a": "A non-preemptive outage starts only between jobs, so a started job gets its whole net service time uninterrupted. A preemptive outage, such as a failure, can interrupt a job in service."
+  },
+  {
+   "id": "sor-non-preemptive-outage-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/non-preemptive-outage.html"
+   ],
+   "week": 7,
+   "q": "Why does the expected outage time per job not depend on the net service time $S_0$ for a non-preemptive outage, but does for a preemptive one?",
+   "a": "Non-preemptive outages are tied to the count of jobs: with mean outage time $\\mathbb{E}[R]$, every job carries the same share, $\\mathbb{E}[R]/B$ for a setup per batch of $B$ jobs or $p\\,\\mathbb{E}[R]$ for an adjustment with probability $p$. Preemptive failures strike during service, so their number grows with $S_0$."
+  },
+  {
+   "id": "sor-non-preemptive-outage-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/non-preemptive-outage.html"
+   ],
+   "week": 7,
+   "q": "Planned setups every $B$ jobs and random adjustments with probability $p=1/B$ per job have the same mean outage duration $\\mathbb{E}[R]$. How do the effective service times compare?",
+   "a": "Same mean, but the adjustments add variance $p(1-p)(\\mathbb{E}[R])^2$, so the queue waits longer: random timing adds variability."
+  },
+  {
+   "id": "sor-open-queueing-network-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/open-queueing-network.html"
+   ],
+   "week": 7,
+   "q": "What two conditions does stability of an open queueing network need?",
+   "a": "Every job must eventually leave, so the traffic equations have a solution, and every station must have load $\\rho_i=\\lambda_i\\mathbb{E}[S_i]<1$ with $\\lambda_i$ its total arrival rate."
+  },
+  {
+   "id": "sor-open-queueing-network-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/open-queueing-network.html"
+   ],
+   "week": 7,
+   "q": "An open network's station 1 gets external jobs at rate $\\gamma_1$ below its capacity $1/\\mathbb{E}[S_1]$. Why can it still be unstable?",
+   "a": "Routed and fed-back jobs add to its arrival rate, so its total rate $\\lambda_1$ from the traffic equations can exceed the capacity even though $\\gamma_1$ does not."
+  },
+  {
+   "id": "sor-open-queueing-network-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/open-queueing-network.html"
+   ],
+   "week": 7,
+   "q": "In an open network with total external rate $|\\boldsymbol{\\gamma}|$ and station rates $\\lambda_i$, how do you get the mean total sojourn time $\\mathbb{E}[J]$ from the station sojourn times per visit $\\mathbb{E}[J_i]$?",
+   "a": "$\\mathbb{E}[J]=\\mathbb{E}[L]/|\\boldsymbol{\\gamma}|=\\sum_i(\\lambda_i/|\\boldsymbol{\\gamma}|)\\mathbb{E}[J_i]$. Little's law for the network uses $|\\boldsymbol{\\gamma}|$, not a station rate $\\lambda_i$."
+  },
+  {
+   "id": "sor-preemptive-outage-effective-service-time-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/preemptive-outage-effective-service-time.html"
+   ],
+   "week": 7,
+   "q": "Under server failures at rate $\\lambda_f$ during service with repair time $R$ and availability $A$, give the mean and variance of the effective service time $S$ with net service time $S_0$.",
+   "a": "$\\mathbb{E}[S]=\\mathbb{E}[S_0]/A$ and $\\operatorname{Var}(S)=\\operatorname{Var}(S_0)/A^2+\\lambda_f\\mathbb{E}[R^2]\\mathbb{E}[S_0]$."
+  },
+  {
+   "id": "sor-preemptive-outage-effective-service-time-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/preemptive-outage-effective-service-time.html"
+   ],
+   "week": 7,
+   "q": "With failures at rate $\\lambda_f$, exponential repairs $R$, availability $A$ and net service time $S_0$ with squared coefficient of variation $C_0^2$, what is the effective-service squared coefficient of variation $C_s^2$?",
+   "a": "$C_s^2=C_0^2+2A(1-A)\\mathbb{E}[R]/\\mathbb{E}[S_0]$. The extra term is never negative."
+  },
+  {
+   "id": "sor-preemptive-outage-effective-service-time-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/preemptive-outage-effective-service-time.html"
+   ],
+   "week": 7,
+   "q": "At fixed availability with exponential repairs, are frequent short repairs or rare long repairs better for the queue, and why?",
+   "a": "Frequent short ones. Load is the same, but the extra squared coefficient of variation $2A(1-A)\\mathbb{E}[R]/\\mathbb{E}[S_0]$ grows with the mean repair time $\\mathbb{E}[R]$."
+  },
+  {
+   "id": "sor-preemptive-outage-effective-service-time-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/preemptive-outage-effective-service-time.html"
+   ],
+   "week": 7,
+   "q": "What goes wrong if you model server failures only by inflating the mean service time to $\\mathbb{E}[S_0]/A$, with $S_0$ the net service time and $A$ the availability?",
+   "a": "You keep the squared coefficient of variation of the service time at its net value and ignore the extra variability from repairs, which can badly underestimate the waiting time from Sakasegawa's formula."
+  },
+  {
+   "id": "sor-routing-matrix-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/routing-matrix.html"
+   ],
+   "week": 7,
+   "q": "What is the routing matrix $\\boldsymbol{P}$ of a network with Markov routing, and what is the exit probability $P_{i0}$?",
+   "a": "$P_{ij}$ is the probability that a job finishing at station $i$ goes next to station $j$, independent of everything else. $P_{i0}=1-\\sum_jP_{ij}$ is the probability of leaving after station $i$."
+  },
+  {
+   "id": "sor-routing-matrix-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/routing-matrix.html"
+   ],
+   "week": 7,
+   "q": "Do the rows or the columns of a routing matrix $\\boldsymbol{P}$ sum to at most $1$, and which entries give the inflow to station $j$?",
+   "a": "Rows: each row is the next-destination distribution of the station just left. The inflow to $j$ uses column $j$, $\\sum_i\\lambda_iP_{ij}$, with $\\lambda_i$ the station rates."
+  },
+  {
+   "id": "sor-routing-matrix-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/routing-matrix.html"
+   ],
+   "week": 7,
+   "q": "What happens to the traffic equations of an open network if every row of the routing matrix reachable by a job sums to $1$?",
+   "a": "No job can leave, so jobs circulate for ever: the rates blow up and the traffic equations have no solution for positive external input."
+  },
+  {
+   "id": "sor-server-adjustment-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/server-adjustment.html"
+   ],
+   "week": 7,
+   "q": "In the server adjustment model, an adjustment of duration $R$ follows each job with probability $p$. Give the effective service time and the distribution of the number $B$ of jobs between adjustments.",
+   "a": "$S=S_0+FR$ with $F$ a Bernoulli($p$) indicator and $S_0$ the net service time. $B$ has the first success distribution $\\operatorname{FS}(p)$, mean $1/p$."
+  },
+  {
+   "id": "sor-server-adjustment-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/server-adjustment.html"
+   ],
+   "week": 7,
+   "q": "Give the mean and variance of the effective service time under random adjustments with probability $p$, net service time $S_0$ and adjustment time $R$.",
+   "a": "$\\mathbb{E}[S]=\\mathbb{E}[S_0]+p\\mathbb{E}[R]$ and $\\operatorname{Var}(S)=\\operatorname{Var}(S_0)+p\\operatorname{Var}(R)+p(1-p)(\\mathbb{E}[R])^2$."
+  },
+  {
+   "id": "sor-server-adjustment-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/server-adjustment.html"
+   ],
+   "week": 7,
+   "q": "A server needs an adjustment of duration $R$ after each job with probability $p$. Why is planning the adjustments not always better than leaving them random?",
+   "a": "Planning removes the variance term $p(1-p)(\\mathbb{E}[R])^2$ of the effective service time, but if it makes outages more frequent, the higher load can raise the waiting time far more."
+  },
+  {
+   "id": "sor-server-adjustment-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/server-adjustment.html"
+   ],
+   "week": 7,
+   "q": "A server needs an adjustment of duration $R$ after each job with probability $p$. Adjustments become half as frequent but twice as long, keeping $p\\,\\mathbb{E}[R]$ fixed. What happens to the load and the waiting time?",
+   "a": "The mean effective service time and the load stay the same, but the variance of the effective service time rises, so the mean waiting time increases."
+  },
+  {
+   "id": "sor-server-failure-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/server-failure.html"
+   ],
+   "week": 7,
+   "q": "In the server failure model, how many failures $N$ hit a job with net service time $S_0$, and which assumption gives this?",
+   "a": "Given $S_0$, $N\\sim\\operatorname{Pois}(\\lambda_fS_0)$, with $\\lambda_f$ the failure rate. It needs an exponential time to fail on a clock that runs only during service: by memorylessness the failures form a Poisson process."
+  },
+  {
+   "id": "sor-server-failure-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/server-failure.html"
+   ],
+   "week": 7,
+   "q": "How do you compute the mean extra time $\\mathbb{E}\\bigl[\\sum_{i=1}^NR_i\\bigr]$ caused by $N$ failures with repair times $R_i$ independent of $N$?",
+   "a": "Condition on $N$ first (Adam's law): $\\mathbb{E}[N]\\mathbb{E}[R]=\\lambda_f\\mathbb{E}[S_0]\\mathbb{E}[R]$, with $\\lambda_f$ the failure rate and $S_0$ the net service time."
+  },
+  {
+   "id": "sor-server-failure-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/server-failure.html"
+   ],
+   "week": 7,
+   "q": "Why does a job with deterministic net service time $S_0$ still have a random effective service time under server failures?",
+   "a": "The number of failures during the service is random, so $\\operatorname{Var}(S\\mid S_0)=\\lambda_f\\mathbb{E}[R^2]S_0>0$, with $S$ the effective service time, $\\lambda_f$ the failure rate and $R$ the repair time."
+  },
+  {
+   "id": "sor-tandem-queue-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/tandem-queue.html"
+   ],
+   "week": 7,
+   "q": "In a rate-stable tandem line with arrival rate $\\lambda$, what is the load of station $i$ with $c_i$ servers, and how do you find the bottleneck?",
+   "a": "$\\rho_i=\\lambda\\mathbb{E}[S_i]/c_i$, as every station sees rate $\\lambda$; all must be below $1$. The bottleneck has the largest $\\rho_i$, not the longest service time."
+  },
+  {
+   "id": "sor-tandem-queue-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/tandem-queue.html"
+   ],
+   "week": 7,
+   "q": "How do you compute the mean sojourn time of a tandem line of $G/G/c$ stations?",
+   "a": "Apply Sakasegawa's formula station by station, taking as inter-arrival variability of station $i+1$ the squared coefficient of variation of the inter-departure times of station $i$. Then add the station sojourn times $\\mathbb{E}[W_i]+\\mathbb{E}[S_i]$ (wait plus service); linearity holds despite dependence."
+  },
+  {
+   "id": "sor-tandem-queue-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/tandem-queue.html"
+   ],
+   "week": 7,
+   "q": "Why does reducing service variability pay most at the start of a tandem line?",
+   "a": "Lower service variability at station 1 lowers its waiting time and its departure variability, which is the arrival variability of station 2, and so on down the line."
+  },
+  {
+   "id": "sor-tandem-queue-4",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/tandem-queue.html"
+   ],
+   "week": 7,
+   "q": "For a tandem of $M/M/1$ stations, what is wrong with adding the numbers $\\rho_i/(1-\\rho_i)$ to get the mean sojourn time?",
+   "a": "Their sum is the mean number of jobs in the line, not a time. Divide by the arrival rate (Little's law), or add $\\mathbb{E}[S_i]/(1-\\rho_i)$."
+  },
+  {
+   "id": "sor-traffic-equations-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/traffic-equations.html"
+   ],
+   "week": 7,
+   "q": "State the traffic equations of an open network with external rates $\\gamma_i$ and routing matrix $\\boldsymbol{P}$, and the condition they rely on.",
+   "a": "$\\lambda_i=\\gamma_i+\\sum_j\\lambda_jP_{ji}$, or $\\boldsymbol{\\lambda}=\\boldsymbol{\\gamma}+\\boldsymbol{\\lambda}\\boldsymbol{P}$. They need every station to be rate stable, so it releases jobs at its arrival rate."
+  },
+  {
+   "id": "sor-traffic-equations-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/traffic-equations.html"
+   ],
+   "week": 7,
+   "q": "What do the traffic equations of an open network not assume, and what does a solution $\\lambda_i$ (station arrival rates) not prove?",
+   "a": "They need neither Poisson arrivals nor exponential service. A solution does not prove stability: one still checks $\\lambda_i\\mathbb{E}[S_i]<1$ (or $<c_i$ for $c_i$ servers), with $\\mathbb{E}[S_i]$ the mean service time; an overloaded station makes the computed rates false."
+  },
+  {
+   "id": "sor-traffic-equations-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/traffic-equations.html"
+   ],
+   "week": 7,
+   "q": "Summing the traffic equations, at what rate does an open network as a whole release jobs?",
+   "a": "$\\sum_i\\lambda_iP_{i0}=|\\boldsymbol{\\gamma}|$, the total external rate, with $P_{i0}$ the exit probabilities. A single station instead releases at its own rate $\\lambda_i$."
+  },
+  {
+   "id": "sor-visit-ratio-1",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/visit-ratio.html"
+   ],
+   "week": 7,
+   "q": "Define the visit ratio of station $i$ in an open network and in a closed network.",
+   "a": "Open: $\\lambda_i/|\\boldsymbol{\\gamma}|$, the mean number of visits per job entering the network, with $\\lambda_i$ the arrival rate at station $i$ and $|\\boldsymbol{\\gamma}|$ the total external arrival rate. Closed: $V_i$, the mean number of visits per visit to reference station 1, solving $\\boldsymbol{V}=\\boldsymbol{V}\\boldsymbol{P}$ with $V_1=1$ and routing matrix $\\boldsymbol{P}$."
+  },
+  {
+   "id": "sor-visit-ratio-2",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/visit-ratio.html"
+   ],
+   "week": 7,
+   "q": "In a closed network with visit ratios $V_i$ and mean service times $\\mathbb{E}[S_i]$, which station is the bottleneck?",
+   "a": "The station with the largest work per cycle $V_i\\mathbb{E}[S_i]$, not the one with the longest service time; it caps the throughput of the reference station at $1/\\max_iV_i\\mathbb{E}[S_i]$."
+  },
+  {
+   "id": "sor-visit-ratio-3",
+   "concepts": [
+    "Year-2/1b-Stochastic-Operations-Research/visit-ratio.html"
+   ],
+   "week": 7,
+   "q": "A job returns to the same station with probability $\\alpha<1$ after each visit. What is its visit ratio there, and can a visit ratio exceed $1$?",
+   "a": "$1/(1-\\alpha)$, the mean of a first success distribution with parameter $1-\\alpha$. Yes: a visit ratio is a mean number of visits, not a probability."
+  }
+ ]
+}

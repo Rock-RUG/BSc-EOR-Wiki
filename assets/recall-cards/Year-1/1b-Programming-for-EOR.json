@@ -1,0 +1,1752 @@
+{
+ "schemaVersion": 1,
+ "course": "Year-1/1b-Programming-for-EOR",
+ "cards": [
+  {
+   "id": "prog-atomic-data-types-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/atomic-data-types.html"
+   ],
+   "week": 1,
+   "q": "What do `typeof(2)` and `class(2)` return in R?",
+   "a": "`typeof(2)` is `\"double\"` and `class(2)` is `\"numeric\"`: a number typed without a suffix is stored as a double."
+  },
+  {
+   "id": "prog-atomic-data-types-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/atomic-data-types.html"
+   ],
+   "week": 1,
+   "q": "Why does `is.integer(10)` return `FALSE`, and how do you write 10 as an integer?",
+   "a": "`10` without a suffix is a double, even though it is a whole number. The suffix `L` makes an integer: `10L`."
+  },
+  {
+   "id": "prog-atomic-data-types-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/atomic-data-types.html"
+   ],
+   "week": 1,
+   "q": "For which atomic types does `is.numeric()` return `TRUE`, and how do you tell them apart?",
+   "a": "For doubles and for integers. Use `is.double()` or `is.integer()` to tell the two apart."
+  },
+  {
+   "id": "prog-atomic-data-types-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/atomic-data-types.html"
+   ],
+   "week": 1,
+   "q": "What does `as.numeric(\"twelve\")` return?",
+   "a": "`NA`, with the warning \"NAs introduced by coercion\": text that does not look like a number cannot be converted."
+  },
+  {
+   "id": "prog-atomic-vector-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/atomic-vector.html"
+   ],
+   "week": 1,
+   "q": "What does `c(1, 2, \"3\")` return, and why?",
+   "a": "The character vector `\"1\" \"2\" \"3\"`. An atomic vector holds one type only, so `c()` silently converts all values to character."
+  },
+  {
+   "id": "prog-atomic-vector-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/atomic-vector.html"
+   ],
+   "week": 1,
+   "q": "What is `length(c(c(1, 2), c(3, 4, 5)))`?",
+   "a": "5. `c()` always returns one flat vector; the inner vectors are not kept as separate pieces (that needs a list)."
+  },
+  {
+   "id": "prog-atomic-vector-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/atomic-vector.html"
+   ],
+   "week": 1,
+   "q": "What does `vector(\"character\", 3)` return?",
+   "a": "Three empty strings, `\"\" \"\" \"\"`. With `\"numeric\"` the vector is filled with zeros, with `\"logical\"` with `FALSE`."
+  },
+  {
+   "id": "prog-data-frame-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/data-frame.html"
+   ],
+   "week": 1,
+   "q": "What must hold for the columns of a data frame?",
+   "a": "All columns have the same length. Each column is a vector with one type, but different columns may have different types."
+  },
+  {
+   "id": "prog-data-frame-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/data-frame.html"
+   ],
+   "week": 1,
+   "q": "Which function shows the dimensions of a data frame and, for each column, its name, type and first values?",
+   "a": "`str(df)`."
+  },
+  {
+   "id": "prog-data-frame-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/data-frame.html"
+   ],
+   "week": 1,
+   "q": "What happens when you extract a data frame column with the dollar operator but misspell its name, typing `height` for the column `Height`?",
+   "a": "No error: R returns `NULL`. The mistake only shows up later, for instance as `NA` with a warning from `mean()`."
+  },
+  {
+   "id": "prog-data-frame-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/data-frame.html"
+   ],
+   "week": 1,
+   "q": "What does `data.frame(a = c(1, 2), b = c(1, 2, 3))` give?",
+   "a": "An error: the arguments imply differing numbers of rows, 2 and 3. Columns of a data frame must fit together in length."
+  },
+  {
+   "id": "prog-function-call-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/function-call.html"
+   ],
+   "week": 1,
+   "q": "What does `log(100)` return in R, and how do you get the base-10 logarithm?",
+   "a": "About 4.605: `log()` is the natural logarithm, with default base $\\mathrm{e}$. `log(100, base = 10)` gives 2."
+  },
+  {
+   "id": "prog-function-call-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/function-call.html"
+   ],
+   "week": 1,
+   "q": "In which order does R evaluate `round(mean(c(1, 2, 4)), 1)`, and what is the result?",
+   "a": "From the innermost call outwards: `c()` builds the vector, `mean()` gives 2.333333, then `round(…, 1)` gives 2.3."
+  },
+  {
+   "id": "prog-function-call-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/function-call.html"
+   ],
+   "week": 1,
+   "q": "After `x <- 16` and the call `sqrt(x)`, what is the value of `x`?",
+   "a": "Still 16. Calling a function does not change its input; to change `x`, assign the result back with `x <- sqrt(x)`."
+  },
+  {
+   "id": "prog-function-call-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/function-call.html"
+   ],
+   "week": 1,
+   "q": "What happens when you type `sqrt` without parentheses?",
+   "a": "R prints the function itself instead of running it; the parentheses are what make R call a function."
+  },
+  {
+   "id": "prog-list-subsetting-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/list-subsetting.html"
+   ],
+   "week": 1,
+   "q": "For a list `l`, what is the difference between `l[1]` and `l[[1]]`?",
+   "a": "`l[1]` returns a list of length 1 containing the first element; `l[[1]]` returns the element itself, with its own type."
+  },
+  {
+   "id": "prog-list-subsetting-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/list-subsetting.html"
+   ],
+   "week": 1,
+   "q": "For a data frame `df` with a column `Height`, what do `df[\"Height\"]` and `df[[\"Height\"]]` return?",
+   "a": "`df[\"Height\"]` is a data frame with one column; `df[[\"Height\"]]` is the column itself, a vector that `mean()` can use."
+  },
+  {
+   "id": "prog-list-subsetting-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/list-subsetting.html"
+   ],
+   "week": 1,
+   "q": "What does `l1[[2]][2]` select from a list `l1`?",
+   "a": "The second value of the second element: `[[2]]` extracts the element, then `[2]` takes position 2 inside it."
+  },
+  {
+   "id": "prog-matrices-in-r-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/matrices-in-r.html"
+   ],
+   "week": 1,
+   "q": "How does `matrix(c(1, 2, 3, 4, 5, 6), nrow = 3)` place the values?",
+   "a": "Column by column: the first column is `1 2 3`, the second `4 5 6`. With `byrow = TRUE` the values are filled row by row instead."
+  },
+  {
+   "id": "prog-matrices-in-r-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/matrices-in-r.html"
+   ],
+   "week": 1,
+   "q": "What is the difference between `rbind(d1, d2)` and `cbind(d1, d2)` for two vectors?",
+   "a": "`rbind()` stacks the vectors as rows, `cbind()` places them side by side as columns. The object names become row or column names."
+  },
+  {
+   "id": "prog-matrices-in-r-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/matrices-in-r.html"
+   ],
+   "week": 1,
+   "q": "What happens when `cbind()` combines a character vector with a numeric vector?",
+   "a": "Every cell becomes text, because a matrix holds one data type. For columns of different types, use a data frame."
+  },
+  {
+   "id": "prog-matrices-in-r-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/matrices-in-r.html"
+   ],
+   "week": 1,
+   "q": "If `a` holds six values, how many columns does `matrix(a, nrow = 3)` have?",
+   "a": "2. When only `nrow` is given, R infers `ncol` as the length of the data divided by `nrow`."
+  },
+  {
+   "id": "prog-object-and-assignment-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/object-and-assignment.html"
+   ],
+   "week": 1,
+   "q": "After `a <- 1`, `b <- 10 * a` and `a <- 100`, what is `b`?",
+   "a": "Still 10. The right-hand side is evaluated once, when the line runs; `b` is not recomputed when `a` changes."
+  },
+  {
+   "id": "prog-object-and-assignment-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/object-and-assignment.html"
+   ],
+   "week": 1,
+   "q": "What is the difference between `x<-1` and `x < -1`?",
+   "a": "`x<-1` assigns 1 to `x`. `x < -1` compares `x` with minus one, returns `TRUE` or `FALSE` and leaves `x` unchanged."
+  },
+  {
+   "id": "prog-object-and-assignment-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/object-and-assignment.html"
+   ],
+   "week": 1,
+   "q": "After `x <- 10`, why does typing `X` give the error \"object 'X' not found\"?",
+   "a": "Object names are case-sensitive, so `x` and `X` are different objects, and `X` was never created."
+  },
+  {
+   "id": "prog-r-and-rstudio-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/r-and-rstudio.html"
+   ],
+   "week": 1,
+   "q": "What does `[26]` at the start of a line of console output mean?",
+   "a": "The first value on that line is the 26th value of the result. The bracketed number is a position, not part of the result."
+  },
+  {
+   "id": "prog-r-and-rstudio-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/r-and-rstudio.html"
+   ],
+   "week": 1,
+   "q": "What does the prompt `+` mean in the R console?",
+   "a": "The command is incomplete, often because of a missing closing bracket. Finish it, or press Escape to cancel."
+  },
+  {
+   "id": "prog-r-and-rstudio-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/r-and-rstudio.html"
+   ],
+   "week": 1,
+   "q": "What does `#` do in R code?",
+   "a": "It starts a comment: R ignores the rest of that line, both on a line of its own and after code."
+  },
+  {
+   "id": "prog-r-and-rstudio-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/r-and-rstudio.html"
+   ],
+   "week": 1,
+   "q": "In RStudio, what is the difference between Run (Ctrl+Enter) and Source?",
+   "a": "Run executes the line containing the cursor or the highlighted code; Source runs the whole script."
+  },
+  {
+   "id": "prog-r-list-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/r-list.html"
+   ],
+   "week": 1,
+   "q": "How does a list differ from an atomic vector?",
+   "a": "Its elements may differ in type, length and structure, including other lists, and `list()` never converts them to a common type."
+  },
+  {
+   "id": "prog-r-list-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/r-list.html"
+   ],
+   "week": 1,
+   "q": "What is `length(list(c(10L, 20L), 'a'))`?",
+   "a": "2: `length()` of a list counts its top-level elements. By contrast `length(c(c(10L, 20L), 'a'))` is 3."
+  },
+  {
+   "id": "prog-r-list-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/r-list.html"
+   ],
+   "week": 1,
+   "q": "How do you name the elements of an existing list `l` with three elements?",
+   "a": "`names(l) <- c('A', 'B', 'C')`. Names can also be given at construction, as in `list(A = 1, B = 2, C = 3)`."
+  },
+  {
+   "id": "prog-subsetting-by-position-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/subsetting-by-position.html"
+   ],
+   "week": 1,
+   "q": "For `x <- c(1, 2, 3, 4)`, what does `x[-c(1, 3)]` return?",
+   "a": "`2 4`: a negative index excludes those positions."
+  },
+  {
+   "id": "prog-subsetting-by-position-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/subsetting-by-position.html"
+   ],
+   "week": 1,
+   "q": "For a matrix `A`, what does `A[, 1]` return?",
+   "a": "The whole first column, as a plain vector: a blank index selects everything in that dimension. `A[, 1, drop = FALSE]` keeps a one-column matrix."
+  },
+  {
+   "id": "prog-subsetting-by-position-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/subsetting-by-position.html"
+   ],
+   "week": 1,
+   "q": "For a numeric vector `x`, what does `x[0]` return?",
+   "a": "An empty vector, printed `numeric(0)`, without an error. Positions in R start at 1, so `x[0]` is not the first element."
+  },
+  {
+   "id": "prog-subsetting-by-position-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/subsetting-by-position.html"
+   ],
+   "week": 1,
+   "q": "What does `x[5]` return for a vector `x` of length 4?",
+   "a": "`NA`, not an error, so a wrong index can go unnoticed."
+  },
+  {
+   "id": "prog-type-coercion-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/type-coercion.html"
+   ],
+   "week": 1,
+   "q": "In which order does R coerce types when values of different types are combined in one vector?",
+   "a": "logical → integer → double → character. The result has the type furthest along this ladder among the inputs, without a warning."
+  },
+  {
+   "id": "prog-type-coercion-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/type-coercion.html"
+   ],
+   "week": 1,
+   "q": "What does `as.integer(c(2.9, -2.9))` return?",
+   "a": "`2 -2`: the decimals are cut off towards zero, not rounded, and no warning is given. Use `round()` first when rounding is meant."
+  },
+  {
+   "id": "prog-type-coercion-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/type-coercion.html"
+   ],
+   "week": 1,
+   "q": "Why are lists and data frames not coerced to one type as a whole?",
+   "a": "Each list element, and each data frame column, keeps its own type; only atomic vectors and matrices must hold a single type."
+  },
+  {
+   "id": "prog-vector-recycling-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/vector-recycling.html"
+   ],
+   "week": 1,
+   "q": "What does `c(1, 2) - c(1, 2, 3, 4)` return?",
+   "a": "`0 0 -2 -2`: the shorter vector is repeated as `1 2 1 2`. No message is given because 4 is a multiple of 2."
+  },
+  {
+   "id": "prog-vector-recycling-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/vector-recycling.html"
+   ],
+   "week": 1,
+   "q": "When does R warn during recycling, and is the result still computed?",
+   "a": "When the longer length is not a multiple of the shorter one. It is only a warning: the result is still returned."
+  },
+  {
+   "id": "prog-vector-recycling-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/vector-recycling.html"
+   ],
+   "week": 1,
+   "q": "What does `matrix(1:3, nrow = 3, ncol = 4)` contain?",
+   "a": "`1 2 3` in each of the four columns: `matrix()` recycles its data to fill all cells."
+  },
+  {
+   "id": "prog-vectorized-operations-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/vectorized-operations.html"
+   ],
+   "week": 1,
+   "q": "What does `x * y` compute for two numeric vectors of the same length?",
+   "a": "The element-wise products $x_i y_i$, a vector of the same length. It is neither the inner product nor the matrix product `%*%`."
+  },
+  {
+   "id": "prog-vectorized-operations-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/vectorized-operations.html"
+   ],
+   "week": 1,
+   "q": "How do you compute the inner product of two numeric vectors `x` and `y` in R?",
+   "a": "`sum(x * y)`: multiply element-wise, then add. For `c(1, 2, 3)` and `c(4, 5, 6)` this gives 32."
+  },
+  {
+   "id": "prog-vectorized-operations-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/vectorized-operations.html"
+   ],
+   "week": 1,
+   "q": "What goes wrong if `price` and `qty` list the same items in different orders and you compute `price * qty`?",
+   "a": "R pairs elements by position only, so the products are wrong, without any warning. The order of the observations must match."
+  },
+  {
+   "id": "prog-comparison-operators-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/comparison-operators.html"
+   ],
+   "week": 2,
+   "q": "What does `x == NA` return, and how should you test for missing values?",
+   "a": "`NA` in every position, whatever `x` holds. Use `is.na(x)`."
+  },
+  {
+   "id": "prog-comparison-operators-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/comparison-operators.html"
+   ],
+   "week": 2,
+   "q": "Why is `0.1 + 0.2 == 0.3` `FALSE` in R, and how should decimals be compared?",
+   "a": "Decimals are stored in binary with tiny rounding errors. Compare with a tolerance, as in `abs(a - b) < 1e-9`."
+  },
+  {
+   "id": "prog-comparison-operators-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/comparison-operators.html"
+   ],
+   "week": 2,
+   "q": "What happens if you type `y = 4` to ask whether `y` equals 4?",
+   "a": "A single `=` assigns: `y` is silently replaced by the number 4. The equality test is `y == 4`."
+  },
+  {
+   "id": "prog-comparison-operators-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/comparison-operators.html"
+   ],
+   "week": 2,
+   "q": "What does `\"Cat\" == \"cat\"` return?",
+   "a": "`FALSE`: `==` on text requires an exact match of the whole string, including upper and lower case and spaces."
+  },
+  {
+   "id": "prog-contingency-table-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/contingency-table.html"
+   ],
+   "week": 2,
+   "q": "What does `table(x, y)` return?",
+   "a": "A two-way table: the values of `x` label the rows, the values of `y` the columns, and each cell counts the observations with that combination."
+  },
+  {
+   "id": "prog-contingency-table-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/contingency-table.html"
+   ],
+   "week": 2,
+   "q": "Why can the counts of `table(x)` add up to less than `length(x)`, and how do you show the missing ones?",
+   "a": "`table()` drops `NA` values silently. `useNA = \"ifany\"` adds a count `<NA>` when missing values occur."
+  },
+  {
+   "id": "prog-contingency-table-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/contingency-table.html"
+   ],
+   "week": 2,
+   "q": "How does `table()` of a factor differ from `table()` of the same numeric codes?",
+   "a": "The factor table lists every level, in level order, including levels with count 0; the numeric table lists only values that occur."
+  },
+  {
+   "id": "prog-counting-with-logical-vectors-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/counting-with-logical-vectors.html"
+   ],
+   "week": 2,
+   "q": "For a numeric vector `pay`, how do you count the elements above 60000?",
+   "a": "`sum(pay > 60000)`: in arithmetic `TRUE` counts as 1 and `FALSE` as 0."
+  },
+  {
+   "id": "prog-counting-with-logical-vectors-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/counting-with-logical-vectors.html"
+   ],
+   "week": 2,
+   "q": "What does `mean(cond)` give for a logical vector `cond` without missing values?",
+   "a": "The proportion of `TRUE` entries, `sum(cond) / length(cond)`, a number between 0 and 1."
+  },
+  {
+   "id": "prog-counting-with-logical-vectors-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/counting-with-logical-vectors.html"
+   ],
+   "week": 2,
+   "q": "Why is `any(c(TRUE, NA))` `TRUE` while `sum(c(TRUE, NA)) > 0` is `NA`?",
+   "a": "`any()` answers when the missing entry cannot change the verdict; one `TRUE` is enough. `sum()` returns `NA` whenever an entry is missing, unless `na.rm = TRUE`."
+  },
+  {
+   "id": "prog-counting-with-logical-vectors-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/counting-with-logical-vectors.html"
+   ],
+   "week": 2,
+   "q": "What does `identical(c(1, 2), c(1L, 2L))` return, and why?",
+   "a": "`FALSE`: the values are equal but one vector is stored as double and the other as integer. `identical()` also compares storage type and attributes."
+  },
+  {
+   "id": "prog-factor-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/factor.html"
+   ],
+   "week": 2,
+   "q": "What does a factor store?",
+   "a": "A vector of integer codes, one per observation, and the levels: the categories in a fixed order, which give each code its label."
+  },
+  {
+   "id": "prog-factor-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/factor.html"
+   ],
+   "week": 2,
+   "q": "For `f <- factor(c(\"10\", \"20\", \"5\"))`, why does `as.numeric(f)` return `1 2 3`, and how do you get `10 20 5`?",
+   "a": "`as.numeric()` returns the level codes; the levels are sorted as text. Use `as.numeric(as.character(f))`."
+  },
+  {
+   "id": "prog-factor-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/factor.html"
+   ],
+   "week": 2,
+   "q": "In `factor(x, levels = ...)`, what happens to values of `x` that are not listed in `levels`?",
+   "a": "They silently become `NA`."
+  },
+  {
+   "id": "prog-factor-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/factor.html"
+   ],
+   "week": 2,
+   "q": "What does `ordered = TRUE` add to a factor?",
+   "a": "It declares the order of the levels meaningful: comparisons such as `f >= \"medium\"` then work for a factor `f` with levels low, medium, high, and the levels print with `<` between them, as in `low < medium < high`."
+  },
+  {
+   "id": "prog-function-arguments-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/function-arguments.html"
+   ],
+   "week": 2,
+   "q": "How does R match the values in a call to the formal arguments of a function?",
+   "a": "Named arguments are matched by name first; the remaining unnamed values fill the remaining formal arguments from left to right."
+  },
+  {
+   "id": "prog-function-arguments-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/function-arguments.html"
+   ],
+   "week": 2,
+   "q": "When a default is a vector of choices, as in `method = c(\"pearson\", \"kendall\", \"spearman\")`, which choice is used if the call does not name one?",
+   "a": "The first, here `\"pearson\"`."
+  },
+  {
+   "id": "prog-function-arguments-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/function-arguments.html"
+   ],
+   "week": 2,
+   "q": "Why does `log(10, 100)` return 0.5 rather than 2?",
+   "a": "The second positional argument of `log()` is the base, so this is the logarithm of 10 to base 100. Naming it, `log(100, base = 10)`, avoids the mix-up."
+  },
+  {
+   "id": "prog-function-arguments-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/function-arguments.html"
+   ],
+   "week": 2,
+   "q": "Which function prints only the argument list of a function, with its defaults?",
+   "a": "`args()`, as in `args(cor)`. The full help page opens with `?cor` or `help(cor)`."
+  },
+  {
+   "id": "prog-logical-operators-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/logical-operators.html"
+   ],
+   "week": 2,
+   "q": "How does R evaluate `A | B & C`?",
+   "a": "As `A | (B & C)`: `!` is applied first, then `&`, then `|`."
+  },
+  {
+   "id": "prog-logical-operators-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/logical-operators.html"
+   ],
+   "week": 2,
+   "q": "Why is `TRUE | NA` equal to `TRUE` while `TRUE & NA` is `NA`?",
+   "a": "R answers whenever the unknown value cannot change the result: one `TRUE` settles an or. For the and, the missing value decides."
+  },
+  {
+   "id": "prog-logical-operators-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/logical-operators.html"
+   ],
+   "week": 2,
+   "q": "When are `&&` and `||` used instead of `&` and `|`?",
+   "a": "The doubled forms take a single `TRUE` or `FALSE` on each side, for the condition of an `if` statement. For vectors, use `&` and `|`."
+  },
+  {
+   "id": "prog-logical-operators-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/logical-operators.html"
+   ],
+   "week": 2,
+   "q": "Write the negation `!((x > 2) & (x < 6))` without `!`.",
+   "a": "`(x <= 2) | (x >= 6)`: negation turns `&` into `|` and each comparison into its opposite."
+  },
+  {
+   "id": "prog-logical-subsetting-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/logical-subsetting.html"
+   ],
+   "week": 2,
+   "q": "For `w <- c(10, 50, 20, 60)`, what do `w[w > 30]` and `which(w > 30)` return?",
+   "a": "`w[w > 30]` returns the values `50 60`; `which(w > 30)` returns their positions `2 4`."
+  },
+  {
+   "id": "prog-logical-subsetting-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/logical-subsetting.html"
+   ],
+   "week": 2,
+   "q": "For `y <- c(4, NA, 7, 9)`, how do `y[y > 5]` and `y[which(y > 5)]` differ?",
+   "a": "`y[y > 5]` is `NA 7 9`: the `NA` in the mask gives an `NA`. `which()` skips `NA` entries, so `y[which(y > 5)]` is `7 9`."
+  },
+  {
+   "id": "prog-logical-subsetting-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/logical-subsetting.html"
+   ],
+   "week": 2,
+   "q": "How do you select rows of a data frame `df` with a logical vector `cond`, one entry per row?",
+   "a": "`df[cond, ]`. The comma is required; the empty column index keeps all columns."
+  },
+  {
+   "id": "prog-logical-subsetting-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/logical-subsetting.html"
+   ],
+   "week": 2,
+   "q": "For `x <- 1:6`, what does `x[c(TRUE, FALSE)]` return?",
+   "a": "`1 3 5`: a logical index shorter than `x` is recycled without a warning."
+  },
+  {
+   "id": "prog-membership-operator-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/membership-operator.html"
+   ],
+   "week": 2,
+   "q": "What does `x %in% table` return?",
+   "a": "A logical vector with one entry per element of `x`: `TRUE` where that element equals some element of `table`. Its length is always `length(x)`."
+  },
+  {
+   "id": "prog-membership-operator-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/membership-operator.html"
+   ],
+   "week": 2,
+   "q": "Why is `y == c(1, 2, 4)` wrong for asking whether each element of `y` is 1, 2 or 4?",
+   "a": "It compares position by position, recycling `c(1, 2, 4)`, so a value equal to 1, 2 or 4 in the wrong position is marked `FALSE`. Use `y %in% c(1, 2, 4)`."
+  },
+  {
+   "id": "prog-membership-operator-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/membership-operator.html"
+   ],
+   "week": 2,
+   "q": "How do you keep the elements of `animals` that are neither `\"cat\"` nor `\"fish\"`?",
+   "a": "`animals[!(animals %in% c(\"cat\", \"fish\"))]`: `!` reverses the membership test."
+  },
+  {
+   "id": "prog-membership-operator-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/membership-operator.html"
+   ],
+   "week": 2,
+   "q": "What does `x %in% table` return for a missing value in `x`?",
+   "a": "Never `NA`: it gives `TRUE` if `table` contains `NA`, and `FALSE` otherwise."
+  },
+  {
+   "id": "prog-missing-values-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/missing-values.html"
+   ],
+   "week": 2,
+   "q": "What does `na.rm = TRUE` do in `mean(x, na.rm = TRUE)`, and does it change `x`?",
+   "a": "It ignores the missing entries in that one calculation. The data in `x` are unchanged."
+  },
+  {
+   "id": "prog-missing-values-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/missing-values.html"
+   ],
+   "week": 2,
+   "q": "How do you count the missing entries of a vector `x`?",
+   "a": "`sum(is.na(x))`."
+  },
+  {
+   "id": "prog-missing-values-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/missing-values.html"
+   ],
+   "week": 2,
+   "q": "How do you keep only the rows of a data frame `df` that have no missing value in any column?",
+   "a": "`df[complete.cases(df), ]`."
+  },
+  {
+   "id": "prog-missing-values-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/missing-values.html"
+   ],
+   "week": 2,
+   "q": "How do you make `cor(x, y)` ignore pairs with a missing value?",
+   "a": "`cor(x, y, use = \"complete.obs\")`. `cor()` and `cov()` have no `na.rm` argument."
+  },
+  {
+   "id": "prog-r-packages-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/r-packages.html"
+   ],
+   "week": 2,
+   "q": "What is the difference between `install.packages(\"readr\")` and `library(readr)`?",
+   "a": "`install.packages()` downloads the package once per computer; `library()` loads it in every new R session."
+  },
+  {
+   "id": "prog-r-packages-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/r-packages.html"
+   ],
+   "week": 2,
+   "q": "What does the error `could not find function \"read_csv\"` usually mean?",
+   "a": "The package readr is installed but not loaded in this session: `library(readr)` has not been run since R started."
+  },
+  {
+   "id": "prog-r-packages-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/r-packages.html"
+   ],
+   "week": 2,
+   "q": "What does writing `readr::read_csv()` do?",
+   "a": "It calls `read_csv()` from the installed package readr without loading the whole package with `library()`, and shows where the function comes from."
+  },
+  {
+   "id": "prog-reading-and-writing-csv-files-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/reading-and-writing-csv-files.html"
+   ],
+   "week": 2,
+   "q": "What does `row.names = FALSE` do in `write.csv(df, \"file.csv\", row.names = FALSE)`?",
+   "a": "It stops the row names being written as an extra first column, which would come back as a column `X` when the file is read again."
+  },
+  {
+   "id": "prog-reading-and-writing-csv-files-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/reading-and-writing-csv-files.html"
+   ],
+   "week": 2,
+   "q": "What does the error \"cannot open the connection\" from `read.csv()` usually mean?",
+   "a": "The file is not in the working directory, or its name is misspelt. Check `getwd()` and the file name."
+  },
+  {
+   "id": "prog-reading-and-writing-csv-files-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/reading-and-writing-csv-files.html"
+   ],
+   "week": 2,
+   "q": "What do `read.csv()` and `readr::read_csv()` return?",
+   "a": "`read.csv()` returns a plain data frame; `read_csv()` returns a tibble."
+  },
+  {
+   "id": "prog-rep-function-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/rep-function.html"
+   ],
+   "week": 2,
+   "q": "What do `rep(1:3, times = 2)` and `rep(1:3, each = 2)` return?",
+   "a": "`rep(1:3, times = 2)` is `1 2 3 1 2 3`; `rep(1:3, each = 2)` is `1 1 2 2 3 3`."
+  },
+  {
+   "id": "prog-rep-function-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/rep-function.html"
+   ],
+   "week": 2,
+   "q": "What does `rep(1:3, times = 1:3)` return?",
+   "a": "`1 2 2 3 3 3`: with a vector `times`, element $i$ is repeated `times[i]` times."
+  },
+  {
+   "id": "prog-rep-function-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/rep-function.html"
+   ],
+   "week": 2,
+   "q": "What does `rep(1:3, length.out = 5)` return?",
+   "a": "`1 2 3 1 2`: the vector is repeated and the last copy is cut so the result has exactly 5 elements."
+  },
+  {
+   "id": "prog-sequences-with-colon-and-seq-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/sequences-with-colon-and-seq.html"
+   ],
+   "week": 2,
+   "q": "For `n <- 5`, what does `1:n-1` return, and why?",
+   "a": "`0 1 2 3 4`: `:` binds more tightly than `-`, so this is `(1:n) - 1`. Write `1:(n-1)` for `1 2 3 4`."
+  },
+  {
+   "id": "prog-sequences-with-colon-and-seq-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/sequences-with-colon-and-seq.html"
+   ],
+   "week": 2,
+   "q": "What does `seq(0, 1, by = 0.3)` return, and what does that show about the end point `to`?",
+   "a": "`0.0 0.3 0.6 0.9`. With `by` the step is fixed, and `to` is included only if a whole number of steps reaches it; here 1 is not."
+  },
+  {
+   "id": "prog-sequences-with-colon-and-seq-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/sequences-with-colon-and-seq.html"
+   ],
+   "week": 2,
+   "q": "What does `length.out = n` guarantee in `seq(from, to, length.out = n)`?",
+   "a": "Exactly $n$ evenly spaced values with both end points included; the step is $(\\text{to}-\\text{from})/(n-1)$."
+  },
+  {
+   "id": "prog-sequences-with-colon-and-seq-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/sequences-with-colon-and-seq.html"
+   ],
+   "week": 2,
+   "q": "What does `seq(10, 2, by = 2)` do?",
+   "a": "It stops with the error \"wrong sign in 'by' argument\": counting down from 10 to 2 needs `by = -2`."
+  },
+  {
+   "id": "prog-summary-statistics-in-r-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/summary-statistics-in-r.html"
+   ],
+   "week": 2,
+   "q": "What divisor does `var(x)` use?",
+   "a": "$n-1$: `var()` is the sample variance $\\frac{1}{n-1}\\sum_i(x_i-\\bar x)^2$, and `sd()` is its square root."
+  },
+  {
+   "id": "prog-summary-statistics-in-r-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/summary-statistics-in-r.html"
+   ],
+   "week": 2,
+   "q": "What does `range(x)` return, and how do you get the length of the range?",
+   "a": "Two values, `c(min(x), max(x))`. The length of the range is `diff(range(x))`, or `max(x) - min(x)`."
+  },
+  {
+   "id": "prog-summary-statistics-in-r-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/summary-statistics-in-r.html"
+   ],
+   "week": 2,
+   "q": "What does `summary(x)` report for a numeric vector `x`?",
+   "a": "Minimum, first quartile, median, mean, third quartile and maximum, plus the number of `NA`s if there are any."
+  },
+  {
+   "id": "prog-summary-statistics-in-r-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/summary-statistics-in-r.html"
+   ],
+   "week": 2,
+   "q": "How do you get the 10% and 90% quantiles of `x`?",
+   "a": "`quantile(x, probs = c(0.1, 0.9))`."
+  },
+  {
+   "id": "prog-break-next-and-repeat-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/break-next-and-repeat.html"
+   ],
+   "week": 3,
+   "q": "What is the difference between `next` and `break` inside a loop?",
+   "a": "`next` ends the current pass and continues with the next pass; `break` ends the whole loop, and R continues after it."
+  },
+  {
+   "id": "prog-break-next-and-repeat-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/break-next-and-repeat.html"
+   ],
+   "week": 3,
+   "q": "In nested loops, which loop does `break` end?",
+   "a": "Only the innermost loop that contains it; the outer loop continues with its next value."
+  },
+  {
+   "id": "prog-break-next-and-repeat-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/break-next-and-repeat.html"
+   ],
+   "week": 3,
+   "q": "How does a `repeat` loop stop?",
+   "a": "Only when a `break` inside the body is executed: `repeat` has no condition of its own. Without a reachable `break` it runs forever."
+  },
+  {
+   "id": "prog-break-next-and-repeat-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/break-next-and-repeat.html"
+   ],
+   "week": 3,
+   "q": "Why can `next` placed before the counter update in a `while` loop cause an infinite loop?",
+   "a": "The skipped pass also skips the update, so the counter never moves on and the condition never becomes `FALSE`. Update the counter first."
+  },
+  {
+   "id": "prog-default-arguments-in-functions-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/default-arguments-in-functions.html"
+   ],
+   "week": 3,
+   "q": "What happens when a call leaves out an argument that has no default?",
+   "a": "R stops with an error such as `argument \"w\" is missing, with no default`, as soon as the body uses that argument."
+  },
+  {
+   "id": "prog-default-arguments-in-functions-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/default-arguments-in-functions.html"
+   ],
+   "week": 3,
+   "q": "Why is `w = NULL` a common default in a function definition?",
+   "a": "It means \"not supplied\": the body tests `is.null(w)` and handles the two cases differently, as with an ordinary mean versus a weighted mean."
+  },
+  {
+   "id": "prog-default-arguments-in-functions-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/default-arguments-in-functions.html"
+   ],
+   "week": 3,
+   "q": "For `proportion_above <- function(x, t = 0, na_rm = FALSE)`, why is `proportion_above(x, TRUE)` wrong for removing missing values?",
+   "a": "`TRUE` is matched by position to `t`, the second argument, and treated as 1. Name it: `proportion_above(x, na_rm = TRUE)`."
+  },
+  {
+   "id": "prog-for-loop-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/for-loop.html"
+   ],
+   "week": 3,
+   "q": "In `for (item in collection)`, how many times does the body run, and what does `item` hold?",
+   "a": "`length(collection)` times; `item` takes the values of the elements in order, not their positions."
+  },
+  {
+   "id": "prog-for-loop-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/for-loop.html"
+   ],
+   "week": 3,
+   "q": "Why must an accumulator such as `s <- 0` be created before a `for` loop?",
+   "a": "Created inside the loop, it would be reset to its start value on every pass."
+  },
+  {
+   "id": "prog-for-loop-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/for-loop.html"
+   ],
+   "week": 3,
+   "q": "Why is `for (i in 1:length(x))` risky when `x` may be empty, and what is safer?",
+   "a": "For an empty `x`, `1:length(x)` is `1:0`, the vector `1 0`, so the loop runs twice. `seq_along(x)` is empty and gives zero passes."
+  },
+  {
+   "id": "prog-for-loop-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/for-loop.html"
+   ],
+   "week": 3,
+   "q": "Why pre-allocate the output of a loop instead of growing it with `z <- c(z, value)`?",
+   "a": "Growing copies the whole vector on every pass, which is slow. Create `z` with its final length first, for example `rep(0, length(x))`, and fill `z[i]`."
+  },
+  {
+   "id": "prog-function-environment-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/function-environment.html"
+   ],
+   "week": 3,
+   "q": "With a global `x <- 3`, a function body assigns `x <- 5`. What is the global `x` after the call?",
+   "a": "Still 3. Assignment inside a function creates a local `x` in the call's own environment, which disappears when the call ends."
+  },
+  {
+   "id": "prog-function-environment-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/function-environment.html"
+   ],
+   "week": 3,
+   "q": "Where does R look for a name used in a function body that is neither an argument nor assigned locally?",
+   "a": "In the environment where the function was defined; for a function defined at the top level of a script that is the global environment. If the name cannot be found, the call stops with `object not found`."
+  },
+  {
+   "id": "prog-function-environment-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/function-environment.html"
+   ],
+   "week": 3,
+   "q": "How do you change a global vector `a` with a function `h` that modifies its argument?",
+   "a": "Return the new value and assign it in the caller: `a <- h(a)`. Changing the argument inside `h` only changes a local copy."
+  },
+  {
+   "id": "prog-if-else-statement-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/if-else-statement.html"
+   ],
+   "week": 3,
+   "q": "What happens with `if (x > 0)` when `x` is a vector of length 2?",
+   "a": "An error, \"the condition has length > 1\": `if` needs one logical value. Use `ifelse()` or a loop for vectors."
+  },
+  {
+   "id": "prog-if-else-statement-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/if-else-statement.html"
+   ],
+   "week": 3,
+   "q": "Why must an `is.na(x)` test come before `x > 0` in an `if` / `else if` chain?",
+   "a": "For a missing `x`, `x > 0` is `NA`, and `if` with an `NA` condition stops with \"missing value where TRUE/FALSE needed\"."
+  },
+  {
+   "id": "prog-if-else-statement-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/if-else-statement.html"
+   ],
+   "week": 3,
+   "q": "In an `if` / `else if` / `else` chain, which blocks run?",
+   "a": "Only the first block whose condition is `TRUE`, or the final `else` block if none is; later conditions are not evaluated."
+  },
+  {
+   "id": "prog-if-else-statement-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/if-else-statement.html"
+   ],
+   "week": 3,
+   "q": "When typing at the top level of a script, where must `else` be written?",
+   "a": "On the same line as the closing brace of the `if` block, as `} else {`. On a new line, R thinks the statement has already ended."
+  },
+  {
+   "id": "prog-ifelse-function-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/ifelse-function.html"
+   ],
+   "week": 3,
+   "q": "What does `ifelse(test, yes, no)` return?",
+   "a": "A vector of length `length(test)`: element $i$ is `yes[i]` where `test[i]` is `TRUE`, `no[i]` where it is `FALSE`, and `NA` where it is `NA`."
+  },
+  {
+   "id": "prog-ifelse-function-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/ifelse-function.html"
+   ],
+   "week": 3,
+   "q": "Why does `ifelse(x >= 0, sqrt(x), NA)` warn \"NaNs produced\" for `x <- c(4, -1, 9)`?",
+   "a": "Both `yes` and `no` are evaluated in full, so `sqrt(-1)` is computed even though that element is not used."
+  },
+  {
+   "id": "prog-ifelse-function-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/ifelse-function.html"
+   ],
+   "week": 3,
+   "q": "How do you handle three cases element by element with `ifelse()`?",
+   "a": "Nest a second call: `ifelse(t1, a, ifelse(t2, b, c))`. The tests are applied in order, like an `else if` chain."
+  },
+  {
+   "id": "prog-loops-versus-vectorization-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/loops-versus-vectorization.html"
+   ],
+   "week": 3,
+   "q": "When is a loop a better tool than a vectorized call?",
+   "a": "When each step depends on the previous one in a way no built-in function covers, or when the number of steps is not known in advance."
+  },
+  {
+   "id": "prog-loops-versus-vectorization-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/loops-versus-vectorization.html"
+   ],
+   "week": 3,
+   "q": "What does `lapply(X, FUN)` return?",
+   "a": "A list with one result of `FUN` per element of `X`. It shortens the code but is not automatically faster than a loop."
+  },
+  {
+   "id": "prog-recursive-function-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/recursive-function.html"
+   ],
+   "week": 3,
+   "q": "Which two parts does a recursive function need?",
+   "a": "A base case that returns an answer directly, without a further call, and a recursive case that calls the function on an input closer to the base case."
+  },
+  {
+   "id": "prog-recursive-function-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/recursive-function.html"
+   ],
+   "week": 3,
+   "q": "A recursive function calls itself with `k - 1` until its base case. Why is the base case `k <= 0` safer than `k == 0`?",
+   "a": "A negative or non-integer input never reaches `k == 0`, so the calls never stop until R refuses to nest more calls and gives an error."
+  },
+  {
+   "id": "prog-recursive-function-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/recursive-function.html"
+   ],
+   "week": 3,
+   "q": "The body of a recursive function `tri(k)` is `if (k <= 0) 0` followed by the line `k + tri(k - 1)`, without `else` or `return()`. Why does `tri(3)` never stop?",
+   "a": "The 0 is computed and thrown away; R continues with the recursive line in every call, so the base case never ends the recursion."
+  },
+  {
+   "id": "prog-return-values-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/return-values.html"
+   ],
+   "week": 3,
+   "q": "What does a function return if its body contains no `return()`?",
+   "a": "The value of the last expression it evaluated."
+  },
+  {
+   "id": "prog-return-values-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/return-values.html"
+   ],
+   "week": 3,
+   "q": "Why does calling a function whose last line is `outf <- out` show nothing at the console?",
+   "a": "The value of a final assignment is returned invisibly: storing the result works, but it is not displayed. End with `out` or `return(out)`."
+  },
+  {
+   "id": "prog-return-values-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/return-values.html"
+   ],
+   "week": 3,
+   "q": "How can a function hand back several results?",
+   "a": "A function returns exactly one object, so combine the results into one vector or a named list."
+  },
+  {
+   "id": "prog-return-values-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/return-values.html"
+   ],
+   "week": 3,
+   "q": "What happens to code after `return(out)` in a function body?",
+   "a": "It does not run: `return()` exits the function immediately."
+  },
+  {
+   "id": "prog-while-loop-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/while-loop.html"
+   ],
+   "week": 3,
+   "q": "How many times does the body of a `while` loop run if its condition is `FALSE` at the start?",
+   "a": "Zero times: the condition is checked before every pass."
+  },
+  {
+   "id": "prog-while-loop-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/while-loop.html"
+   ],
+   "week": 3,
+   "q": "Why does a `while (diff > tol)` loop need a line such as `diff <- 100` before it?",
+   "a": "Every object in the condition must exist before the loop starts; an artificial value larger than `tol` lets the first pass run."
+  },
+  {
+   "id": "prog-while-loop-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/while-loop.html"
+   ],
+   "week": 3,
+   "q": "What happens if the body of a `while` loop never changes the objects in its condition?",
+   "a": "The condition never becomes `FALSE` and the loop runs forever. A cap such as `iter < iterMax` guards against this."
+  },
+  {
+   "id": "prog-while-loop-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/while-loop.html"
+   ],
+   "week": 3,
+   "q": "A loop with condition `diff > tol & iter < iterMax` has stopped. How do you tell why?",
+   "a": "Check `diff <= tol`: `TRUE` means it converged, otherwise it stopped at the cap of `iterMax` passes."
+  },
+  {
+   "id": "prog-writing-functions-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/writing-functions.html"
+   ],
+   "week": 3,
+   "q": "What does the error `could not find function \"own_mean\"` mean for a function you wrote yourself?",
+   "a": "The definition `own_mean <- function(...) {...}` has not been run in this session; a function exists only after its definition is run."
+  },
+  {
+   "id": "prog-writing-functions-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/writing-functions.html"
+   ],
+   "week": 3,
+   "q": "Why should you not name your own function `sum`?",
+   "a": "Your object hides the built-in `sum()` until it is removed."
+  },
+  {
+   "id": "prog-writing-functions-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/writing-functions.html"
+   ],
+   "week": 3,
+   "q": "What do `formals(f)` and `body(f)` return for a function `f`?",
+   "a": "`formals(f)` gives its arguments, `body(f)` its code."
+  },
+  {
+   "id": "prog-dplyr-verbs-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/dplyr-verbs.html"
+   ],
+   "week": 4,
+   "q": "What is the difference between `filter()` and `select()` in dplyr?",
+   "a": "`filter()` keeps the rows for which a condition is `TRUE`; `select()` keeps the named columns."
+  },
+  {
+   "id": "prog-dplyr-verbs-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/dplyr-verbs.html"
+   ],
+   "week": 4,
+   "q": "Why does `filter(Year = 2021)` fail?",
+   "a": "A single `=` makes `Year` an argument name, not a comparison; dplyr stops with an error. Write `filter(Year == 2021)`."
+  },
+  {
+   "id": "prog-dplyr-verbs-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/dplyr-verbs.html"
+   ],
+   "week": 4,
+   "q": "How does `case_when()` choose the value for a row?",
+   "a": "It checks the conditions from top to bottom and the first true one decides; a last line `TRUE ~ value` catches all remaining rows."
+  },
+  {
+   "id": "prog-dplyr-verbs-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/dplyr-verbs.html"
+   ],
+   "week": 4,
+   "q": "What does `filter()` do with a row where the condition evaluates to `NA`?",
+   "a": "It drops the row. Base R logical subsetting would instead return a row full of `NA`."
+  },
+  {
+   "id": "prog-ggplot2-geoms-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/ggplot2-geoms.html"
+   ],
+   "week": 4,
+   "q": "Which geom shows the distribution of one numeric variable, and which mapping does it need?",
+   "a": "`geom_histogram()` with only `aes(x = num)`. Set `binwidth` or `bins`; otherwise 30 bins are used and a message is printed."
+  },
+  {
+   "id": "prog-ggplot2-geoms-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/ggplot2-geoms.html"
+   ],
+   "week": 4,
+   "q": "Which geom compares the distribution of a numeric variable between groups?",
+   "a": "`geom_boxplot()` with `aes(x = group, y = num)`."
+  },
+  {
+   "id": "prog-ggplot2-geoms-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/ggplot2-geoms.html"
+   ],
+   "week": 4,
+   "q": "Why does `geom_line()` draw one zigzag line for data with several series, and how do you fix it?",
+   "a": "All rows form one group, connected in order of x. Map the series to `color` or `group` in `aes()` to draw one line per series."
+  },
+  {
+   "id": "prog-ggplot2-geoms-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/ggplot2-geoms.html"
+   ],
+   "week": 4,
+   "q": "What do the box, the middle line and the whiskers of a ggplot2 box plot show?",
+   "a": "The box runs from the first to the third quartile with a line at the median; each whisker reaches the most extreme value at most 1.5 box lengths beyond the box, and values further out are drawn as points."
+  },
+  {
+   "id": "prog-ggplot2-grammar-of-graphics-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/ggplot2-grammar-of-graphics.html"
+   ],
+   "week": 4,
+   "q": "What is the difference between writing `color` inside `aes()` and outside it?",
+   "a": "Inside `aes()` the colour is mapped to data and gets a legend; outside, as in `color = \"red3\"`, it is one fixed setting for the whole layer, without a legend."
+  },
+  {
+   "id": "prog-ggplot2-grammar-of-graphics-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/ggplot2-grammar-of-graphics.html"
+   ],
+   "week": 4,
+   "q": "What is the difference between mappings in `ggplot(df, aes(...))` and in a `geom_point(aes(...))`?",
+   "a": "Mappings in `ggplot()` are inherited by every layer; mappings in a geom apply only to that layer."
+  },
+  {
+   "id": "prog-ggplot2-grammar-of-graphics-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/ggplot2-grammar-of-graphics.html"
+   ],
+   "week": 4,
+   "q": "Why does a line that starts with `+ geom_point(...)` give an error?",
+   "a": "The previous line was already complete, so R ended the command there. The `+` must stand at the end of a line, not at the start of the next."
+  },
+  {
+   "id": "prog-grouped-summaries-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/grouped-summaries.html"
+   ],
+   "week": 4,
+   "q": "What does `df %>% group_by(g) %>% summarise(m = mean(x))` return?",
+   "a": "One row per group of `g`, with the grouping column and the summary column `m`."
+  },
+  {
+   "id": "prog-grouped-summaries-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/grouped-summaries.html"
+   ],
+   "week": 4,
+   "q": "What is `count(g)` a shortcut for?",
+   "a": "`group_by(g) %>% summarise(n = n()) %>% ungroup()`: the number of rows per group."
+  },
+  {
+   "id": "prog-grouped-summaries-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/grouped-summaries.html"
+   ],
+   "week": 4,
+   "q": "After `group_by(Country, Year) %>% summarise(...)`, why does a second `summarise()` give one row per country instead of one overall row?",
+   "a": "`summarise()` drops only the last grouping variable, so the result is still grouped by `Country`. Put `ungroup()` between the two calls to summarise the whole table."
+  },
+  {
+   "id": "prog-grouped-summaries-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/grouped-summaries.html"
+   ],
+   "week": 4,
+   "q": "What does `sum(x, na.rm = TRUE)` give for a group in which every value is missing?",
+   "a": "0, which is not a real zero but an absence of data; `mean(x, na.rm = TRUE)` gives `NaN` (not a number) there."
+  },
+  {
+   "id": "prog-pipe-operator-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/pipe-operator.html"
+   ],
+   "week": 4,
+   "q": "Which call does `x %>% f(y)` stand for?",
+   "a": "`f(x, y)`: the piped value always becomes the first argument."
+  },
+  {
+   "id": "prog-pipe-operator-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/pipe-operator.html"
+   ],
+   "week": 4,
+   "q": "Write `length(unique(pull(co2, Country)))` as a pipe chain.",
+   "a": "`co2 %>% pull(Country) %>% unique() %>% length()`, read from left to right."
+  },
+  {
+   "id": "prog-pipe-operator-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/pipe-operator.html"
+   ],
+   "week": 4,
+   "q": "How do `x %>% length` and `x |> length` differ?",
+   "a": "With `%>%` the parentheses of a call without further arguments may be left out; the built-in `|>` needs a call, `x |> length()`, so `x |> length` is an error."
+  },
+  {
+   "id": "prog-pipe-operator-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/pipe-operator.html"
+   ],
+   "week": 4,
+   "q": "Why is a line that starts with `%>%` a syntax error?",
+   "a": "The previous line was already a complete command; the pipe must end the line that continues, not start the next one."
+  },
+  {
+   "id": "prog-relational-joins-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/relational-joins.html"
+   ],
+   "week": 4,
+   "q": "Which rows does `left_join(x, y, by = ...)` keep?",
+   "a": "All rows of `x`; the columns from `y` are `NA` where `y` has no match. Rows that occur only in `y` are not added."
+  },
+  {
+   "id": "prog-relational-joins-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/relational-joins.html"
+   ],
+   "week": 4,
+   "q": "In set terms, which keys do `inner_join()` and `full_join()` keep?",
+   "a": "`inner_join()` keeps the intersection of the two key sets, `full_join()` their union, with `NA` on the missing side."
+  },
+  {
+   "id": "prog-relational-joins-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/relational-joins.html"
+   ],
+   "week": 4,
+   "q": "What goes wrong when two tables with several years per country are joined by `Country` alone?",
+   "a": "Every year of one table is matched with every year of the other, so rows multiply and `Year` appears twice as `Year.x` and `Year.y`. Join by `c(\"Country\", \"Year\")`."
+  },
+  {
+   "id": "prog-tibble-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/tibble.html"
+   ],
+   "week": 4,
+   "q": "For a tibble `co2`, what does `co2[, \"Year\"]` return?",
+   "a": "A one-column tibble, not a vector. Use `co2[[\"Year\"]]` for the column as a vector."
+  },
+  {
+   "id": "prog-tibble-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/tibble.html"
+   ],
+   "week": 4,
+   "q": "What does the header of a printed tibble tell you that a printed data frame does not?",
+   "a": "The size of the table, such as `# A tibble: 6 × 5`, and the type of every column, such as `<chr>` or `<dbl>`."
+  },
+  {
+   "id": "prog-tibble-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/tibble.html"
+   ],
+   "week": 4,
+   "q": "After `library(tidyverse)`, why does `filter` refer to the dplyr function, and how do you choose a version explicitly?",
+   "a": "The package attached later wins a name clash. `dplyr::filter()` always calls the dplyr version."
+  },
+  {
+   "id": "prog-tidy-data-and-pivoting-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/tidy-data-and-pivoting.html"
+   ],
+   "week": 4,
+   "q": "In `pivot_longer(cols = Transport:Waste, names_to = \"Sector\", values_to = \"Emissions\")`, what do `names_to` and `values_to` do?",
+   "a": "`names_to` names the new column that receives the old column names; `values_to` names the new column that receives their values."
+  },
+  {
+   "id": "prog-tidy-data-and-pivoting-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/tidy-data-and-pivoting.html"
+   ],
+   "week": 4,
+   "q": "How many rows does `pivot_longer()` give when it stacks $k$ columns of a table with $r$ rows?",
+   "a": "$r\\cdot k$, or fewer only if `values_drop_na = TRUE` is set."
+  },
+  {
+   "id": "prog-tidy-data-and-pivoting-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/tidy-data-and-pivoting.html"
+   ],
+   "week": 4,
+   "q": "Why can `pivot_wider()` return a table full of `NA` when extra columns are left in?",
+   "a": "Every column other than `names_from` and `values_from` identifies the rows, so a leftover column that differs between rows stops them being merged. Select the identifying columns first."
+  },
+  {
+   "id": "prog-tidy-data-and-pivoting-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/tidy-data-and-pivoting.html"
+   ],
+   "week": 4,
+   "q": "When is a table tidy?",
+   "a": "When every variable is a column, every observation a row and every value a cell."
+  },
+  {
+   "id": "prog-checking-distributions-by-simulation-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/checking-distributions-by-simulation.html"
+   ],
+   "week": 5,
+   "q": "How do you draw a ggplot2 histogram on the density scale, and why is that needed before adding a density curve?",
+   "a": "`geom_histogram(aes(y = after_stat(density)))`. The bars then have total area one, like the density; on the count scale the curve lies flat along the axis."
+  },
+  {
+   "id": "prog-checking-distributions-by-simulation-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/checking-distributions-by-simulation.html"
+   ],
+   "week": 5,
+   "q": "How do you check simulated draws of a discrete distribution against its exact probabilities?",
+   "a": "Compare the relative frequencies `prop.table(table(draws))` with the `d` function, such as `dbinom()`, evaluated at the same values."
+  },
+  {
+   "id": "prog-checking-distributions-by-simulation-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/checking-distributions-by-simulation.html"
+   ],
+   "week": 5,
+   "q": "Why can `prop.table(table(x))` fail to line up with `dbinom(0:10, size = 10, prob = 0.6)`, and how do you fix it?",
+   "a": "`table()` lists only values that occurred, so a value never drawn is missing. Use `table(factor(x, levels = 0:10))`."
+  },
+  {
+   "id": "prog-distribution-functions-rdpq-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/distribution-functions-rdpq.html"
+   ],
+   "week": 5,
+   "q": "What do the prefixes `d`, `p`, `q` and `r` of distribution functions such as `dnorm()` return?",
+   "a": "For a random variable $X$ with that distribution: `d` gives the density or the probability $\\mathbb{P}(X=x)$, `p` the cumulative probability $\\mathbb{P}(X\\leq x)$, `q` the quantile for a given probability, and `r` random draws."
+  },
+  {
+   "id": "prog-distribution-functions-rdpq-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/distribution-functions-rdpq.html"
+   ],
+   "week": 5,
+   "q": "For a Poisson count $X$ with mean 12, which call gives $\\mathbb{P}(X<9)$?",
+   "a": "`ppois(8, lambda = 12)`, because $\\mathbb{P}(X<9)=\\mathbb{P}(X\\leq8)$ for a count."
+  },
+  {
+   "id": "prog-distribution-functions-rdpq-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/distribution-functions-rdpq.html"
+   ],
+   "week": 5,
+   "q": "How do you draw `n` values from a normal distribution with mean 2 and variance 9?",
+   "a": "`rnorm(n, mean = 2, sd = 3)`: the normal functions take the standard deviation, not the variance."
+  },
+  {
+   "id": "prog-distribution-functions-rdpq-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/distribution-functions-rdpq.html"
+   ],
+   "week": 5,
+   "q": "Why can `dnorm(0, mean = 0, sd = 0.1)` be larger than 1?",
+   "a": "A density is a height, not a probability; a narrow normal density is tall, here about 3.99 at the mean."
+  },
+  {
+   "id": "prog-matrix-algebra-in-r-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/matrix-algebra-in-r.html"
+   ],
+   "week": 5,
+   "q": "What is the difference between `A %*% B` and `A * B` for matrices?",
+   "a": "`%*%` is the matrix product, defined when `ncol(A) == nrow(B)`. `*` multiplies entry by entry and needs equal dimensions."
+  },
+  {
+   "id": "prog-matrix-algebra-in-r-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/matrix-algebra-in-r.html"
+   ],
+   "week": 5,
+   "q": "For a $3\\times3$ matrix `A` and `x <- c(1, 2, 3)`, what does `A * x` compute?",
+   "a": "It recycles `x` down the columns, multiplying row $i$ of `A` by `x[i]`, and returns a matrix, without warning. The product $\\boldsymbol{A}\\boldsymbol{x}$ needs `A %*% x`."
+  },
+  {
+   "id": "prog-matrix-algebra-in-r-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/matrix-algebra-in-r.html"
+   ],
+   "week": 5,
+   "q": "What does `diag(4)` return?",
+   "a": "The $4\\times4$ identity matrix: a single number is read as a size. `diag(c(1, 2, 3))` would give a diagonal matrix."
+  },
+  {
+   "id": "prog-matrix-algebra-in-r-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/matrix-algebra-in-r.html"
+   ],
+   "week": 5,
+   "q": "Why can `det(B) == -3` be `FALSE` although R prints `det(B)` as `-3`?",
+   "a": "The determinant is computed in floating-point arithmetic and stored as something like $-2.9999999999999969$. Compare rounded values instead."
+  },
+  {
+   "id": "prog-monte-carlo-simulation-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/monte-carlo-simulation.html"
+   ],
+   "week": 5,
+   "q": "How does a Monte Carlo simulation estimate the probability of an event $A$?",
+   "a": "Repeat the random experiment $N$ times independently and take the relative frequency of $A$, the number of repetitions in which $A$ occurs divided by $N$. In R this is `mean()` of the logical vector of outcomes."
+  },
+  {
+   "id": "prog-monte-carlo-simulation-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/monte-carlo-simulation.html"
+   ],
+   "week": 5,
+   "q": "A Monte Carlo estimate $\\hat{p}$ of a probability $p$ is the relative frequency in $N$ independent repetitions. How does its typical error depend on $N$?",
+   "a": "Its standard deviation is $\\sqrt{p(1-p)/N}$, so the error shrinks like $1/\\sqrt{N}$: quadrupling $N$ halves it."
+  },
+  {
+   "id": "prog-monte-carlo-simulation-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/monte-carlo-simulation.html"
+   ],
+   "week": 5,
+   "q": "Why does `replicate(B, one)` with `one <- sum(sample(bag, 3) == \"red\")` not simulate anything?",
+   "a": "`one` is a single stored number, so `replicate()` copies it $B$ times. The random call must be inside the expression, as in `replicate(B, sum(sample(bag, 3) == \"red\"))`."
+  },
+  {
+   "id": "prog-multivariate-optimization-with-optim-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/multivariate-optimization-with-optim.html"
+   ],
+   "week": 5,
+   "q": "How must the objective `fn` passed to `optim()` be written?",
+   "a": "It takes the whole parameter vector as its first argument and returns a single number; unpack it inside with `par[1]`, `par[2]`. A `function(x, y)` gives an error."
+  },
+  {
+   "id": "prog-multivariate-optimization-with-optim-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/multivariate-optimization-with-optim.html"
+   ],
+   "week": 5,
+   "q": "What does a component `convergence` equal to 0 in the result of `optim()` mean?",
+   "a": "Only that the algorithm stopped normally. It does not guarantee a global minimum; with several local minima the starting value decides which is found."
+  },
+  {
+   "id": "prog-multivariate-optimization-with-optim-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/multivariate-optimization-with-optim.html"
+   ],
+   "week": 5,
+   "q": "How do you maximize a function with `optim()`?",
+   "a": "Set `control = list(fnscale = -1)`, or minimize $-f$. With `fnscale = -1` the reported value is the maximum of $f$ itself."
+  },
+  {
+   "id": "prog-one-dimensional-optimization-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/one-dimensional-optimization.html"
+   ],
+   "week": 5,
+   "q": "In the result of `optimize(f, c(a, b))`, what are the components `minimum` and `objective`?",
+   "a": "`minimum` is the location $x^*$ found, `objective` the function value $f(x^*)$."
+  },
+  {
+   "id": "prog-one-dimensional-optimization-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/one-dimensional-optimization.html"
+   ],
+   "week": 5,
+   "q": "What does `optimize()` do if the true minimum lies outside the search interval?",
+   "a": "It never looks outside the interval and returns a point near the boundary; for $(x-3)^2+1$ on $[5,10]$ it returns about 5."
+  },
+  {
+   "id": "prog-one-dimensional-optimization-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/one-dimensional-optimization.html"
+   ],
+   "week": 5,
+   "q": "When can `optimize()` return a local rather than the global minimum, and what helps?",
+   "a": "When the interval holds several local minima. Plot the function first and shrink the interval around the dip you want."
+  },
+  {
+   "id": "prog-one-dimensional-optimization-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/one-dimensional-optimization.html"
+   ],
+   "week": 5,
+   "q": "How do you pass an extra parameter `a` to the objective function of `optimize()`?",
+   "a": "By name after the interval, as in `optimize(h, c(-10, 10), a = 5)`; the first argument of `h` must be the variable being optimized."
+  },
+  {
+   "id": "prog-random-sampling-with-sample-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/random-sampling-with-sample.html"
+   ],
+   "week": 5,
+   "q": "What does `sample(x)` return with no other arguments?",
+   "a": "A random permutation of `x`."
+  },
+  {
+   "id": "prog-random-sampling-with-sample-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/random-sampling-with-sample.html"
+   ],
+   "week": 5,
+   "q": "What happens with `sample(bag, size = 10)` when `bag` has nine elements?",
+   "a": "An error: R cannot take a sample larger than the population when `replace = FALSE`, the default. Add `replace = TRUE`."
+  },
+  {
+   "id": "prog-random-sampling-with-sample-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/random-sampling-with-sample.html"
+   ],
+   "week": 5,
+   "q": "What does `sample(c(10), size = 3)` draw from?",
+   "a": "From `1:10`: a single positive number $n$ is read as the population `1:n`, not as a one-element vector."
+  },
+  {
+   "id": "prog-random-sampling-with-sample-4",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/random-sampling-with-sample.html"
+   ],
+   "week": 5,
+   "q": "What does `prob = c(7, 3)` do in `sample(c(\"red\", \"blue\"), 5000, replace = TRUE, prob = c(7, 3))`?",
+   "a": "It gives the weights, which R rescales to sum to one: red has probability 0.7 and blue 0.3 on each draw."
+  },
+  {
+   "id": "prog-random-seed-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/random-seed.html"
+   ],
+   "week": 5,
+   "q": "What does `set.seed(123)` guarantee?",
+   "a": "The same random-number calls, made in the same order with the same generator settings, give exactly the same results every time."
+  },
+  {
+   "id": "prog-random-seed-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/random-seed.html"
+   ],
+   "week": 5,
+   "q": "After `set.seed(123)`, why do two consecutive calls `sample(1:10, size = 5)` give different draws?",
+   "a": "Each random call moves the stream forward; the second call continues where the first stopped."
+  },
+  {
+   "id": "prog-random-seed-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/random-seed.html"
+   ],
+   "week": 5,
+   "q": "What goes wrong if `set.seed()` is called inside a loop or inside `replicate()`?",
+   "a": "Every repetition restarts the same stream and gives the same outcome, so many experiments become one copied. Set the seed once, at the top."
+  },
+  {
+   "id": "prog-solving-linear-systems-in-r-1",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/solving-linear-systems-in-r.html"
+   ],
+   "week": 5,
+   "q": "Which call solves $\\boldsymbol{A}\\boldsymbol{\\theta}=\\boldsymbol{b}$ in R, and why is it preferred to `solve(A) %*% b`?",
+   "a": "`solve(A, b)`. It returns the solution as a vector without computing the inverse $\\boldsymbol{A}^{-1}$, which is never needed by itself."
+  },
+  {
+   "id": "prog-solving-linear-systems-in-r-2",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/solving-linear-systems-in-r.html"
+   ],
+   "week": 5,
+   "q": "What does `solve(A, b)` do when `A` is singular?",
+   "a": "It stops with an error such as \"system is exactly singular\" or \"computationally singular\" instead of returning an answer."
+  },
+  {
+   "id": "prog-solving-linear-systems-in-r-3",
+   "concepts": [
+    "Year-1/1b-Programming-for-EOR/solving-linear-systems-in-r.html"
+   ],
+   "week": 5,
+   "q": "Why can `matrix(c(1, 2, 3, 4), nrow = 2)` solve the wrong system for $x+2y=5$, $3x+4y=6$?",
+   "a": "`matrix()` fills column by column, so the equations end up in the columns and R solves the transposed system without warning. Use `byrow = TRUE` or `rbind()`."
+  }
+ ]
+}

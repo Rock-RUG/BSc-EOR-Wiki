@@ -1,0 +1,2044 @@
+{
+ "schemaVersion": 1,
+ "course": "Year-2/1b-Math-VI-Convexity-and-Optimization",
+ "cards": [
+  {
+   "id": "m6co-continuity-of-convex-functions-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/continuity-of-convex-functions.html"
+   ],
+   "week": 1,
+   "q": "State the continuity theorem for convex functions on a subset of $\\mathbb{R}^n$.",
+   "a": "Let $D\\subseteq\\mathbb{R}^n$ be a convex set and $f\\colon D\\to\\mathbb{R}$ a convex function. Then $f$ is continuous at every point of the interior $\\operatorname{Int}(D)$. The same holds for concave functions, since $-f$ is then convex."
+  },
+  {
+   "id": "m6co-continuity-of-convex-functions-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/continuity-of-convex-functions.html"
+   ],
+   "week": 1,
+   "q": "What kind of discontinuity can a convex function on $[0,3]$ have at the endpoint $3$?",
+   "a": "Only a jump up. Convexity gives continuity at interior points only: $f(x)=x^2$ on $[0,3)$ with $f(3)=10$ is even strictly convex but jumps up at $3$. A jump down at the endpoint, for example $f(3)=8$, breaks convexity."
+  },
+  {
+   "id": "m6co-continuity-of-convex-functions-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/continuity-of-convex-functions.html"
+   ],
+   "week": 1,
+   "q": "A convex function on an open interval is continuous. Give an example showing that it need not be differentiable.",
+   "a": "$f(x)=|x|$ is convex and continuous on $\\mathbb{R}$ but has a corner at $0$, where it is not differentiable. Convexity gives continuity, not differentiability."
+  },
+  {
+   "id": "m6co-convex-combination-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-combination.html"
+   ],
+   "week": 1,
+   "q": "Let $\\boldsymbol{x}_1,\\dots,\\boldsymbol{x}_m\\in\\mathbb{R}^n$. When is $\\sum_{k=1}^{m}\\lambda_k\\boldsymbol{x}_k$ a convex combination of these points?",
+   "a": "When all weights are nonnegative, $\\lambda_k\\geq0$ for $k=1,\\dots,m$, and they sum to one, $\\sum_{k=1}^{m}\\lambda_k=1$."
+  },
+  {
+   "id": "m6co-convex-combination-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-combination.html"
+   ],
+   "week": 1,
+   "q": "Three points $\\boldsymbol{x}_1,\\boldsymbol{x}_2,\\boldsymbol{x}_3\\in\\mathbb{R}^2$ do not lie on one line. Which set do the combinations $\\sum_{k}\\lambda_k\\boldsymbol{x}_k$ with $\\sum_{k}\\lambda_k=1$ fill if negative weights are allowed, and which if all $\\lambda_k\\geq0$?",
+   "a": "With negative weights allowed (affine combinations) they fill all of $\\mathbb{R}^2$; with $\\lambda_k\\geq0$ (convex combinations) only the filled triangle with corners $\\boldsymbol{x}_1,\\boldsymbol{x}_2,\\boldsymbol{x}_3$."
+  },
+  {
+   "id": "m6co-convex-combination-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-combination.html"
+   ],
+   "week": 1,
+   "q": "Characterize convexity of a nonempty set $V\\subseteq\\mathbb{R}^n$ by convex combinations of $m$ points.",
+   "a": "$V$ is convex if and only if, for every $m\\geq1$, every convex combination of $m$ points of $V$ lies in $V$. The proof is by induction on $m$, peeling off one point at a time."
+  },
+  {
+   "id": "m6co-convex-combination-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-combination.html"
+   ],
+   "week": 1,
+   "q": "Show that a set $V\\subseteq\\mathbb{R}^2$ need not be convex even if, for one fixed point $\\boldsymbol{p}\\in V$, every convex combination of $\\boldsymbol{p}$ with a point of $V$ lies in $V$.",
+   "a": "The union of the two coordinate axes in $\\mathbb{R}^2$ with $\\boldsymbol{p}=\\boldsymbol{0}$ passes this test, yet $\\tfrac{1}{2}(1,0)+\\tfrac{1}{2}(0,1)=(\\tfrac{1}{2},\\tfrac{1}{2})$ is not in it."
+  },
+  {
+   "id": "m6co-convex-hull-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-hull.html"
+   ],
+   "week": 1,
+   "q": "Define the convex hull $\\operatorname{Conv}(V)$ of a set $V\\subseteq\\mathbb{R}^n$.",
+   "a": "The intersection of all convex sets $S\\subseteq\\mathbb{R}^n$ that contain $V$. It is the smallest convex set containing $V$: it is convex, contains $V$, and lies in every convex set that contains $V$."
+  },
+  {
+   "id": "m6co-convex-hull-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-hull.html"
+   ],
+   "week": 1,
+   "q": "Describe the convex hull $\\operatorname{Conv}(V)$ of a nonempty set $V\\subseteq\\mathbb{R}^n$ in terms of convex combinations.",
+   "a": "$\\operatorname{Conv}(V)$ is the set of all convex combinations $\\sum_{k=1}^{m}\\lambda_k\\boldsymbol{x}_k$ of finitely many points $\\boldsymbol{x}_k\\in V$, with $m\\geq1$, $\\lambda_k\\geq0$ and $\\sum_{k=1}^{m}\\lambda_k=1$."
+  },
+  {
+   "id": "m6co-convex-hull-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-hull.html"
+   ],
+   "week": 1,
+   "q": "How can you show that a point $\\boldsymbol{p}$ does not lie in the convex hull $\\operatorname{Conv}(V)$ of a set $V$?",
+   "a": "Find one convex set, for example a halfspace, that contains $V$ but not $\\boldsymbol{p}$. Since $\\operatorname{Conv}(V)$ lies in every convex set containing $V$, it cannot contain $\\boldsymbol{p}$."
+  },
+  {
+   "id": "m6co-convex-hull-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-hull.html"
+   ],
+   "week": 1,
+   "q": "Show that the convex hull of a closed set need not be closed.",
+   "a": "$V=\\{(0,0)\\}\\cup\\{(t,1)\\colon t\\in\\mathbb{R}\\}$ is closed, but its convex hull $\\{(0,0)\\}\\cup\\{\\boldsymbol{x}\\in\\mathbb{R}^2\\colon0<x_2\\leq1\\}$ contains the points $(1,\\tfrac{1}{k})$ and not their limit $(1,0)$."
+  },
+  {
+   "id": "m6co-epigraph-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/epigraph.html"
+   ],
+   "week": 1,
+   "q": "Define the epigraph $\\operatorname{Epi}(f)$ of a function $f\\colon D\\to\\mathbb{R}$ with $D\\subseteq\\mathbb{R}^n$.",
+   "a": "$\\operatorname{Epi}(f)=\\{(\\boldsymbol{x},y)\\in\\mathbb{R}^n\\times\\mathbb{R}\\colon\\boldsymbol{x}\\in D,\\ y\\geq f(\\boldsymbol{x})\\}$: the points of the graph of $f$ and all points above them."
+  },
+  {
+   "id": "m6co-epigraph-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/epigraph.html"
+   ],
+   "week": 1,
+   "q": "Let $D\\subseteq\\mathbb{R}^n$ be convex and $f\\colon D\\to\\mathbb{R}$. How is convexity of $f$ related to its epigraph $\\operatorname{Epi}(f)=\\{(\\boldsymbol{x},y)\\colon\\boldsymbol{x}\\in D,\\ y\\geq f(\\boldsymbol{x})\\}$?",
+   "a": "$f$ is a convex function if and only if $\\operatorname{Epi}(f)$ is a convex set."
+  },
+  {
+   "id": "m6co-epigraph-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/epigraph.html"
+   ],
+   "week": 1,
+   "q": "Use epigraphs (the sets of points on or above a graph) to show that the maximum of finitely many convex functions $f_1,\\dots,f_N$ on a convex set is convex.",
+   "a": "$\\operatorname{Epi}(\\max\\{f_1,\\dots,f_N\\})=\\bigcap_{k=1}^{N}\\operatorname{Epi}(f_k)$, an intersection of convex sets, hence convex. A function on a convex set with convex epigraph is convex."
+  },
+  {
+   "id": "m6co-epigraph-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/epigraph.html"
+   ],
+   "week": 1,
+   "q": "Let $V\\subseteq\\mathbb{R}^n\\times\\mathbb{R}$ be convex with projection $D$ onto $\\mathbb{R}^n$. How do you obtain a convex function on $D$ from $V$, and under which condition?",
+   "a": "Take $f(\\boldsymbol{x})=\\inf\\{y\\in\\mathbb{R}\\colon(\\boldsymbol{x},y)\\in V\\}$, the lowest height of $V$ above $\\boldsymbol{x}$. It is a convex function on $D$ provided this infimum is $>-\\infty$ for every $\\boldsymbol{x}\\in D$."
+  },
+  {
+   "id": "m6co-halfspace-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/halfspace.html"
+   ],
+   "week": 1,
+   "q": "Let $\\boldsymbol{a}\\in\\mathbb{R}^n\\setminus\\{\\boldsymbol{0}\\}$ and $b\\in\\mathbb{R}$. Which sets are the closed and the strict halfspaces determined by $\\boldsymbol{a}$ and $b$?",
+   "a": "Closed: $\\{\\boldsymbol{x}\\colon\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\leq b\\}$ and $\\{\\boldsymbol{x}\\colon\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\geq b\\}$. Strict (open): $\\{\\boldsymbol{x}\\colon\\boldsymbol{a}^{\\top}\\boldsymbol{x}<b\\}$ and $\\{\\boldsymbol{x}\\colon\\boldsymbol{a}^{\\top}\\boldsymbol{x}>b\\}$. They are the sides of the hyperplane $\\boldsymbol{a}^{\\top}\\boldsymbol{x}=b$."
+  },
+  {
+   "id": "m6co-halfspace-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/halfspace.html"
+   ],
+   "week": 1,
+   "q": "Into which side of the hyperplane $H=\\{\\boldsymbol{x}\\in\\mathbb{R}^n\\colon\\boldsymbol{a}^{\\top}\\boldsymbol{x}=b\\}$, $\\boldsymbol{a}\\neq\\boldsymbol{0}$, does the normal vector $\\boldsymbol{a}$ point, and why?",
+   "a": "Into $\\{\\boldsymbol{a}^{\\top}\\boldsymbol{x}>b\\}$, away from $\\{\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\leq b\\}$: for $\\boldsymbol{x}\\in H$ and $t>0$, $\\boldsymbol{a}^{\\top}(\\boldsymbol{x}+t\\boldsymbol{a})=b+t\\lVert\\boldsymbol{a}\\rVert^2>b$."
+  },
+  {
+   "id": "m6co-halfspace-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/halfspace.html"
+   ],
+   "week": 1,
+   "q": "Why does the definition of a halfspace $\\{\\boldsymbol{x}\\in\\mathbb{R}^n\\colon\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\leq b\\}$ require $\\boldsymbol{a}\\neq\\boldsymbol{0}$?",
+   "a": "For $\\boldsymbol{a}=\\boldsymbol{0}$ the inequality reads $0\\leq b$, so the set is all of $\\mathbb{R}^n$ (if $b\\geq0$) or empty (if $b<0$): no genuine cut of $\\mathbb{R}^n$ into two sides."
+  },
+  {
+   "id": "m6co-halfspace-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/halfspace.html"
+   ],
+   "week": 1,
+   "q": "Why is a closed halfspace $\\{\\boldsymbol{x}\\in\\mathbb{R}^n\\colon\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\leq b\\}$ with $\\boldsymbol{a}\\neq\\boldsymbol{0}$ never compact?",
+   "a": "It is closed and convex but unbounded: for $\\boldsymbol{x}_0$ on the boundary hyperplane it contains $\\boldsymbol{x}_0-t\\boldsymbol{a}$ for every $t>0$."
+  },
+  {
+   "id": "m6co-hypograph-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/hypograph.html"
+   ],
+   "week": 1,
+   "q": "Define the hypograph $\\operatorname{Hypo}(f)$ of a function $f\\colon D\\to\\mathbb{R}$ with $D\\subseteq\\mathbb{R}^n$.",
+   "a": "$\\operatorname{Hypo}(f)=\\{(\\boldsymbol{x},y)\\in\\mathbb{R}^n\\times\\mathbb{R}\\colon\\boldsymbol{x}\\in D,\\ y\\leq f(\\boldsymbol{x})\\}$: the points of the graph of $f$ and all points below them."
+  },
+  {
+   "id": "m6co-hypograph-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/hypograph.html"
+   ],
+   "week": 1,
+   "q": "Let $D\\subseteq\\mathbb{R}^n$ be convex and $f\\colon D\\to\\mathbb{R}$. State a criterion for concavity of $f$ in terms of a subset of $\\mathbb{R}^{n+1}$.",
+   "a": "$f$ is concave if and only if its hypograph $\\{(\\boldsymbol{x},y)\\colon\\boldsymbol{x}\\in D,\\ y\\leq f(\\boldsymbol{x})\\}$ is convex. For a concave function that is not convex, the epigraph is not convex."
+  },
+  {
+   "id": "m6co-hypograph-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/hypograph.html"
+   ],
+   "week": 1,
+   "q": "On a convex set $D$, when is the graph of $f\\colon D\\to\\mathbb{R}$ a convex set?",
+   "a": "The graph is $\\operatorname{Epi}(f)\\cap\\operatorname{Hypo}(f)$, the points both on or above and on or below the graph. It is convex if and only if $f$ is both convex and concave, as an affine function is."
+  },
+  {
+   "id": "m6co-interior-and-closure-of-a-convex-set-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/interior-and-closure-of-a-convex-set.html"
+   ],
+   "week": 1,
+   "q": "Let $V\\subseteq\\mathbb{R}^n$ be convex, $\\boldsymbol{x}\\in\\operatorname{Int}(V)$ and $\\boldsymbol{z}\\in\\operatorname{Cl}(V)$. Which points of the segment from $\\boldsymbol{x}$ to $\\boldsymbol{z}$ are interior points of $V$?",
+   "a": "All points $(1-\\lambda)\\boldsymbol{x}+\\lambda\\boldsymbol{z}$ with $0\\leq\\lambda<1$, that is, every point of the segment except possibly $\\boldsymbol{z}$ itself."
+  },
+  {
+   "id": "m6co-interior-and-closure-of-a-convex-set-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/interior-and-closure-of-a-convex-set.html"
+   ],
+   "week": 1,
+   "q": "What can you say about a convex set $V\\subseteq\\mathbb{R}^n$ with empty interior?",
+   "a": "It lies in a hyperplane $\\{\\boldsymbol{x}\\colon\\boldsymbol{a}^{\\top}\\boldsymbol{x}=\\boldsymbol{a}^{\\top}\\boldsymbol{v}_0\\}$ with $\\boldsymbol{a}\\neq\\boldsymbol{0}$ and $\\boldsymbol{v}_0\\in V$, and its closure has empty interior too: $\\operatorname{Int}(\\operatorname{Cl}(V))=\\varnothing$."
+  },
+  {
+   "id": "m6co-interior-and-closure-of-a-convex-set-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/interior-and-closure-of-a-convex-set.html"
+   ],
+   "week": 1,
+   "q": "For a convex set $V\\subseteq\\mathbb{R}^n$ with $\\operatorname{Int}(V)\\neq\\varnothing$, how are $\\operatorname{Int}(\\operatorname{Cl}(V))$ and $\\operatorname{Int}(V)$ related?",
+   "a": "They are equal, and moreover $V\\subseteq\\operatorname{Cl}(\\operatorname{Int}(V))$. Without convexity this fails: for $V=(0,1)\\cup(1,2)$, $\\operatorname{Int}(\\operatorname{Cl}(V))=(0,2)\\neq\\operatorname{Int}(V)$."
+  },
+  {
+   "id": "m6co-interior-and-closure-of-a-convex-set-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/interior-and-closure-of-a-convex-set.html"
+   ],
+   "week": 1,
+   "q": "Give a convex set in $\\mathbb{R}^2$ that is neither open nor closed.",
+   "a": "The open unit disc together with the single boundary point $(1,0)$: it is convex, but neither open nor closed."
+  },
+  {
+   "id": "m6co-intersection-and-sum-of-convex-sets-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/intersection-and-sum-of-convex-sets.html"
+   ],
+   "week": 1,
+   "q": "Let $V_1,V_2\\subseteq\\mathbb{R}^n$ be convex. Which of $V_1\\cap V_2$, $V_1\\cup V_2$ and $\\alpha_1V_1+\\alpha_2V_2=\\{\\alpha_1\\boldsymbol{x}_1+\\alpha_2\\boldsymbol{x}_2\\colon\\boldsymbol{x}_1\\in V_1,\\ \\boldsymbol{x}_2\\in V_2\\}$ are always convex?",
+   "a": "$V_1\\cap V_2$ (indeed any intersection of convex sets) and $\\alpha_1V_1+\\alpha_2V_2$ for all real $\\alpha_1,\\alpha_2$, including $V_1-V_2$. The union $V_1\\cup V_2$ need not be convex."
+  },
+  {
+   "id": "m6co-intersection-and-sum-of-convex-sets-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/intersection-and-sum-of-convex-sets.html"
+   ],
+   "week": 1,
+   "q": "Give two convex sets whose union is not convex.",
+   "a": "The open unit discs centred at $(0,0)$ and $(1,0)$: $(0,0.9)$ and $(1,0.9)$ lie in the union, but their midpoint $(0.5,0.9)$ has squared distance $1.06>1$ to both centres."
+  },
+  {
+   "id": "m6co-intersection-and-sum-of-convex-sets-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/intersection-and-sum-of-convex-sets.html"
+   ],
+   "week": 1,
+   "q": "Why does $V+V=2V$ hold for a convex set $V\\subseteq\\mathbb{R}^n$, and how does it fail without convexity?",
+   "a": "For convex $V$, $\\boldsymbol{x}+\\boldsymbol{y}=2\\cdot\\tfrac{1}{2}(\\boldsymbol{x}+\\boldsymbol{y})$ with the midpoint in $V$. It fails in general: for $W=\\{0,1\\}$, $W+W=\\{0,1,2\\}$ but $2W=\\{0,2\\}$."
+  },
+  {
+   "id": "m6co-one-sided-derivatives-and-convexity-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/one-sided-derivatives-and-convexity.html"
+   ],
+   "week": 1,
+   "q": "On an open interval $I$, give the second-derivative test for convexity of a twice differentiable function $f$.",
+   "a": "$f$ is convex on $I$ if and only if $f''\\geq0$ on $I$; if $f''>0$ on $I$, then $f$ is strictly convex on $I$."
+  },
+  {
+   "id": "m6co-one-sided-derivatives-and-convexity-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/one-sided-derivatives-and-convexity.html"
+   ],
+   "week": 1,
+   "q": "Let $f$ be convex on an open interval $I$ and $a<b$ in $I$. How are the one-sided derivatives $f'_{-}(a)$, $f'_{+}(a)$ and $f'_{-}(b)$ ordered?",
+   "a": "$f'_{-}(a)\\leq f'_{+}(a)\\leq f'_{-}(b)$: the slope may jump up at a point but never down, and it never decreases from left to right."
+  },
+  {
+   "id": "m6co-one-sided-derivatives-and-convexity-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/one-sided-derivatives-and-convexity.html"
+   ],
+   "week": 1,
+   "q": "State the gluing criterion for convexity of $f$ at an interior point $a$ of an interval $I$.",
+   "a": "If $f$ is continuous on $I$, convex on $I\\cap(-\\infty,a]$ and on $I\\cap[a,\\infty)$, and has one-sided derivatives at $a$ with $f'_{-}(a)\\leq f'_{+}(a)$, then $f$ is convex on $I$."
+  },
+  {
+   "id": "m6co-one-sided-derivatives-and-convexity-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/one-sided-derivatives-and-convexity.html",
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/continuity-of-convex-functions.html"
+   ],
+   "week": 1,
+   "q": "For which $(\\alpha,\\beta)$ is $f(x)=x^2$ for $x\\leq2$, $f(x)=\\alpha x+\\beta$ for $x>2$, convex on $\\mathbb{R}$?",
+   "a": "Exactly when $2\\alpha+\\beta=4$ (continuity at the interior point $2$) and $\\alpha\\geq4$ (the slope must not drop: $f'_{+}(2)=\\alpha\\geq f'_{-}(2)=4$)."
+  },
+  {
+   "id": "m6co-operations-preserving-convexity-of-functions-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/operations-preserving-convexity-of-functions.html"
+   ],
+   "week": 1,
+   "q": "Let $f,g$ be convex on a convex set $D\\subseteq\\mathbb{R}^n$. Which combinations of them are guaranteed to be convex?",
+   "a": "$\\alpha f+\\beta g$ for $\\alpha,\\beta\\geq0$, and $\\max\\{f,g\\}$ (more generally the maximum of finitely many convex functions). Affine functions $\\boldsymbol{a}^{\\top}\\boldsymbol{x}+b$ are convex building blocks."
+  },
+  {
+   "id": "m6co-operations-preserving-convexity-of-functions-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/operations-preserving-convexity-of-functions.html"
+   ],
+   "week": 1,
+   "q": "Show that the minimum of two convex functions need not be convex.",
+   "a": "$f(x)=\\min\\{(x+1)^2,(x-1)^2\\}$ has $f(-1)=f(1)=0$ but $f(0)=1>0=\\tfrac{1}{2}f(-1)+\\tfrac{1}{2}f(1)$. The minimum goes with concave functions, the maximum with convex ones."
+  },
+  {
+   "id": "m6co-operations-preserving-convexity-of-functions-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/operations-preserving-convexity-of-functions.html"
+   ],
+   "week": 1,
+   "q": "If $f$ is strictly convex and $g$ is convex on the same convex set $D$, what can you say about $f+g$?",
+   "a": "$f+g$ is strictly convex: adding the strict defining inequality of $f$ to the weak one of $g$ gives a strict inequality."
+  },
+  {
+   "id": "m6co-operations-preserving-convexity-of-functions-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/operations-preserving-convexity-of-functions.html"
+   ],
+   "week": 1,
+   "q": "Show that the product of two nonnegative convex functions need not be convex.",
+   "a": "$x^2$ and $(x-1)^2$ are convex and nonnegative, but their product $h(x)=(x^2-x)^2$ has $h(0)=h(1)=0$ and $h(\\tfrac{1}{2})=\\tfrac{1}{16}>0$."
+  },
+  {
+   "id": "m6co-polyhedral-convex-set-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/polyhedral-convex-set.html"
+   ],
+   "week": 1,
+   "q": "Define a polyhedral convex set in $\\mathbb{R}^n$.",
+   "a": "A set $V=\\{\\boldsymbol{x}\\in\\mathbb{R}^n\\colon\\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b}\\}$ with $\\boldsymbol{A}\\in\\mathbb{R}^{m\\times n}$ and $\\boldsymbol{b}\\in\\mathbb{R}^m$, the inequality taken componentwise: the intersection of the $m$ sets $\\{\\boldsymbol{x}\\colon\\boldsymbol{a}_i^{\\top}\\boldsymbol{x}\\leq b_i\\}$, with $\\boldsymbol{a}_i^{\\top}$ the rows of $\\boldsymbol{A}$."
+  },
+  {
+   "id": "m6co-polyhedral-convex-set-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/polyhedral-convex-set.html"
+   ],
+   "week": 1,
+   "q": "Why is every set $\\{\\boldsymbol{x}\\in\\mathbb{R}^n\\colon\\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b}\\}$ closed and convex?",
+   "a": "Each row gives a closed halfspace (or $\\mathbb{R}^n$ or $\\varnothing$ for a zero row), which is closed and convex. Intersections of closed sets are closed and intersections of convex sets are convex."
+  },
+  {
+   "id": "m6co-polyhedral-convex-set-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/polyhedral-convex-set.html"
+   ],
+   "week": 1,
+   "q": "Why is the closed unit disc in $\\mathbb{R}^2$ not a polyhedral convex set, although it is an intersection of closed halfspaces?",
+   "a": "It needs infinitely many halfspaces, $\\{\\boldsymbol{x}\\colon\\boldsymbol{u}^{\\top}\\boldsymbol{x}\\leq1\\}$ for every $\\boldsymbol{u}$ with $\\lVert\\boldsymbol{u}\\rVert=1$. A polyhedral set is an intersection of finitely many, and finitely many cuts leave a boundary made of finitely many flat pieces, never a round one."
+  },
+  {
+   "id": "m6co-polyhedral-convex-set-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/polyhedral-convex-set.html"
+   ],
+   "week": 1,
+   "q": "How do you write an equation $\\boldsymbol{a}^{\\top}\\boldsymbol{x}=b$ and a sign condition $x_j\\geq0$ as rows of a system $\\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b}$?",
+   "a": "The equation becomes the two rows $\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\leq b$ and $-\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\leq-b$; the sign condition becomes the row $-x_j\\leq0$."
+  },
+  {
+   "id": "m6co-quasi-concave-function-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/quasi-concave-function.html"
+   ],
+   "week": 1,
+   "q": "When is a function $f\\colon D\\to\\mathbb{R}$ on a convex set $D\\subseteq\\mathbb{R}^n$ quasi-concave?",
+   "a": "When every superlevel set $\\{\\boldsymbol{x}\\in D\\colon f(\\boldsymbol{x})\\geq\\alpha\\}$, $\\alpha\\in\\mathbb{R}$, is convex. Equivalently, $f(\\lambda\\boldsymbol{a}+(1-\\lambda)\\boldsymbol{b})\\geq\\min\\{f(\\boldsymbol{a}),f(\\boldsymbol{b})\\}$ for all $\\boldsymbol{a},\\boldsymbol{b}\\in D$ and $\\lambda\\in[0,1]$."
+  },
+  {
+   "id": "m6co-quasi-concave-function-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/quasi-concave-function.html"
+   ],
+   "week": 1,
+   "q": "Give a function on $(0,\\infty)^2$ that is quasi-concave but not concave.",
+   "a": "$f(\\boldsymbol{x})=x_1x_2$: for $\\alpha>0$ the superlevel set $\\{x_2\\geq\\alpha/x_1\\}$ is convex. But $f(2,2)=4<5=\\tfrac{1}{2}\\bigl(f(1,1)+f(3,3)\\bigr)$, so $f$ is not concave."
+  },
+  {
+   "id": "m6co-quasi-concave-function-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/quasi-concave-function.html",
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/quasi-convex-function.html"
+   ],
+   "week": 1,
+   "q": "A function with both a locally strict maximum and a locally strict minimum is neither quasi-convex nor quasi-concave. Why does this test need an open domain?",
+   "a": "On a non-open domain local extrema are taken relative to the domain. Then $f(x)=x$ on $[0,1]$ has a locally strict minimum at $0$ and maximum at $1$, yet, being affine, it is both quasi-convex and quasi-concave."
+  },
+  {
+   "id": "m6co-quasi-convex-function-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/quasi-convex-function.html"
+   ],
+   "week": 1,
+   "q": "When is a function $f\\colon D\\to\\mathbb{R}$ on a convex set $D\\subseteq\\mathbb{R}^n$ quasi-convex?",
+   "a": "When every sublevel set $\\{\\boldsymbol{x}\\in D\\colon f(\\boldsymbol{x})\\leq\\alpha\\}$, $\\alpha\\in\\mathbb{R}$, is convex. Equivalently, $f(\\lambda\\boldsymbol{a}+(1-\\lambda)\\boldsymbol{b})\\leq\\max\\{f(\\boldsymbol{a}),f(\\boldsymbol{b})\\}$ for all $\\boldsymbol{a},\\boldsymbol{b}\\in D$ and $\\lambda\\in[0,1]$."
+  },
+  {
+   "id": "m6co-quasi-convex-function-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/quasi-convex-function.html"
+   ],
+   "week": 1,
+   "q": "Why is every monotone function on an interval quasi-convex, and what does this show about continuity of quasi-convex functions?",
+   "a": "Its sublevel sets are intervals or empty, hence convex. So the step function $h(x)=0$ for $x\\leq0$, $h(x)=1$ for $x>0$ is quasi-convex although it jumps at the interior point $0$: quasi-convex functions need not be continuous."
+  },
+  {
+   "id": "m6co-quasi-convex-function-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/quasi-convex-function.html"
+   ],
+   "week": 1,
+   "q": "Show that a sum of quasi-convex functions need not be quasi-convex.",
+   "a": "$x^3$ and $-3x$ are monotone, hence quasi-convex, but $f(x)=x^3-3x$ has $\\{f\\leq0\\}=(-\\infty,-\\sqrt{3}]\\cup[0,\\sqrt{3}]$, which is not convex."
+  },
+  {
+   "id": "m6co-quasi-convex-function-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/quasi-convex-function.html"
+   ],
+   "week": 1,
+   "q": "Why can a function with a locally strict maximum at a point $\\boldsymbol{a}$ of an open convex domain not be quasi-convex?",
+   "a": "For a direction $\\boldsymbol{d}\\neq\\boldsymbol{0}$ and small $\\varepsilon>0$, both points $\\boldsymbol{a}\\pm\\varepsilon\\boldsymbol{d}$ have values below $f(\\boldsymbol{a})$, but their midpoint $\\boldsymbol{a}$ does not, so some sublevel set is not convex."
+  },
+  {
+   "id": "m6co-strictly-convex-function-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/strictly-convex-function.html"
+   ],
+   "week": 1,
+   "q": "When is a function $f\\colon D\\to\\mathbb{R}$ on a convex set $D\\subseteq\\mathbb{R}^n$ strictly convex?",
+   "a": "When $f(\\lambda\\boldsymbol{a}+(1-\\lambda)\\boldsymbol{b})<\\lambda f(\\boldsymbol{a})+(1-\\lambda)f(\\boldsymbol{b})$ for all $\\boldsymbol{a},\\boldsymbol{b}\\in D$ with $\\boldsymbol{a}\\neq\\boldsymbol{b}$ and every $\\lambda\\in(0,1)$: every chord lies strictly above the graph except at its endpoints."
+  },
+  {
+   "id": "m6co-strictly-convex-function-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/strictly-convex-function.html"
+   ],
+   "week": 1,
+   "q": "Why is the Euclidean norm $\\lVert\\boldsymbol{x}\\rVert$ on $\\mathbb{R}^n$ convex but not strictly convex?",
+   "a": "It is convex by the triangle inequality, but affine along rays from the origin: for $\\boldsymbol{p}=\\boldsymbol{0}$, $\\boldsymbol{q}=\\boldsymbol{e}_1$ and $\\lambda\\in(0,1)$, $\\lVert(1-\\lambda)\\boldsymbol{e}_1\\rVert=\\lambda\\cdot0+(1-\\lambda)\\cdot1$, equality with $\\boldsymbol{p}\\neq\\boldsymbol{q}$."
+  },
+  {
+   "id": "m6co-strictly-convex-function-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/strictly-convex-function.html"
+   ],
+   "week": 1,
+   "q": "Give a twice differentiable function that is strictly convex on $\\mathbb{R}$ although its second derivative is not positive everywhere. What does this show about the test $f''>0$?",
+   "a": "$f(x)=x^4$: it is strictly convex, since $f'(x)=4x^3$ is strictly increasing, yet $f''(0)=0$. So $f''>0$ is sufficient for strict convexity, not necessary."
+  },
+  {
+   "id": "m6co-strictly-convex-function-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/strictly-convex-function.html"
+   ],
+   "week": 1,
+   "q": "Why is $g(\\boldsymbol{x})=x_1^2$ not strictly convex as a function on $\\mathbb{R}^2$?",
+   "a": "It is convex but constant in the $x_2$-direction: for $\\boldsymbol{a}=(0,0)$ and $\\boldsymbol{b}=(0,1)$, $g=0$ along the whole segment, so the defining inequality holds with equality."
+  },
+  {
+   "id": "m6co-sublevel-sets-of-convex-functions-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/sublevel-sets-of-convex-functions.html"
+   ],
+   "week": 1,
+   "q": "State the result on sublevel sets of convex functions.",
+   "a": "If $D\\subseteq\\mathbb{R}^n$ is convex and $f\\colon D\\to\\mathbb{R}$ is convex, then $\\{\\boldsymbol{x}\\in D\\colon f(\\boldsymbol{x})\\leq\\alpha\\}$ is convex (possibly empty) for every $\\alpha\\in\\mathbb{R}$. For concave $f$ the superlevel sets $\\{f\\geq\\alpha\\}$ are convex."
+  },
+  {
+   "id": "m6co-sublevel-sets-of-convex-functions-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/sublevel-sets-of-convex-functions.html"
+   ],
+   "week": 1,
+   "q": "Show that a function whose sublevel sets $\\{x\\colon f(x)\\leq\\alpha\\}$ are all convex need not be convex.",
+   "a": "$f(x)=\\sqrt{|x|}$ on $\\mathbb{R}$ has sublevel sets $[-\\alpha^2,\\alpha^2]$ for $\\alpha\\geq0$ and $\\varnothing$ otherwise, but $f(\\tfrac{1}{2})\\approx0.707>\\tfrac{1}{2}=\\tfrac{1}{2}f(0)+\\tfrac{1}{2}f(1)$. Such functions are called quasi-convex."
+  },
+  {
+   "id": "m6co-sublevel-sets-of-convex-functions-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/sublevel-sets-of-convex-functions.html"
+   ],
+   "week": 1,
+   "q": "For a convex function $f$ and a level $\\alpha$, the sublevel set $\\{f\\leq\\alpha\\}$ is convex. Which related sets need not be convex?",
+   "a": "Level sets $\\{f=\\alpha\\}$ and superlevel sets $\\{f\\geq\\alpha\\}$. For $f(\\boldsymbol{x})=x_1^2+x_2^2$, $\\{f=1\\}$ is a circle and $\\{f\\geq1\\}$ is the plane with a hole; neither is convex."
+  },
+  {
+   "id": "m6co-cone-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/cone.html"
+   ],
+   "week": 2,
+   "q": "When is a set $K\\subseteq\\mathbb{R}^n$ a cone?",
+   "a": "When $K$ is nonempty and $\\lambda\\boldsymbol{x}\\in K$ for every $\\boldsymbol{x}\\in K$ and every $\\lambda\\geq0$. Taking $\\lambda=0$ shows that every cone contains $\\boldsymbol{0}$."
+  },
+  {
+   "id": "m6co-cone-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/cone.html"
+   ],
+   "week": 2,
+   "q": "Give a cone in $\\mathbb{R}^2$ that is not convex.",
+   "a": "The union of the nonnegative $x_1$-axis and the nonnegative $x_2$-axis: it is a cone, but the midpoint $(\\tfrac{1}{2},\\tfrac{1}{2})$ of $(1,0)$ and $(0,1)$ is not in it."
+  },
+  {
+   "id": "m6co-cone-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/cone.html"
+   ],
+   "week": 2,
+   "q": "For $\\boldsymbol{a}\\neq\\boldsymbol{0}$, when is the closed halfspace $\\{\\boldsymbol{x}\\in\\mathbb{R}^n\\colon\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\leq b\\}$ a cone?",
+   "a": "Exactly when $b=0$, so that the boundary hyperplane passes through the origin. For $b<0$ the set misses $\\boldsymbol{0}$; for $b>0$ it contains a point with $\\boldsymbol{a}^{\\top}\\boldsymbol{x}>0$, whose large multiples leave the set."
+  },
+  {
+   "id": "m6co-cone-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/cone.html"
+   ],
+   "week": 2,
+   "q": "Why is the open quadrant $\\{\\boldsymbol{x}\\in\\mathbb{R}^2\\colon x_1>0,\\ x_2>0\\}$ not a cone (with multipliers $\\lambda\\geq0$), and how is it repaired?",
+   "a": "Scaling by $\\lambda=0$ gives $\\boldsymbol{0}$, which is not in the set. Adding the origin, $\\{\\boldsymbol{0}\\}\\cup\\{x_1>0,\\ x_2>0\\}$, gives a cone."
+  },
+  {
+   "id": "m6co-convex-cone-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-cone.html"
+   ],
+   "week": 2,
+   "q": "Characterize when a nonempty set $K\\subseteq\\mathbb{R}^n$ is a convex cone using sums and scalar multiples.",
+   "a": "$K$ is a convex cone if and only if $\\boldsymbol{x}+\\boldsymbol{y}\\in K$ and $\\lambda\\boldsymbol{x}\\in K$ for all $\\boldsymbol{x},\\boldsymbol{y}\\in K$ and all $\\lambda\\geq0$: closed under addition and nonnegative scaling."
+  },
+  {
+   "id": "m6co-convex-cone-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-cone.html"
+   ],
+   "week": 2,
+   "q": "Why is a convex cone $K$ closed under addition?",
+   "a": "For $\\boldsymbol{x},\\boldsymbol{y}\\in K$ the midpoint $\\tfrac{1}{2}\\boldsymbol{x}+\\tfrac{1}{2}\\boldsymbol{y}$ lies in $K$ by convexity, and then $\\boldsymbol{x}+\\boldsymbol{y}=2\\bigl(\\tfrac{1}{2}\\boldsymbol{x}+\\tfrac{1}{2}\\boldsymbol{y}\\bigr)\\in K$ by scaling."
+  },
+  {
+   "id": "m6co-convex-cone-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-cone.html"
+   ],
+   "week": 2,
+   "q": "Give a convex subset of $\\mathbb{R}$ that is closed under addition but is not a cone.",
+   "a": "$[1,\\infty)$: it is convex and $x+y\\geq2$ stays inside, but $\\tfrac{1}{2}\\cdot1=\\tfrac{1}{2}\\notin[1,\\infty)$, and $0$ is missing."
+  },
+  {
+   "id": "m6co-convex-cone-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-cone.html"
+   ],
+   "week": 2,
+   "q": "Order linear subspace, convex cone and convex set by the combinations each must contain, and state the resulting implications.",
+   "a": "A subspace contains all linear combinations of its points, a convex cone all nonnegative combinations, a convex set all convex combinations. Hence every subspace is a convex cone and every convex cone is a convex set."
+  },
+  {
+   "id": "m6co-finitely-generated-convex-cone-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/finitely-generated-convex-cone.html"
+   ],
+   "week": 2,
+   "q": "Define the convex cone generated by finitely many vectors $\\boldsymbol{v}_1,\\dots,\\boldsymbol{v}_m\\in\\mathbb{R}^n$.",
+   "a": "$\\operatorname{Cone}(\\{\\boldsymbol{v}_1,\\dots,\\boldsymbol{v}_m\\})=\\{\\sum_{k=1}^{m}\\lambda_k\\boldsymbol{v}_k\\colon\\lambda_k\\geq0\\}=\\{\\boldsymbol{B}\\boldsymbol{u}\\colon\\boldsymbol{u}\\geq\\boldsymbol{0}\\}$, where $\\boldsymbol{B}$ has columns $\\boldsymbol{v}_1,\\dots,\\boldsymbol{v}_m$."
+  },
+  {
+   "id": "m6co-finitely-generated-convex-cone-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/finitely-generated-convex-cone.html"
+   ],
+   "week": 2,
+   "q": "A finitely generated convex cone is always closed. Why does the number of generators matter?",
+   "a": "With infinitely many generators closedness can fail: the closed disc of radius $1$ centred at $(1,0)$ generates $\\{\\boldsymbol{x}\\in\\mathbb{R}^2\\colon x_1>0\\}\\cup\\{\\boldsymbol{0}\\}$, which is not closed."
+  },
+  {
+   "id": "m6co-finitely-generated-convex-cone-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/finitely-generated-convex-cone.html"
+   ],
+   "week": 2,
+   "q": "How do you test whether $\\boldsymbol{y}\\in\\mathbb{R}^n$ lies in the cone generated by the columns of $\\boldsymbol{B}\\in\\mathbb{R}^{n\\times m}$?",
+   "a": "Check whether the linear system $\\boldsymbol{B}\\boldsymbol{u}=\\boldsymbol{y}$ has a solution with $\\boldsymbol{u}\\geq\\boldsymbol{0}$."
+  },
+  {
+   "id": "m6co-finitely-generated-convex-cone-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/finitely-generated-convex-cone.html"
+   ],
+   "week": 2,
+   "q": "How are the convex hull, the generated convex cone and the linear span of finitely many vectors $\\boldsymbol{v}_1,\\dots,\\boldsymbol{v}_m$ nested?",
+   "a": "$\\operatorname{Conv}(\\{\\boldsymbol{v}_k\\})\\subseteq\\operatorname{Cone}(\\{\\boldsymbol{v}_k\\})\\subseteq\\operatorname{span}(\\{\\boldsymbol{v}_k\\})$: weights that are nonnegative with sum one, then just nonnegative, then arbitrary."
+  },
+  {
+   "id": "m6co-nearest-point-of-a-closed-convex-set-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/nearest-point-of-a-closed-convex-set.html"
+   ],
+   "week": 2,
+   "q": "State the nearest-point theorem for a set $V\\subseteq\\mathbb{R}^n$ and a point $\\boldsymbol{p}\\notin V$.",
+   "a": "If $V$ is nonempty, closed and convex and $\\boldsymbol{p}\\notin V$, there is exactly one $\\boldsymbol{q}\\in V$ with $\\lVert\\boldsymbol{q}-\\boldsymbol{p}\\rVert\\leq\\lVert\\boldsymbol{x}-\\boldsymbol{p}\\rVert$ for all $\\boldsymbol{x}\\in V$: the infimum of the distance is attained, at a unique point."
+  },
+  {
+   "id": "m6co-nearest-point-of-a-closed-convex-set-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/nearest-point-of-a-closed-convex-set.html"
+   ],
+   "week": 2,
+   "q": "Which angle condition characterizes the nearest point $\\boldsymbol{q}$ of a nonempty closed convex set $V$ to a point $\\boldsymbol{p}\\notin V$?",
+   "a": "$(\\boldsymbol{p}-\\boldsymbol{q})^{\\top}(\\boldsymbol{x}-\\boldsymbol{q})\\leq0$ for all $\\boldsymbol{x}\\in V$: the angle at $\\boldsymbol{q}$ between $\\boldsymbol{p}$ and any point of $V$ is at least $90^{\\circ}$. Conversely, a point $\\boldsymbol{q}\\in V$ with this property is the nearest point."
+  },
+  {
+   "id": "m6co-nearest-point-of-a-closed-convex-set-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/nearest-point-of-a-closed-convex-set.html"
+   ],
+   "week": 2,
+   "q": "Show that the nearest-point theorem needs $V$ closed and $V$ convex.",
+   "a": "Not closed: the open unit disc and $\\boldsymbol{p}=(2,0)$; the distance $1$ is approached but never attained. Not convex: $V=\\{(-1,0),(1,0)\\}$ and $\\boldsymbol{p}=(0,2)$; both points are nearest."
+  },
+  {
+   "id": "m6co-normal-cone-of-a-polyhedral-set-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/normal-cone-of-a-polyhedral-set.html"
+   ],
+   "week": 2,
+   "q": "Let $V=\\{\\boldsymbol{x}\\in\\mathbb{R}^n\\colon\\boldsymbol{a}_i^{\\top}\\boldsymbol{x}\\leq b_i,\\ i=1,\\dots,m\\}$ be nonempty and $\\boldsymbol{p}\\in V$. What is the normal cone $N_V(\\boldsymbol{p})$?",
+   "a": "$N_V(\\boldsymbol{p})=\\operatorname{Cone}(\\{\\boldsymbol{a}_i\\colon i\\in I(\\boldsymbol{p})\\})$, where $I(\\boldsymbol{p})=\\{i\\colon\\boldsymbol{a}_i^{\\top}\\boldsymbol{p}=b_i\\}$ indexes the binding constraints. If no constraint binds, $N_V(\\boldsymbol{p})=\\{\\boldsymbol{0}\\}$."
+  },
+  {
+   "id": "m6co-normal-cone-of-a-polyhedral-set-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/normal-cone-of-a-polyhedral-set.html"
+   ],
+   "week": 2,
+   "q": "Compute the normal cone of the triangle $V=\\{\\boldsymbol{x}\\in\\mathbb{R}^2\\colon x_1+x_2\\leq3,\\ x_1\\geq0,\\ x_2\\geq0\\}$ at the corner $(3,0)$.",
+   "a": "The binding constraints are $x_1+x_2\\leq3$ (normal $(1,1)$) and $-x_2\\leq0$ (normal $(0,-1)$), so $N_V((3,0))=\\operatorname{Cone}(\\{(1,1),(0,-1)\\})$."
+  },
+  {
+   "id": "m6co-normal-cone-of-a-polyhedral-set-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/normal-cone-of-a-polyhedral-set.html"
+   ],
+   "week": 2,
+   "q": "For $V=\\{\\boldsymbol{x}\\colon\\boldsymbol{a}_i^{\\top}\\boldsymbol{x}\\leq b_i\\}$ and $\\boldsymbol{p}\\in V$ with binding index set $I(\\boldsymbol{p})$, why does every $\\boldsymbol{a}=\\sum_{i\\in I(\\boldsymbol{p})}\\lambda_i\\boldsymbol{a}_i$ with $\\lambda_i\\geq0$ lie in the normal cone $N_V(\\boldsymbol{p})$?",
+   "a": "For $\\boldsymbol{x}\\in V$: $\\boldsymbol{a}^{\\top}(\\boldsymbol{x}-\\boldsymbol{p})=\\sum_{i\\in I(\\boldsymbol{p})}\\lambda_i(\\boldsymbol{a}_i^{\\top}\\boldsymbol{x}-b_i)\\leq0$, since $\\boldsymbol{a}_i^{\\top}\\boldsymbol{p}=b_i$ for binding $i$ and each bracket is $\\leq0$."
+  },
+  {
+   "id": "m6co-normal-cone-of-a-polyhedral-set-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/normal-cone-of-a-polyhedral-set.html"
+   ],
+   "week": 2,
+   "q": "Two polyhedral convex sets $V_1,V_2$ share a point $\\boldsymbol{p}$. Which hyperplanes separate them with $V_1$ on the side $\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\leq\\boldsymbol{a}^{\\top}\\boldsymbol{p}$?",
+   "a": "Every separating hyperplane passes through $\\boldsymbol{p}$. They are exactly the $\\{\\boldsymbol{x}\\colon\\boldsymbol{a}^{\\top}\\boldsymbol{x}=\\boldsymbol{a}^{\\top}\\boldsymbol{p}\\}$ with $\\boldsymbol{a}\\neq\\boldsymbol{0}$, $\\boldsymbol{a}\\in N_{V_1}(\\boldsymbol{p})$ and $-\\boldsymbol{a}\\in N_{V_2}(\\boldsymbol{p})$, where $N_V(\\boldsymbol{p})$ is the normal cone of $V$ at $\\boldsymbol{p}$."
+  },
+  {
+   "id": "m6co-normal-cone-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/normal-cone.html"
+   ],
+   "week": 2,
+   "q": "Define the normal cone $N_V(\\boldsymbol{p})$ of a nonempty convex set $V\\subseteq\\mathbb{R}^n$ at a point $\\boldsymbol{p}\\in V$.",
+   "a": "$N_V(\\boldsymbol{p})=\\{\\boldsymbol{a}\\in\\mathbb{R}^n\\colon\\boldsymbol{a}^{\\top}(\\boldsymbol{x}-\\boldsymbol{p})\\leq0\\text{ for all }\\boldsymbol{x}\\in V\\}$: the vectors that make an angle of at least $90^{\\circ}$ with every direction from $\\boldsymbol{p}$ into $V$."
+  },
+  {
+   "id": "m6co-normal-cone-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/normal-cone.html"
+   ],
+   "week": 2,
+   "q": "How do the nonzero vectors of the normal cone $N_V(\\boldsymbol{p})$ relate to supporting hyperplanes of $V$?",
+   "a": "$\\boldsymbol{a}\\neq\\boldsymbol{0}$ lies in $N_V(\\boldsymbol{p})$ if and only if $\\{\\boldsymbol{x}\\colon\\boldsymbol{a}^{\\top}\\boldsymbol{x}=\\boldsymbol{a}^{\\top}\\boldsymbol{p}\\}$ is a supporting hyperplane of $V$ through $\\boldsymbol{p}$ with $\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\leq\\boldsymbol{a}^{\\top}\\boldsymbol{p}$ on $V$."
+  },
+  {
+   "id": "m6co-normal-cone-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/normal-cone.html"
+   ],
+   "week": 2,
+   "q": "What is the normal cone $N_V(\\boldsymbol{p})=\\{\\boldsymbol{a}\\colon\\boldsymbol{a}^{\\top}(\\boldsymbol{x}-\\boldsymbol{p})\\leq0\\text{ for all }\\boldsymbol{x}\\in V\\}$ at an interior point $\\boldsymbol{p}$ of a convex set $V$, and why?",
+   "a": "$\\{\\boldsymbol{0}\\}$: a ball around $\\boldsymbol{p}$ lies in $V$, so for $\\boldsymbol{a}\\neq\\boldsymbol{0}$ and small $\\varepsilon>0$ the point $\\boldsymbol{x}=\\boldsymbol{p}+\\varepsilon\\boldsymbol{a}$ lies in $V$ and gives $\\boldsymbol{a}^{\\top}(\\boldsymbol{x}-\\boldsymbol{p})=\\varepsilon\\lVert\\boldsymbol{a}\\rVert^2>0$."
+  },
+  {
+   "id": "m6co-normal-cone-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/normal-cone.html"
+   ],
+   "week": 2,
+   "q": "Use the normal cone $N_V(\\boldsymbol{p})$ of a convex set $V$ to state when $\\boldsymbol{p}\\in V$ maximizes a linear function $\\boldsymbol{c}^{\\top}\\boldsymbol{x}$ over $V$.",
+   "a": "$\\boldsymbol{p}$ maximizes $\\boldsymbol{c}^{\\top}\\boldsymbol{x}$ over $V$ if and only if $\\boldsymbol{c}\\in N_V(\\boldsymbol{p})$, since that says $\\boldsymbol{c}^{\\top}\\boldsymbol{x}\\leq\\boldsymbol{c}^{\\top}\\boldsymbol{p}$ for all $\\boldsymbol{x}\\in V$."
+  },
+  {
+   "id": "m6co-polar-cone-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/polar-cone.html"
+   ],
+   "week": 2,
+   "q": "Define the polar cone $K^{\\circ}$ of a cone $K\\subseteq\\mathbb{R}^n$.",
+   "a": "$K^{\\circ}=\\{\\boldsymbol{a}\\in\\mathbb{R}^n\\colon\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\leq0\\text{ for all }\\boldsymbol{x}\\in K\\}$: the vectors making an angle of at least $90^{\\circ}$ with every vector of $K$."
+  },
+  {
+   "id": "m6co-polar-cone-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/polar-cone.html"
+   ],
+   "week": 2,
+   "q": "Why is the polar cone $K^{\\circ}=\\{\\boldsymbol{a}\\colon\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\leq0\\ \\forall\\boldsymbol{x}\\in K\\}$ always a closed convex cone?",
+   "a": "It is the intersection over $\\boldsymbol{x}\\in K$ of the sets $\\{\\boldsymbol{a}\\colon\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\leq0\\}$, each a closed halfspace through $\\boldsymbol{0}$ (or all of $\\mathbb{R}^n$), so a closed convex cone. This holds even when $K$ itself is not."
+  },
+  {
+   "id": "m6co-polar-cone-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/polar-cone.html"
+   ],
+   "week": 2,
+   "q": "A common slip is to take the polar cone $K^{\\circ}=\\{\\boldsymbol{a}\\colon\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\leq0\\text{ for all }\\boldsymbol{x}\\in K\\}$ of a cone $K$ to be the mirror image $-K$. Give a cone in $\\mathbb{R}^2$ with $K^{\\circ}\\neq-K$.",
+   "a": "Let $K$ be the set of nonnegative combinations of $(1,0)$ and $(1,1)$. The vector $(0,-1)$ is in $K^{\\circ}$, since $(0,-1)^{\\top}(1,0)=0$ and $(0,-1)^{\\top}(1,1)=-1$, but it is not in $-K$. For the nonnegative orthant $K^{\\circ}=-K$ does hold."
+  },
+  {
+   "id": "m6co-polar-cone-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/polar-cone.html"
+   ],
+   "week": 2,
+   "q": "How do you compute the polar cone of $K=\\operatorname{Cone}(\\{\\boldsymbol{v}_1,\\dots,\\boldsymbol{v}_m\\})$?",
+   "a": "Test only the generators: $K^{\\circ}=\\{\\boldsymbol{a}\\colon\\boldsymbol{a}^{\\top}\\boldsymbol{v}_k\\leq0,\\ k=1,\\dots,m\\}$, a polyhedral convex cone. Nonnegative combinations of the $\\boldsymbol{v}_k$ then satisfy $\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\leq0$ automatically."
+  },
+  {
+   "id": "m6co-polyhedral-convex-cone-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/polyhedral-convex-cone.html"
+   ],
+   "week": 2,
+   "q": "Define a polyhedral convex cone.",
+   "a": "A set $\\{\\boldsymbol{x}\\in\\mathbb{R}^n\\colon\\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{0}\\}$ with $\\boldsymbol{A}\\in\\mathbb{R}^{m\\times n}$: an intersection of finitely many closed halfspaces whose boundaries pass through the origin. It is a closed convex cone."
+  },
+  {
+   "id": "m6co-polyhedral-convex-cone-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/polyhedral-convex-cone.html"
+   ],
+   "week": 2,
+   "q": "State the Minkowski–Weyl theorem for convex cones.",
+   "a": "A convex cone in $\\mathbb{R}^n$ is finitely generated, $\\{\\boldsymbol{B}\\boldsymbol{u}\\colon\\boldsymbol{u}\\geq\\boldsymbol{0}\\}$, if and only if it is polyhedral, $\\{\\boldsymbol{x}\\colon\\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{0}\\}$."
+  },
+  {
+   "id": "m6co-polyhedral-convex-cone-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/polyhedral-convex-cone.html"
+   ],
+   "week": 2,
+   "q": "For a nonempty set $V=\\{\\boldsymbol{x}\\colon\\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b}\\}$, what does the cone $K=\\{\\boldsymbol{d}\\colon\\boldsymbol{A}\\boldsymbol{d}\\leq\\boldsymbol{0}\\}$ describe?",
+   "a": "The directions $\\boldsymbol{d}$ in which one can go forever: $\\boldsymbol{x}+t\\boldsymbol{d}\\in V$ for all $\\boldsymbol{x}\\in V$ and $t\\geq0$. Then $V=K+Q$ with $Q$ bounded, and $K=\\{\\boldsymbol{0}\\}$ when $V$ is bounded."
+  },
+  {
+   "id": "m6co-separating-hyperplane-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/separating-hyperplane.html"
+   ],
+   "week": 2,
+   "q": "When does a hyperplane $H=\\{\\boldsymbol{x}\\in\\mathbb{R}^n\\colon\\boldsymbol{a}^{\\top}\\boldsymbol{x}=b\\}$ separate two nonempty sets $V_1$ and $V_2$?",
+   "a": "When $\\boldsymbol{a}\\neq\\boldsymbol{0}$ and $\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\leq b$ for all $\\boldsymbol{x}\\in V_1$ and $\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\geq b$ for all $\\boldsymbol{x}\\in V_2$, or the other way round. Points on $H$ itself are allowed in both sets."
+  },
+  {
+   "id": "m6co-separating-hyperplane-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/separating-hyperplane.html"
+   ],
+   "week": 2,
+   "q": "If a point $\\boldsymbol{p}$ lies in both $V_1$ and $V_2$, where must every separating hyperplane of $V_1$ and $V_2$ lie?",
+   "a": "Through $\\boldsymbol{p}$: from $\\boldsymbol{a}^{\\top}\\boldsymbol{p}\\leq b$ (as $\\boldsymbol{p}\\in V_1$) and $\\boldsymbol{a}^{\\top}\\boldsymbol{p}\\geq b$ (as $\\boldsymbol{p}\\in V_2$) we get $\\boldsymbol{a}^{\\top}\\boldsymbol{p}=b$."
+  },
+  {
+   "id": "m6co-separating-hyperplane-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/separating-hyperplane.html"
+   ],
+   "week": 2,
+   "q": "Give two sets in $\\mathbb{R}^3$ that have a separating hyperplane although they are not disjoint. What does separation require?",
+   "a": "$\\{\\boldsymbol{x}\\in\\mathbb{R}^3\\colon x_3\\leq0\\}$ and $\\{\\boldsymbol{x}\\in\\mathbb{R}^3\\colon x_3\\geq0\\}$ share the whole plane $\\{x_3=0\\}$, which still separates them. Separation only requires each set to stay on its own closed side of the hyperplane."
+  },
+  {
+   "id": "m6co-separation-of-a-point-and-a-closed-convex-set-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/separation-of-a-point-and-a-closed-convex-set.html"
+   ],
+   "week": 2,
+   "q": "State the separation theorem for a point $\\boldsymbol{p}$ and a set $V\\subseteq\\mathbb{R}^n$ with $\\boldsymbol{p}\\notin V$.",
+   "a": "If $V$ is nonempty, closed and convex and $\\boldsymbol{p}\\notin V$, there is a hyperplane $H$ through $\\boldsymbol{p}$ separating $\\{\\boldsymbol{p}\\}$ and $V$ with $H\\cap V=\\varnothing$: some $\\boldsymbol{a}\\neq\\boldsymbol{0}$ has $\\boldsymbol{a}^{\\top}\\boldsymbol{x}<\\boldsymbol{a}^{\\top}\\boldsymbol{p}$ for all $\\boldsymbol{x}\\in V$."
+  },
+  {
+   "id": "m6co-separation-of-a-point-and-a-closed-convex-set-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/separation-of-a-point-and-a-closed-convex-set.html",
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/nearest-point-of-a-closed-convex-set.html"
+   ],
+   "week": 2,
+   "q": "How is the hyperplane separating a point $\\boldsymbol{p}$ from a nonempty closed convex set $V\\not\\ni\\boldsymbol{p}$ constructed?",
+   "a": "Take the nearest point $\\boldsymbol{q}\\in V$ to $\\boldsymbol{p}$, set $\\boldsymbol{a}=\\boldsymbol{p}-\\boldsymbol{q}\\neq\\boldsymbol{0}$, and use $H=\\{\\boldsymbol{x}\\colon\\boldsymbol{a}^{\\top}\\boldsymbol{x}=\\boldsymbol{a}^{\\top}\\boldsymbol{p}\\}$."
+  },
+  {
+   "id": "m6co-separation-of-a-point-and-a-closed-convex-set-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/separation-of-a-point-and-a-closed-convex-set.html"
+   ],
+   "week": 2,
+   "q": "What does separation give for a boundary point $\\boldsymbol{p}$ of a convex set $V\\subseteq\\mathbb{R}^n$?",
+   "a": "There is still a hyperplane through $\\boldsymbol{p}$ separating $\\{\\boldsymbol{p}\\}$ and $V$, but it may touch $V$: it is a supporting hyperplane of $V$ at $\\boldsymbol{p}$."
+  },
+  {
+   "id": "m6co-separation-of-a-point-and-a-closed-convex-set-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/separation-of-a-point-and-a-closed-convex-set.html"
+   ],
+   "week": 2,
+   "q": "Why does separating a point from a closed set $V$ need $V$ convex?",
+   "a": "The unit circle in $\\mathbb{R}^2$ is closed and does not contain its centre, yet no hyperplane (line) has the whole circle on one side and the centre on the other."
+  },
+  {
+   "id": "m6co-separation-of-disjoint-convex-sets-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/separation-of-disjoint-convex-sets.html"
+   ],
+   "week": 2,
+   "q": "State the separation theorem for two disjoint sets $V_1,V_2\\subseteq\\mathbb{R}^n$.",
+   "a": "If $V_1$ and $V_2$ are nonempty, convex and disjoint, there is a hyperplane separating them: some $\\boldsymbol{a}\\neq\\boldsymbol{0}$ and $b$ with $\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\leq b$ on $V_1$ and $\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\geq b$ on $V_2$."
+  },
+  {
+   "id": "m6co-separation-of-disjoint-convex-sets-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/separation-of-disjoint-convex-sets.html"
+   ],
+   "week": 2,
+   "q": "Which device reduces separating two disjoint convex sets $V_1,V_2$ to separating a point from a set?",
+   "a": "$V_1\\cap V_2=\\varnothing$ exactly when $\\boldsymbol{0}\\notin V_1-V_2$, and $V_1-V_2$ is convex. Separate $\\boldsymbol{0}$ from (the closure of) $V_1-V_2$; the normal vector found also separates $V_1$ and $V_2$."
+  },
+  {
+   "id": "m6co-separation-of-disjoint-convex-sets-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/separation-of-disjoint-convex-sets.html"
+   ],
+   "week": 2,
+   "q": "Two convex sets $V_1,V_2$ may overlap on their boundaries. Which condition still guarantees a separating hyperplane?",
+   "a": "If $V_1$ has nonempty interior and $V_2$ meets no interior point of $V_1$ ($V_2\\cap\\operatorname{Int}(V_1)=\\varnothing$), then a separating hyperplane exists; it may meet both sets."
+  },
+  {
+   "id": "m6co-separation-of-disjoint-convex-sets-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/separation-of-disjoint-convex-sets.html"
+   ],
+   "week": 2,
+   "q": "Show that two disjoint closed convex sets need not have a positive distance between them.",
+   "a": "$V_1=\\{\\boldsymbol{x}\\in\\mathbb{R}^2\\colon x_2\\leq0\\}$ and $V_2=\\{\\boldsymbol{x}\\in\\mathbb{R}^2\\colon x_1>0,\\ x_1x_2\\geq1\\}$ are disjoint, closed and convex, but their distance is $0$. Their only separating hyperplane is the line $\\{x_2=0\\}$, and $V_1-V_2$ is not closed."
+  },
+  {
+   "id": "m6co-supporting-hyperplane-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/supporting-hyperplane.html"
+   ],
+   "week": 2,
+   "q": "When is $H=\\{\\boldsymbol{x}\\in\\mathbb{R}^n\\colon\\boldsymbol{a}^{\\top}\\boldsymbol{x}=b\\}$ a supporting hyperplane of a set $V$?",
+   "a": "When $\\boldsymbol{a}\\neq\\boldsymbol{0}$, $V$ lies on one side of $H$ ($\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\leq b$ for all $\\boldsymbol{x}\\in V$, or $\\geq b$ for all), and $H$ contains at least one point of the closure $\\operatorname{Cl}(V)$."
+  },
+  {
+   "id": "m6co-supporting-hyperplane-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/supporting-hyperplane.html"
+   ],
+   "week": 2,
+   "q": "For a closed set $V$, how are supporting hyperplanes linked to maximizing a linear function over $V$?",
+   "a": "$\\{\\boldsymbol{a}^{\\top}\\boldsymbol{x}=b\\}$ supports $V$ with $\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\leq b$ on $V$ if and only if $\\boldsymbol{a}^{\\top}\\boldsymbol{x}$ attains the maximum value $b$ on $V$. This is the graphical method: shift the level line until it last touches $V$."
+  },
+  {
+   "id": "m6co-supporting-hyperplane-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/supporting-hyperplane.html"
+   ],
+   "week": 2,
+   "q": "Which closed sets have a supporting hyperplane through every boundary point, and how can this fail for other closed sets?",
+   "a": "Closed convex sets, possibly with many supporting hyperplanes at a corner. Without convexity it can fail: the inner corner $(1,1)$ of the L-shaped set $[0,2]^2\\setminus\\bigl((1,2]\\times(1,2]\\bigr)$ has none."
+  },
+  {
+   "id": "m6co-supporting-hyperplanes-from-gradients-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/supporting-hyperplanes-from-gradients.html"
+   ],
+   "week": 2,
+   "q": "Let $D\\subseteq\\mathbb{R}^n$ be open and convex, $h_1,\\dots,h_m$ quasi-convex and differentiable on $D$, $V=\\{\\boldsymbol{x}\\in D\\colon h_k(\\boldsymbol{x})\\leq0\\ \\forall k\\}$ and $\\boldsymbol{p}\\in V$. How do gradients give supporting hyperplanes of $V$ at $\\boldsymbol{p}$?",
+   "a": "Every nonzero $\\boldsymbol{a}$ in $C_{\\boldsymbol{p}}$, the nonnegative combinations of $\\boldsymbol{\\nabla}h_k(\\boldsymbol{p})$ over the active $k$ (those with $h_k(\\boldsymbol{p})=0$), gives a supporting hyperplane: $\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\leq\\boldsymbol{a}^{\\top}\\boldsymbol{p}$ for all $\\boldsymbol{x}\\in V$."
+  },
+  {
+   "id": "m6co-supporting-hyperplanes-from-gradients-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/supporting-hyperplanes-from-gradients.html"
+   ],
+   "week": 2,
+   "q": "Let $h$ be quasi-convex and differentiable on an open convex set $D$, and $\\boldsymbol{x},\\boldsymbol{p}\\in D$ with $h(\\boldsymbol{x})\\leq h(\\boldsymbol{p})$. Why is $\\boldsymbol{\\nabla}h(\\boldsymbol{p})^{\\top}(\\boldsymbol{x}-\\boldsymbol{p})\\leq0$?",
+   "a": "The sublevel set $\\{h\\leq h(\\boldsymbol{p})\\}$ is convex, so the segment from $\\boldsymbol{p}$ to $\\boldsymbol{x}$ stays in it. Along it $h$ cannot rise above $h(\\boldsymbol{p})$, so the directional derivative $\\boldsymbol{\\nabla}h(\\boldsymbol{p})^{\\top}(\\boldsymbol{x}-\\boldsymbol{p})$ is $\\leq0$."
+  },
+  {
+   "id": "m6co-supporting-hyperplanes-from-gradients-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/supporting-hyperplanes-from-gradients.html"
+   ],
+   "week": 2,
+   "q": "Let $V=\\{\\boldsymbol{x}\\colon h_k(\\boldsymbol{x})\\leq0,\\ k=1,\\dots,N\\}$ with quasi-convex differentiable $h_k$, and $\\boldsymbol{p}\\in V$. The cone $C_{\\boldsymbol{p}}$ of nonnegative combinations of the gradients of the constraints active at $\\boldsymbol{p}$ lies in the normal cone $N_V(\\boldsymbol{p})=\\{\\boldsymbol{a}\\colon\\boldsymbol{a}^{\\top}(\\boldsymbol{x}-\\boldsymbol{p})\\leq0\\text{ for all }\\boldsymbol{x}\\in V\\}$. Give an example where it is strictly smaller.",
+   "a": "For $h(\\boldsymbol{x})=x_1^2$ on $\\mathbb{R}^2$, $V=\\{h\\leq0\\}$ is the $x_2$-axis and $\\boldsymbol{\\nabla}h(\\boldsymbol{0})=\\boldsymbol{0}$, so $C_{\\boldsymbol{0}}=\\{\\boldsymbol{0}\\}$, while $N_V(\\boldsymbol{0})$ is the whole $x_1$-axis. For linear constraints the two cones are equal."
+  },
+  {
+   "id": "m6co-supporting-hyperplanes-from-gradients-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/supporting-hyperplanes-from-gradients.html"
+   ],
+   "week": 2,
+   "q": "Why does the gradient construction of supporting hyperplanes need quasi-convex constraint functions?",
+   "a": "For $h(\\boldsymbol{x})=1-x_1^2-x_2^2$, $V=\\{h\\leq0\\}$ is the plane minus the open unit disc. At $(1,0)$ the gradient $(-2,0)$ would claim $x_1\\geq1$ on $V$, but $(-2,0)\\in V$."
+  },
+  {
+   "id": "m6co-convex-hull-of-extreme-points-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-hull-of-extreme-points.html"
+   ],
+   "week": 3,
+   "q": "State the theorem on the convex hull of extreme points in $\\mathbb{R}^n$ (Minkowski's theorem).",
+   "a": "If $V\\subseteq\\mathbb{R}^n$ is nonempty, compact and convex, then $V$ has extreme points, $\\operatorname{Ext}(V)\\neq\\varnothing$, and $V=\\operatorname{Conv}(\\operatorname{Ext}(V))$: every point of $V$ is a convex combination of finitely many extreme points."
+  },
+  {
+   "id": "m6co-convex-hull-of-extreme-points-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-hull-of-extreme-points.html"
+   ],
+   "week": 3,
+   "q": "Show that a closed but unbounded convex set need not be the convex hull of its extreme points.",
+   "a": "$W=\\{\\boldsymbol{x}\\in\\mathbb{R}^2\\colon x_1\\geq0,\\ x_2\\geq0,\\ x_1+x_2\\geq1\\}$ has $\\operatorname{Ext}(W)=\\{(0,1),(1,0)\\}$. Their convex hull is the segment between them, which misses $(2,2)\\in W$."
+  },
+  {
+   "id": "m6co-convex-hull-of-extreme-points-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-hull-of-extreme-points.html"
+   ],
+   "week": 3,
+   "q": "Show that a bounded convex set that is not closed need not be the convex hull of its extreme points.",
+   "a": "$V=[0,1)$ has the single extreme point $0$, so $\\operatorname{Conv}(\\operatorname{Ext}(V))=\\{0\\}\\neq V$. The open disc $B(\\boldsymbol{0};1)$ has no extreme points at all."
+  },
+  {
+   "id": "m6co-convex-hull-of-extreme-points-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-hull-of-extreme-points.html"
+   ],
+   "week": 3,
+   "q": "For a nonempty compact convex set $V$ with set of extreme points $\\operatorname{Ext}(V)$, in what sense is $\\operatorname{Ext}(V)$ the smallest set with convex hull $V$?",
+   "a": "Every $W\\subseteq V$ with $\\operatorname{Conv}(W)=V$ contains $\\operatorname{Ext}(V)$, so no proper subset of the extreme points has convex hull $V$."
+  },
+  {
+   "id": "m6co-extrema-of-convex-functions-on-compact-sets-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/extrema-of-convex-functions-on-compact-sets.html"
+   ],
+   "week": 3,
+   "q": "State the existence result for extrema of a convex function on a compact set.",
+   "a": "Let $D\\subseteq\\mathbb{R}^n$ be convex, $f\\colon D\\to\\mathbb{R}$ convex and $V\\subseteq\\operatorname{Int}(D)$ nonempty and compact. Then $f$ attains a global minimum and a global maximum on $V$. The set $V$ need not be convex."
+  },
+  {
+   "id": "m6co-extrema-of-convex-functions-on-compact-sets-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/extrema-of-convex-functions-on-compact-sets.html",
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/continuity-of-convex-functions.html"
+   ],
+   "week": 3,
+   "q": "Why does a convex function $f\\colon D\\to\\mathbb{R}$ attain a minimum and a maximum on every nonempty compact $V\\subseteq\\operatorname{Int}(D)$?",
+   "a": "A convex function is continuous on the interior $\\operatorname{Int}(D)$ of its convex domain, so $f$ is continuous on the compact set $V$, and the Extreme Value Theorem applies."
+  },
+  {
+   "id": "m6co-extrema-of-convex-functions-on-compact-sets-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/extrema-of-convex-functions-on-compact-sets.html"
+   ],
+   "week": 3,
+   "q": "Why must the compact set lie in the interior of the domain in the existence result for extrema of convex functions?",
+   "a": "At the edge a convex function can jump. On $D=[0,1]$, $f(0)=1$ and $f(x)=x$ for $0<x\\leq1$ is convex, but on the compact set $V=D$ the infimum $0$ is not attained."
+  },
+  {
+   "id": "m6co-extreme-point-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/extreme-point.html"
+   ],
+   "week": 3,
+   "q": "Define an extreme point of a convex set $V\\subseteq\\mathbb{R}^n$ and the profile $\\operatorname{Ext}(V)$.",
+   "a": "$\\boldsymbol{p}\\in V$ is extreme if it is not strictly between two points of $V$: $\\boldsymbol{p}=\\lambda\\boldsymbol{x}+(1-\\lambda)\\boldsymbol{y}$ with $\\boldsymbol{x},\\boldsymbol{y}\\in V$, $0<\\lambda<1$ forces $\\boldsymbol{x}=\\boldsymbol{y}=\\boldsymbol{p}$. The profile $\\operatorname{Ext}(V)$ is the set of extreme points."
+  },
+  {
+   "id": "m6co-extreme-point-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/extreme-point.html"
+   ],
+   "week": 3,
+   "q": "Characterize extreme points of a convex set $V$ by removing a point.",
+   "a": "$\\boldsymbol{p}\\in V$ is an extreme point of $V$ if and only if $V\\setminus\\{\\boldsymbol{p}\\}$ is still convex."
+  },
+  {
+   "id": "m6co-extreme-point-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/extreme-point.html"
+   ],
+   "week": 3,
+   "q": "How do extreme points of a convex set relate to its boundary points?",
+   "a": "Every extreme point is a boundary point, so an open convex set has empty profile. The converse fails: in a triangle the edge point $(2,0)$, midpoint of the corners $(0,0)$ and $(4,0)$, is a boundary point but not extreme."
+  },
+  {
+   "id": "m6co-extreme-point-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/extreme-point.html"
+   ],
+   "week": 3,
+   "q": "What is the profile (set of extreme points) of a closed halfspace in $\\mathbb{R}^n$?",
+   "a": "Empty for $n\\geq2$: every point $\\boldsymbol{p}$ is the midpoint of $\\boldsymbol{p}\\pm\\boldsymbol{d}$ for a direction $\\boldsymbol{d}\\neq\\boldsymbol{0}$ along the boundary. For $n=1$ the halfspace $(-\\infty,b]$ has the extreme point $b$."
+  },
+  {
+   "id": "m6co-extreme-points-of-a-polyhedral-set-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/extreme-points-of-a-polyhedral-set.html"
+   ],
+   "week": 3,
+   "q": "Let $V=\\{\\boldsymbol{x}\\in\\mathbb{R}^n\\colon\\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b}\\}$ with $\\boldsymbol{A}\\in\\mathbb{R}^{m\\times n}$, $m\\geq n$. When is $\\boldsymbol{p}\\in V$ an extreme point?",
+   "a": "Exactly when the rows of $\\boldsymbol{A}$ binding at $\\boldsymbol{p}$ ($\\boldsymbol{a}_i^{\\top}\\boldsymbol{p}=b_i$) have rank $n$; equivalently, $\\boldsymbol{p}$ is the unique solution of $n$ of the equations $\\boldsymbol{a}_i^{\\top}\\boldsymbol{x}=b_i$."
+  },
+  {
+   "id": "m6co-extreme-points-of-a-polyhedral-set-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/extreme-points-of-a-polyhedral-set.html"
+   ],
+   "week": 3,
+   "q": "You solve $n$ linearly independent equations $\\boldsymbol{a}_i^{\\top}\\boldsymbol{x}=b_i$ taken from the rows of $V=\\{\\boldsymbol{x}\\in\\mathbb{R}^n\\colon\\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b}\\}$. What must you still check before calling the solution an extreme point of $V$?",
+   "a": "That it lies in $V$, that is, satisfies the remaining inequalities. For $V=\\{-2x_1+x_2\\leq6,\\ x_1+x_2\\leq3,\\ 3x_1-x_2\\leq5\\}$ the first and third lines meet at $(11,28)$, which violates $x_1+x_2\\leq3$."
+  },
+  {
+   "id": "m6co-extreme-points-of-a-polyhedral-set-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/extreme-points-of-a-polyhedral-set.html"
+   ],
+   "week": 3,
+   "q": "How many extreme points can $V=\\{\\boldsymbol{x}\\in\\mathbb{R}^n\\colon\\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b}\\}$ with $m$ inequalities have?",
+   "a": "At most $\\binom{m}{n}$, one per choice of $n$ binding rows; so the profile of a polyhedral convex set is empty or finite. If $\\operatorname{rank}(\\boldsymbol{A})<n$, it is empty."
+  },
+  {
+   "id": "m6co-extreme-points-of-a-polyhedral-set-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/extreme-points-of-a-polyhedral-set.html"
+   ],
+   "week": 3,
+   "q": "Why is $\\boldsymbol{p}\\in\\{\\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b}\\}\\subseteq\\mathbb{R}^n$ not extreme when its binding rows have rank less than $n$?",
+   "a": "Some $\\boldsymbol{d}\\neq\\boldsymbol{0}$ has $\\boldsymbol{a}_i^{\\top}\\boldsymbol{d}=0$ for all binding rows. For small $\\varepsilon>0$ both $\\boldsymbol{p}\\pm\\varepsilon\\boldsymbol{d}$ stay in the set (binding rows stay equal, the others keep slack), and $\\boldsymbol{p}$ is their midpoint."
+  },
+  {
+   "id": "m6co-extreme-points-on-a-supporting-hyperplane-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/extreme-points-on-a-supporting-hyperplane.html"
+   ],
+   "week": 3,
+   "q": "Let $V\\subseteq\\mathbb{R}^n$ be nonempty convex and $H$ a supporting hyperplane of $V$ with $H\\cap V\\neq\\varnothing$. What are the extreme points of $H\\cap V$?",
+   "a": "$H\\cap V$ is convex, and its extreme points are exactly the extreme points of $V$ that lie on $H$: $\\operatorname{Ext}(H\\cap V)=H\\cap\\operatorname{Ext}(V)$."
+  },
+  {
+   "id": "m6co-extreme-points-on-a-supporting-hyperplane-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/extreme-points-on-a-supporting-hyperplane.html"
+   ],
+   "week": 3,
+   "q": "Why must $H$ be a supporting hyperplane for $\\operatorname{Ext}(H\\cap V)=H\\cap\\operatorname{Ext}(V)$?",
+   "a": "A hyperplane cutting through $V$ fails: for the square $V=[0,2]^2$ and $H=\\{x_2=1\\}$, the point $(0,1)$ is extreme in the segment $H\\cap V$ but not in $V$, being the midpoint of $(0,0)$ and $(0,2)$."
+  },
+  {
+   "id": "m6co-extreme-points-on-a-supporting-hyperplane-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/extreme-points-on-a-supporting-hyperplane.html"
+   ],
+   "week": 3,
+   "q": "Why does the result $\\operatorname{Ext}(H\\cap V)=H\\cap\\operatorname{Ext}(V)$ for supporting hyperplanes $H$ assume $H\\cap V\\neq\\varnothing$?",
+   "a": "A supporting hyperplane need only touch the closure. For the open disc $B(\\boldsymbol{0};1)$, the line $\\{x_1=1\\}$ supports it at $(1,0)\\in\\operatorname{Cl}(V)$, but $H\\cap V=\\varnothing$: there is no face to study."
+  },
+  {
+   "id": "m6co-local-minimum-of-a-convex-function-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/local-minimum-of-a-convex-function.html"
+   ],
+   "week": 3,
+   "q": "State the local-to-global result for convex functions at an interior point.",
+   "a": "Let $D\\subseteq\\mathbb{R}^n$ be convex and $f\\colon D\\to\\mathbb{R}$ continuous and convex. If $f$ has a local minimum at $\\boldsymbol{a}\\in\\operatorname{Int}(D)$, then $f$ has a global minimum on $D$ at $\\boldsymbol{a}$."
+  },
+  {
+   "id": "m6co-local-minimum-of-a-convex-function-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/local-minimum-of-a-convex-function.html"
+   ],
+   "week": 3,
+   "q": "What does strict convexity add to the local-to-global result for convex functions?",
+   "a": "If $f$ is strictly convex, the minimum is globally strict: $f(\\boldsymbol{x})>f(\\boldsymbol{a})$ for all $\\boldsymbol{x}\\neq\\boldsymbol{a}$, so $\\boldsymbol{a}$ is the only minimizer. A merely convex function can have many: $\\max\\{|x|-1,0\\}$ is minimal on all of $[-1,1]$."
+  },
+  {
+   "id": "m6co-local-minimum-of-a-convex-function-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/local-minimum-of-a-convex-function.html"
+   ],
+   "week": 3,
+   "q": "Why must the set be convex for a local minimum of a convex function on a set $V$ to be global?",
+   "a": "$f(x)=3x^2$ on $V=[-2,1]\\cup[2,3]$ has a local minimum on $V$ at $2$ with $f(2)=12$, but the global minimum on $V$ is $f(0)=0$: the segment from $2$ to $0$ leaves $V$."
+  },
+  {
+   "id": "m6co-local-minimum-of-a-convex-function-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/local-minimum-of-a-convex-function.html"
+   ],
+   "week": 3,
+   "q": "For a convex function $f$ on a convex set $V$, a local minimum on $V$ is global on $V$. Give an example where this minimum lies at a boundary point of $V$ and the gradient there is not zero.",
+   "a": "$f(\\boldsymbol{x})=(x_1+1)^2+x_2^2$ on $V=\\{\\boldsymbol{x}\\in\\mathbb{R}^2\\colon x_1\\geq0\\}$: $f\\geq1=f(\\boldsymbol{0})$ on $V$, so $\\boldsymbol{0}$ is the global minimum on $V$, although it is a boundary point and $\\boldsymbol{\\nabla}f(\\boldsymbol{0})=(2,0)\\neq\\boldsymbol{0}$."
+  },
+  {
+   "id": "m6co-minimum-and-separation-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/minimum-and-separation.html"
+   ],
+   "week": 3,
+   "q": "Let $f\\colon\\mathbb{R}^n\\to\\mathbb{R}$ be continuous and quasi-convex, $V\\subsetneq\\mathbb{R}^n$ convex, $\\boldsymbol{a}\\in V$ and $L_{\\boldsymbol{a}}=\\{\\boldsymbol{x}\\colon f(\\boldsymbol{x})<f(\\boldsymbol{a})\\}$. When is $\\boldsymbol{a}$ a global minimum of $f$ on $V$?",
+   "a": "If and only if $L_{\\boldsymbol{a}}=\\varnothing$ or there is a hyperplane separating $V$ and $L_{\\boldsymbol{a}}$."
+  },
+  {
+   "id": "m6co-minimum-and-separation-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/minimum-and-separation.html"
+   ],
+   "week": 3,
+   "q": "For continuous quasi-convex $f$, why is the strict sublevel set $L_{\\boldsymbol{a}}=\\{\\boldsymbol{x}\\colon f(\\boldsymbol{x})<f(\\boldsymbol{a})\\}$ convex and open?",
+   "a": "Convex: it is the union of the nested convex sublevel sets $\\{f\\leq\\beta\\}$ for $\\beta<f(\\boldsymbol{a})$. Open: it is the preimage of the open interval $(-\\infty,f(\\boldsymbol{a}))$ under a continuous function."
+  },
+  {
+   "id": "m6co-minimum-and-separation-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/minimum-and-separation.html"
+   ],
+   "week": 3,
+   "q": "Why does the separation criterion for minima of quasi-convex functions need continuity?",
+   "a": "For $f(x)=1$ ($x<0$), $f(x)=0$ ($x\\geq0$), $V=(-\\infty,0]$ and $a=-1$: $L_a=[0,\\infty)$ is not open, and the point $0$ separates $V$ and $L_a$, yet $a$ is not a minimum on $V$ since $f(0)=0<1$."
+  },
+  {
+   "id": "m6co-set-of-minimizers-of-a-quasi-convex-function-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/set-of-minimizers-of-a-quasi-convex-function.html"
+   ],
+   "week": 3,
+   "q": "What can you say about the set of minimizers of a quasi-convex function?",
+   "a": "If a quasi-convex $f$ on a convex domain $D$ attains its minimum value $m$, then $V_{\\mathrm{min}}=\\{\\boldsymbol{x}\\in D\\colon f(\\boldsymbol{x})=m\\}$ is nonempty and convex."
+  },
+  {
+   "id": "m6co-set-of-minimizers-of-a-quasi-convex-function-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/set-of-minimizers-of-a-quasi-convex-function.html"
+   ],
+   "week": 3,
+   "q": "Why is the set of minimizers of a quasi-convex function $f$ with minimum value $m$ convex?",
+   "a": "It equals the sublevel set $\\{\\boldsymbol{x}\\in D\\colon f(\\boldsymbol{x})\\leq m\\}$, since no value lies below $m$, and sublevel sets of a quasi-convex function are convex."
+  },
+  {
+   "id": "m6co-set-of-minimizers-of-a-quasi-convex-function-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/set-of-minimizers-of-a-quasi-convex-function.html"
+   ],
+   "week": 3,
+   "q": "Give a function whose set of minimizers is not convex.",
+   "a": "$f(x)=(x^2-1)^2$ on $\\mathbb{R}$ has minimum $0$ at $x=\\pm1$ only, so $V_{\\mathrm{min}}=\\{-1,1\\}$; $f$ is not quasi-convex, since $\\{f\\leq\\tfrac{1}{4}\\}$ is two intervals."
+  },
+  {
+   "id": "m6co-set-of-minimizers-of-a-quasi-convex-function-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/set-of-minimizers-of-a-quasi-convex-function.html"
+   ],
+   "week": 3,
+   "q": "Where does an affine function $f(\\boldsymbol{x})=\\boldsymbol{a}^{\\top}\\boldsymbol{x}+b$, $\\boldsymbol{a}\\neq\\boldsymbol{0}$, attain its minimum $m$ on a convex set $V$?",
+   "a": "On $V\\cap H$ with $H=\\{\\boldsymbol{x}\\colon\\boldsymbol{a}^{\\top}\\boldsymbol{x}+b=m\\}$, a supporting hyperplane of $V$. The minimizers form a convex set and need not all be extreme points of $V$, for instance a whole edge."
+  },
+  {
+   "id": "m6co-adjacent-corner-points-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/adjacent-corner-points.html"
+   ],
+   "week": 4,
+   "q": "For a linear program in $n$ variables, what is a corner point, and when is it a feasible corner point?",
+   "a": "A point where $n$ of the constraints, counting domain definitions such as $x_j\\geq0$, hold with equality and these $n$ constraints are linearly independent. It is a feasible corner point if it also satisfies all other constraints."
+  },
+  {
+   "id": "m6co-adjacent-corner-points-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/adjacent-corner-points.html"
+   ],
+   "week": 4,
+   "q": "When are two feasible corner points $\\boldsymbol{u},\\boldsymbol{v}$ of a linear program in $n$ variables adjacent?",
+   "a": "When sets $H_{\\boldsymbol{u}}$ and $H_{\\boldsymbol{v}}$ of $n$ linearly independent binding constraints, defining $\\boldsymbol{u}$ and $\\boldsymbol{v}$, can be chosen to share $n-1$ constraints. Then $\\boldsymbol{u}$ and $\\boldsymbol{v}$ are joined by an edge."
+  },
+  {
+   "id": "m6co-adjacent-corner-points-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/adjacent-corner-points.html"
+   ],
+   "week": 4,
+   "q": "Why are the corners $(1,1,0)$ and $(0,1,1)$ of the cube $[0,1]^3$ not adjacent corner points?",
+   "a": "$(1,1,0)$ binds $x_1\\leq1$, $x_2\\leq1$, $x_3\\geq0$; $(0,1,1)$ binds $x_1\\geq0$, $x_2\\leq1$, $x_3\\leq1$. They share only $x_2\\leq1$, not $n-1=2$ constraints, so they lie on a face diagonal, not an edge."
+  },
+  {
+   "id": "m6co-adjacent-corner-points-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/adjacent-corner-points.html"
+   ],
+   "week": 4,
+   "q": "How many corner points can a standard-form linear program with $m$ constraints and $n$ variables have at most?",
+   "a": "$\\binom{m+n}{n}$: there are $m+n$ constraints including the $n$ sign conditions, and each corner point is determined by choosing $n$ of them."
+  },
+  {
+   "id": "m6co-convex-optimization-problem-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-optimization-problem.html"
+   ],
+   "week": 4,
+   "q": "When is $\\min f_0(\\boldsymbol{x})\\ \\text{subject to}\\ f_i(\\boldsymbol{x})\\leq b_i,\\ i=1,\\dots,m$, a convex optimization problem?",
+   "a": "When all functions $f_0,f_1,\\dots,f_m\\colon\\mathbb{R}^n\\to\\mathbb{R}$ are convex. If they are all affine, it is a linear program."
+  },
+  {
+   "id": "m6co-convex-optimization-problem-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-optimization-problem.html"
+   ],
+   "week": 4,
+   "q": "Why is the feasible region of a convex optimization problem $\\min f_0(\\boldsymbol{x})\\ \\text{subject to}\\ f_i(\\boldsymbol{x})\\leq b_i$ convex?",
+   "a": "Each $\\{\\boldsymbol{x}\\colon f_i(\\boldsymbol{x})\\leq b_i\\}$ is a sublevel set of a convex function, hence convex, and the feasible region is their intersection."
+  },
+  {
+   "id": "m6co-convex-optimization-problem-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-optimization-problem.html"
+   ],
+   "week": 4,
+   "q": "Why is maximizing a convex function $f_0$ over a convex set in general not a convex optimization problem, and what can go wrong?",
+   "a": "It equals minimizing $-f_0$, which is concave and, unless $f_0$ is affine, not convex. Local maxima then need not be global: $x^2$ on $[-1,2]$ has a local maximum at $-1$ (value $1$) but the global maximum $4$ at $2$."
+  },
+  {
+   "id": "m6co-convex-optimization-problem-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-optimization-problem.html"
+   ],
+   "week": 4,
+   "q": "Show that a convex optimization problem need not have an optimal solution.",
+   "a": "$\\min\\mathrm{e}^x\\ \\text{subject to}\\ x\\leq0$ is convex with infimum $0$, but $\\mathrm{e}^x>0$ everywhere, so the infimum is not attained. Convexity guarantees that local optima are global, not that an optimum exists."
+  },
+  {
+   "id": "m6co-improving-adjacent-corner-point-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/improving-adjacent-corner-point.html"
+   ],
+   "week": 4,
+   "q": "State the result on improving adjacent corner points of a linear program.",
+   "a": "If a linear program has an optimal corner point, then every feasible corner point that is not optimal has an adjacent feasible corner point with a strictly better objective value."
+  },
+  {
+   "id": "m6co-improving-adjacent-corner-point-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/improving-adjacent-corner-point.html"
+   ],
+   "week": 4,
+   "q": "Why does the result on improving adjacent corner points assume that the linear program has an optimal solution?",
+   "a": "Without it the best corner need not be optimal. $\\max x_2\\ \\text{subject to}\\ -x_1+x_2\\leq1,\\ x_1,x_2\\geq0$ has best corner $(0,1)$ among its corners, but is unbounded along the edge $x_2=1+x_1$."
+  },
+  {
+   "id": "m6co-improving-adjacent-corner-point-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/improving-adjacent-corner-point.html"
+   ],
+   "week": 4,
+   "q": "If a feasible corner point of a linear program with an optimum has no better adjacent corner point, what follows?",
+   "a": "It is optimal, but not necessarily the unique optimum: an adjacent corner may tie with it, and then the whole edge between them is optimal."
+  },
+  {
+   "id": "m6co-lp-solution-cases-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/lp-solution-cases.html"
+   ],
+   "week": 4,
+   "q": "Which three cases can occur for a linear program?",
+   "a": "It is infeasible (empty feasible region), unbounded (the objective improves without limit over feasible points), or it has an optimal solution. No other case is possible."
+  },
+  {
+   "id": "m6co-lp-solution-cases-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/lp-solution-cases.html"
+   ],
+   "week": 4,
+   "q": "When does a linear program in $n$ variables have a corner point?",
+   "a": "Exactly when the matrix of all constraints, including domain definitions such as $x_j\\geq0$, has rank $n$. In standard form this always holds, since the sign conditions contribute the identity matrix."
+  },
+  {
+   "id": "m6co-lp-solution-cases-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/lp-solution-cases.html"
+   ],
+   "week": 4,
+   "q": "Why can a linear program never have exactly two optimal solutions?",
+   "a": "The set of optimal solutions is convex, so with two optimal solutions it contains the whole segment between them. The number of optimal solutions is $0$, $1$ or infinite."
+  },
+  {
+   "id": "m6co-lp-solution-cases-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/lp-solution-cases.html"
+   ],
+   "week": 4,
+   "q": "A linear program has a bounded nonempty feasible region with a corner point. What do its optimal solutions look like?",
+   "a": "An optimal solution exists, and either it is unique and a corner point, or there are infinitely many optimal solutions, including at least one optimal corner point."
+  },
+  {
+   "id": "m6co-lp-standard-form-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/lp-standard-form.html"
+   ],
+   "week": 4,
+   "q": "What is the standard form of a linear program in this course?",
+   "a": "$$\n\\max Z=\\boldsymbol{c}^{\\top}\\boldsymbol{x}\\quad\\text{subject to}\\quad\\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b},\\ \\boldsymbol{x}\\geq\\boldsymbol{0},\n$$\n\nwith $\\boldsymbol{A}\\in\\mathbb{R}^{m\\times n}$, $\\boldsymbol{b}\\in\\mathbb{R}^m$, $\\boldsymbol{c}\\in\\mathbb{R}^n$. Entries of $\\boldsymbol{b}$ may be negative."
+  },
+  {
+   "id": "m6co-lp-standard-form-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/lp-standard-form.html"
+   ],
+   "week": 4,
+   "q": "How do you bring a free variable $x_j$ (no sign restriction) of a linear program into standard form?",
+   "a": "Write $x_j=x_j^{+}-x_j^{-}$ with $x_j^{+},x_j^{-}\\geq0$ and substitute everywhere."
+  },
+  {
+   "id": "m6co-lp-standard-form-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/lp-standard-form.html"
+   ],
+   "week": 4,
+   "q": "How do you handle a lower bound $x_j\\geq k$ with $k\\neq0$ when bringing a linear program into standard form? And an upper bound $x_j\\leq u$?",
+   "a": "Substitute $x_j=x_j'+k$ with $x_j'\\geq0$, adjusting the right-hand sides and the objective constant. An upper bound $x_j\\leq u$ stays an ordinary constraint row."
+  },
+  {
+   "id": "m6co-lp-standard-form-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/lp-standard-form.html"
+   ],
+   "week": 4,
+   "q": "After solving the standard form of a linear program, how do you recover the optimal value of the original problem?",
+   "a": "Undo the transformations: if a minimization was turned into $\\max(-Z)$, flip the sign back, and add back any constant dropped from the objective, for instance one produced by a substitution $x_j=x_j'+k$."
+  },
+  {
+   "id": "m6co-optima-at-extreme-points-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/optima-at-extreme-points.html"
+   ],
+   "week": 4,
+   "q": "State the result on optima of affine functions at extreme points.",
+   "a": "Let $D$ be a polyhedral convex set with at least one extreme point and $f(\\boldsymbol{x})=\\boldsymbol{a}^{\\top}\\boldsymbol{x}+b$ with $\\boldsymbol{a}\\neq\\boldsymbol{0}$. If $f$ has a global minimum (or maximum) on $D$, it is attained at an extreme point of $D$."
+  },
+  {
+   "id": "m6co-optima-at-extreme-points-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/optima-at-extreme-points.html"
+   ],
+   "week": 4,
+   "q": "For an affine function on a nonempty compact convex set $D$, what does the set of its minimizers (or of its maximizers) look like?",
+   "a": "It is the convex hull of the optimal extreme points of $D$: every minimizer is a convex combination of extreme points that are themselves minimizers, and likewise for maximizers."
+  },
+  {
+   "id": "m6co-optima-at-extreme-points-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/optima-at-extreme-points.html"
+   ],
+   "week": 4,
+   "q": "Why must existence of an optimum be known before comparing the values of an affine function at the extreme points of a polyhedral set?",
+   "a": "The result only says: if a maximum (or minimum) exists, it is attained at an extreme point. On an unbounded polyhedral set the function can be unbounded; then the largest extreme-point value is not the maximum, and other feasible points have larger values."
+  },
+  {
+   "id": "m6co-dual-linear-program-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/dual-linear-program.html"
+   ],
+   "week": 5,
+   "q": "What is the dual of the standard-form linear program $\\max\\{\\boldsymbol{c}^{\\top}\\boldsymbol{x}\\colon\\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b},\\ \\boldsymbol{x}\\geq\\boldsymbol{0}\\}$?",
+   "a": "$\\min\\boldsymbol{b}^{\\top}\\boldsymbol{y}\\ \\text{subject to}\\ \\boldsymbol{A}^{\\top}\\boldsymbol{y}\\geq\\boldsymbol{c},\\ \\boldsymbol{y}\\geq\\boldsymbol{0}$: one dual variable $y_i$ per primal constraint and one dual constraint per primal variable."
+  },
+  {
+   "id": "m6co-dual-linear-program-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/dual-linear-program.html"
+   ],
+   "week": 5,
+   "q": "Where does the dual of a linear program $\\max\\{\\boldsymbol{c}^{\\top}\\boldsymbol{x}\\colon\\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b},\\ \\boldsymbol{x}\\geq\\boldsymbol{0}\\}$ come from, as a search for bounds?",
+   "a": "Combine the constraints with weights $\\boldsymbol{y}\\geq\\boldsymbol{0}$: if $\\boldsymbol{A}^{\\top}\\boldsymbol{y}\\geq\\boldsymbol{c}$, then $\\boldsymbol{c}^{\\top}\\boldsymbol{x}\\leq\\boldsymbol{y}^{\\top}\\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b}^{\\top}\\boldsymbol{y}$ for feasible $\\boldsymbol{x}$. The dual seeks the smallest such upper bound $\\boldsymbol{b}^{\\top}\\boldsymbol{y}$."
+  },
+  {
+   "id": "m6co-dual-linear-program-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/dual-linear-program.html"
+   ],
+   "week": 5,
+   "q": "Why must the weights $y_i$ that combine the $\\leq$ constraints of a maximization linear program into an upper bound be nonnegative?",
+   "a": "A negative weight flips an inequality. For $\\max 3x_1+5x_2$ with $x_1\\leq4$, $2x_2\\leq12$, $3x_1+2x_2\\leq18$, $\\boldsymbol{x}\\geq\\boldsymbol{0}$, the weights $(-1,\\tfrac{7}{6},\\tfrac{4}{3})$ satisfy $\\boldsymbol{A}^{\\top}\\boldsymbol{y}\\geq\\boldsymbol{c}$ and give $34$, yet $Z=36$ at $(2,6)$."
+  },
+  {
+   "id": "m6co-dual-linear-program-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/dual-linear-program.html"
+   ],
+   "week": 5,
+   "q": "Give the economic reading of the dual $\\min\\boldsymbol{b}^{\\top}\\boldsymbol{y}\\ \\text{subject to}\\ \\boldsymbol{A}^{\\top}\\boldsymbol{y}\\geq\\boldsymbol{c},\\ \\boldsymbol{y}\\geq\\boldsymbol{0}$ of a production linear program.",
+   "a": "$y_i$ is the price per unit a buyer offers for resource $i$ (capacity $b_i$). The buyer minimizes the total cost $\\boldsymbol{b}^{\\top}\\boldsymbol{y}$, while each dual constraint makes selling the resources for one unit of product $j$ earn at least its revenue $c_j$."
+  },
+  {
+   "id": "m6co-dual-of-the-dual-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/dual-of-the-dual.html"
+   ],
+   "week": 5,
+   "q": "What is the dual of the dual of a linear program?",
+   "a": "The original (primal) linear program, after rewriting $\\min(-Z)$ as $\\max Z$ and multiplying constraints by $-1$. Hence primal and dual form a symmetric pair."
+  },
+  {
+   "id": "m6co-dual-of-the-dual-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/dual-of-the-dual.html"
+   ],
+   "week": 5,
+   "q": "What does the dual-of-the-dual result give for the duality theorems of linear programs?",
+   "a": "Every consequence of weak and strong duality also holds with the roles of primal and dual exchanged; for example, if the dual linear program is unbounded, the primal linear program is infeasible."
+  },
+  {
+   "id": "m6co-dual-of-the-dual-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/dual-of-the-dual.html"
+   ],
+   "week": 5,
+   "q": "A linear program has $m$ constraints and $n$ variables with $m>n$. Why might you solve its dual instead?",
+   "a": "The dual has only $n$ constraints, so each simplex iteration works with a smaller basis and is cheaper. The total effort may still be larger, because the number of iterations can differ."
+  },
+  {
+   "id": "m6co-farkas-lemma-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/farkas-lemma.html"
+   ],
+   "week": 5,
+   "q": "State Farkas' lemma for $\\boldsymbol{A}\\in\\mathbb{R}^{m\\times n}$ and $\\boldsymbol{b}\\in\\mathbb{R}^m$.",
+   "a": "Exactly one of the following has a solution: (a) $\\boldsymbol{A}\\boldsymbol{x}=\\boldsymbol{b}$ with $\\boldsymbol{x}\\geq\\boldsymbol{0}$; (b) $\\boldsymbol{A}^{\\top}\\boldsymbol{y}\\geq\\boldsymbol{0}$ with $\\boldsymbol{b}^{\\top}\\boldsymbol{y}<0$."
+  },
+  {
+   "id": "m6co-farkas-lemma-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/farkas-lemma.html"
+   ],
+   "week": 5,
+   "q": "Give the geometric form of Farkas' lemma for the columns $\\boldsymbol{A}_1,\\dots,\\boldsymbol{A}_n$ of $\\boldsymbol{A}$ and a vector $\\boldsymbol{b}$.",
+   "a": "Either $\\boldsymbol{b}\\in\\operatorname{Cone}(\\{\\boldsymbol{A}_1,\\dots,\\boldsymbol{A}_n\\})$, or there is a hyperplane through $\\boldsymbol{0}$ with the whole cone on one side and $\\boldsymbol{b}$ strictly on the other side."
+  },
+  {
+   "id": "m6co-farkas-lemma-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/farkas-lemma.html"
+   ],
+   "week": 5,
+   "q": "Why can $\\boldsymbol{A}\\boldsymbol{x}=\\boldsymbol{b},\\ \\boldsymbol{x}\\geq\\boldsymbol{0}$ and $\\boldsymbol{A}^{\\top}\\boldsymbol{y}\\geq\\boldsymbol{0},\\ \\boldsymbol{b}^{\\top}\\boldsymbol{y}<0$ not both have solutions?",
+   "a": "Both together would give $\\boldsymbol{b}^{\\top}\\boldsymbol{y}=\\boldsymbol{x}^{\\top}\\boldsymbol{A}^{\\top}\\boldsymbol{y}\\geq0$, since $\\boldsymbol{x}\\geq\\boldsymbol{0}$ and $\\boldsymbol{A}^{\\top}\\boldsymbol{y}\\geq\\boldsymbol{0}$, contradicting $\\boldsymbol{b}^{\\top}\\boldsymbol{y}<0$."
+  },
+  {
+   "id": "m6co-farkas-lemma-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/farkas-lemma.html"
+   ],
+   "week": 5,
+   "q": "Why does the second alternative of Farkas' lemma require $\\boldsymbol{b}^{\\top}\\boldsymbol{y}<0$ strictly rather than $\\leq0$?",
+   "a": "With $\\leq0$ the vector $\\boldsymbol{y}=\\boldsymbol{0}$ would always be a solution, so the alternative would hold even when $\\boldsymbol{A}\\boldsymbol{x}=\\boldsymbol{b},\\ \\boldsymbol{x}\\geq\\boldsymbol{0}$ is solvable, and the lemma would say nothing."
+  },
+  {
+   "id": "m6co-lp-complementary-slackness-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/lp-complementary-slackness.html"
+   ],
+   "week": 5,
+   "q": "State complementary slackness for the primal linear program $\\max\\{\\boldsymbol{c}^{\\top}\\boldsymbol{x}\\colon\\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b},\\ \\boldsymbol{x}\\geq\\boldsymbol{0}\\}$ and its dual $\\min\\{\\boldsymbol{b}^{\\top}\\boldsymbol{y}\\colon\\boldsymbol{A}^{\\top}\\boldsymbol{y}\\geq\\boldsymbol{c},\\ \\boldsymbol{y}\\geq\\boldsymbol{0}\\}$.",
+   "a": "Feasible $\\boldsymbol{x}$ and $\\boldsymbol{y}$ are both optimal if and only if $x_j(\\boldsymbol{A}^{\\top}\\boldsymbol{y}-\\boldsymbol{c})_j=0$ for all $j$ and $y_i(\\boldsymbol{b}-\\boldsymbol{A}\\boldsymbol{x})_i=0$ for all $i$."
+  },
+  {
+   "id": "m6co-lp-complementary-slackness-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/lp-complementary-slackness.html"
+   ],
+   "week": 5,
+   "q": "At an optimal pair $\\boldsymbol{x}$, $\\boldsymbol{y}$ of a linear program with constraints $\\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b}$ and its dual, what does complementary slackness say about the dual variable $y_i$ when the $i$-th primal constraint has slack, and what when it is binding?",
+   "a": "Slack forces $y_i=0$. A binding constraint forces nothing: complementary slackness only says that at least one factor of $y_i(\\boldsymbol{b}-\\boldsymbol{A}\\boldsymbol{x})_i$ is zero, so $y_i=0$ is still possible."
+  },
+  {
+   "id": "m6co-lp-complementary-slackness-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/lp-complementary-slackness.html"
+   ],
+   "week": 5,
+   "q": "How do you use complementary slackness to test whether a feasible $\\boldsymbol{x}^{\\ast}$ of $\\max\\{\\boldsymbol{c}^{\\top}\\boldsymbol{x}\\colon\\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b},\\ \\boldsymbol{x}\\geq\\boldsymbol{0}\\}$ is optimal?",
+   "a": "Set $y_i=0$ for every constraint with slack at $\\boldsymbol{x}^{\\ast}$, and make dual constraint $j$ tight, $(\\boldsymbol{A}^{\\top}\\boldsymbol{y})_j=c_j$, for every $x_j^{\\ast}>0$. Then $\\boldsymbol{x}^{\\ast}$ is optimal if and only if some solution $\\boldsymbol{y}$ is dual feasible: $\\boldsymbol{A}^{\\top}\\boldsymbol{y}\\geq\\boldsymbol{c}$, $\\boldsymbol{y}\\geq\\boldsymbol{0}$."
+  },
+  {
+   "id": "m6co-lp-complementary-slackness-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/lp-complementary-slackness.html"
+   ],
+   "week": 5,
+   "q": "Give the economic reading of complementary slackness for a production linear program and its dual (resource prices).",
+   "a": "A resource that is not a bottleneck (has spare capacity) has price $0$, and a product made in positive quantity has unit profit equal to the value of the resources it uses."
+  },
+  {
+   "id": "m6co-primal-dual-outcomes-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/primal-dual-outcomes.html"
+   ],
+   "week": 5,
+   "q": "Which combinations of outcomes can a primal linear program and its dual have?",
+   "a": "Four: both have optimal solutions (with equal values); primal unbounded and dual infeasible; primal infeasible and dual unbounded; both infeasible."
+  },
+  {
+   "id": "m6co-primal-dual-outcomes-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/primal-dual-outcomes.html"
+   ],
+   "week": 5,
+   "q": "If a primal linear program is infeasible, what can you conclude about its dual?",
+   "a": "Only that the dual is unbounded or infeasible; both cases occur. In particular the dual cannot have an optimal solution."
+  },
+  {
+   "id": "m6co-primal-dual-outcomes-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/primal-dual-outcomes.html"
+   ],
+   "week": 5,
+   "q": "How can you prove that a linear program has an optimal solution without solving it, using its dual?",
+   "a": "Exhibit one feasible point of the primal and one feasible point of the dual. If both linear programs are feasible, both have optimal solutions."
+  },
+  {
+   "id": "m6co-primal-dual-transformation-scheme-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/primal-dual-transformation-scheme.html"
+   ],
+   "week": 5,
+   "q": "In the dual of a maximization linear program, which sign does the dual variable of a $\\leq$, a $\\geq$ and an $=$ constraint get?",
+   "a": "$\\leq$ constraint: $y_i\\geq0$; $\\geq$ constraint: $y_i\\leq0$; $=$ constraint: $y_i$ free."
+  },
+  {
+   "id": "m6co-primal-dual-transformation-scheme-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/primal-dual-transformation-scheme.html"
+   ],
+   "week": 5,
+   "q": "In the dual of a maximization linear program, which dual constraint does a variable with $x_j\\geq0$, $x_j\\leq0$ and $x_j$ free give?",
+   "a": "$x_j\\geq0$: a $\\geq$ dual constraint; $x_j\\leq0$: a $\\leq$ dual constraint; $x_j$ free: an $=$ dual constraint."
+  },
+  {
+   "id": "m6co-primal-dual-transformation-scheme-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/primal-dual-transformation-scheme.html"
+   ],
+   "week": 5,
+   "q": "Why does a $\\geq$ constraint in a maximization linear program get a dual variable $y_i\\leq0$?",
+   "a": "The dual combines constraints into an upper bound on the objective, which needs inequalities of the form $\\leq$. A $\\geq$ constraint points the wrong way, so it must be multiplied by a nonpositive weight."
+  },
+  {
+   "id": "m6co-primal-dual-transformation-scheme-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/primal-dual-transformation-scheme.html"
+   ],
+   "week": 5,
+   "q": "In the dual of a minimization linear program, which sign does the dual variable of a $\\geq$ constraint get?",
+   "a": "$y_i\\geq0$ (read the minimization column of the scheme). Reading the maximization column by mistake gives $y_i\\leq0$, a common error that can make the dual infeasible."
+  },
+  {
+   "id": "m6co-strong-duality-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/strong-duality.html"
+   ],
+   "week": 5,
+   "q": "State the strong duality theorem for the primal linear program $\\max\\{\\boldsymbol{c}^{\\top}\\boldsymbol{x}\\colon\\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b},\\ \\boldsymbol{x}\\geq\\boldsymbol{0}\\}$ and its dual $\\min\\{\\boldsymbol{b}^{\\top}\\boldsymbol{y}\\colon\\boldsymbol{A}^{\\top}\\boldsymbol{y}\\geq\\boldsymbol{c},\\ \\boldsymbol{y}\\geq\\boldsymbol{0}\\}$.",
+   "a": "The primal has an optimal solution if and only if the dual has one, and then the optimal values are equal: $\\boldsymbol{c}^{\\top}\\boldsymbol{x}^{\\ast}=\\boldsymbol{b}^{\\top}\\boldsymbol{y}^{\\ast}$."
+  },
+  {
+   "id": "m6co-strong-duality-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/strong-duality.html"
+   ],
+   "week": 5,
+   "q": "Why is feasibility of the primal linear program not enough for strong duality (equal optimal values of the primal and the dual linear program) to apply?",
+   "a": "The hypothesis is that an optimal solution exists. A feasible primal can be unbounded, and then its dual is infeasible, so there is no pair of equal optimal values."
+  },
+  {
+   "id": "m6co-weak-duality-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/weak-duality.html"
+   ],
+   "week": 5,
+   "q": "State weak duality for the primal linear program $\\max\\{\\boldsymbol{c}^{\\top}\\boldsymbol{x}\\colon\\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b},\\ \\boldsymbol{x}\\geq\\boldsymbol{0}\\}$ and its dual $\\min\\{\\boldsymbol{b}^{\\top}\\boldsymbol{y}\\colon\\boldsymbol{A}^{\\top}\\boldsymbol{y}\\geq\\boldsymbol{c},\\ \\boldsymbol{y}\\geq\\boldsymbol{0}\\}$.",
+   "a": "$\\boldsymbol{c}^{\\top}\\boldsymbol{x}\\leq\\boldsymbol{b}^{\\top}\\boldsymbol{y}$ for every primal feasible $\\boldsymbol{x}$ and every dual feasible $\\boldsymbol{y}$."
+  },
+  {
+   "id": "m6co-weak-duality-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/weak-duality.html"
+   ],
+   "week": 5,
+   "q": "Prove weak duality $\\boldsymbol{c}^{\\top}\\boldsymbol{x}\\leq\\boldsymbol{b}^{\\top}\\boldsymbol{y}$ for feasible $\\boldsymbol{x}$ ($\\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b}$, $\\boldsymbol{x}\\geq\\boldsymbol{0}$) and $\\boldsymbol{y}$ ($\\boldsymbol{A}^{\\top}\\boldsymbol{y}\\geq\\boldsymbol{c}$, $\\boldsymbol{y}\\geq\\boldsymbol{0}$).",
+   "a": "$\\boldsymbol{c}^{\\top}\\boldsymbol{x}\\leq(\\boldsymbol{A}^{\\top}\\boldsymbol{y})^{\\top}\\boldsymbol{x}=\\boldsymbol{y}^{\\top}\\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{y}^{\\top}\\boldsymbol{b}$. The first step uses $\\boldsymbol{A}^{\\top}\\boldsymbol{y}\\geq\\boldsymbol{c}$ with $\\boldsymbol{x}\\geq\\boldsymbol{0}$, the second $\\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b}$ with $\\boldsymbol{y}\\geq\\boldsymbol{0}$."
+  },
+  {
+   "id": "m6co-weak-duality-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/weak-duality.html"
+   ],
+   "week": 5,
+   "q": "How does weak duality give an optimality certificate for a linear program?",
+   "a": "If a primal feasible $\\boldsymbol{x}^{\\ast}$ and a dual feasible $\\boldsymbol{y}^{\\ast}$ have equal objective values, $\\boldsymbol{c}^{\\top}\\boldsymbol{x}^{\\ast}=\\boldsymbol{b}^{\\top}\\boldsymbol{y}^{\\ast}$, then both are optimal: no primal value can exceed $\\boldsymbol{b}^{\\top}\\boldsymbol{y}^{\\ast}$."
+  },
+  {
+   "id": "m6co-weak-duality-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/weak-duality.html"
+   ],
+   "week": 5,
+   "q": "What does weak duality say about the dual when the primal linear program is unbounded?",
+   "a": "The dual is infeasible: any dual feasible $\\boldsymbol{y}$ would bound every primal value by $\\boldsymbol{b}^{\\top}\\boldsymbol{y}$. It does not have optimal value $0$ or any other value."
+  },
+  {
+   "id": "m6co-basis-matrix-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/basis-matrix.html"
+   ],
+   "week": 6,
+   "q": "For the standard-form linear program $\\max\\boldsymbol{c}^{\\top}\\boldsymbol{x}\\ \\text{subject to}\\ \\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b},\\ \\boldsymbol{x}\\geq\\boldsymbol{0}$ with $m$ slack variables added, what is a basis and its basis matrix $\\boldsymbol{B}$?",
+   "a": "A basis is an index set $\\mathcal{B}$ of $m$ of the $m+n$ variables (slacks included) whose columns in $[\\boldsymbol{A}\\ \\ \\boldsymbol{I}_m]$ are linearly independent. $\\boldsymbol{B}$ is the $m\\times m$ matrix of these columns, in the order of $\\mathcal{B}$."
+  },
+  {
+   "id": "m6co-basis-matrix-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/basis-matrix.html"
+   ],
+   "week": 6,
+   "q": "A linear program has constraints in equation form $\\boldsymbol{A}\\boldsymbol{x}=\\boldsymbol{b}$, $\\boldsymbol{x}\\geq\\boldsymbol{0}$ (slack variables included). What is the basic solution of a basis $\\mathcal{B}$ with basis matrix $\\boldsymbol{B}$, and when is it feasible?",
+   "a": "The nonbasic variables are $0$ and the basic variables are $\\boldsymbol{x}_{\\mathcal{B}}=\\boldsymbol{B}^{-1}\\boldsymbol{b}$; the objective value is $\\boldsymbol{c}_{\\mathcal{B}}^{\\top}\\boldsymbol{B}^{-1}\\boldsymbol{b}$, with $\\boldsymbol{c}_{\\mathcal{B}}$ the objective coefficients of the basic variables. It is feasible if and only if $\\boldsymbol{B}^{-1}\\boldsymbol{b}\\geq\\boldsymbol{0}$."
+  },
+  {
+   "id": "m6co-basis-matrix-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/basis-matrix.html"
+   ],
+   "week": 6,
+   "q": "Which points of the feasible region of a linear program are the basic feasible solutions?",
+   "a": "Exactly the feasible corner points (extreme points). The $n$ nonbasic variables equal to $0$ name $n$ linearly independent binding constraints: a sign condition $x_j\\geq0$ or a constraint whose slack is $0$."
+  },
+  {
+   "id": "m6co-basis-matrix-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/basis-matrix.html"
+   ],
+   "week": 6,
+   "q": "What happens when a basic variable of a basic feasible solution of a linear program equals $0$?",
+   "a": "More than $n$ constraints (sign constraints included) are binding at that corner point: the solution is degenerate, and several bases can belong to the same corner point."
+  },
+  {
+   "id": "m6co-big-m-method-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/big-m-method.html"
+   ],
+   "week": 6,
+   "q": "When and how is the Big-M method used to start the simplex algorithm on $\\max\\boldsymbol{c}^{\\top}\\boldsymbol{x}\\ \\text{subject to}\\ \\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b},\\ \\boldsymbol{x}\\geq\\boldsymbol{0}$?",
+   "a": "When some $b_i<0$, so the slack basis is infeasible. Such a row becomes $\\boldsymbol{a}_i^{\\top}\\boldsymbol{x}+s_i-w_i=b_i$, multiplied by $-1$, with an artificial variable $w_i\\geq0$ penalized by $-Mw_i$ in the objective, $M$ very large."
+  },
+  {
+   "id": "m6co-big-m-method-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/big-m-method.html"
+   ],
+   "week": 6,
+   "q": "In the Big-M method, why are $M$ times the artificial rows subtracted from the objective row before the first iteration?",
+   "a": "The starting basis contains the artificial variables $w_i$, and basic variables must have reduced cost $0$ in the objective row. Subtracting $M$ times their rows clears the entries $M$ under the $w_i$."
+  },
+  {
+   "id": "m6co-big-m-method-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/big-m-method.html"
+   ],
+   "week": 6,
+   "q": "The Big-M method stops with an optimal tableau in which some artificial variable $w_i>0$. What does that mean?",
+   "a": "Provided $M$ is large enough, the original linear program is infeasible. If all artificial variables are $0$ at the optimum, the solution is optimal for the original linear program."
+  },
+  {
+   "id": "m6co-big-m-method-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/big-m-method.html"
+   ],
+   "week": 6,
+   "q": "What goes wrong in the Big-M method if $M$ is too small?",
+   "a": "It can declare a feasible linear program infeasible. For $\\max -x_1\\ \\text{subject to}\\ -x_1\\leq-1$ with $M=\\tfrac{1}{2}$, all reduced costs are $\\tfrac{1}{2}\\geq0$ at the start, so it stops with $w=1>0$ although $x_1=1$ is feasible."
+  },
+  {
+   "id": "m6co-blands-rule-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/blands-rule.html"
+   ],
+   "week": 6,
+   "q": "State Bland's rule for the simplex algorithm.",
+   "a": "Entering variable: among the nonbasic variables with negative reduced cost $\\bar{c}_j<0$, the one with the smallest index. Leaving variable: among the basic variables attaining the minimum ratio, the one with the smallest index."
+  },
+  {
+   "id": "m6co-blands-rule-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/blands-rule.html"
+   ],
+   "week": 6,
+   "q": "What does Bland's rule guarantee for the simplex algorithm, and why does it terminate?",
+   "a": "It cannot cycle: no basis is visited twice. A linear program with $m$ constraints and $n$ structural variables has at most $\\binom{m+n}{m}$ bases, so the algorithm stops after finitely many iterations, at an optimal solution or with proof of unboundedness."
+  },
+  {
+   "id": "m6co-blands-rule-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/blands-rule.html"
+   ],
+   "week": 6,
+   "q": "Two basic variables, $x_6$ in the first constraint row and $x_1$ in the second, tie in the minimum-ratio test. Which leaves under Bland's rule?",
+   "a": "$x_1$: Bland's rule compares variable indices ($1<6$), not row numbers."
+  },
+  {
+   "id": "m6co-blands-rule-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/blands-rule.html"
+   ],
+   "week": 6,
+   "q": "If Bland's rule prevents cycling, why is it not always used in the simplex algorithm?",
+   "a": "It ignores how negative the reduced costs are and usually needs more iterations than the greedy rule (most negative $\\bar{c}_j$). One therefore uses the greedy rule and switches to Bland's rule when cycling is suspected."
+  },
+  {
+   "id": "m6co-cycling-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/cycling.html"
+   ],
+   "week": 6,
+   "q": "What is cycling in the simplex algorithm?",
+   "a": "The algorithm runs through a sequence of bases that returns to a basis already visited, and then repeats the sequence forever, never leaving the same corner point."
+  },
+  {
+   "id": "m6co-cycling-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/cycling.html"
+   ],
+   "week": 6,
+   "q": "Why must every basis change in a cycle of the simplex algorithm be degenerate (step length $\\theta=0$)?",
+   "a": "A basis change with $\\theta>0$ strictly increases $Z$, and $Z$ never decreases. So a cycle back to an earlier basis, with the same $Z$, can only consist of steps with $\\theta=0$, all at the same basic solution."
+  },
+  {
+   "id": "m6co-cycling-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/cycling.html"
+   ],
+   "week": 6,
+   "q": "Why does a degenerate corner point not force the simplex algorithm to cycle?",
+   "a": "Degeneracy is necessary for cycling, not sufficient: a degenerate pivot often just changes the basis at the same corner point, and the next step moves on to a better corner point."
+  },
+  {
+   "id": "m6co-dual-solution-from-the-simplex-tableau-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/dual-solution-from-the-simplex-tableau.html"
+   ],
+   "week": 6,
+   "q": "Where in the simplex tableau of a basis $\\mathcal{B}$ (basis matrix $\\boldsymbol{B}$, objective coefficients $\\boldsymbol{c}_{\\mathcal{B}}$) of $\\max\\boldsymbol{c}^{\\top}\\boldsymbol{x}\\ \\text{subject to}\\ \\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b},\\ \\boldsymbol{x}\\geq\\boldsymbol{0}$ do you read a dual solution $\\boldsymbol{y}$?",
+   "a": "$\\boldsymbol{y}^{\\top}=\\boldsymbol{c}_{\\mathcal{B}}^{\\top}\\boldsymbol{B}^{-1}$ stands in the objective row under the slack variables."
+  },
+  {
+   "id": "m6co-dual-solution-from-the-simplex-tableau-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/dual-solution-from-the-simplex-tableau.html"
+   ],
+   "week": 6,
+   "q": "In the simplex tableau of $\\max\\boldsymbol{c}^{\\top}\\boldsymbol{x}\\ \\text{subject to}\\ \\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b},\\ \\boldsymbol{x}\\geq\\boldsymbol{0}$, what do the objective-row entries under the original (structural) variables mean for the dual solution $\\boldsymbol{y}^{\\top}=\\boldsymbol{c}_{\\mathcal{B}}^{\\top}\\boldsymbol{B}^{-1}$?",
+   "a": "They are the dual surpluses $(\\boldsymbol{A}^{\\top}\\boldsymbol{y}-\\boldsymbol{c})^{\\top}$. A negative entry means $\\boldsymbol{y}$ violates the corresponding dual constraint $(\\boldsymbol{A}^{\\top}\\boldsymbol{y})_j\\geq c_j$."
+  },
+  {
+   "id": "m6co-dual-solution-from-the-simplex-tableau-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/dual-solution-from-the-simplex-tableau.html"
+   ],
+   "week": 6,
+   "q": "What does an optimal simplex tableau prove about a linear program and its dual?",
+   "a": "The basic solution $\\boldsymbol{x}$ is feasible and all reduced costs are $\\geq0$, so $\\boldsymbol{y}^{\\top}=\\boldsymbol{c}_{\\mathcal{B}}^{\\top}\\boldsymbol{B}^{-1}$ is dual feasible with $\\boldsymbol{c}^{\\top}\\boldsymbol{x}=\\boldsymbol{b}^{\\top}\\boldsymbol{y}$; by weak duality both are optimal."
+  },
+  {
+   "id": "m6co-dual-solution-from-the-simplex-tableau-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/dual-solution-from-the-simplex-tableau.html"
+   ],
+   "week": 6,
+   "q": "In every simplex tableau the primal value $Z$ equals the value $W=\\boldsymbol{b}^{\\top}\\boldsymbol{y}$ of $\\boldsymbol{y}^{\\top}=\\boldsymbol{c}_{\\mathcal{B}}^{\\top}\\boldsymbol{B}^{-1}$. Why does that not prove optimality?",
+   "a": "Equal values certify optimality only for a dual feasible $\\boldsymbol{y}$. While some reduced cost is negative, $\\boldsymbol{y}$ violates a dual constraint, so $W$ is no upper bound."
+  },
+  {
+   "id": "m6co-nonoptimality-and-reduced-costs-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/nonoptimality-and-reduced-costs.html"
+   ],
+   "week": 6,
+   "q": "State the nonoptimality theorem for reduced costs $\\bar{c}_j=-c_j+\\boldsymbol{c}_{\\mathcal{B}}^{\\top}\\boldsymbol{B}^{-1}\\boldsymbol{A}_j$ of a basic feasible solution of a maximization linear program.",
+   "a": "If a basic feasible solution is not optimal, some nonbasic variable has $\\bar{c}_j<0$. Equivalently, if all $\\bar{c}_j\\geq0$, the basic feasible solution is optimal."
+  },
+  {
+   "id": "m6co-nonoptimality-and-reduced-costs-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/nonoptimality-and-reduced-costs.html"
+   ],
+   "week": 6,
+   "q": "When does a negative reduced cost $\\bar{c}_j<0$ fail to prove that a basic feasible solution of a maximization linear program is not optimal?",
+   "a": "At a degenerate basic feasible solution: the basis change can have step length $0$, and the point may be optimal anyway. At a nondegenerate one (all basic variables positive), optimality holds if and only if all $\\bar{c}_j\\geq0$."
+  },
+  {
+   "id": "m6co-nonoptimality-and-reduced-costs-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/nonoptimality-and-reduced-costs.html"
+   ],
+   "week": 6,
+   "q": "Why must the basis be feasible in the reduced-cost optimality test of a linear program?",
+   "a": "An infeasible basic solution can have all reduced costs $\\geq0$ and a value above the optimum. For $\\max 3x_1+5x_2$ with $x_1\\leq4$, $2x_2\\leq12$, $3x_1+2x_2\\leq18$, $\\boldsymbol{x}\\geq\\boldsymbol{0}$, the basis of $x_1$, $x_2$ and the third slack gives $(4,6)$ with slack $-6$ and $Z=42$, but the optimum is $36$."
+  },
+  {
+   "id": "m6co-nonoptimality-and-reduced-costs-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/nonoptimality-and-reduced-costs.html"
+   ],
+   "week": 6,
+   "q": "In this course the reduced cost is the objective-row entry $\\bar{c}_j$ of the simplex tableau, and all $\\bar{c}_j\\geq0$ means optimal. How does this compare with the sign convention of OR Modelling?",
+   "a": "OR Modelling writes the same row with $q_j=\\bar{c}_j$ but calls $-q_j$ the reduced cost. So its test “all reduced costs $\\leq0$” is the same as “all $\\bar{c}_j\\geq0$” here."
+  },
+  {
+   "id": "m6co-revised-simplex-algorithm-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/revised-simplex-algorithm.html"
+   ],
+   "week": 6,
+   "q": "How does the revised simplex algorithm differ from the tableau version?",
+   "a": "It visits the same bases, but in each iteration computes only the reduced costs, the pivot column and the right-hand side from the original data and $\\boldsymbol{B}^{-1}$, instead of updating the full tableau. Errors are therefore not carried over between iterations."
+  },
+  {
+   "id": "m6co-revised-simplex-algorithm-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/revised-simplex-algorithm.html"
+   ],
+   "week": 6,
+   "q": "How does the revised simplex algorithm detect that a linear program is unbounded?",
+   "a": "The entering variable $x_{j^{\\ast}}$ (negative reduced cost) has a pivot column $\\boldsymbol{B}^{-1}\\boldsymbol{A}_{j^{\\ast}}$, with $\\boldsymbol{B}$ the basis matrix and $\\boldsymbol{A}_{j^{\\ast}}$ the column of $x_{j^{\\ast}}$, without any positive entry: increasing $x_{j^{\\ast}}$ never makes a basic variable reach $0$, and $Z$ grows without bound."
+  },
+  {
+   "id": "m6co-revised-simplex-algorithm-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/revised-simplex-algorithm.html"
+   ],
+   "week": 6,
+   "q": "State the minimum-ratio test that chooses the leaving variable in the simplex algorithm.",
+   "a": "With $\\boldsymbol{B}$ the basis matrix, $\\boldsymbol{b}'=\\boldsymbol{B}^{-1}\\boldsymbol{b}$ the current right-hand side and $\\boldsymbol{a}'=\\boldsymbol{B}^{-1}\\boldsymbol{A}_{j^{\\ast}}$ the pivot column of the entering variable $x_{j^{\\ast}}$, the leaving row $k^{\\ast}$ minimizes $b'_l/a'_l$ over the rows with $a'_l>0$: its basic variable is the first to hit $0$ as $x_{j^{\\ast}}$ increases."
+  },
+  {
+   "id": "m6co-simplex-tableau-in-matrix-form-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/simplex-tableau-in-matrix-form.html"
+   ],
+   "week": 6,
+   "q": "Give the reduced cost $\\bar{c}_j$ of variable $x_j$ in the simplex tableau of a basis $\\mathcal{B}$ for $\\max\\boldsymbol{c}^{\\top}\\boldsymbol{x}\\ \\text{subject to}\\ \\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b},\\ \\boldsymbol{x}\\geq\\boldsymbol{0}$ in matrix form.",
+   "a": "$\\bar{c}_j=-c_j+\\boldsymbol{c}_{\\mathcal{B}}^{\\top}\\boldsymbol{B}^{-1}\\boldsymbol{A}_j$, where $\\boldsymbol{B}$ is the basis matrix, $\\boldsymbol{c}_{\\mathcal{B}}$ the objective coefficients of the basic variables and $\\boldsymbol{A}_j$ the column of $x_j$. It is $0$ for basic variables."
+  },
+  {
+   "id": "m6co-simplex-tableau-in-matrix-form-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/simplex-tableau-in-matrix-form.html"
+   ],
+   "week": 6,
+   "q": "Where can you read $\\boldsymbol{B}^{-1}$ in the simplex tableau of $\\max\\boldsymbol{c}^{\\top}\\boldsymbol{x}\\ \\text{subject to}\\ \\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b},\\ \\boldsymbol{x}\\geq\\boldsymbol{0}$ with slack variables?",
+   "a": "In the constraint rows under the slack variables: those columns are unit vectors $\\boldsymbol{e}_i$ in the original data, so the tableau shows $\\boldsymbol{B}^{-1}\\boldsymbol{e}_i$ there."
+  },
+  {
+   "id": "m6co-simplex-tableau-in-matrix-form-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/simplex-tableau-in-matrix-form.html"
+   ],
+   "week": 6,
+   "q": "In a simplex tableau with entries $a'_{kj}$ of $\\boldsymbol{B}^{-1}\\boldsymbol{A}$ and reduced costs $\\bar{c}_j$, what happens when a nonbasic $x_j$ is raised by one unit?",
+   "a": "The $k$-th basic variable $x_{B_k}$ changes by $-a'_{kj}$ and the objective $Z$ changes by $-\\bar{c}_j$; the other nonbasic variables stay $0$."
+  },
+  {
+   "id": "m6co-simplex-tableau-in-matrix-form-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/simplex-tableau-in-matrix-form.html"
+   ],
+   "week": 6,
+   "q": "In a simplex tableau, the $k$-th right-hand side entry $b'_k$ of $\\boldsymbol{B}^{-1}\\boldsymbol{b}$ is the value of which variable?",
+   "a": "Of the $k$-th basic variable $x_{B_k}$, the one whose unit column has its $1$ in row $k$, not of $x_k$."
+  },
+  {
+   "id": "m6co-adding-or-removing-a-variable-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/adding-or-removing-a-variable.html"
+   ],
+   "week": 7,
+   "q": "After solving $\\max\\boldsymbol{c}^{\\top}\\boldsymbol{x}\\ \\text{subject to}\\ \\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b},\\ \\boldsymbol{x}\\geq\\boldsymbol{0}$ with optimal basis $\\mathcal{B}^{\\ast}$, a new variable $x_{j'}$ with objective coefficient $c_{j'}$ and column $\\boldsymbol{A}_{j'}$ is added. When does $\\mathcal{B}^{\\ast}$ stay optimal?",
+   "a": "If and only if its reduced cost $-c_{j'}+\\boldsymbol{y}^{\\ast\\top}\\boldsymbol{A}_{j'}\\geq0$, with $\\boldsymbol{y}^{\\ast\\top}=\\boldsymbol{c}_{\\mathcal{B}}^{\\top}\\boldsymbol{B}^{-1}$ the optimal dual solution. Otherwise $x_{j'}$ enters in a further simplex iteration."
+  },
+  {
+   "id": "m6co-adding-or-removing-a-variable-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/adding-or-removing-a-variable.html"
+   ],
+   "week": 7,
+   "q": "Why does adding a new variable to a solved linear program never destroy feasibility of the optimal basis?",
+   "a": "The new variable enters as a nonbasic variable with value $0$, so the basic values $\\boldsymbol{B}^{-1}\\boldsymbol{b}\\geq\\boldsymbol{0}$ and the old solution stay unchanged and feasible."
+  },
+  {
+   "id": "m6co-adding-or-removing-a-variable-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/adding-or-removing-a-variable.html"
+   ],
+   "week": 7,
+   "q": "A basic variable $x_{j'}$ is removed from a solved linear program. When does the old optimal solution $\\boldsymbol{x}^{\\ast}$ stay optimal?",
+   "a": "Only if $x_{j'}^{\\ast}=0$ (a degenerate basis): then $\\boldsymbol{x}^{\\ast}$ stays feasible, and removing a variable cannot raise the optimal value. If $x_{j'}^{\\ast}>0$, the linear program must be solved again."
+  },
+  {
+   "id": "m6co-changing-a-technology-coefficient-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/changing-a-technology-coefficient.html"
+   ],
+   "week": 7,
+   "q": "A technology coefficient $a_{i'j'}$ of a solved linear program changes. Why is there a concise analysis only when $x_{j'}$ is nonbasic?",
+   "a": "If $x_{j'}$ is basic, its column is a column of the basis matrix $\\boldsymbol{B}$, so $\\boldsymbol{B}^{-1}$ and the whole tableau change, and the linear program is solved again. If it is nonbasic, only its reduced cost changes."
+  },
+  {
+   "id": "m6co-changing-a-technology-coefficient-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/changing-a-technology-coefficient.html"
+   ],
+   "week": 7,
+   "q": "For nonbasic $x_{j'}$ with reduced cost $\\bar{c}_{j'}$, $a_{i'j'}$ changes to $a_{i'j'}+\\delta$. When does the optimal basis stay optimal?",
+   "a": "If and only if $\\bar{c}_{j'}+\\delta\\,y_{i'}^{\\ast}\\geq0$, where $y_{i'}^{\\ast}=(\\boldsymbol{c}_{\\mathcal{B}}^{\\top}\\boldsymbol{B}^{-1})_{i'}$ is the optimal dual value (shadow price) of constraint $i'$. Feasibility is unaffected."
+  },
+  {
+   "id": "m6co-changing-a-technology-coefficient-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/changing-a-technology-coefficient.html"
+   ],
+   "week": 7,
+   "q": "In an optimal tableau of a maximization linear program, the coefficient $a_{i'j'}$ of a nonbasic variable $x_{j'}$ in constraint $i'$ changes to $a_{i'j'}+\\delta$. Which changes $\\delta$ always keep the optimal basis optimal?",
+   "a": "Every increase $\\delta\\geq0$, and every change at all when the shadow price $y_{i'}^{\\ast}$ of constraint $i'$ is $0$. The test is $\\bar{c}_{j'}+\\delta\\,y_{i'}^{\\ast}\\geq0$, where the reduced cost $\\bar{c}_{j'}$ of $x_{j'}$ and $y_{i'}^{\\ast}$ are both $\\geq0$."
+  },
+  {
+   "id": "m6co-objective-coefficient-ranging-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/objective-coefficient-ranging.html"
+   ],
+   "week": 7,
+   "q": "An objective coefficient $c_j$ of a solved linear program changes. Why can only optimality, not feasibility, of the optimal basis be lost?",
+   "a": "The constraints are unchanged, so $\\boldsymbol{B}^{-1}\\boldsymbol{A}$ and $\\boldsymbol{B}^{-1}\\boldsymbol{b}$ stay the same. Only the objective row changes, and the basis stays optimal if and only if all new reduced costs are $\\geq0$."
+  },
+  {
+   "id": "m6co-objective-coefficient-ranging-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/objective-coefficient-ranging.html"
+   ],
+   "week": 7,
+   "q": "For a nonbasic variable $x_j$ with reduced cost $\\bar{c}_j$ in an optimal tableau, what is the range of $\\delta$ in $c_j'=c_j+\\delta$?",
+   "a": "Only $\\bar{c}_j$ changes, to $\\bar{c}_j-\\delta$, so the basis stays optimal for $\\delta\\leq\\bar{c}_j$."
+  },
+  {
+   "id": "m6co-objective-coefficient-ranging-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/objective-coefficient-ranging.html"
+   ],
+   "week": 7,
+   "q": "For a basic variable $x_j$ in row $r$ of an optimal tableau, how do the reduced costs change when $c_j'=c_j+\\delta$?",
+   "a": "For every nonbasic $k$, $\\bar{c}_k'=\\bar{c}_k+\\delta\\,(\\boldsymbol{B}^{-1}\\boldsymbol{A})_{r,k}$; basic reduced costs stay $0$. The range is the set of $\\delta$ keeping all $\\bar{c}_k'\\geq0$."
+  },
+  {
+   "id": "m6co-objective-coefficient-ranging-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/objective-coefficient-ranging.html"
+   ],
+   "week": 7,
+   "q": "Within the range of an objective coefficient $c_j$, what happens to the optimal solution $\\boldsymbol{x}^{\\ast}$ and value $Z^{\\ast}$ when $c_j$ changes by $\\delta$?",
+   "a": "$\\boldsymbol{x}^{\\ast}$ itself stays optimal, and $Z^{\\ast}$ changes by $x_j^{\\ast}\\delta$."
+  },
+  {
+   "id": "m6co-right-hand-side-ranging-1",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/right-hand-side-ranging.html"
+   ],
+   "week": 7,
+   "q": "The right-hand side $b_i$ of a solved linear program changes to $b_i+\\delta$. When does the optimal basis $\\mathcal{B}^{\\ast}$ stay optimal?",
+   "a": "If and only if it stays feasible: $\\boldsymbol{B}^{-1}\\boldsymbol{b}+\\delta\\,\\boldsymbol{B}^{-1}\\boldsymbol{e}_i\\geq\\boldsymbol{0}$, with $\\boldsymbol{B}$ the basis matrix and $\\boldsymbol{e}_i$ the $i$-th unit vector. The reduced costs do not involve $\\boldsymbol{b}$, so they stay $\\geq0$."
+  },
+  {
+   "id": "m6co-right-hand-side-ranging-2",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/right-hand-side-ranging.html"
+   ],
+   "week": 7,
+   "q": "A right-hand side of a solved linear program changes from $b_i$ to $b_i+\\delta$, with $\\delta$ inside its range. How do the optimal value $Z^{\\ast}$ and the optimal solution change?",
+   "a": "$Z^{\\ast}(\\delta)=Z^{\\ast}+y_i^{\\ast}\\delta$, with $y_i^{\\ast}=(\\boldsymbol{c}_{\\mathcal{B}}^{\\top}\\boldsymbol{B}^{-1})_i$ the shadow price of constraint $i$. The basis stays, but the solution moves: the basic variables become $\\boldsymbol{B}^{-1}(\\boldsymbol{b}+\\delta\\boldsymbol{e}_i)$, with $\\boldsymbol{B}$ the basis matrix."
+  },
+  {
+   "id": "m6co-right-hand-side-ranging-3",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/right-hand-side-ranging.html"
+   ],
+   "week": 7,
+   "q": "The slack $s_i$ of constraint $i$ is basic with value $s_i^{\\ast}$ in the optimal basis. What are the range of $\\delta$ in $b_i+\\delta$ and the shadow price $y_i^{\\ast}$?",
+   "a": "The range is $\\delta\\geq-s_i^{\\ast}$ (the spare capacity can be removed, any increase is harmless), and $y_i^{\\ast}=0$."
+  },
+  {
+   "id": "m6co-right-hand-side-ranging-4",
+   "concepts": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization/right-hand-side-ranging.html"
+   ],
+   "week": 7,
+   "q": "Two right-hand sides $b_1$ and $b_2$ of a solved linear program each have a computed range. Why may you not simply change both at once within their ranges, and what must be checked instead?",
+   "a": "Each range holds for one change at a time. A simultaneous change needs the full feasibility check $\\boldsymbol{B}^{-1}\\boldsymbol{b}'\\geq\\boldsymbol{0}$ for the new right-hand side vector $\\boldsymbol{b}'$, with $\\boldsymbol{B}$ the optimal basis matrix."
+  }
+ ]
+}
