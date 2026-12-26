@@ -1,0 +1,2003 @@
+{
+ "schemaVersion": 1,
+ "course": "Year-1/2a-Math-III-Analysis",
+ "cards": [
+  {
+   "id": "m3a-heine-cantor-theorem-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/heine-cantor-theorem.html",
+    "Year-1/2a-Math-III-Analysis/uniform-continuity.html"
+   ],
+   "week": 1,
+   "q": "State the Heine-Cantor theorem for a real-valued function on an interval.",
+   "a": "If $a<b$ are real numbers and $f\\colon [a,b]\\to\\mathbb{R}$ is continuous on $[a,b]$, then $f$ is uniformly continuous on $[a,b]$."
+  },
+  {
+   "id": "m3a-heine-cantor-theorem-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/heine-cantor-theorem.html",
+    "Year-1/2a-Math-III-Analysis/uniform-continuity.html"
+   ],
+   "week": 1,
+   "q": "Why does $f(x)=1/x$ on $(0,1)$ show that closedness cannot simply be dropped from the Heine-Cantor theorem?",
+   "a": "The function is continuous, but the points $1/n$ and $1/(n+1)$ for integers $n\\geq2$ get arbitrarily close while their function values always differ by $1$. Hence $f$ is not uniformly continuous."
+  },
+  {
+   "id": "m3a-heine-cantor-theorem-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/heine-cantor-theorem.html",
+    "Year-1/2a-Math-III-Analysis/uniform-continuity.html"
+   ],
+   "week": 1,
+   "q": "Why does $f(x)=x^2$ on $[0,\\infty)$ show that boundedness of the interval matters in the Heine-Cantor theorem?",
+   "a": "For any $\\delta>0$, the points $x$ and $x+\\delta/2$ are closer than $\\delta$, yet their function values differ by $x\\delta+\\delta^2/4$, which grows without bound as $x\\to\\infty$."
+  },
+  {
+   "id": "m3a-pointwise-convergence-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/pointwise-convergence.html"
+   ],
+   "week": 1,
+   "q": "What does it mean for a sequence of functions $f_n\\colon X\\to\\mathbb{R}$ to converge pointwise to $f\\colon X\\to\\mathbb{R}$ on $X$?",
+   "a": "For every fixed $x\\in X$, the numerical sequence $f_n(x)$ satisfies $\\lim_{n\\to\\infty}f_n(x)=f(x)$."
+  },
+  {
+   "id": "m3a-pointwise-convergence-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/pointwise-convergence.html",
+    "Year-1/2a-Math-III-Analysis/uniform-convergence.html"
+   ],
+   "week": 1,
+   "q": "In the definition of pointwise convergence of $f_n\\colon X\\to\\mathbb{R}$ to $f$, with $|f_n(x)-f(x)|<\\varepsilon$ for all $n>N$, on what may the index $N$ depend?",
+   "a": "On both the point $x\\in X$ and the tolerance $\\varepsilon>0$. Uniform convergence is stronger: one $N$ must work for every $x\\in X$."
+  },
+  {
+   "id": "m3a-pointwise-convergence-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/pointwise-convergence.html"
+   ],
+   "week": 1,
+   "q": "How does the sequence $f_n(x)=x^n$ on $[0,1]$ show that pointwise convergence need not preserve continuity?",
+   "a": "Every $f_n$ is continuous, but the pointwise limit is $0$ on $[0,1)$ and $1$ at $x=1$. The limit is discontinuous at $1$."
+  },
+  {
+   "id": "m3a-uniform-continuity-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/uniform-continuity.html"
+   ],
+   "week": 1,
+   "q": "State the definition of uniform continuity for $f\\colon X\\to\\mathbb{R}$, where $X\\subseteq\\mathbb{R}$.",
+   "a": "For every $\\varepsilon>0$ there exists a $\\delta>0$ such that for all $x_1,x_2\\in X$, if $|x_1-x_2|<\\delta$, then $|f(x_1)-f(x_2)|<\\varepsilon$."
+  },
+  {
+   "id": "m3a-uniform-continuity-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/uniform-continuity.html"
+   ],
+   "week": 1,
+   "q": "What is the sequential criterion for uniform continuity of $f\\colon X\\to\\mathbb{R}$ on $X\\subseteq\\mathbb{R}$?",
+   "a": "The function $f$ is uniformly continuous if and only if every pair of sequences $(x_n)$ and $(y_n)$ in $X$ satisfying $|x_n-y_n|\\to0$ also satisfies $|f(x_n)-f(y_n)|\\to0$."
+  },
+  {
+   "id": "m3a-uniform-continuity-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/uniform-continuity.html"
+   ],
+   "week": 1,
+   "q": "What endpoint condition characterizes uniform continuity of a continuous real-valued function $f$ on a bounded open interval $(a,b)$?",
+   "a": "The function $f$ is uniformly continuous if and only if both one-sided limits $f(a^+)$ and $f(b^-)$ exist and are finite."
+  },
+  {
+   "id": "m3a-uniform-convergence-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/uniform-convergence.html"
+   ],
+   "week": 1,
+   "q": "What does it mean for functions $f_n\\colon X\\to\\mathbb{R}$ to converge uniformly to $f\\colon X\\to\\mathbb{R}$ on $X\\subseteq\\mathbb{R}$?",
+   "a": "For every $\\varepsilon>0$ there exists a positive integer $N$ such that $|f_n(x)-f(x)|<\\varepsilon$ for all $n>N$ and all $x\\in X$."
+  },
+  {
+   "id": "m3a-uniform-convergence-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/uniform-convergence.html"
+   ],
+   "week": 1,
+   "q": "What does the uniform limit theorem say about the limit $f$ of a sequence of continuous functions $f_n$ on a common domain $X$?",
+   "a": "If every $f_n$ is continuous on $X$ and $f_n$ converges uniformly to $f$ on $X$, then $f$ is continuous on $X$."
+  },
+  {
+   "id": "m3a-uniform-convergence-4",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/uniform-convergence.html"
+   ],
+   "week": 1,
+   "q": "Suppose Riemann integrable functions $f_n$ converge uniformly to $f$ on a closed bounded interval $[a,b]$. What follows for integration?",
+   "a": "The limit $f$ is Riemann integrable and\n\n$$\n\\lim_{n\\to\\infty}\\int_a^b f_n(x)\\,\\mathrm{d}x=\\int_a^b f(x)\\,\\mathrm{d}x.\n$$"
+  },
+  {
+   "id": "m3a-convergence-of-power-series-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/convergence-of-power-series.html",
+    "Year-1/2a-Math-III-Analysis/uniform-convergence.html"
+   ],
+   "week": 2,
+   "q": "On which closed intervals centred at $a$ is uniform convergence guaranteed for a power series with centre $a$ and radius of convergence $R>0$?",
+   "a": "On every $[a-r,a+r]$ with $0<r<R$."
+  },
+  {
+   "id": "m3a-convergence-of-power-series-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/convergence-of-power-series.html",
+    "Year-1/2a-Math-III-Analysis/infinite-series-of-functions.html"
+   ],
+   "week": 2,
+   "q": "For $f(x)=\\sum_{n=0}^\\infty c_n(x-a)^n$ with radius of convergence $R>0$, what does termwise differentiation give inside the radius?",
+   "a": "For $|x-a|<R$,\n\n$$\nf'(x)=\\sum_{n=1}^\\infty nc_n(x-a)^{n-1}.\n$$\n\nThe derivative series converges uniformly to $f'$ on every $[a-r,a+r]$ with $0<r<R$."
+  },
+  {
+   "id": "m3a-convergence-of-power-series-4",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/convergence-of-power-series.html",
+    "Year-1/2a-Math-III-Analysis/uniform-convergence.html"
+   ],
+   "week": 2,
+   "q": "Why does the geometric series $\\sum_{n=0}^\\infty x^n$ fail to converge uniformly on its full open convergence interval $(-1,1)$?",
+   "a": "For every fixed partial sum ending at index $N$, the remainder $x^{N+1}/(1-x)$ is unbounded as $x\\to1^-$."
+  },
+  {
+   "id": "m3a-infinite-series-of-functions-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/infinite-series-of-functions.html",
+    "Year-1/2a-Math-III-Analysis/uniform-convergence.html"
+   ],
+   "week": 2,
+   "q": "For functions $f_n\\colon X\\to\\mathbb{R}$, what does it mean for $\\sum_{n=1}^\\infty f_n$ to converge uniformly to $f$ on $X$?",
+   "a": "The sequence of partial sums $S_N(x)=\\sum_{n=1}^N f_n(x)$ converges uniformly to $f$ on $X$ as $N\\to\\infty$."
+  },
+  {
+   "id": "m3a-infinite-series-of-functions-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/infinite-series-of-functions.html"
+   ],
+   "week": 2,
+   "q": "Suppose differentiable functions $f_n$ satisfy $\\sum_{n=1}^\\infty f_n\\to f$ pointwise on $(a,b)$. What additional convergence condition justifies termwise differentiation?",
+   "a": "If $\\sum_{n=1}^\\infty f_n'$ converges uniformly to a function $g$ on $(a,b)$, then $f$ is differentiable there and $f'=g$."
+  },
+  {
+   "id": "m3a-infinite-series-of-functions-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/infinite-series-of-functions.html"
+   ],
+   "week": 2,
+   "q": "When may a series $\\sum_{n=1}^\\infty f_n$ of Riemann integrable functions be integrated term by term on a finite closed interval $[a,b]$ with $a<b$?",
+   "a": "Uniform convergence on $[a,b]$ suffices. The sum is Riemann integrable and\n\n$$\n\\int_a^b\\left(\\sum_{n=1}^\\infty f_n(x)\\right)\\,\\mathrm{d}x=\\sum_{n=1}^\\infty\\int_a^b f_n(x)\\,\\mathrm{d}x.\n$$"
+  },
+  {
+   "id": "m3a-limit-superior-and-limit-inferior-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/limit-superior-and-limit-inferior.html"
+   ],
+   "week": 2,
+   "q": "How is the limit superior of a real sequence $(a_n)_{n=0}^\\infty$ defined using its tails?",
+   "a": "It is the limit of the tail suprema.\n\n$$\n\\limsup_{n\\to\\infty}a_n:=\\lim_{N\\to\\infty}\\sup_{n\\geq N}a_n=\\inf_{N\\geq0}\\sup_{n\\geq N}a_n.\n$$"
+  },
+  {
+   "id": "m3a-limit-superior-and-limit-inferior-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/limit-superior-and-limit-inferior.html"
+   ],
+   "week": 2,
+   "q": "How do the limit superior and limit inferior characterize convergence of a real sequence $(a_n)$ to a finite limit?",
+   "a": "The sequence converges if and only if $\\limsup_{n\\to\\infty}a_n$ and $\\liminf_{n\\to\\infty}a_n$ are equal and finite. Their common value is the limit."
+  },
+  {
+   "id": "m3a-limit-superior-and-limit-inferior-4",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/limit-superior-and-limit-inferior.html"
+   ],
+   "week": 2,
+   "q": "How can the limit superior and limit inferior of a bounded real sequence be interpreted using convergent subsequences?",
+   "a": "The limit superior is the largest subsequential limit, and the limit inferior is the smallest subsequential limit."
+  },
+  {
+   "id": "m3a-normal-convergence-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/normal-convergence.html"
+   ],
+   "week": 2,
+   "q": "What does normal convergence of a series $\\sum_{n=1}^\\infty f_n$ of bounded functions on $X$ mean?",
+   "a": "The series of uniform norms converges, that is, $\\sum_{n=1}^\\infty\\|f_n\\|_\\infty<+\\infty$, where $\\|f_n\\|_\\infty=\\sup_{x\\in X}|f_n(x)|$."
+  },
+  {
+   "id": "m3a-normal-convergence-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/normal-convergence.html",
+    "Year-1/2a-Math-III-Analysis/uniform-convergence.html"
+   ],
+   "week": 2,
+   "q": "What does normal convergence of $\\sum_{n=1}^\\infty f_n$ on $X$ imply about convergence of the absolute series?",
+   "a": "The series $\\sum_{n=1}^\\infty|f_n(x)|$ converges uniformly on $X$. Consequently, the original series also converges uniformly on $X$."
+  },
+  {
+   "id": "m3a-normal-convergence-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/normal-convergence.html",
+    "Year-1/2a-Math-III-Analysis/uniform-convergence.html"
+   ],
+   "week": 2,
+   "q": "On $X=\\mathbb{N}$, let $f_n(n)=1/n$ and $f_n(x)=0$ for $x\\neq n$, with $n\\geq1$. Why does uniform absolute convergence fail to imply normal convergence here?",
+   "a": "The absolute series has tail supremum $1/(N+1)\\to0$ after $N$ terms. But $\\|f_n\\|_\\infty=1/n$, so the series of uniform norms is the divergent harmonic series."
+  },
+  {
+   "id": "m3a-power-series-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/power-series.html"
+   ],
+   "week": 2,
+   "q": "What is a power series centred at $a\\in\\mathbb{R}$?",
+   "a": "A series of the form $\\sum_{n=0}^\\infty c_n(x-a)^n$, where the coefficients $c_n$ are real numbers independent of $x$."
+  },
+  {
+   "id": "m3a-power-series-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/power-series.html"
+   ],
+   "week": 2,
+   "q": "What is the sum of the power series $\\sum_{n=0}^\\infty c_n(x-a)^n$ at its centre $x=a$?",
+   "a": "The sum is $c_0$, since $(x-a)^0$ is read as $1$ and every term with $n\\geq 1$ vanishes."
+  },
+  {
+   "id": "m3a-power-series-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/power-series.html"
+   ],
+   "week": 2,
+   "q": "Why does the power series $\\sum_{n=0}^\\infty x^n$ fail to represent $1/(1-x)$ for $x<-1$?",
+   "a": "The terms $x^n$ do not tend to $0$, so the series diverges even though the function is defined there."
+  },
+  {
+   "id": "m3a-radius-and-interval-of-convergence-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/radius-and-interval-of-convergence.html",
+    "Year-1/2a-Math-III-Analysis/power-series.html"
+   ],
+   "week": 2,
+   "q": "What defines the radius of convergence $R$ of a power series centred at $a$?",
+   "a": "It is the number $R\\in[0,+\\infty]$ such that the series converges absolutely for $|x-a|<R$ and diverges for $|x-a|>R$."
+  },
+  {
+   "id": "m3a-radius-and-interval-of-convergence-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/radius-and-interval-of-convergence.html"
+   ],
+   "week": 2,
+   "q": "How do you determine the interval of convergence of a power series centred at $a$ with radius $0<R<+\\infty$?",
+   "a": "Start with $(a-R,a+R)$. Test each endpoint separately as a numerical series and include precisely those endpoints where the series converges."
+  },
+  {
+   "id": "m3a-radius-and-interval-of-convergence-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/radius-and-interval-of-convergence.html"
+   ],
+   "week": 2,
+   "q": "Where does a power series centred at $a$ converge if its radius of convergence is $0$?",
+   "a": "Only at $x=a$."
+  },
+  {
+   "id": "m3a-ratio-test-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/ratio-test.html"
+   ],
+   "week": 2,
+   "q": "State the ratio test for a real series $\\sum_{n=1}^\\infty a_n$ whose terms are eventually nonzero.",
+   "a": "Let $L=\\lim_{n\\to\\infty}\\left|\\frac{a_{n+1}}{a_n}\\right|$, allowing $+\\infty$.\n\n- If $L<1$, the series converges absolutely.\n- If $L>1$, it diverges.\n- If $L=1$ or the limit does not exist, the test is inconclusive."
+  },
+  {
+   "id": "m3a-ratio-test-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/ratio-test.html"
+   ],
+   "week": 2,
+   "q": "Why does $|a_{n+1}/a_n|<1$ for every $n$ fail to guarantee convergence of $\\sum_{n=1}^\\infty a_n$?",
+   "a": "The ratios may tend to $1$. For the divergent harmonic series $a_n=1/n$, the ratios are $n/(n+1)<1$ for every $n$."
+  },
+  {
+   "id": "m3a-ratio-test-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/ratio-test.html",
+    "Year-1/2a-Math-III-Analysis/radius-and-interval-of-convergence.html"
+   ],
+   "week": 2,
+   "q": "How does the ratio test give the radius of convergence $R$ of $\\sum_{n=0}^\\infty c_n(x-a)^n$ with eventually nonzero coefficients?",
+   "a": "$R=\\displaystyle\\lim_{n\\to\\infty}\\left|\\frac{c_n}{c_{n+1}}\\right|$, provided the limit exists, possibly as $+\\infty$."
+  },
+  {
+   "id": "m3a-real-analytic-function-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/real-analytic-function.html",
+    "Year-1/2a-Math-III-Analysis/power-series.html"
+   ],
+   "week": 2,
+   "q": "For $E\\subseteq\\mathbb{R}$, when is a function $f\\colon E\\to\\mathbb{R}$ real analytic at $a$?",
+   "a": "There must be some $r>0$ with $(a-r,a+r)\\subseteq E$ and a power series $\\sum_{n=0}^\\infty c_n(x-a)^n$ that converges to $f(x)$ throughout this interval."
+  },
+  {
+   "id": "m3a-real-analytic-function-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/real-analytic-function.html",
+    "Year-1/2a-Math-III-Analysis/power-series.html"
+   ],
+   "week": 2,
+   "q": "If $f$ is real analytic at $a$, what is the coefficient $c_n$ of $(x-a)^n$ in its local power series?",
+   "a": "$c_n=\\dfrac{f^{(n)}(a)}{n!}$, obtained by differentiating the series $n$ times and evaluating at $a$."
+  },
+  {
+   "id": "m3a-real-analytic-function-4",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/real-analytic-function.html"
+   ],
+   "week": 2,
+   "q": "Why is the infinitely differentiable function $f(x)=0$ for $x\\leq 0$ and $f(x)=\\mathrm{e}^{-1/x}$ for $x>0$ not real analytic at $0$?",
+   "a": "All its derivatives at $0$ vanish, so its Taylor series is the zero series. Yet $f(x)>0$ for $x>0$, so the series cannot represent $f$ on any interval around $0$."
+  },
+  {
+   "id": "m3a-root-test-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/root-test.html"
+   ],
+   "week": 2,
+   "q": "State the root test for a real series $\\sum_{n=1}^\\infty a_n$.",
+   "a": "Let $L=\\limsup_{n\\to\\infty}\\sqrt[n]{|a_n|}$.\n\n- If $L<1$, the series converges absolutely.\n- If $L>1$, it diverges.\n- If $L=1$, the test is inconclusive."
+  },
+  {
+   "id": "m3a-root-test-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/root-test.html",
+    "Year-1/2a-Math-III-Analysis/ratio-test.html"
+   ],
+   "week": 2,
+   "q": "Why can the root test give a conclusion when the ratio test has no limiting ratio?",
+   "a": "The root test uses a limit superior, which always exists in $[0,+\\infty]$, even when the sequence of roots has no ordinary limit."
+  },
+  {
+   "id": "m3a-root-test-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/root-test.html",
+    "Year-1/2a-Math-III-Analysis/radius-and-interval-of-convergence.html"
+   ],
+   "week": 2,
+   "q": "What is the root test formula for the radius of convergence $R$ of $\\sum_{n=0}^\\infty c_n(x-a)^n$?",
+   "a": "$$\nR=\\frac{1}{\\limsup\\limits_{n\\to\\infty}|c_n|^{1/n}}.\n$$"
+  },
+  {
+   "id": "m3a-uniform-norm-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/uniform-norm.html"
+   ],
+   "week": 2,
+   "q": "What is the uniform norm of a bounded function $f\\colon X\\to\\mathbb{R}$ on a nonempty set $X$?",
+   "a": "$\\displaystyle\\|f\\|_\\infty=\\sup_{x\\in X}|f(x)|$."
+  },
+  {
+   "id": "m3a-uniform-norm-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/uniform-norm.html"
+   ],
+   "week": 2,
+   "q": "Why is the uniform norm of $f(x)=\\mathrm{e}^{-x}$ on $(0,+\\infty)$ equal to $1$ even though $f(x)<1$ everywhere?",
+   "a": "The uniform norm uses the supremum, which need not be attained. The values of $f(x)$ approach $1$ as $x$ approaches $0$ from above."
+  },
+  {
+   "id": "m3a-uniform-norm-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/uniform-norm.html"
+   ],
+   "week": 2,
+   "q": "For bounded functions $f_n,f\\colon X\\to\\mathbb{R}$ on a nonempty set $X$, what uniform norm condition characterizes uniform convergence of $f_n$ to $f$?",
+   "a": "$f_n$ converges uniformly to $f$ if and only if $\\displaystyle\\lim_{n\\to\\infty}\\|f_n-f\\|_\\infty=0$."
+  },
+  {
+   "id": "m3a-weierstrass-approximation-theorem-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/weierstrass-approximation-theorem.html",
+    "Year-1/2a-Math-III-Analysis/uniform-norm.html"
+   ],
+   "week": 2,
+   "q": "State the Weierstrass approximation theorem for real-valued functions.",
+   "a": "For every continuous $f\\colon[a,b]\\to\\mathbb{R}$ on a closed bounded interval and every $\\varepsilon>0$, there exists a polynomial $P$ such that $\\|P-f\\|_\\infty<\\varepsilon$, where $\\|P-f\\|_\\infty=\\sup_{x\\in[a,b]}|P(x)-f(x)|$ is the uniform norm."
+  },
+  {
+   "id": "m3a-weierstrass-approximation-theorem-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/weierstrass-approximation-theorem.html"
+   ],
+   "week": 2,
+   "q": "Why can a function with a jump on $[a,b]$ not be approximated arbitrarily closely and uniformly by polynomials?",
+   "a": "Every polynomial is continuous, and a uniform limit of continuous functions is continuous."
+  },
+  {
+   "id": "m3a-weierstrass-approximation-theorem-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/weierstrass-approximation-theorem.html"
+   ],
+   "week": 2,
+   "q": "Why does uniform polynomial approximation fail for the continuous function $f(x)=1/x$ on $(0,1]$?",
+   "a": "Every polynomial is bounded on $(0,1]$, whereas $1/x$ is unbounded there. Consequently, no polynomial can keep the error uniformly below a finite tolerance."
+  },
+  {
+   "id": "m3a-weierstrass-function-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/weierstrass-function.html"
+   ],
+   "week": 2,
+   "q": "What does the Weierstrass function $f(x)=\\sum_{n=1}^\\infty a^n\\cos(b^nx)$ with $0<a<1$ and $ab>1$ show about continuity and differentiability?",
+   "a": "A function can be continuous everywhere and differentiable nowhere."
+  },
+  {
+   "id": "m3a-weierstrass-function-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/weierstrass-function.html"
+   ],
+   "week": 2,
+   "q": "Why is the Weierstrass function $f(x)=\\sum_{n=1}^\\infty a^n\\cos(b^nx)$ continuous everywhere when $0<a<1$?",
+   "a": "Since $|a^n\\cos(b^nx)|\\leq a^n$ and $\\sum_{n=1}^\\infty a^n$ converges, the Weierstrass $M$-test gives uniform convergence. The continuous partial sums therefore have a continuous limit."
+  },
+  {
+   "id": "m3a-weierstrass-function-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/weierstrass-function.html"
+   ],
+   "week": 2,
+   "q": "Why is term-by-term differentiation unavailable for $\\sum_{n=1}^\\infty a^n\\cos(b^nx)$ when $0<a<1$ and $ab>1$?",
+   "a": "The derivative terms $-(ab)^n\\sin(b^nx)$ reach absolute values of $(ab)^n$, which grow without bound. Hence the derivative series does not converge uniformly."
+  },
+  {
+   "id": "m3a-weierstrass-m-test-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/weierstrass-m-test.html"
+   ],
+   "week": 2,
+   "q": "State the Weierstrass $M$-test for a series of bounded functions $f_n$ on a set $X$.",
+   "a": "If $|f_n(x)|\\leq M_n$ for every $x\\in X$ and every $n$, where the constants $M_n$ satisfy $\\sum_{n=1}^{\\infty}M_n<\\infty$, then $\\sum_{n=1}^{\\infty}f_n$ converges uniformly on $X$."
+  },
+  {
+   "id": "m3a-weierstrass-m-test-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/weierstrass-m-test.html"
+   ],
+   "week": 2,
+   "q": "Why does the bound $|x^n|\\leq |x|^n$ fail to establish uniform convergence of $\\sum_{n=1}^{\\infty}x^n$ on $(-1,1)$?",
+   "a": "The bound depends on $x$. The numerical series of bounds converges for each fixed $x$, giving only pointwise convergence."
+  },
+  {
+   "id": "m3a-weierstrass-m-test-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/weierstrass-m-test.html"
+   ],
+   "week": 2,
+   "q": "Give an example showing that the Weierstrass $M$-test is sufficient but not necessary for uniform convergence.",
+   "a": "The constant functions $f_n(x)=(-1)^n/n$ form a uniformly convergent series, although the series of uniform norms $\\sum_{n=1}^{\\infty}1/n$ diverges."
+  },
+  {
+   "id": "m3a-big-o-and-little-o-notations-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/big-o-and-little-o-notations.html"
+   ],
+   "week": 3,
+   "q": "For real-valued functions $f$ and $g$ and a finite point $a$, what does $f(x)=O(g(x))$ as $x\\to a$ mean?",
+   "a": "There exist constants $M>0$ and $\\delta>0$ such that $|f(x)|\\leq M|g(x)|$ whenever $0<|x-a|<\\delta$."
+  },
+  {
+   "id": "m3a-big-o-and-little-o-notations-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/big-o-and-little-o-notations.html"
+   ],
+   "week": 3,
+   "q": "For real-valued functions $f$ and $g$, with $g(x)\\neq0$ near $a$, what does $f(x)=o(g(x))$ as $x\\to a$ mean?",
+   "a": "$\\displaystyle \\lim_{x\\to a}\\frac{f(x)}{g(x)}=0$."
+  },
+  {
+   "id": "m3a-big-o-and-little-o-notations-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/big-o-and-little-o-notations.html"
+   ],
+   "week": 3,
+   "q": "Why is $\\sin(x^2)$ big-$O$ but not little-$o$ of $x^2$ as $x\\to0$?",
+   "a": "The ratio $\\frac{\\sin(x^2)}{x^2}$ tends to $1$, so it remains bounded near zero but does not tend to zero."
+  },
+  {
+   "id": "m3a-taylor-polynomial-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/taylor-polynomial.html"
+   ],
+   "week": 3,
+   "q": "For an integer $k\\geq0$ and a function $f$ that is $k$ times differentiable at $a$, what is its Taylor polynomial of order $k$ at $a$?",
+   "a": "$\\displaystyle P_k(x)=\\sum_{j=0}^{k}\\frac{f^{(j)}(a)}{j!}(x-a)^j$, where $f^{(0)}=f$."
+  },
+  {
+   "id": "m3a-taylor-polynomial-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/taylor-polynomial.html"
+   ],
+   "week": 3,
+   "q": "Why does the coefficient of $(x-a)^j$ in the Taylor polynomial of $f$ at $a$ contain the divisor $j!$?",
+   "a": "Differentiating $(x-a)^j$ exactly $j$ times gives $j!$. Dividing by $j!$ ensures that the polynomial's $j$-th derivative at $a$ equals $f^{(j)}(a)$."
+  },
+  {
+   "id": "m3a-taylor-polynomial-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/taylor-polynomial.html",
+    "Year-1/2a-Math-III-Analysis/taylors-theorem.html"
+   ],
+   "week": 3,
+   "q": "Why can increasing the order of a Taylor polynomial make the approximation worse at a fixed point far from its centre?",
+   "a": "The approximation guarantee is local. For $f(x)=1/x$ centred at $1$, the Taylor polynomial of order $k$ has value $\\sum_{j=0}^{k}(-2)^j$ at $x=3$, moving further from $1/3$ as $k$ increases."
+  },
+  {
+   "id": "m3a-taylors-theorem-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/taylors-theorem.html",
+    "Year-1/2a-Math-III-Analysis/taylor-polynomial.html"
+   ],
+   "week": 3,
+   "q": "State Taylor's theorem with the Peano remainder for a function $f$ that is $k$ times differentiable at $a$, where $k\\geq1$ is an integer.",
+   "a": "Writing $P_k$ for the Taylor polynomial of order $k$ at $a$, we have $f(x)=P_k(x)+h_k(x)(x-a)^k$ for some function $h_k$ satisfying $\\lim_{x\\to a}h_k(x)=0$."
+  },
+  {
+   "id": "m3a-taylors-theorem-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/taylors-theorem.html",
+    "Year-1/2a-Math-III-Analysis/big-o-and-little-o-notations.html"
+   ],
+   "week": 3,
+   "q": "Why does $f(x)=x|x|$ have no second-order Taylor expansion with remainder $o(x^2)$ at $0$?",
+   "a": "Since $f(0)=f'(0)=0$, a quadratic coefficient would require $\\frac{x|x|}{x^2}=\\operatorname{sgn}(x)$ to have a limit at $0$. Its two one-sided limits differ."
+  },
+  {
+   "id": "m3a-taylors-theorem-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/taylors-theorem.html",
+    "Year-1/2a-Math-III-Analysis/big-o-and-little-o-notations.html"
+   ],
+   "week": 3,
+   "q": "Given $\\sin x=x-\\tfrac{x^3}{6}+o(x^3)$ as $x\\to0$, what is $\\displaystyle\\lim_{x\\to0}\\frac{x-\\sin x}{x^3}$?",
+   "a": "$\\tfrac{1}{6}$. After division by $x^3$, the little-$o$ remainder tends to zero."
+  },
+  {
+   "id": "m3a-cauchy-sequence-in-a-metric-space-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/cauchy-sequence-in-a-metric-space.html"
+   ],
+   "week": 4,
+   "q": "When is a sequence $(x_i)$ in a metric space $(X,d)$ a Cauchy sequence?",
+   "a": "For every $\\varepsilon>0$, there exists an integer $N\\geq1$ such that $d(x_j,x_k)<\\varepsilon$ for all $j,k\\geq N$."
+  },
+  {
+   "id": "m3a-cauchy-sequence-in-a-metric-space-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/cauchy-sequence-in-a-metric-space.html"
+   ],
+   "week": 4,
+   "q": "Why are the harmonic partial sums $x_k=\\sum_{i=1}^{k}1/i$ not Cauchy even though consecutive differences tend to zero?",
+   "a": "The Cauchy condition concerns all pairs of sufficiently late terms. For every $k$, the difference $x_{2k}-x_k\\geq\\tfrac{1}{2}$."
+  },
+  {
+   "id": "m3a-cauchy-sequence-in-a-metric-space-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/cauchy-sequence-in-a-metric-space.html",
+    "Year-1/2a-Math-III-Analysis/convergence-in-a-metric-space.html"
+   ],
+   "week": 4,
+   "q": "Why is every sequence $(x_i)$ converging to $x$ in a metric space $(X,d)$ Cauchy?",
+   "a": "The triangle inequality gives $d(x_j,x_k)\\leq d(x_j,x)+d(x,x_k)$. Both terms are less than $\\varepsilon/2$ for all sufficiently large $j,k$, for any $\\varepsilon>0$."
+  },
+  {
+   "id": "m3a-complete-metric-space-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/complete-metric-space.html",
+    "Year-1/2a-Math-III-Analysis/cauchy-sequence-in-a-metric-space.html"
+   ],
+   "week": 4,
+   "q": "What does it mean for a metric space $(X,d)$ to be complete?",
+   "a": "Every Cauchy sequence in $X$ converges under $d$ to a point of $X$."
+  },
+  {
+   "id": "m3a-complete-metric-space-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/complete-metric-space.html"
+   ],
+   "week": 4,
+   "q": "Why is the interval $(0,1)$ incomplete under the usual metric?",
+   "a": "The sequence $(1/n)_{n\\geq2}$ is Cauchy, but its limit $0$ lies outside $(0,1)$."
+  },
+  {
+   "id": "m3a-complete-metric-space-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/complete-metric-space.html"
+   ],
+   "week": 4,
+   "q": "What is a Banach space?",
+   "a": "A normed vector space that is complete under the metric induced by its norm."
+  },
+  {
+   "id": "m3a-convergence-in-a-metric-space-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/convergence-in-a-metric-space.html"
+   ],
+   "week": 4,
+   "q": "What does it mean for a sequence $(x_i)$ in a metric space $(X,d)$ to converge to $x\\in X$?",
+   "a": "For every $\\varepsilon>0$, there exists an index $N$ such that $d(x_i,x)<\\varepsilon$ for all $i\\geq N$."
+  },
+  {
+   "id": "m3a-convergence-in-a-metric-space-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/convergence-in-a-metric-space.html"
+   ],
+   "week": 4,
+   "q": "Why must two limits $x$ and $y$ of the same sequence $(x_i)$ in a metric space $(X,d)$ coincide?",
+   "a": "The triangle inequality gives $d(x,y)\\leq d(x,x_i)+d(x_i,y)\\to0$. Hence $d(x,y)=0$, so $x=y$."
+  },
+  {
+   "id": "m3a-convergence-in-a-metric-space-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/convergence-in-a-metric-space.html",
+    "Year-1/2a-Math-III-Analysis/discrete-metric.html"
+   ],
+   "week": 4,
+   "q": "Why does the real sequence $x_i=1/i$ converge to $0$ under the usual metric but fail to converge under the discrete metric?",
+   "a": "Its usual distance to $0$ tends to zero. Under the discrete metric, convergence requires the sequence to be eventually constant, which $1/i$ is not."
+  },
+  {
+   "id": "m3a-discrete-metric-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/discrete-metric.html"
+   ],
+   "week": 4,
+   "q": "How is the discrete metric $d_{\\mathrm{disc}}$ defined for two points $x$ and $y$ of a set?",
+   "a": "$d_{\\mathrm{disc}}(x,y)=0$ if $x=y$, and $d_{\\mathrm{disc}}(x,y)=1$ if $x\\neq y$."
+  },
+  {
+   "id": "m3a-discrete-metric-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/discrete-metric.html",
+    "Year-1/2a-Math-III-Analysis/cauchy-sequence-in-a-metric-space.html",
+    "Year-1/2a-Math-III-Analysis/complete-metric-space.html"
+   ],
+   "week": 4,
+   "q": "Why is every set equipped with the discrete metric complete?",
+   "a": "For a Cauchy sequence, all sufficiently late terms are pairwise less than $\\tfrac{1}{2}$ apart. They must therefore be equal, so the sequence is eventually constant and converges."
+  },
+  {
+   "id": "m3a-discrete-metric-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/discrete-metric.html"
+   ],
+   "week": 4,
+   "q": "Why is the discrete metric on $\\mathbb{R}^n$ not strongly equivalent to the Euclidean metric $d_2$?",
+   "a": "Distinct points can have arbitrarily small Euclidean distance while their discrete distance remains $1$. Thus no fixed constant $b>0$ can satisfy $d_{\\mathrm{disc}}\\leq b\\,d_2$ for every pair of points."
+  },
+  {
+   "id": "m3a-equivalent-norms-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/equivalent-norms.html"
+   ],
+   "week": 4,
+   "q": "When are two norms $\\|\\cdot\\|_p$ and $\\|\\cdot\\|_q$ on a vector space $V$ equivalent?",
+   "a": "There exist constants $a,b>0$, independent of $\\boldsymbol{v}$, such that for every $\\boldsymbol{v}\\in V$,\n\n$$\na\\|\\boldsymbol{v}\\|_p\\leq\\|\\boldsymbol{v}\\|_q\\leq b\\|\\boldsymbol{v}\\|_p.\n$$"
+  },
+  {
+   "id": "m3a-equivalent-norms-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/equivalent-norms.html"
+   ],
+   "week": 4,
+   "q": "What condition on the dimension of a vector space guarantees that any two norms on it are equivalent?",
+   "a": "The vector space is finite-dimensional."
+  },
+  {
+   "id": "m3a-equivalent-norms-4",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/equivalent-norms.html"
+   ],
+   "week": 4,
+   "q": "How does $f_n(x)=x^n$ show that the uniform norm $\\|f\\|_\\infty$ and the norm $\\int_0^1|f(x)|\\,\\mathrm{d}x$ on continuous functions on $[0,1]$ are not equivalent?",
+   "a": "Each $f_n$ has uniform norm $1$, while $\\int_0^1|f_n(x)|\\,\\mathrm{d}x=\\frac{1}{n+1}\\to0$. Hence no constant $a>0$ satisfies $a\\|f_n\\|_\\infty\\leq\\int_0^1|f_n(x)|\\,\\mathrm{d}x$ for all $n$."
+  },
+  {
+   "id": "m3a-maximum-norm-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/maximum-norm.html"
+   ],
+   "week": 4,
+   "q": "What is the maximum norm of $\\boldsymbol{x}=(x_1,\\ldots,x_n)\\in\\mathbb{R}^n$?",
+   "a": "$$\n\\|\\boldsymbol{x}\\|_\\infty=\\max_{1\\leq i\\leq n}|x_i|.\n$$"
+  },
+  {
+   "id": "m3a-maximum-norm-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/maximum-norm.html",
+    "Year-1/2a-Math-III-Analysis/p-norm-and-p-metric.html"
+   ],
+   "week": 4,
+   "q": "What is the Chebyshev distance between $\\boldsymbol{x}=(x_1,\\ldots,x_n)$ and $\\boldsymbol{y}=(y_1,\\ldots,y_n)$ in $\\mathbb{R}^n$?",
+   "a": "$$\nd_\\infty(\\boldsymbol{x},\\boldsymbol{y})=\\max_{1\\leq i\\leq n}|x_i-y_i|.\n$$"
+  },
+  {
+   "id": "m3a-maximum-norm-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/maximum-norm.html"
+   ],
+   "week": 4,
+   "q": "What is the closed unit ball centred at the origin in $\\mathbb{R}^n$ under the maximum norm?",
+   "a": "It is the axis-aligned hypercube $[-1,1]^n$. Every coordinate must lie in $[-1,1]$."
+  },
+  {
+   "id": "m3a-metric-and-metric-space-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/metric-and-metric-space.html"
+   ],
+   "week": 4,
+   "q": "What four axioms must a real-valued function $d$ on pairs of points of a set $X$ satisfy to be a metric?",
+   "a": "For all $x,y,z\\in X$,\n\n- $d(x,y)\\geq0$.\n- $d(x,y)=0$ if and only if $x=y$.\n- $d(x,y)=d(y,x)$.\n- $d(x,z)\\leq d(x,y)+d(y,z)$."
+  },
+  {
+   "id": "m3a-metric-and-metric-space-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/metric-and-metric-space.html"
+   ],
+   "week": 4,
+   "q": "Why must a metric space specify both the set $X$ and the metric $d$?",
+   "a": "The same set can carry several metrics. Convergence and completeness can depend on which metric is chosen."
+  },
+  {
+   "id": "m3a-metric-and-metric-space-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/metric-and-metric-space.html"
+   ],
+   "week": 4,
+   "q": "How does nonnegativity of a metric $d$ follow from the other three metric axioms?",
+   "a": "For any two points $x,y$, identity of indiscernibles, the triangle inequality and symmetry give\n\n$$\n0=d(x,x)\\leq d(x,y)+d(y,x)=2d(x,y).\n$$"
+  },
+  {
+   "id": "m3a-norm-and-normed-vector-space-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/norm-and-normed-vector-space.html"
+   ],
+   "week": 4,
+   "q": "What axioms must a function $\\|\\cdot\\|\\colon V\\to[0,+\\infty)$ satisfy to be a norm on a real or complex vector space $V$?",
+   "a": "For all vectors $\\boldsymbol{x},\\boldsymbol{y}\\in V$ and scalars $c$,\n\n- $\\|\\boldsymbol{x}\\|=0$ if and only if $\\boldsymbol{x}=\\boldsymbol{0}$.\n- $\\|c\\boldsymbol{x}\\|=|c|\\,\\|\\boldsymbol{x}\\|$.\n- $\\|\\boldsymbol{x}+\\boldsymbol{y}\\|\\leq\\|\\boldsymbol{x}\\|+\\|\\boldsymbol{y}\\|$."
+  },
+  {
+   "id": "m3a-norm-and-normed-vector-space-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/norm-and-normed-vector-space.html",
+    "Year-1/2a-Math-III-Analysis/metric-and-metric-space.html"
+   ],
+   "week": 4,
+   "q": "How does a norm $\\|\\cdot\\|$ on a vector space $V$ induce a metric on $V$?",
+   "a": "For any $\\boldsymbol{x},\\boldsymbol{y}\\in V$, define $d(\\boldsymbol{x},\\boldsymbol{y})=\\|\\boldsymbol{x}-\\boldsymbol{y}\\|$."
+  },
+  {
+   "id": "m3a-norm-and-normed-vector-space-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/norm-and-normed-vector-space.html"
+   ],
+   "week": 4,
+   "q": "Why does the discrete metric $d_{\\mathrm{disc}}$ on a real vector space with more than one vector come from no norm?",
+   "a": "A metric induced by a norm scales: $d(2\\boldsymbol{x},2\\boldsymbol{y})=2\\,d(\\boldsymbol{x},\\boldsymbol{y})$. For distinct vectors $\\boldsymbol{x},\\boldsymbol{y}$ the discrete metric gives $d_{\\mathrm{disc}}(2\\boldsymbol{x},2\\boldsymbol{y})=1=d_{\\mathrm{disc}}(\\boldsymbol{x},\\boldsymbol{y})$, so it does not scale."
+  },
+  {
+   "id": "m3a-p-norm-and-p-metric-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/p-norm-and-p-metric.html"
+   ],
+   "week": 4,
+   "q": "For $1\\leq p<+\\infty$, what is the $p$-norm of $\\boldsymbol{x}=(x_1,\\ldots,x_n)\\in\\mathbb{R}^n$?",
+   "a": "$$\n\\|\\boldsymbol{x}\\|_p=\\left(\\sum_{i=1}^n|x_i|^p\\right)^{\\frac{1}{p}}.\n$$"
+  },
+  {
+   "id": "m3a-p-norm-and-p-metric-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/p-norm-and-p-metric.html",
+    "Year-1/2a-Math-III-Analysis/maximum-norm.html"
+   ],
+   "week": 4,
+   "q": "What does the $p$-norm of a fixed vector $\\boldsymbol{x}=(x_1,\\ldots,x_n)\\in\\mathbb{R}^n$ approach as $p\\to+\\infty$?",
+   "a": "It approaches the maximum norm $\\|\\boldsymbol{x}\\|_\\infty=\\max_{1\\leq i\\leq n}|x_i|$."
+  },
+  {
+   "id": "m3a-p-norm-and-p-metric-4",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/p-norm-and-p-metric.html",
+    "Year-1/2a-Math-III-Analysis/norm-and-normed-vector-space.html"
+   ],
+   "week": 4,
+   "q": "How do $(1,0)$ and $(0,1)$ show that $\\left(\\sum_{i}|x_i|^p\\right)^{\\frac{1}{p}}$ does not define a norm on $\\mathbb{R}^2$ for $p=\\tfrac{1}{2}$?",
+   "a": "Each of the two vectors gets the value $1$, but their sum $(1,1)$ gets $(1+1)^2=4>1+1$. The triangle inequality fails."
+  },
+  {
+   "id": "m3a-strongly-equivalent-metrics-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/strongly-equivalent-metrics.html"
+   ],
+   "week": 4,
+   "q": "When are two metrics $d_p$ and $d_q$ on the same set $X$ strongly equivalent?",
+   "a": "There exist fixed constants $a,b>0$ such that for all $x,y\\in X$,\n\n$$\na\\,d_p(x,y)\\leq d_q(x,y)\\leq b\\,d_p(x,y).\n$$"
+  },
+  {
+   "id": "m3a-strongly-equivalent-metrics-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/strongly-equivalent-metrics.html"
+   ],
+   "week": 4,
+   "q": "Why is completeness preserved when a metric is replaced by a strongly equivalent metric?",
+   "a": "The two metrics have the same Cauchy sequences and the same notion of convergence. Thus every Cauchy sequence converges in one metric if and only if it does in the other."
+  },
+  {
+   "id": "m3a-strongly-equivalent-metrics-4",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/strongly-equivalent-metrics.html"
+   ],
+   "week": 4,
+   "q": "Why are $d_{\\tan}(x,y)=|\\tan x-\\tan y|$ and $|x-y|$ on $(-\\tfrac{\\pi}{2},\\tfrac{\\pi}{2})$ not strongly equivalent despite having the same convergent sequences?",
+   "a": "For distinct points $x,y$, the ratio $d_{\\tan}(x,y)/|x-y|$ is unbounded near the endpoints. Hence no fixed upper comparison constant exists."
+  },
+  {
+   "id": "m3a-taxicab-metric-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/taxicab-metric.html",
+    "Year-1/2a-Math-III-Analysis/p-norm-and-p-metric.html"
+   ],
+   "week": 4,
+   "q": "In fixed Cartesian coordinates, what is the taxicab distance between $\\boldsymbol{x}=(x_1,\\ldots,x_n)$ and $\\boldsymbol{y}=(y_1,\\ldots,y_n)$ in $\\mathbb{R}^n$?",
+   "a": "$$\nd_1(\\boldsymbol{x},\\boldsymbol{y})=\\sum_{i=1}^n|y_i-x_i|.\n$$"
+  },
+  {
+   "id": "m3a-taxicab-metric-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/taxicab-metric.html"
+   ],
+   "week": 4,
+   "q": "What shape is the closed unit ball centred at the origin in the taxicab norm on $\\mathbb{R}^n$?",
+   "a": "It is an $n$-dimensional cross-polytope, a diamond in $\\mathbb{R}^2$ and a regular octahedron in $\\mathbb{R}^3$."
+  },
+  {
+   "id": "m3a-taxicab-metric-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/taxicab-metric.html",
+    "Year-1/2a-Math-III-Analysis/strongly-equivalent-metrics.html"
+   ],
+   "week": 4,
+   "q": "What bounds establish strong equivalence of the taxicab distance $d_1$ and Euclidean distance $d_2$ on $\\mathbb{R}^n$?",
+   "a": "For all $\\boldsymbol{x},\\boldsymbol{y}\\in\\mathbb{R}^n$,\n\n$$\nd_2(\\boldsymbol{x},\\boldsymbol{y})\\leq d_1(\\boldsymbol{x},\\boldsymbol{y})\\leq\\sqrt{n}\\,d_2(\\boldsymbol{x},\\boldsymbol{y}).\n$$"
+  },
+  {
+   "id": "m3a-adherent-point-and-closure-of-a-set-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/adherent-point-and-closure-of-a-set.html"
+   ],
+   "week": 5,
+   "q": "For $E\\subseteq X$ in a metric space $(X,d)$, when is $x_0\\in X$ an adherent point of $E$?",
+   "a": "Every open ball centred at $x_0$ meets $E$. That is, $B(x_0,\\varepsilon)\\cap E\\neq\\varnothing$ for every $\\varepsilon>0$."
+  },
+  {
+   "id": "m3a-adherent-point-and-closure-of-a-set-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/adherent-point-and-closure-of-a-set.html"
+   ],
+   "week": 5,
+   "q": "How can membership of a point $x_0$ in the closure of a set $E$ in a metric space be characterized using sequences?",
+   "a": "$x_0\\in\\overline{E}$ if and only if there exists a sequence $(x_n)$ with every $x_n\\in E$ and $x_n\\to x_0$."
+  },
+  {
+   "id": "m3a-adherent-point-and-closure-of-a-set-4",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/adherent-point-and-closure-of-a-set.html"
+   ],
+   "week": 5,
+   "q": "How can the closure of a set $E$ in a metric space be characterized using closed sets?",
+   "a": "It is the smallest closed set containing $E$, equivalently the intersection of all closed sets containing $E$."
+  },
+  {
+   "id": "m3a-boundary-of-a-set-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/boundary-of-a-set.html",
+    "Year-1/2a-Math-III-Analysis/interior-of-a-set.html",
+    "Year-1/2a-Math-III-Analysis/exterior-of-a-set.html"
+   ],
+   "week": 5,
+   "q": "For a subset $E$ of a metric space $(X,d)$, when is $x_0\\in X$ a boundary point of $E$?",
+   "a": "When $x_0$ is neither an interior nor an exterior point of $E$. Equivalently, every open ball centred at $x_0$ meets both $E$ and $X\\setminus E$."
+  },
+  {
+   "id": "m3a-boundary-of-a-set-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/boundary-of-a-set.html"
+   ],
+   "week": 5,
+   "q": "How does the boundary of a subset $E$ of a metric space $X$ relate to the boundary of its complement?",
+   "a": "$\\partial E=\\partial(X\\setminus E)$, because the condition that every ball meets both sets is symmetric."
+  },
+  {
+   "id": "m3a-boundary-of-a-set-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/boundary-of-a-set.html",
+    "Year-1/2a-Math-III-Analysis/open-metric-ball.html"
+   ],
+   "week": 5,
+   "q": "Why does every subset of a space with the discrete metric have empty boundary?",
+   "a": "The open ball of radius $\\tfrac{1}{2}$ around any point contains only that point. It therefore cannot meet both the subset and its complement."
+  },
+  {
+   "id": "m3a-exterior-of-a-set-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/exterior-of-a-set.html"
+   ],
+   "week": 5,
+   "q": "For $E\\subseteq X$ in a metric space $(X,d)$, what is the open-ball definition of an exterior point $x_0$ of $E$?",
+   "a": "There exists $\\varepsilon>0$ such that the open ball $B(x_0,\\varepsilon)$ satisfies $B(x_0,\\varepsilon)\\cap E=\\varnothing$."
+  },
+  {
+   "id": "m3a-exterior-of-a-set-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/exterior-of-a-set.html",
+    "Year-1/2a-Math-III-Analysis/interior-of-a-set.html"
+   ],
+   "week": 5,
+   "q": "How can you express the exterior of a subset $E$ of a metric space $X$ using the interior of its complement?",
+   "a": "$\\operatorname{ext}E=\\operatorname{int}(X\\setminus E)$."
+  },
+  {
+   "id": "m3a-exterior-of-a-set-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/exterior-of-a-set.html",
+    "Year-1/2a-Math-III-Analysis/boundary-of-a-set.html"
+   ],
+   "week": 5,
+   "q": "For $E=(0,1)$ in $\\mathbb{R}$, why is the point $0$, which is not in $E$, not an exterior point of $E$?",
+   "a": "Every open interval $(-\\varepsilon,\\varepsilon)$ with $\\varepsilon>0$ meets $E$, so no ball around $0$ avoids $E$. Hence $0$ is a boundary point of $E$."
+  },
+  {
+   "id": "m3a-interior-of-a-set-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/interior-of-a-set.html"
+   ],
+   "week": 5,
+   "q": "For $E\\subseteq X$ in a metric space $(X,d)$, what is the open-ball definition of an interior point $x_0$ of $E$?",
+   "a": "There exists $\\varepsilon>0$ such that the open ball $B(x_0,\\varepsilon)$ is contained in $E$."
+  },
+  {
+   "id": "m3a-interior-of-a-set-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/interior-of-a-set.html",
+    "Year-1/2a-Math-III-Analysis/open-and-closed-sets-in-a-metric-space.html"
+   ],
+   "week": 5,
+   "q": "What characterizes the interior of a subset $E$ of a metric space among the open subsets of $E$?",
+   "a": "$\\operatorname{int}E$ is the largest open subset of $E$."
+  },
+  {
+   "id": "m3a-interior-of-a-set-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/interior-of-a-set.html",
+    "Year-1/2a-Math-III-Analysis/open-metric-ball.html"
+   ],
+   "week": 5,
+   "q": "Why is $0$ an interior point of $E=[0,1]$ in the ambient space $X=[0,1]$ with $d(x,y)=|x-y|$?",
+   "a": "In this ambient space, the open ball $B(0,\\tfrac{1}{2})=[0,\\tfrac{1}{2})$ lies entirely in $E$."
+  },
+  {
+   "id": "m3a-open-and-closed-sets-in-a-metric-space-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/open-and-closed-sets-in-a-metric-space.html",
+    "Year-1/2a-Math-III-Analysis/boundary-of-a-set.html"
+   ],
+   "week": 5,
+   "q": "What boundary condition makes a subset $E$ of a metric space open?",
+   "a": "$E$ contains none of its boundary points, that is, $\\partial E\\cap E=\\varnothing$."
+  },
+  {
+   "id": "m3a-open-and-closed-sets-in-a-metric-space-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/open-and-closed-sets-in-a-metric-space.html",
+    "Year-1/2a-Math-III-Analysis/boundary-of-a-set.html"
+   ],
+   "week": 5,
+   "q": "What boundary condition makes a subset $E$ of a metric space closed?",
+   "a": "$E$ contains all of its boundary points, that is, $\\partial E\\subseteq E$."
+  },
+  {
+   "id": "m3a-open-and-closed-sets-in-a-metric-space-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/open-and-closed-sets-in-a-metric-space.html"
+   ],
+   "week": 5,
+   "q": "How can you characterize closedness of a subset $F$ of a metric space $X$ using convergent sequences?",
+   "a": "$F$ is closed if and only if every sequence in $F$ that converges in $X$ has its limit in $F$."
+  },
+  {
+   "id": "m3a-open-and-closed-sets-in-a-metric-space-4",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/open-and-closed-sets-in-a-metric-space.html"
+   ],
+   "week": 5,
+   "q": "How can you test whether a subset $E$ of a metric space $X$ is open using its complement?",
+   "a": "$E$ is open if and only if its complement $X\\setminus E$ is closed."
+  },
+  {
+   "id": "m3a-open-metric-ball-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/open-metric-ball.html"
+   ],
+   "week": 5,
+   "q": "In a metric space $(X,d)$, what is the open metric ball centred at $x_0\\in X$ with radius $r>0$?",
+   "a": "$B_{(X,d)}(x_0,r)=\\{x\\in X\\colon d(x,x_0)<r\\}$."
+  },
+  {
+   "id": "m3a-open-metric-ball-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/open-metric-ball.html",
+    "Year-1/2a-Math-III-Analysis/interior-of-a-set.html"
+   ],
+   "week": 5,
+   "q": "Given $x$ in an open ball $B(x_0,r)$ with metric $d$, what positive radius $s$ guarantees $B(x,s)\\subseteq B(x_0,r)$?",
+   "a": "Take $s=r-d(x,x_0)$. The triangle inequality ensures that every point of $B(x,s)$ lies in $B(x_0,r)$."
+  },
+  {
+   "id": "m3a-open-metric-ball-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/open-metric-ball.html",
+    "Year-1/2a-Math-III-Analysis/open-and-closed-sets-in-a-metric-space.html"
+   ],
+   "week": 5,
+   "q": "How can you characterize open subsets of a metric space using unions of balls?",
+   "a": "A subset is open if and only if it can be written as a union of open metric balls."
+  },
+  {
+   "id": "m3a-topology-and-topological-space-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/topology-and-topological-space.html"
+   ],
+   "week": 5,
+   "q": "What three properties must a collection $\\tau$ of subsets of $X$ satisfy to be a topology on $X$?",
+   "a": "- $\\varnothing$ and $X$ belong to $\\tau$.\n- Arbitrary unions of members of $\\tau$ belong to $\\tau$.\n- Finite intersections of members of $\\tau$ belong to $\\tau$."
+  },
+  {
+   "id": "m3a-topology-and-topological-space-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/topology-and-topological-space.html"
+   ],
+   "week": 5,
+   "q": "What is the trivial topology on a set $X$?",
+   "a": "$\\tau=\\{\\varnothing,X\\}$. It has the fewest possible open sets."
+  },
+  {
+   "id": "m3a-closed-metric-ball-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/closed-metric-ball.html"
+   ],
+   "week": 6,
+   "q": "In a metric space $(X,d)$, what is the closed metric ball centred at $x_0\\in X$ with radius $r>0$?",
+   "a": "$\\overline{B}_{(X,d)}(x_0,r)=\\{x\\in X\\colon d(x,x_0)\\leq r\\}$."
+  },
+  {
+   "id": "m3a-closed-metric-ball-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/closed-metric-ball.html",
+    "Year-1/2a-Math-III-Analysis/open-metric-ball.html"
+   ],
+   "week": 6,
+   "q": "In a normed vector space, how does a closed ball relate to the open ball with the same centre and radius?",
+   "a": "The closed ball is the closure of the open ball."
+  },
+  {
+   "id": "m3a-closed-metric-ball-4",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/closed-metric-ball.html",
+    "Year-1/2a-Math-III-Analysis/open-metric-ball.html"
+   ],
+   "week": 6,
+   "q": "How does the discrete metric on a space $X$ with at least two points show that a closed ball can exceed the closure of its open ball?",
+   "a": "For $x\\in X$, the open ball $B(x,1)=\\{x\\}$ is already closed, whereas the closed ball $\\overline{B}(x,1)=X$."
+  },
+  {
+   "id": "m3a-topologically-equivalent-metrics-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/topologically-equivalent-metrics.html",
+    "Year-1/2a-Math-III-Analysis/topology-and-topological-space.html"
+   ],
+   "week": 6,
+   "q": "When are two metrics $d_p$ and $d_q$ on the same set $X$ topologically equivalent?",
+   "a": "When they give the same open sets: a subset of $X$ is open with respect to $d_p$ if and only if it is open with respect to $d_q$."
+  },
+  {
+   "id": "m3a-topologically-equivalent-metrics-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/topologically-equivalent-metrics.html"
+   ],
+   "week": 6,
+   "q": "What does strong equivalence of two metrics imply about their topologies?",
+   "a": "Strongly equivalent metrics are topologically equivalent, so they induce the same open sets."
+  },
+  {
+   "id": "m3a-topologically-equivalent-metrics-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/topologically-equivalent-metrics.html"
+   ],
+   "week": 6,
+   "q": "What distinction between convergent sequences and Cauchy sequences matters when replacing a metric by a topologically equivalent one?",
+   "a": "The convergent sequences remain the same, but a Cauchy sequence for one metric need not be Cauchy for the other."
+  },
+  {
+   "id": "m3a-union-and-intersection-of-closed-sets-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/union-and-intersection-of-closed-sets.html"
+   ],
+   "week": 6,
+   "q": "Which unions and intersections of closed sets in a metric space are guaranteed to be closed?",
+   "a": "Finite unions and arbitrary intersections, including uncountable intersections."
+  },
+  {
+   "id": "m3a-union-and-intersection-of-closed-sets-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/union-and-intersection-of-closed-sets.html"
+   ],
+   "week": 6,
+   "q": "Why must the limit of a convergent sequence in a finite union of closed sets belong to that union?",
+   "a": "One of the closed sets contains infinitely many terms. The corresponding subsequence has the same limit, which belongs to that closed set."
+  },
+  {
+   "id": "m3a-union-and-intersection-of-closed-sets-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/union-and-intersection-of-closed-sets.html"
+   ],
+   "week": 6,
+   "q": "Give an example of a countable union of closed intervals in $\\mathbb{R}$ that is not closed.",
+   "a": "$\\bigcup_{n=1}^{\\infty}[\\tfrac{1}{n},1]=(0,1]$. The sequence $1/n$ converges to $0$, which lies outside the union."
+  },
+  {
+   "id": "m3a-union-and-intersection-of-open-sets-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/union-and-intersection-of-open-sets.html"
+   ],
+   "week": 6,
+   "q": "Which unions and intersections of open sets in a metric space are guaranteed to be open?",
+   "a": "Arbitrary unions, including uncountable unions, and finite intersections."
+  },
+  {
+   "id": "m3a-union-and-intersection-of-open-sets-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/union-and-intersection-of-open-sets.html"
+   ],
+   "week": 6,
+   "q": "How do you find a ball around a point in the intersection of finitely many open sets that lies inside every set?",
+   "a": "Choose a ball around the point inside each set. Take the smallest of their radii, which is positive because there are only finitely many."
+  },
+  {
+   "id": "m3a-union-and-intersection-of-open-sets-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/union-and-intersection-of-open-sets.html"
+   ],
+   "week": 6,
+   "q": "Why is $\\bigcap_{n=1}^{\\infty}(-\\tfrac{1}{n},\\tfrac{1}{n})$ not open in $\\mathbb{R}$?",
+   "a": "The intersection is $\\{0\\}$. The radii $1/n$ tend to zero, so no ball of positive radius around $0$ lies inside every interval."
+  },
+  {
+   "id": "m3a-affine-transformation-and-linearity-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/affine-transformation-and-linearity.html"
+   ],
+   "week": 7,
+   "q": "What is the general form of an affine map $\\boldsymbol{f}\\colon\\mathbb{R}^n\\to\\mathbb{R}^k$?",
+   "a": "$\\boldsymbol{f}(\\boldsymbol{x})=\\boldsymbol{A}\\boldsymbol{x}+\\boldsymbol{b}$ for every $\\boldsymbol{x}\\in\\mathbb{R}^n$, where $\\boldsymbol{A}$ is a fixed real $k\\times n$ matrix and $\\boldsymbol{b}\\in\\mathbb{R}^k$ is fixed."
+  },
+  {
+   "id": "m3a-affine-transformation-and-linearity-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/affine-transformation-and-linearity.html"
+   ],
+   "week": 7,
+   "q": "When is an affine map $\\boldsymbol{f}(\\boldsymbol{x})=\\boldsymbol{A}\\boldsymbol{x}+\\boldsymbol{b}$ a linear map?",
+   "a": "Exactly when $\\boldsymbol{b}=\\boldsymbol{0}$, or equivalently when $\\boldsymbol{f}(\\boldsymbol{0})=\\boldsymbol{0}$."
+  },
+  {
+   "id": "m3a-affine-transformation-and-linearity-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/affine-transformation-and-linearity.html",
+    "Year-1/2a-Math-III-Analysis/level-set-and-level-curve.html"
+   ],
+   "week": 7,
+   "q": "What is the geometry of the level sets of a non-constant affine function $f\\colon\\mathbb{R}^n\\to\\mathbb{R}$?",
+   "a": "They are parallel affine hyperplanes in $\\mathbb{R}^n$."
+  },
+  {
+   "id": "m3a-function-between-spaces-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/function-between-spaces.html"
+   ],
+   "week": 7,
+   "q": "How does the number $n$ of input variables determine whether a function is univariate, bivariate or multivariable?",
+   "a": "It is univariate for $n=1$, bivariate for $n=2$ and multivariable for $n\\geq 2$. Every bivariate function is therefore multivariable."
+  },
+  {
+   "id": "m3a-function-between-spaces-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/function-between-spaces.html"
+   ],
+   "week": 7,
+   "q": "What distinguishes a real-valued function from a vector-valued function in terms of its outputs?",
+   "a": "A real-valued function has codomain contained in $\\mathbb{R}$. A vector-valued function has at least two output components."
+  },
+  {
+   "id": "m3a-function-between-spaces-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/function-between-spaces.html"
+   ],
+   "week": 7,
+   "q": "Why is a vector-valued function different from a rule that assigns several outputs to one input?",
+   "a": "A vector-valued function assigns one vector to each input. A rule that assigns several distinct outputs to one input fails the definition of a function."
+  },
+  {
+   "id": "m3a-homogeneous-function-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/homogeneous-function.html"
+   ],
+   "week": 7,
+   "q": "What does it mean for $\\boldsymbol{f}\\colon\\mathbb{R}^n\\to\\mathbb{R}^k$ to be homogeneous of integer degree $m$?",
+   "a": "$\\boldsymbol{f}(c\\boldsymbol{x})=c^m\\boldsymbol{f}(\\boldsymbol{x})$ for every $\\boldsymbol{x}\\in\\mathbb{R}^n$ and every real $c\\neq 0$. All inputs must be scaled by the same factor."
+  },
+  {
+   "id": "m3a-homogeneous-function-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/homogeneous-function.html"
+   ],
+   "week": 7,
+   "q": "In the economics variant of homogeneity on $\\mathbb{R}_{++}^n=(0,+\\infty)^n$, which scaling factors $c$ and which degrees $m$ are allowed?",
+   "a": "Only positive scaling factors $c>0$ are used, and the degree $m$ may be any real number."
+  },
+  {
+   "id": "m3a-homogeneous-function-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/homogeneous-function.html"
+   ],
+   "week": 7,
+   "q": "If a differentiable function $f$ is homogeneous of degree $m$, what degree of homogeneity do its partial derivatives have?",
+   "a": "Each partial derivative is homogeneous of degree $m-1$."
+  },
+  {
+   "id": "m3a-homogeneous-polynomial-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/homogeneous-polynomial.html"
+   ],
+   "week": 7,
+   "q": "What makes a polynomial on $\\mathbb{R}^n$ homogeneous of degree $k$?",
+   "a": "Every nonzero term has total degree $k$, meaning that the exponents in each such term sum to $k$."
+  },
+  {
+   "id": "m3a-homogeneous-polynomial-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/homogeneous-polynomial.html",
+    "Year-1/2a-Math-III-Analysis/homogeneous-function.html"
+   ],
+   "week": 7,
+   "q": "Why is a homogeneous polynomial $P$ of degree $k$ also a homogeneous function of degree $k$?",
+   "a": "Scaling every variable by the same nonzero factor $c$ multiplies each nonzero term by $c^k$. Hence $P(c\\boldsymbol{x})=c^kP(\\boldsymbol{x})$ for every input $\\boldsymbol{x}$."
+  },
+  {
+   "id": "m3a-homogeneous-polynomial-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/homogeneous-polynomial.html"
+   ],
+   "week": 7,
+   "q": "How do you decompose a polynomial uniquely into homogeneous parts?",
+   "a": "Group its nonzero terms by total degree. Each group forms one homogeneous part."
+  },
+  {
+   "id": "m3a-image-and-preimage-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/image-and-preimage.html"
+   ],
+   "week": 7,
+   "q": "For a function $f\\colon X\\to Y$ and a subset $C\\subseteq X$, what is the image of $C$ under $f$?",
+   "a": "$f(C)=\\{y\\in Y\\colon y=f(x)\\text{ for some }x\\in C\\}$."
+  },
+  {
+   "id": "m3a-image-and-preimage-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/image-and-preimage.html"
+   ],
+   "week": 7,
+   "q": "For a function $f\\colon X\\to Y$ and a subset $V\\subseteq Y$, what is the preimage of $V$ under $f$?",
+   "a": "$f^{-1}(V)=\\{x\\in X\\colon f(x)\\in V\\}$. This is defined even when $f$ has no inverse function."
+  },
+  {
+   "id": "m3a-image-and-preimage-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/image-and-preimage.html"
+   ],
+   "week": 7,
+   "q": "For $f\\colon X\\to Y$ and $C\\subseteq X$, why can $f^{-1}(f(C))$ be strictly larger than $C$?",
+   "a": "Inputs outside $C$ may have the same outputs as inputs in $C$. Thus $C\\subseteq f^{-1}(f(C))$, with possible strict inclusion."
+  },
+  {
+   "id": "m3a-image-and-preimage-4",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/image-and-preimage.html"
+   ],
+   "week": 7,
+   "q": "For $f\\colon X\\to Y$ and $V\\subseteq Y$, why can $f(f^{-1}(V))$ be strictly smaller than $V$?",
+   "a": "Some values in $V$ may never be attained by $f$. Only attained values return, so $f(f^{-1}(V))\\subseteq V$."
+  },
+  {
+   "id": "m3a-level-set-and-level-curve-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/level-set-and-level-curve.html",
+    "Year-1/2a-Math-III-Analysis/image-and-preimage.html"
+   ],
+   "week": 7,
+   "q": "For $f\\colon X\\to\\mathbb{R}$ with $X\\subseteq\\mathbb{R}^n$, what is the level set at a prescribed value $k\\in\\mathbb{R}$?",
+   "a": "$L_k(f)=f^{-1}(\\{k\\})=\\{\\boldsymbol{x}\\in X\\colon f(\\boldsymbol{x})=k\\}$."
+  },
+  {
+   "id": "m3a-level-set-and-level-curve-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/level-set-and-level-curve.html"
+   ],
+   "week": 7,
+   "q": "How do you obtain the level curve at height $k$ from the graph of a function $z=f(x,y)$?",
+   "a": "Intersect the graph with the horizontal plane $z=k$, then project the intersection onto the $xy$-plane."
+  },
+  {
+   "id": "m3a-level-set-and-level-curve-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/level-set-and-level-curve.html"
+   ],
+   "week": 7,
+   "q": "What do closely spaced level curves indicate when successive levels differ by equal amounts?",
+   "a": "The function changes rapidly there. A small change in position corresponds to a comparatively large change in the function value."
+  },
+  {
+   "id": "m3a-monomial-on-rn-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/monomial-on-rn.html"
+   ],
+   "week": 7,
+   "q": "What is the general form of a monomial on $\\mathbb{R}^n$?",
+   "a": "$f(x_1,\\dots,x_n)=ax_1^{k_1}\\cdots x_n^{k_n}$, where $a\\in\\mathbb{R}$ and all exponents $k_1,\\dots,k_n$ are nonnegative integers."
+  },
+  {
+   "id": "m3a-monomial-on-rn-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/monomial-on-rn.html"
+   ],
+   "week": 7,
+   "q": "What is the total degree of a nonzero monomial $ax_1^{k_1}\\cdots x_n^{k_n}$?",
+   "a": "The sum of its exponents, $k_1+\\cdots+k_n$."
+  },
+  {
+   "id": "m3a-monomial-on-rn-4",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/monomial-on-rn.html"
+   ],
+   "week": 7,
+   "q": "How does a nonzero monomial $f$ of total degree $d$ change when all its variables are multiplied by a scalar $c$?",
+   "a": "$f(cx_1,\\dots,cx_n)=c^d f(x_1,\\dots,x_n)$. Thus $f$ is homogeneous of degree $d$."
+  },
+  {
+   "id": "m3a-polynomial-on-rn-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/polynomial-on-rn.html",
+    "Year-1/2a-Math-III-Analysis/monomial-on-rn.html"
+   ],
+   "week": 7,
+   "q": "What is a polynomial on $\\mathbb{R}^n$?",
+   "a": "A real-valued function on $\\mathbb{R}^n$ that is a finite sum of monomials on $\\mathbb{R}^n$."
+  },
+  {
+   "id": "m3a-polynomial-on-rn-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/polynomial-on-rn.html",
+    "Year-1/2a-Math-III-Analysis/monomial-on-rn.html"
+   ],
+   "week": 7,
+   "q": "How do you determine the degree of a nonzero polynomial in several variables?",
+   "a": "Combine like terms, then take the maximum total degree among the monomials with nonzero coefficients."
+  },
+  {
+   "id": "m3a-polynomial-on-rn-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/polynomial-on-rn.html"
+   ],
+   "week": 7,
+   "q": "What is the degree of the product of two nonzero polynomials $P$ and $Q$ on $\\mathbb{R}^n$?",
+   "a": "$\\deg(PQ)=\\deg(P)+\\deg(Q)$."
+  },
+  {
+   "id": "m3a-continuity-between-metric-spaces-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/continuity-between-metric-spaces.html"
+   ],
+   "week": 8,
+   "q": "For metric spaces $(X,d_X)$ and $(Y,d_Y)$, when is $f\\colon X\\to Y$ continuous at $x_0\\in X$?",
+   "a": "For every $\\varepsilon>0$ there exists $\\delta>0$ such that, for every $x\\in X$, $d_X(x,x_0)<\\delta$ implies $d_Y(f(x),f(x_0))<\\varepsilon$."
+  },
+  {
+   "id": "m3a-continuity-between-metric-spaces-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/continuity-between-metric-spaces.html"
+   ],
+   "week": 8,
+   "q": "How does the choice of input tolerance $\\delta$ distinguish continuity from uniform continuity?",
+   "a": "For continuity, $\\delta$ may depend on both the output tolerance $\\varepsilon$ and the point $x_0$. For uniform continuity, one $\\delta$ must work at all points for each $\\varepsilon>0$."
+  },
+  {
+   "id": "m3a-continuity-between-metric-spaces-4",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/continuity-between-metric-spaces.html"
+   ],
+   "week": 8,
+   "q": "How can you test continuity of a vector-valued function into $\\mathbb{R}^n$ with the Euclidean metric using its components?",
+   "a": "The function is continuous if and only if each of its real-valued component functions is continuous."
+  },
+  {
+   "id": "m3a-equivalent-formulation-of-continuity-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/equivalent-formulation-of-continuity.html",
+    "Year-1/2a-Math-III-Analysis/continuity-between-metric-spaces.html"
+   ],
+   "week": 8,
+   "q": "For a function $f\\colon X\\to Y$ between metric spaces, what is the sequential criterion for continuity at $x_0\\in X$?",
+   "a": "$f$ is continuous at $x_0$ if and only if every sequence $(x_i)$ in $X$ with $x_i\\to x_0$ satisfies $f(x_i)\\to f(x_0)$."
+  },
+  {
+   "id": "m3a-equivalent-formulation-of-continuity-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/equivalent-formulation-of-continuity.html",
+    "Year-1/2a-Math-III-Analysis/continuity-between-metric-spaces.html"
+   ],
+   "week": 8,
+   "q": "How can continuity of a function $f\\colon X\\to Y$ between metric spaces be characterized using open sets?",
+   "a": "$f$ is continuous if and only if $f^{-1}(V)$ is open in $X$ for every open set $V\\subseteq Y$."
+  },
+  {
+   "id": "m3a-equivalent-formulation-of-continuity-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/equivalent-formulation-of-continuity.html"
+   ],
+   "week": 8,
+   "q": "Why are the open-set and closed-set preimage tests for continuity of $f\\colon X\\to Y$ equivalent?",
+   "a": "Preimages respect complements. For every $V\\subseteq Y$, $f^{-1}(Y\\setminus V)=X\\setminus f^{-1}(V)$, and the complement of an open set is closed."
+  },
+  {
+   "id": "m3a-equivalent-formulation-of-continuity-4",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/equivalent-formulation-of-continuity.html"
+   ],
+   "week": 8,
+   "q": "Give an example of a continuous real function that maps an open set to a set that is not open in $\\mathbb{R}$.",
+   "a": "Take $f(x)=1$ for every $x\\in\\mathbb{R}$. The open interval $(0,1)$ has image $\\{1\\}$, which is not open in the usual metric."
+  },
+  {
+   "id": "m3a-accumulation-point-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/accumulation-point.html"
+   ],
+   "week": 9,
+   "q": "When is $x$ an accumulation point of a set $E$ in a metric space $(X,d)$?",
+   "a": "Every open ball around $x\\in X$ contains a point of $E$ different from $x$. The point $x$ need not belong to $E$."
+  },
+  {
+   "id": "m3a-accumulation-point-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/accumulation-point.html"
+   ],
+   "week": 9,
+   "q": "When is $x$ an accumulation point of a sequence $(x_n)$ in a metric space $(X,d)$?",
+   "a": "For every $\\varepsilon>0$, there are infinitely many indices $n$ such that $d(x_n,x)<\\varepsilon$."
+  },
+  {
+   "id": "m3a-accumulation-point-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/accumulation-point.html"
+   ],
+   "week": 9,
+   "q": "Why is $c$ an accumulation point of the constant sequence $x_n=c$ but not of the set $\\{c\\}$?",
+   "a": "Every ball around $c$ contains terms with infinitely many indices, but the set $\\{c\\}$ contains no point different from $c$."
+  },
+  {
+   "id": "m3a-accumulation-point-4",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/accumulation-point.html"
+   ],
+   "week": 9,
+   "q": "How can you characterize the accumulation points of a sequence in a metric space using subsequences?",
+   "a": "They are exactly the limits of its convergent subsequences."
+  },
+  {
+   "id": "m3a-bolzano-weierstrass-theorem-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/bolzano-weierstrass-theorem.html"
+   ],
+   "week": 9,
+   "q": "State the Bolzano–Weierstrass theorem for sequences in Euclidean space $\\mathbb{R}^n$.",
+   "a": "Every bounded sequence in $\\mathbb{R}^n$ with the Euclidean metric has a convergent subsequence."
+  },
+  {
+   "id": "m3a-bolzano-weierstrass-theorem-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/bolzano-weierstrass-theorem.html",
+    "Year-1/2a-Math-III-Analysis/bounded-set-in-a-metric-space.html"
+   ],
+   "week": 9,
+   "q": "When is a subset $E$ of Euclidean space $\\mathbb{R}^n$ sequentially compact?",
+   "a": "$E$ is sequentially compact if and only if it is closed and bounded."
+  },
+  {
+   "id": "m3a-bolzano-weierstrass-theorem-4",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/bolzano-weierstrass-theorem.html",
+    "Year-1/2a-Math-III-Analysis/accumulation-point.html"
+   ],
+   "week": 9,
+   "q": "A bounded sequence $(x_n)$ in Euclidean space $\\mathbb{R}^n$ has exactly one accumulation point $a$. What follows?",
+   "a": "The whole sequence converges to $a$. Otherwise, a subsequence staying a positive distance from $a$ would have a convergent subsequence with a different limit."
+  },
+  {
+   "id": "m3a-bounded-set-in-a-metric-space-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/bounded-set-in-a-metric-space.html"
+   ],
+   "week": 9,
+   "q": "What does it mean for a set $E\\subseteq X$ to be bounded in a metric space $(X,d_X)$?",
+   "a": "There exist a centre $x\\in X$ and a radius $M>0$ such that $d_X(z,x)<M$ for every $z\\in E$."
+  },
+  {
+   "id": "m3a-bounded-set-in-a-metric-space-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/bounded-set-in-a-metric-space.html"
+   ],
+   "week": 9,
+   "q": "In a metric space $(X,d)$, if $E$ lies in the open ball $B(x,M)$, what radius guarantees a containing ball centred at $y\\in X$?",
+   "a": "The radius $M+d(x,y)$ works by the triangle inequality, since $d(z,y)\\leq d(z,x)+d(x,y)<M+d(x,y)$ for every $z\\in E$."
+  },
+  {
+   "id": "m3a-bounded-set-in-a-metric-space-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/bounded-set-in-a-metric-space.html"
+   ],
+   "week": 9,
+   "q": "How can boundedness of a nonempty set $E$ in a metric space $(X,d_X)$ be characterized using its diameter?",
+   "a": "$E$ is bounded if and only if its diameter $\\sup_{x,y\\in E}d_X(x,y)$ is finite."
+  },
+  {
+   "id": "m3a-compact-set-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/compact-set.html"
+   ],
+   "week": 9,
+   "q": "What does it mean for a subset $E$ of a space $X$ with open sets to be compact?",
+   "a": "Every open cover of $E$ has a finite subcover."
+  },
+  {
+   "id": "m3a-compact-set-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/compact-set.html",
+    "Year-1/2a-Math-III-Analysis/bounded-set-in-a-metric-space.html"
+   ],
+   "week": 9,
+   "q": "Why is $\\mathbb{R}$ with the discrete metric a counterexample to closed and bounded sets always being compact?",
+   "a": "The whole space is closed and bounded, but the open balls $B(x,\\tfrac{1}{2})=\\{x\\}$ for $x\\in\\mathbb{R}$ form an open cover with no finite subcover."
+  },
+  {
+   "id": "m3a-compact-set-4",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/compact-set.html",
+    "Year-1/2a-Math-III-Analysis/continuity-between-metric-spaces.html"
+   ],
+   "week": 9,
+   "q": "If $X\\subseteq\\mathbb{R}^n$ is compact and $\\boldsymbol{f}\\colon X\\to\\mathbb{R}^k$ is continuous, what follows about its image?",
+   "a": "The image $\\boldsymbol{f}(X)$ is compact in $\\mathbb{R}^k$."
+  },
+  {
+   "id": "m3a-cover-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/cover.html"
+   ],
+   "week": 9,
+   "q": "When is a collection $\\mathcal{C}=\\{G_i\\colon i\\in I\\}$ of subsets of a space $X$ a cover of $E\\subseteq X$?",
+   "a": "When $E\\subseteq\\bigcup_{i\\in I}G_i$. Every point of $E$ must belong to at least one member of the collection."
+  },
+  {
+   "id": "m3a-cover-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/cover.html"
+   ],
+   "week": 9,
+   "q": "What is a subcover of a cover $\\mathcal{C}$ of a set $E$?",
+   "a": "A subcollection of $\\mathcal{C}$ that still covers every point of $E$."
+  },
+  {
+   "id": "m3a-extreme-value-theorem-generalized-version-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/extreme-value-theorem-generalized-version.html"
+   ],
+   "week": 9,
+   "q": "State the extreme value theorem for a real-valued function $f$ on a subset $X$ of $\\mathbb{R}^n$.",
+   "a": "If $X$ is nonempty and compact and $f$ is continuous on $X$, then $f$ attains both its maximum and its minimum on $X$."
+  },
+  {
+   "id": "m3a-extreme-value-theorem-generalized-version-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/extreme-value-theorem-generalized-version.html"
+   ],
+   "week": 9,
+   "q": "Give an example of a discontinuous function on $[0,1]$ that has a finite supremum but no maximum.",
+   "a": "Take $f(x)=x$ for $0\\leq x<1$ and $f(1)=0$. Its supremum is $1$, which it never attains."
+  },
+  {
+   "id": "m3a-extreme-value-theorem-generalized-version-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/extreme-value-theorem-generalized-version.html",
+    "Year-1/2a-Math-III-Analysis/intermediate-value-theorem-generalized-version.html"
+   ],
+   "week": 9,
+   "q": "What is the range of a continuous real-valued function $f$ on a nonempty connected compact set $X\\subseteq\\mathbb{R}^n$?",
+   "a": "$f(X)=[m,M]$, where $m$ and $M$ are the minimum and maximum of $f$ on $X$. Connectedness ensures that every intermediate value is attained."
+  },
+  {
+   "id": "m3a-heine-borel-theorem-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/heine-borel-theorem.html"
+   ],
+   "week": 9,
+   "q": "State the Heine–Borel theorem for a set $E\\subseteq\\mathbb{R}^n$ with the usual Euclidean metric.",
+   "a": "$E$ is compact if and only if it is both closed and bounded."
+  },
+  {
+   "id": "m3a-heine-borel-theorem-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/heine-borel-theorem.html",
+    "Year-1/2a-Math-III-Analysis/cover.html"
+   ],
+   "week": 9,
+   "q": "Why does the open cover $\\{(-1,n)\\colon n\\geq 1,\\ n\\in\\mathbb{N}\\}$ of $[0,\\infty)$ have no finite subcover?",
+   "a": "Any nonempty finite selection has a largest index $N$. Its union is $(-1,N)$, which misses every point of $[N,\\infty)$."
+  },
+  {
+   "id": "m3a-sequentially-compact-set-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/sequentially-compact-set.html"
+   ],
+   "week": 9,
+   "q": "What does it mean for a subset $E$ of a metric space to be sequentially compact?",
+   "a": "Every sequence in $E$ has a convergent subsequence whose limit belongs to $E$."
+  },
+  {
+   "id": "m3a-sequentially-compact-set-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/sequentially-compact-set.html"
+   ],
+   "week": 9,
+   "q": "Why is being closed under limits insufficient for sequential compactness?",
+   "a": "A sequence may have no convergent subsequence at all. For example, $\\mathbb{R}$ is closed, but the sequence $x_i=i$ for positive integers $i$ has no convergent subsequence."
+  },
+  {
+   "id": "m3a-sequentially-compact-set-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/sequentially-compact-set.html"
+   ],
+   "week": 9,
+   "q": "How are compactness and sequential compactness related in a metric space?",
+   "a": "A set is compact if and only if it is sequentially compact."
+  },
+  {
+   "id": "m3a-uniform-continuity-between-metric-spaces-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/uniform-continuity-between-metric-spaces.html"
+   ],
+   "week": 9,
+   "q": "Define uniform continuity of $f\\colon X\\to Y$ between metric spaces $(X,d_X)$ and $(Y,d_Y)$.",
+   "a": "For every $\\varepsilon>0$ there exists $\\delta>0$ such that for all $x_1,x_2\\in X$,\n\n$$\nd_X(x_1,x_2)<\\delta\\implies d_Y(f(x_1),f(x_2))<\\varepsilon.\n$$"
+  },
+  {
+   "id": "m3a-uniform-continuity-between-metric-spaces-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/uniform-continuity-between-metric-spaces.html"
+   ],
+   "week": 9,
+   "q": "Why is $f(x)=1/x$ on $(0,1)$ not uniformly continuous?",
+   "a": "Take $\\varepsilon=1$. For any $\\delta>0$, choose $0<x<\\min\\{2\\delta,1\\}$. Then $x$ and $x/2$ are less than $\\delta$ apart, yet $|f(x)-f(x/2)|=1/x>1$, so no $\\delta$ works."
+  },
+  {
+   "id": "m3a-uniform-continuity-between-metric-spaces-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/uniform-continuity-between-metric-spaces.html"
+   ],
+   "week": 9,
+   "q": "What condition on the domain guarantees that a continuous function between metric spaces is uniformly continuous?",
+   "a": "The domain is compact."
+  },
+  {
+   "id": "m3a-uniform-continuity-between-metric-spaces-4",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/uniform-continuity-between-metric-spaces.html"
+   ],
+   "week": 9,
+   "q": "If $f\\colon X\\to Y$ is uniformly continuous between metric spaces and $(x_n)$ is Cauchy in $X$, what follows about $(f(x_n))$?",
+   "a": "The sequence $(f(x_n))$ is Cauchy in $Y$."
+  },
+  {
+   "id": "m3a-connected-and-disconnected-sets-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/connected-and-disconnected-sets.html",
+    "Year-1/2a-Math-III-Analysis/cover.html"
+   ],
+   "week": 10,
+   "q": "What conditions must two open sets $V,W$ in a space $X$ satisfy to show that $E\\subseteq X$ is disconnected?",
+   "a": "They must satisfy $E\\subseteq V\\cup W$, with $E\\cap V$ and $E\\cap W$ both nonempty and disjoint. The sets $V$ and $W$ may overlap outside $E$."
+  },
+  {
+   "id": "m3a-connected-and-disconnected-sets-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/connected-and-disconnected-sets.html"
+   ],
+   "week": 10,
+   "q": "Which nonempty subsets of $\\mathbb{R}$ are connected?",
+   "a": "Exactly the intervals, including singletons."
+  },
+  {
+   "id": "m3a-connected-and-disconnected-sets-4",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/connected-and-disconnected-sets.html"
+   ],
+   "week": 10,
+   "q": "If $f\\colon X\\to Y$ is continuous between metric spaces and $E\\subseteq X$ is connected, what follows about $f(E)$?",
+   "a": "The image $f(E)$ is connected in $Y$."
+  },
+  {
+   "id": "m3a-intermediate-value-theorem-generalized-version-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/intermediate-value-theorem-generalized-version.html"
+   ],
+   "week": 10,
+   "q": "State the intermediate value theorem for a function $f\\colon E\\to\\mathbb{R}$ that is continuous on a connected set $E\\subseteq\\mathbb{R}^n$.",
+   "a": "For any $\\boldsymbol{a},\\boldsymbol{b}\\in E$ and any real number $y$ between $f(\\boldsymbol{a})$ and $f(\\boldsymbol{b})$, there exists $\\boldsymbol{c}\\in E$ such that $f(\\boldsymbol{c})=y$."
+  },
+  {
+   "id": "m3a-intermediate-value-theorem-generalized-version-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/intermediate-value-theorem-generalized-version.html",
+    "Year-1/2a-Math-III-Analysis/connected-and-disconnected-sets.html"
+   ],
+   "week": 10,
+   "q": "Why does connectedness of $E$ ensure that a continuous real-valued function $f$ takes every value between any two values in $f(E)$?",
+   "a": "Continuity preserves connectedness, so $f(E)$ is connected. Connected subsets of $\\mathbb{R}$ are intervals, which contain every value between any two of their points."
+  },
+  {
+   "id": "m3a-intermediate-value-theorem-generalized-version-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/intermediate-value-theorem-generalized-version.html"
+   ],
+   "week": 10,
+   "q": "Why must a continuous real-valued function that takes only integer values on a connected set be constant there?",
+   "a": "If it took two distinct integer values, the intermediate value theorem would force it to take a non-integer value between them."
+  },
+  {
+   "id": "m3a-path-connectedness-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/path-connectedness.html"
+   ],
+   "week": 10,
+   "q": "What does it mean for a nonempty subset $E$ of a metric space to be path-connected?",
+   "a": "For any two distinct points $a,b\\in E$, there exists a continuous path $p\\colon[0,1]\\to E$ with $p(0)=a$ and $p(1)=b$."
+  },
+  {
+   "id": "m3a-path-connectedness-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/path-connectedness.html"
+   ],
+   "week": 10,
+   "q": "What path joins points $\\boldsymbol{a},\\boldsymbol{b}\\in E\\subseteq\\mathbb{R}^n$ when $E$ contains the entire straight segment between them?",
+   "a": "Use $p(t)=(1-t)\\boldsymbol{a}+t\\boldsymbol{b}$ for $t\\in[0,1]$."
+  },
+  {
+   "id": "m3a-path-connectedness-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/path-connectedness.html",
+    "Year-1/2a-Math-III-Analysis/connected-and-disconnected-sets.html"
+   ],
+   "week": 10,
+   "q": "What is the general relationship between path-connectedness and connectedness in a metric space?",
+   "a": "Every path-connected set is connected. The converse can fail, as the topologist's sine curve shows."
+  },
+  {
+   "id": "m3a-path-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/path.html"
+   ],
+   "week": 10,
+   "q": "What is a path from $a$ to $b$ in a metric space $(X,d_X)$?",
+   "a": "A continuous function $p\\colon [0,1]\\to X$ satisfying $p(0)=a$ and $p(1)=b$."
+  },
+  {
+   "id": "m3a-path-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/path.html"
+   ],
+   "week": 10,
+   "q": "Why can two different paths in a metric space have the same image?",
+   "a": "A path specifies how the curve is traversed. For example, $p(t)$ and $p(t^2)$ for $t\\in[0,1]$ trace the same points but can do so at different speeds."
+  },
+  {
+   "id": "m3a-path-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/path.html"
+   ],
+   "week": 10,
+   "q": "Given paths $p$ from $a$ to $b$ and $q$ from $b$ to $c$, how do you concatenate them into a path from $a$ to $c$?",
+   "a": "$$\nr(t)=\\begin{cases}p(2t)&\\text{if }0\\leq t\\leq\\frac{1}{2},\\\\q(2t-1)&\\text{if }\\frac{1}{2}\\leq t\\leq1.\\end{cases}\n$$\n\nThe pieces agree at $t=\\frac{1}{2}$ because $p(1)=q(0)=b$."
+  },
+  {
+   "id": "m3a-directional-derivative-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/directional-derivative.html"
+   ],
+   "week": 11,
+   "q": "For $\\boldsymbol{f}\\colon E\\subseteq\\mathbb{R}^n\\to\\mathbb{R}^k$, what limit defines the directional derivative at an interior point $\\boldsymbol{x}_0$ in a unit direction $\\boldsymbol{v}$?",
+   "a": "$$\n\\mathrm{D}_{\\boldsymbol{v}}\\boldsymbol{f}(\\boldsymbol{x}_0)=\\lim_{t\\to0^+}\\frac{\\boldsymbol{f}(\\boldsymbol{x}_0+t\\boldsymbol{v})-\\boldsymbol{f}(\\boldsymbol{x}_0)}{t}.\n$$\n\nOnly the right-hand limit is required to exist."
+  },
+  {
+   "id": "m3a-directional-derivative-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/directional-derivative.html"
+   ],
+   "week": 11,
+   "q": "Why require the direction vector $\\boldsymbol{v}$ to have Euclidean norm $1$ when defining a directional derivative?",
+   "a": "For $t>0$, the displacement $t\\boldsymbol{v}$ then has length $t$, so the derivative measures change per unit distance travelled."
+  },
+  {
+   "id": "m3a-directional-derivative-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/directional-derivative.html",
+    "Year-1/2a-Math-III-Analysis/total-derivative-as-a-linear-transformation.html"
+   ],
+   "week": 11,
+   "q": "If $\\boldsymbol{f}$ is totally differentiable at $\\boldsymbol{x}_0$, how do you obtain its directional derivative in any unit direction $\\boldsymbol{v}$?",
+   "a": "Apply the total derivative to $\\boldsymbol{v}$.\n\n$$\n\\mathrm{D}_{\\boldsymbol{v}}\\boldsymbol{f}(\\boldsymbol{x}_0)=\\mathrm{D}\\boldsymbol{f}_{\\boldsymbol{x}_0}(\\boldsymbol{v}).\n$$"
+  },
+  {
+   "id": "m3a-total-derivative-as-a-linear-transformation-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/total-derivative-as-a-linear-transformation.html"
+   ],
+   "week": 11,
+   "q": "For $\\boldsymbol{f}\\colon E\\subseteq\\mathbb{R}^n\\to\\mathbb{R}^k$, when is a linear map $\\boldsymbol{L}\\colon\\mathbb{R}^n\\to\\mathbb{R}^k$ its total derivative at an interior point $\\boldsymbol{x}_0$?",
+   "a": "When the error in the linear approximation satisfies\n\n$$\n\\lim_{\\boldsymbol{h}\\to\\boldsymbol{0}}\\frac{\\|\\boldsymbol{f}(\\boldsymbol{x}_0+\\boldsymbol{h})-\\boldsymbol{f}(\\boldsymbol{x}_0)-\\boldsymbol{L}\\boldsymbol{h}\\|}{\\|\\boldsymbol{h}\\|}=0,\n$$\n\nwhere $\\boldsymbol{h}$ is the input increment."
+  },
+  {
+   "id": "m3a-total-derivative-as-a-linear-transformation-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/total-derivative-as-a-linear-transformation.html"
+   ],
+   "week": 11,
+   "q": "Why does total differentiability of $\\boldsymbol{f}$ at $\\boldsymbol{x}_0$ imply continuity there?",
+   "a": "For an increment $\\boldsymbol{h}\\to\\boldsymbol{0}$, both the linear term $\\boldsymbol{L}\\boldsymbol{h}$ and the approximation error tend to zero, where $\\boldsymbol{L}$ is the total derivative. Their sum is $\\boldsymbol{f}(\\boldsymbol{x}_0+\\boldsymbol{h})-\\boldsymbol{f}(\\boldsymbol{x}_0)$."
+  },
+  {
+   "id": "m3a-total-derivative-as-a-linear-transformation-4",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/total-derivative-as-a-linear-transformation.html"
+   ],
+   "week": 11,
+   "q": "Give a real-valued function on $\\mathbb{R}^2$ that is continuous at the origin but fails to be totally differentiable there.",
+   "a": "The norm function $f(\\boldsymbol{x})=\\|\\boldsymbol{x}\\|$. Along the first coordinate axis it reduces to $t\\mapsto|t|$, whose two one-sided slopes at zero differ."
+  },
+  {
+   "id": "m3a-gradient-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/gradient.html",
+    "Year-1/2a-Math-III-Analysis/partial-derivative.html"
+   ],
+   "week": 12,
+   "q": "For a real-valued function $f$ of $n$ variables with all first partial derivatives at an interior point $\\boldsymbol{x}_0$, what is its gradient?",
+   "a": "The column vector of first partial derivatives\n\n$$\n\\boldsymbol{\\nabla}f(\\boldsymbol{x}_0)=\\left(\\frac{\\partial f}{\\partial x_1}(\\boldsymbol{x}_0),\\ldots,\\frac{\\partial f}{\\partial x_n}(\\boldsymbol{x}_0)\\right)^{\\top}.\n$$"
+  },
+  {
+   "id": "m3a-gradient-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/gradient.html",
+    "Year-1/2a-Math-III-Analysis/directional-derivative.html"
+   ],
+   "week": 12,
+   "q": "For a real-valued function $f$ totally differentiable at $\\boldsymbol{x}_0$, how do you calculate its directional derivative along a unit vector $\\boldsymbol{v}$ using the gradient?",
+   "a": "$$\n\\mathrm{D}_{\\boldsymbol{v}}f(\\boldsymbol{x}_0)=\\boldsymbol{\\nabla}f(\\boldsymbol{x}_0)\\cdot\\boldsymbol{v}.\n$$\n\nExistence of the gradient alone does not guarantee this formula."
+  },
+  {
+   "id": "m3a-gradient-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/gradient.html"
+   ],
+   "week": 12,
+   "q": "If a real-valued function $f$ is totally differentiable at $\\boldsymbol{x}_0$ with nonzero gradient, what is the unit direction of steepest ascent?",
+   "a": "The normalized gradient\n\n$$\n\\boldsymbol{u}=\\frac{\\boldsymbol{\\nabla}f(\\boldsymbol{x}_0)}{\\|\\boldsymbol{\\nabla}f(\\boldsymbol{x}_0)\\|}.\n$$"
+  },
+  {
+   "id": "m3a-gradient-4",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/gradient.html",
+    "Year-1/2a-Math-III-Analysis/directional-derivative.html"
+   ],
+   "week": 12,
+   "q": "For a real-valued function $f$ totally differentiable at $\\boldsymbol{x}_0$ with nonzero gradient, what is its maximal rate of increase over unit directions?",
+   "a": "The length of the gradient, $\\|\\boldsymbol{\\nabla}f(\\boldsymbol{x}_0)\\|$."
+  },
+  {
+   "id": "m3a-jacobian-matrix-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/jacobian-matrix.html",
+    "Year-1/2a-Math-III-Analysis/partial-derivative.html"
+   ],
+   "week": 12,
+   "q": "How is the Jacobian matrix of $\\boldsymbol{f}\\colon E\\subseteq\\mathbb{R}^n\\to\\mathbb{R}^k$ defined at an interior point $\\boldsymbol{x}_0$ where all partial derivatives exist?",
+   "a": "It is the $k\\times n$ matrix with entries\n\n$$\n\\bigl(\\boldsymbol{\\mathrm{J}}\\boldsymbol{f}(\\boldsymbol{x}_0)\\bigr)_{ij}=\\frac{\\partial f_i}{\\partial x_j}(\\boldsymbol{x}_0),\n$$\n\nwhere $f_i$ is output component $i$ and $x_j$ is input coordinate $j$."
+  },
+  {
+   "id": "m3a-jacobian-matrix-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/jacobian-matrix.html",
+    "Year-1/2a-Math-III-Analysis/gradient.html"
+   ],
+   "week": 12,
+   "q": "How does the Jacobian of a real-valued function $f$ at $\\boldsymbol{x}_0$ relate to its gradient there?",
+   "a": "The Jacobian is the row vector $\\boldsymbol{\\mathrm{J}}f(\\boldsymbol{x}_0)=\\boldsymbol{\\nabla}f(\\boldsymbol{x}_0)^{\\top}$."
+  },
+  {
+   "id": "m3a-jacobian-matrix-3",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/jacobian-matrix.html",
+    "Year-1/2a-Math-III-Analysis/total-derivative-as-a-linear-transformation.html"
+   ],
+   "week": 12,
+   "q": "Under what condition does the Jacobian of $\\boldsymbol{f}$ at $\\boldsymbol{x}_0$ represent its total derivative in the standard bases?",
+   "a": "The function must be totally differentiable at $\\boldsymbol{x}_0$. Existence of all partial derivatives there alone is insufficient."
+  },
+  {
+   "id": "m3a-jacobian-matrix-4",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/jacobian-matrix.html"
+   ],
+   "week": 12,
+   "q": "For $\\boldsymbol{f}\\colon\\mathbb{R}^n\\to\\mathbb{R}^n$ totally differentiable at $\\boldsymbol{x}_0$, what does $|\\det\\boldsymbol{\\mathrm{J}}\\boldsymbol{f}(\\boldsymbol{x}_0)|$ represent?",
+   "a": "The local factor by which $\\boldsymbol{f}$ scales small areas or volumes near $\\boldsymbol{x}_0$."
+  },
+  {
+   "id": "m3a-partial-derivative-1",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/partial-derivative.html"
+   ],
+   "week": 12,
+   "q": "For $\\boldsymbol{f}\\colon E\\subseteq\\mathbb{R}^n\\to\\mathbb{R}^k$, what limit defines its partial derivative with respect to coordinate $x_j$ at an interior point $\\boldsymbol{x}_0$?",
+   "a": "$$\n\\frac{\\partial\\boldsymbol{f}}{\\partial x_j}(\\boldsymbol{x}_0)=\\lim_{t\\to0}\\frac{\\boldsymbol{f}(\\boldsymbol{x}_0+t\\boldsymbol{e}_j)-\\boldsymbol{f}(\\boldsymbol{x}_0)}{t},\n$$\n\nprovided the two-sided limit exists, where $\\boldsymbol{e}_j$ is the positive $j$th coordinate unit vector."
+  },
+  {
+   "id": "m3a-partial-derivative-2",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/partial-derivative.html",
+    "Year-1/2a-Math-III-Analysis/directional-derivative.html"
+   ],
+   "week": 12,
+   "q": "What condition on the one-sided directional derivatives along the positive and negative $j$th coordinate directions is equivalent to existence of the $j$th partial derivative?",
+   "a": "Both directional derivatives must exist and be negatives of each other. The partial derivative then equals the directional derivative in the positive coordinate direction."
+  },
+  {
+   "id": "m3a-partial-derivative-4",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/partial-derivative.html",
+    "Year-1/2a-Math-III-Analysis/total-derivative-as-a-linear-transformation.html"
+   ],
+   "week": 12,
+   "q": "What sufficient condition on the partial derivatives of $\\boldsymbol{f}$ guarantees total differentiability at an interior point $\\boldsymbol{x}_0$?",
+   "a": "All partial derivatives must exist throughout a neighbourhood of $\\boldsymbol{x}_0$ and be continuous at $\\boldsymbol{x}_0$."
+  }
+ ]
+}

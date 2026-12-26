@@ -1,0 +1,1269 @@
+{
+ "schemaVersion": 1,
+ "course": "Year-2/2b-Risk-Insurance",
+ "cards": [
+  {
+   "id": "ri-cumulant-generating-function-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/cumulant-generating-function.html"
+   ],
+   "week": 1,
+   "q": "What is the cumulant generating function (CGF) $K_X$ of a random variable $X$, and when is it defined?",
+   "a": "If the moment generating function (MGF) $M_X(t)=\\mathbb{E}[\\mathrm{e}^{tX}]$ is finite in a neighbourhood of zero, then $K_X(t)=\\log M_X(t)$ on that domain. Its derivatives at zero are the cumulants."
+  },
+  {
+   "id": "ri-cumulant-generating-function-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/cumulant-generating-function.html"
+   ],
+   "week": 1,
+   "q": "What do the first two derivatives at zero of the cumulant generating function $K_X(t)=\\log M_X(t)$ give, where $M_X$ is the moment generating function of $X$?",
+   "a": "$K_X'(0)=\\mathbb{E}[X]$ and $K_X''(0)=\\operatorname{Var}(X)$: the mean and the variance."
+  },
+  {
+   "id": "ri-cumulant-generating-function-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/cumulant-generating-function.html"
+   ],
+   "week": 1,
+   "q": "Why are cumulant generating functions $K=\\log M$ ($M$ the moment generating function, finite near zero) convenient for the sum of independent risks $X$ and $Y$?",
+   "a": "$K_{X+Y}=K_X+K_Y$: the moment generating function of an independent sum is the product $M_XM_Y$, and the logarithm turns that product into a sum. So the cumulants of independent risks add."
+  },
+  {
+   "id": "ri-mixed-discrete-continuous-loss-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/mixed-discrete-continuous-loss.html"
+   ],
+   "week": 1,
+   "q": "What is a mixed discrete and continuous loss distribution?",
+   "a": "A loss law with positive point masses $p_j$ at points $a_j$ and an absolutely continuous part with density $f_c$ of positive total mass:\n\n$$\n\\mathbb{P}(X\\in A)=\\sum_jp_j\\indicator_{\\{a_j\\in A\\}}+\\int_A f_c(x)\\,\\mathrm{d}x,\n$$\n\nwhere $\\indicator_{\\{a_j\\in A\\}}$ is 1 if $a_j\\in A$ and 0 otherwise, and $\\sum_jp_j+\\int f_c=1$."
+  },
+  {
+   "id": "ri-mixed-discrete-continuous-loss-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/mixed-discrete-continuous-loss.html"
+   ],
+   "week": 1,
+   "q": "A loss $X$ is zero with probability $0.8$ and otherwise uniform on $(0,100)$. Why can no single ordinary density describe it?",
+   "a": "Its cumulative distribution function $F_X$ jumps at zero by $\\mathbb{P}(X=0)=F_X(0)-F_X(0-)=0.8$, while a density with respect to length gives every single point probability zero. The density $0.002$ on $(0,100)$ describes only the continuous part."
+  },
+  {
+   "id": "ri-ordinary-deductible-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/ordinary-deductible.html"
+   ],
+   "week": 1,
+   "q": "For a nonnegative ground-up loss $X$ and an ordinary deductible $d\\geq0$, what are the per-loss payment $Y^L$ and the per-payment variable $Y^P$?",
+   "a": "$Y^L=(X-d)_+=\\max(X-d,0)$, which keeps every loss, with payment zero when $X\\leq d$. $Y^P$ has the conditional law of $X-d$ given $X>d$, defined only when $\\mathbb{P}(X>d)>0$."
+  },
+  {
+   "id": "ri-ordinary-deductible-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/ordinary-deductible.html"
+   ],
+   "week": 1,
+   "q": "With an ordinary deductible $d$ on a loss $X$, how is the expected per-loss payment $\\mathbb{E}[Y^L]$ related to the expected per-payment amount $\\mathbb{E}[Y^P]$?",
+   "a": "$\\mathbb{E}[Y^L]=\\bar F_X(d)\\,\\mathbb{E}[Y^P]$ when finite, where $\\bar F_X(d)=\\mathbb{P}(X>d)$ is the probability that a loss produces a payment."
+  },
+  {
+   "id": "ri-ordinary-deductible-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/ordinary-deductible.html"
+   ],
+   "week": 1,
+   "q": "For an exponential loss $X\\sim\\operatorname{Exp}(\\lambda)$ with ordinary deductible $d$, what is the law of the per-payment amount $Y^P$ (the excess $X-d$ given $X>d$), and why?",
+   "a": "Again $\\operatorname{Exp}(\\lambda)$, with mean $1/\\lambda$ whatever $d$ is, by the memoryless property: $\\bar F_X(d+y)/\\bar F_X(d)=\\mathrm{e}^{-\\lambda y}$, where $\\bar F_X(t)=\\mathbb{P}(X>t)$. For rate $0.01$ and $d=100$, $\\mathbb{E}[Y^P]=100$."
+  },
+  {
+   "id": "ri-probability-generating-function-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/probability-generating-function.html"
+   ],
+   "week": 1,
+   "q": "What is the probability generating function (PGF) of a nonnegative integer-valued random variable $N$?",
+   "a": "$G_N(z)=\\mathbb{E}[z^N]=\\sum_{k=0}^\\infty\\mathbb{P}(N=k)z^k$, defined at least for $|z|\\leq1$ (with $z^0=1$, also at $z=0$)."
+  },
+  {
+   "id": "ri-probability-generating-function-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/probability-generating-function.html"
+   ],
+   "week": 1,
+   "q": "How do you recover the probabilities $\\mathbb{P}(N=k)$ of a count $N$ from its probability generating function $G_N$?",
+   "a": "$\\mathbb{P}(N=k)=G_N^{(k)}(0)/k!$: the probabilities are the power-series coefficients. In particular $G_N(0)=\\mathbb{P}(N=0)$."
+  },
+  {
+   "id": "ri-probability-generating-function-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/probability-generating-function.html"
+   ],
+   "week": 1,
+   "q": "What do the left derivatives $G_N'(1-)$ and $G_N''(1-)$ of the probability generating function of a count $N$ give?",
+   "a": "$G_N'(1-)=\\mathbb{E}[N]$ and $G_N''(1-)=\\mathbb{E}[N(N-1)]$, the second factorial moment; both may be infinite. For $N\\sim\\operatorname{Pois}(\\lambda)$, $G_N(z)=\\mathrm{e}^{\\lambda(z-1)}$ gives $\\lambda$ and $\\lambda^2$."
+  },
+  {
+   "id": "ri-franchise-deductible-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/franchise-deductible.html"
+   ],
+   "week": 2,
+   "q": "What does the insurer pay on a loss $X$ under a franchise deductible $d\\geq0$, and how does this differ from an ordinary deductible?",
+   "a": "Nothing if $X\\leq d$ and the whole loss if $X>d$: $Y^L=X\\indicator_{\\{X>d\\}}$. The threshold decides whether the insurer pays but is not subtracted, whereas an ordinary deductible pays $(X-d)_+$. With $d=100$, a loss of 150 gives 150 (ordinary: 50)."
+  },
+  {
+   "id": "ri-franchise-deductible-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/franchise-deductible.html"
+   ],
+   "week": 2,
+   "q": "Under a franchise deductible $d$, how does the expected per-loss payment $\\mathbb{E}[Y^L]$ relate to $\\mathbb{E}[(X-d)_+]$ for the loss $X$?",
+   "a": "$\\mathbb{E}[Y^L]=\\mathbb{E}[(X-d)_+]+d\\,\\mathbb{P}(X>d)$ when finite: the payment probability is the same as under an ordinary deductible, but every qualifying payment is larger by $d$."
+  },
+  {
+   "id": "ri-loss-elimination-ratio-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/loss-elimination-ratio.html"
+   ],
+   "week": 2,
+   "q": "Define the loss elimination ratio (LER) of an ordinary deductible $d\\geq0$ for a nonnegative loss $X$, including the condition it needs.",
+   "a": "$$\n\\operatorname{LER}(d)=\\frac{\\mathbb{E}[X]-\\mathbb{E}[(X-d)_+]}{\\mathbb{E}[X]}=\\frac{\\mathbb{E}[\\min(X,d)]}{\\mathbb{E}[X]},\n$$\n\nwhich needs $0<\\mathbb{E}[X]<\\infty$. It is the share of expected ground-up loss removed from insurer payments, not a share of claims."
+  },
+  {
+   "id": "ri-loss-elimination-ratio-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/loss-elimination-ratio.html"
+   ],
+   "week": 2,
+   "q": "How do you compute the loss elimination ratio $\\operatorname{LER}(d)$ of a nonnegative loss $X$ with $0<\\mathbb{E}[X]<\\infty$ from its survivor function $\\bar F_X(t)=\\mathbb{P}(X>t)$?",
+   "a": "$\\operatorname{LER}(d)=\\int_0^d\\bar F_X(t)\\,\\mathrm{d}t/\\mathbb{E}[X]$: the area under the survivor function up to $d$ as a share of the whole area. It is zero at $d=0$, nondecreasing in $d$ and tends to one as $d\\to\\infty$."
+  },
+  {
+   "id": "ri-pareto-loss-model-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/pareto-loss-model.html"
+   ],
+   "week": 2,
+   "q": "What are the survivor function and the support of the course's Pareto loss model with shape $\\alpha>0$ and scale $\\beta>0$?",
+   "a": "$\\bar F_X(x)=[\\beta/(\\beta+x)]^\\alpha$ for $x\\geq0$, so the support starts at zero: the Lomax (Pareto type II) convention, not the unshifted Pareto type I."
+  },
+  {
+   "id": "ri-pareto-loss-model-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/pareto-loss-model.html"
+   ],
+   "week": 2,
+   "q": "For the Pareto (Lomax) loss with survivor function $[\\beta/(\\beta+x)]^\\alpha$, $x\\geq0$, when are the mean and the variance finite, and what is the mean?",
+   "a": "The mean is finite only for $\\alpha>1$, with $\\mathbb{E}[X]=\\beta/(\\alpha-1)$; the variance is finite only for $\\alpha>2$. For example $\\alpha=2$, $\\beta=800$ gives mean 800 but infinite variance."
+  },
+  {
+   "id": "ri-pareto-loss-model-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/pareto-loss-model.html"
+   ],
+   "week": 2,
+   "q": "For the Pareto (Lomax) loss with survivor function $[\\beta/(\\beta+x)]^\\alpha$, $x\\geq0$, and $\\alpha>1$, what is the law of the excess $X-d$ given $X>d$, and its mean?",
+   "a": "Lomax with the same shape $\\alpha$ and scale $\\beta+d$, so the mean excess per payment is $(\\beta+d)/(\\alpha-1)$. It grows linearly in $d$, unlike the constant mean excess of an exponential loss."
+  },
+  {
+   "id": "ri-policy-limit-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/policy-limit.html"
+   ],
+   "week": 2,
+   "q": "With an ordinary deductible $d$ and a policy limit $u$ (the maximum insurer payment), what does the insurer pay on a ground-up loss $X$?",
+   "a": "$Y=\\min((X-d)_+,u)$: zero up to $d$, one-for-one over the covered layer from $d$ to $d+u$, then $u$. With $d=100$, $u=500$, a loss of 800 is paid 500; capping the ground-up loss at 500 first would pay 400, a different convention."
+  },
+  {
+   "id": "ri-policy-limit-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/policy-limit.html",
+    "Year-2/2b-Risk-Insurance/stop-loss-transform.html"
+   ],
+   "week": 2,
+   "q": "How do you compute the expected payment $\\mathbb{E}[\\min((X-d)_+,u)]$ under deductible $d$ and policy limit $u$ from the survivor function $\\bar F_X(t)=\\mathbb{P}(X>t)$?",
+   "a": "$\\int_d^{d+u}\\bar F_X(t)\\,\\mathrm{d}t$ for finite $d,u\\geq0$. If $\\mathbb{E}[X]<\\infty$ this equals $\\pi_X(d)-\\pi_X(d+u)$, where $\\pi_X(d)=\\mathbb{E}[(X-d)_+]$ is the stop-loss transform."
+  },
+  {
+   "id": "ri-policy-limit-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/policy-limit.html",
+    "Year-2/2b-Risk-Insurance/mixed-discrete-continuous-loss.html"
+   ],
+   "week": 2,
+   "q": "Where does the capped payment $Y=\\min((X-d)_+,u)$ with $u>0$ have point masses, and how large are they?",
+   "a": "At $u$, with mass $\\mathbb{P}(X\\geq d+u)$, and at zero, with mass $F_X(d)$. So the payment can have atoms even when the loss $X$ is continuous."
+  },
+  {
+   "id": "ri-stop-loss-transform-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/stop-loss-transform.html"
+   ],
+   "week": 2,
+   "q": "Define the stop-loss transform $\\pi_X(d)$ of a nonnegative integrable loss $X$ at retention $d\\geq0$. What does it measure in reinsurance?",
+   "a": "$\\pi_X(d)=\\mathbb{E}[(X-d)_+]$: the expected excess of the loss over the retention, that is, the expected amount ceded under a stop-loss treaty."
+  },
+  {
+   "id": "ri-stop-loss-transform-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/stop-loss-transform.html"
+   ],
+   "week": 2,
+   "q": "How is the stop-loss transform $\\pi_X(d)=\\mathbb{E}[(X-d)_+]$ of a nonnegative loss $X$ written with its survivor function $\\bar F_X(t)=\\mathbb{P}(X>t)$?",
+   "a": "$\\pi_X(d)=\\int_d^\\infty\\bar F_X(t)\\,\\mathrm{d}t$, the area under the survivor function beyond $d$. For $X\\sim\\operatorname{Exp}(\\lambda)$ this gives $\\pi_X(d)=\\mathrm{e}^{-\\lambda d}/\\lambda$."
+  },
+  {
+   "id": "ri-stop-loss-transform-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/stop-loss-transform.html"
+   ],
+   "week": 2,
+   "q": "What are the right and left derivatives in $d$ of the stop-loss transform $\\pi_X(d)=\\mathbb{E}[(X-d)_+]$, and what shape follows?",
+   "a": "Right derivative $-\\mathbb{P}(X>d)$, left derivative $-\\mathbb{P}(X\\geq d)$. These are at most zero and nondecreasing in $d$, so $\\pi_X$ is nonincreasing and convex, falling from $\\pi_X(0)=\\mathbb{E}[X]$ towards zero."
+  },
+  {
+   "id": "ri-coinsurance-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/coinsurance.html"
+   ],
+   "week": 3,
+   "q": "Under coinsurance with insurer share $a\\in[0,1]$ and no other modifications, what is the insurer's payment on a loss $X$, and how do its mean and variance scale?",
+   "a": "$Y=aX$, with $\\mathbb{E}[aX]=a\\mathbb{E}[X]$ and $\\operatorname{Var}(aX)=a^2\\operatorname{Var}(X)$ when finite: each deviation from the mean is multiplied by $a$, so each squared deviation by $a^2$."
+  },
+  {
+   "id": "ri-coinsurance-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/coinsurance.html"
+   ],
+   "week": 3,
+   "q": "Coinsurance with insurer share $a$ is combined with an ordinary deductible $d$. What does the insurer pay on a loss $X$ if the deductible is applied first, and if the loss is shared first?",
+   "a": "Deductible first: $a(X-d)_+$. Sharing first: $(aX-d)_+$. While both are positive they differ by $(1-a)d$; $a=0.8$, $d=100$, $X=1000$ give 720 against 700, so the contract must state the order."
+  },
+  {
+   "id": "ri-collective-risk-model-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/collective-risk-model.html"
+   ],
+   "week": 3,
+   "q": "State the collective risk model for an aggregate loss $S$, with its independence assumptions.",
+   "a": "$S=\\sum_{i=1}^NX_i$, where $N$ is a nonnegative integer claim count and the claim severities $X_i$ are independent, identically distributed, nonnegative and independent of $N$; $S=0$ when $N=0$."
+  },
+  {
+   "id": "ri-collective-risk-model-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/collective-risk-model.html",
+    "Year-2/2b-Risk-Insurance/individual-risk-model.html"
+   ],
+   "week": 3,
+   "q": "How does the collective risk model differ from the individual risk model in what the sum runs over?",
+   "a": "The individual model sums losses over a fixed set of $n$ policies, with zeros for claim-free policies. The collective model sums over a random number $N$ of actual claims, so one policy may contribute several claims."
+  },
+  {
+   "id": "ri-collective-risk-model-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/collective-risk-model.html"
+   ],
+   "week": 3,
+   "q": "In the collective risk model $S=\\sum_{i=1}^NX_i$ (claim count $N$, nonnegative claim severities $X_i$), when does $\\mathbb{P}(S=0)=\\mathbb{P}(N=0)$ hold?",
+   "a": "When the severities are strictly positive. If a claim can have size zero, $S=0$ can also occur with $N\\geq1$ (all claims zero), so $\\mathbb{P}(S=0)$ can exceed $\\mathbb{P}(N=0)$."
+  },
+  {
+   "id": "ri-individual-risk-model-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/individual-risk-model.html"
+   ],
+   "week": 3,
+   "q": "State the individual risk model for the total loss $S$ of a portfolio, with its basic assumption.",
+   "a": "$S=\\sum_{i=1}^nX_i$, where $n$ is the fixed number of policies and $X_i\\geq0$ is the loss of policy $i$ (zero for a claim-free policy). The basic model takes the policy losses independent, often identically distributed."
+  },
+  {
+   "id": "ri-individual-risk-model-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/individual-risk-model.html"
+   ],
+   "week": 3,
+   "q": "A policy loss is $X_i=I_iB_i$, with claim indicator $I_i\\sim\\operatorname{Bern}(q_i)$ independent of the severity $B_i$. What is $\\operatorname{Var}(X_i)$?",
+   "a": "$\\operatorname{Var}(X_i)=q_i\\operatorname{Var}(B_i)+q_i(1-q_i)(\\mathbb{E}[B_i])^2$, while the mean is $\\mathbb{E}[X_i]=q_i\\mathbb{E}[B_i]$."
+  },
+  {
+   "id": "ri-compound-poisson-distribution-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/compound-poisson-distribution.html"
+   ],
+   "week": 4,
+   "q": "For a compound Poisson loss $S=\\sum_{i=1}^NX_i$ with $N\\sim\\operatorname{Pois}(\\lambda)$ and independent, identically distributed severities $X_i$ independent of $N$, what are $\\mathbb{E}[S]$ and $\\operatorname{Var}(S)$?",
+   "a": "$\\mathbb{E}[S]=\\lambda\\mathbb{E}[X]$ and $\\operatorname{Var}(S)=\\lambda\\mathbb{E}[X^2]$ when finite, because the count mean and variance both equal $\\lambda$. Note the raw second moment $\\mathbb{E}[X^2]$, not $\\operatorname{Var}(X)$."
+  },
+  {
+   "id": "ri-compound-poisson-distribution-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/compound-poisson-distribution.html"
+   ],
+   "week": 4,
+   "q": "Claims are strictly positive and continuous, and the aggregate loss is $S=\\sum_{i=1}^NX_i$ with $N\\sim\\operatorname{Pois}(\\lambda)$ independent of the claims. Why does $S$ still have an atom, and where?",
+   "a": "At zero: with no claims the empty sum is zero, so $\\mathbb{P}(S=0)=\\mathbb{P}(N=0)=\\mathrm{e}^{-\\lambda}$."
+  },
+  {
+   "id": "ri-compound-poisson-distribution-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/compound-poisson-distribution.html",
+    "Year-1/2b-Probability-Distributions/poisson-splitting.html"
+   ],
+   "week": 4,
+   "q": "In a compound Poisson loss with claim count $N\\sim\\operatorname{Pois}(\\lambda)$, each claim falls in one of several disjoint severity categories, category $j$ with probability $p_j$. How are the numbers of claims per category distributed?",
+   "a": "They are independent Poisson variables with rates $\\lambda p_j$, by Poisson splitting."
+  },
+  {
+   "id": "ri-compound-poisson-process-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/compound-poisson-process.html"
+   ],
+   "week": 4,
+   "q": "Define the compound Poisson process $S(t)$, $t\\geq0$, with its assumptions.",
+   "a": "$S(t)=\\sum_{i=1}^{N(t)}X_i$, where $N(t)$ is a Poisson process of rate $\\lambda$ and the severities $X_i\\geq0$ are independent, identically distributed and independent of the whole process. For each $t$, $S(t)$ is compound Poisson with parameter $\\lambda t$, so $\\mathbb{E}[S(t)]=\\lambda t\\,\\mathbb{E}[X]$."
+  },
+  {
+   "id": "ri-compound-poisson-process-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/compound-poisson-process.html"
+   ],
+   "week": 4,
+   "q": "What does it mean that the compound Poisson process $S(t)=\\sum_{i=1}^{N(t)}X_i$ has stationary independent increments?",
+   "a": "$S(t+s)-S(s)$ has the same law as $S(t)$ for all $s,t\\geq0$, and increments over disjoint time intervals are independent. This comes from the independent increments of the Poisson arrivals together with the independent severities."
+  },
+  {
+   "id": "ri-compound-poisson-superposition-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/compound-poisson-superposition.html"
+   ],
+   "week": 4,
+   "q": "State the superposition result for independent compound Poisson losses $S_1,\\ldots,S_m$ with rates $\\lambda_j\\geq0$ and severity cumulative distribution functions (CDFs) $F_j$.",
+   "a": "If $\\lambda=\\sum_j\\lambda_j>0$, then $S_1+\\cdots+S_m$ is compound Poisson with rate $\\lambda$ and severity CDF\n\n$$\nF=\\sum_j\\frac{\\lambda_j}{\\lambda}F_j.\n$$"
+  },
+  {
+   "id": "ri-compound-poisson-superposition-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/compound-poisson-superposition.html"
+   ],
+   "week": 4,
+   "q": "Two independent compound Poisson portfolios have claim rates 2 and 3 and fixed claim amounts 10 and 20. What is the claim-size distribution of the pooled portfolio, and why not equal weights?",
+   "a": "The pooled rate is 5, and a pooled claim is 10 with probability $2/5$ and 20 with probability $3/5$: a claim comes from portfolio $j$ with probability proportional to its rate, $\\lambda_j/\\lambda$, not to the number of portfolios."
+  },
+  {
+   "id": "ri-compound-risk-distribution-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/compound-risk-distribution.html"
+   ],
+   "week": 4,
+   "q": "For a compound sum $S=\\sum_{i=1}^NX_i$ (count $N$; independent, identically distributed severities with mean $\\mu$ and variance $\\sigma^2$, independent of $N$), what is $\\operatorname{Var}(S)$, and why?",
+   "a": "$\\operatorname{Var}(S)=\\mathbb{E}[N]\\sigma^2+\\operatorname{Var}(N)\\mu^2$, given finite second moments. Conditioning on $N$: $\\operatorname{Var}(S\\mid N)=N\\sigma^2$ gives the first term and the variation of $\\mathbb{E}[S\\mid N]=N\\mu$ gives the second."
+  },
+  {
+   "id": "ri-compound-risk-distribution-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/compound-risk-distribution.html",
+    "Year-2/2b-Risk-Insurance/probability-generating-function.html"
+   ],
+   "week": 4,
+   "q": "A compound sum $S=\\sum_{i=1}^NX_i$ has independent, identically distributed severities $X_i$, independent of the count $N$. How does its moment generating function $M_S$ follow from the count's probability generating function $G_N$ and the severity moment generating function $M_X$?",
+   "a": "$M_S(t)=G_N(M_X(t))$ where finite, since given $N$ the moment generating function of $S$ is $M_X(t)^N$. For nonnegative integer severities, the same argument gives $G_S(z)=G_N(G_X(z))$."
+  },
+  {
+   "id": "ri-compound-risk-distribution-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/compound-risk-distribution.html"
+   ],
+   "week": 4,
+   "q": "A compound sum $S=\\sum_{i=1}^NX_i$ has independent, identically distributed severities with cumulative distribution function $F_X$, independent of the count $N$. Write the cumulative distribution function $F_S$ using the count probabilities and $F_X$.",
+   "a": "$$\nF_S(s)=\\sum_{n\\geq0}\\mathbb{P}(N=n)F_X^{*n}(s),\n$$\n\nwhere $F_X^{*n}$ is the $n$-fold convolution (the law of a sum of $n$ independent severities) and $F_X^{*0}$ is the cumulative distribution function of the constant zero."
+  },
+  {
+   "id": "ri-maximum-claim-in-a-portfolio-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/maximum-claim-in-a-portfolio.html"
+   ],
+   "week": 4,
+   "q": "A claim count $N$ has probability generating function $G_N$; the severities $X_i\\geq0$ are independent, identically distributed with cumulative distribution function $F_X$ and independent of $N$. What is $\\mathbb{P}(M\\leq z)$ for the maximum claim $M$, and why?",
+   "a": "$\\mathbb{P}(M\\leq z)=G_N(F_X(z))$ for $z\\geq0$ (with $M=0$ if $N=0$): given $N=n$, all $n$ claims are at most $z$ with probability $F_X(z)^n$, and averaging over $N$ gives $\\mathbb{E}[F_X(z)^N]$."
+  },
+  {
+   "id": "ri-maximum-claim-in-a-portfolio-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/maximum-claim-in-a-portfolio.html"
+   ],
+   "week": 4,
+   "q": "The claim count is $N\\sim\\operatorname{Pois}(5)$, and claims are independent of $N$ and of each other, each exceeding 1000 with probability $0.1$. What is the probability that no claim exceeds 1000?",
+   "a": "For a $\\operatorname{Pois}(\\lambda)$ count, the largest claim $M$ satisfies $\\mathbb{P}(M\\leq z)=\\exp[-\\lambda(1-F_X(z))]$, with $F_X$ the claim-size cumulative distribution function. Here $\\exp(-5\\cdot0.1)=\\mathrm{e}^{-0.5}\\approx0.607$."
+  },
+  {
+   "id": "ri-maximum-likelihood-estimation-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/maximum-likelihood-estimation.html"
+   ],
+   "week": 4,
+   "q": "For independent exact observations $x_1,\\ldots,x_n$ from a family with density or mass function $f(x;\\theta)$, $\\theta\\in\\Theta$, what is the likelihood, and what does maximum likelihood estimation do with it?",
+   "a": "$L(\\theta)=\\prod_{i=1}^nf(x_i;\\theta)$, a function of $\\theta$ with the data held fixed. The maximum likelihood estimate maximizes $L$ over $\\Theta$, equivalently the log-likelihood $\\ell(\\theta)=\\sum_i\\log f(x_i;\\theta)$ where $L>0$."
+  },
+  {
+   "id": "ri-maximum-likelihood-estimation-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/maximum-likelihood-estimation.html"
+   ],
+   "week": 4,
+   "q": "Find the maximum likelihood estimate of the rate $\\lambda$ from independent, identically distributed exponential losses $x_1,\\ldots,x_n>0$, and confirm that it is a maximum.",
+   "a": "$\\ell(\\lambda)=n\\log\\lambda-\\lambda\\sum_ix_i$, so $\\ell'(\\lambda)=n/\\lambda-\\sum_ix_i=0$ gives $\\hat\\lambda=n/\\sum_ix_i$. It is a maximum because $\\ell''(\\lambda)=-n/\\lambda^2<0$; a zero derivative alone only identifies a candidate."
+  },
+  {
+   "id": "ri-maximum-likelihood-estimation-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/maximum-likelihood-estimation.html"
+   ],
+   "week": 4,
+   "q": "Exponential losses 20, 30 and 100 give the maximum likelihood estimate $\\hat\\lambda=3/150=0.02$ of the rate. What is the maximum likelihood estimate of $\\mathbb{P}(X>100)=\\mathrm{e}^{-100\\lambda}$, and which property justifies it?",
+   "a": "$\\mathrm{e}^{-100\\cdot0.02}=\\mathrm{e}^{-2}\\approx0.135$, by invariance: if $\\hat\\theta$ maximizes the likelihood and $g$ is one-to-one, then $g(\\hat\\theta)$ is the maximum likelihood estimate of $g(\\theta)$."
+  },
+  {
+   "id": "ri-censored-loss-likelihood-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/censored-loss-likelihood.html"
+   ],
+   "week": 5,
+   "q": "Losses $X_i$ are right-censored at known caps $c_i$: an exact loss $x_i<c_i$ is seen, otherwise only $X_i\\ge c_i$. With $\\delta_i=1$ for an exact observation and $0$ otherwise, what is observation $i$'s likelihood contribution?",
+   "a": "$f_\\theta(x_i)^{\\delta_i}\\bar F_\\theta(c_i)^{1-\\delta_i}$, where $f_\\theta$ is the density and $\\bar F_\\theta$ the survivor function. This needs continuous losses and non-informative censoring: the caps are independent of the losses and carry no information about $\\theta$."
+  },
+  {
+   "id": "ri-censored-loss-likelihood-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/censored-loss-likelihood.html"
+   ],
+   "week": 5,
+   "q": "In a likelihood for right-censored losses, why does an observation capped at $c_i$ contribute the survivor probability $\\bar F_\\theta(c_i)$ rather than the density $f_\\theta(c_i)$?",
+   "a": "The record is only the tail event $X_i\\ge c_i$, not an exact loss at the cap. Maximum likelihood uses the probability of the data actually recorded, and that tail event has probability $\\bar F_\\theta(c_i)$."
+  },
+  {
+   "id": "ri-censored-loss-likelihood-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/censored-loss-likelihood.html"
+   ],
+   "week": 5,
+   "q": "Losses are exponential with common rate $\\lambda$ and right-censored at caps $c_i$; $r$ of them are observed exactly. What is the maximum likelihood estimate of $\\lambda$?",
+   "a": "$$\n\\hat\\lambda=\\frac{r}{\\sum_{\\mathrm{exact}}x_i+\\sum_{\\mathrm{censored}}c_i},\n$$\n\nprovided $r>0$. With no exact losses an interior maximum need not exist."
+  },
+  {
+   "id": "ri-exponential-family-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/exponential-family.html"
+   ],
+   "week": 5,
+   "q": "Write the one-parameter exponential-family form of the density or mass function used for responses in generalized linear models (GLMs), with natural parameter $\\theta$ and dispersion parameter $\\phi$.",
+   "a": "$$\nf(y;\\theta,\\phi)=\\exp\\!\\left\\{\\frac{y\\theta-b(\\theta)}{a(\\phi)}+c(y,\\phi)\\right\\},\n$$\n\nwith scale factor $a(\\phi)>0$, normalizing function $b$ and remaining term $c$."
+  },
+  {
+   "id": "ri-exponential-family-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/exponential-family.html"
+   ],
+   "week": 5,
+   "q": "A response has the generalized linear model (GLM) exponential-family form with natural parameter $\\theta$, normalizing function $b$ and scale factor $a(\\phi)$. How do $\\mathbb{E}[Y]$ and $\\operatorname{Var}(Y)$ follow from $b$?",
+   "a": "$$\n\\mu=\\mathbb{E}[Y]=b'(\\theta),\\qquad \\operatorname{Var}(Y)=a(\\phi)b''(\\theta),\n$$\n\nprovided the support does not depend on the parameter and differentiation can pass through the normalizing sum or integral."
+  },
+  {
+   "id": "ri-exponential-family-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/exponential-family.html"
+   ],
+   "week": 5,
+   "q": "What is the canonical link of a generalized linear model (GLM) whose response has natural parameter $\\theta$ and normalizing function $b$?",
+   "a": "The link that makes the linear predictor the natural parameter: $g(\\mu)=\\theta$, that is $g=(b')^{-1}$. Family and link are separate choices; a GLM need not use its canonical link."
+  },
+  {
+   "id": "ri-generalised-linear-model-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/generalised-linear-model.html"
+   ],
+   "week": 5,
+   "q": "What does a generalized linear model (GLM) specify for a response $Y_i$ with covariate vector $\\boldsymbol{x}_i$ and coefficient vector $\\boldsymbol{\\beta}$?",
+   "a": "A conditional response law from an exponential family with mean $\\mu_i=\\mathbb{E}[Y_i\\mid \\boldsymbol{x}_i]$, a link $g$ with $g(\\mu_i)=\\eta_i=\\boldsymbol{x}_i^{\\top}\\boldsymbol{\\beta}$ (the linear predictor), and variance $\\phi V(\\mu_i)$, where $V$ is the family's variance function and $\\phi>0$ a dispersion parameter."
+  },
+  {
+   "id": "ri-generalised-linear-model-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/generalised-linear-model.html"
+   ],
+   "week": 5,
+   "q": "A generalized linear model (GLM) for claim counts with a log link has linear predictor $\\eta_i=\\log 2$. What is the fitted conditional mean, and how should it be read?",
+   "a": "$\\mu_i=g^{-1}(\\eta_i)=\\mathrm{e}^{\\log 2}=2$. It is an expected count, not a guarantee of exactly two claims."
+  },
+  {
+   "id": "ri-grouped-data-likelihood-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/grouped-data-likelihood.html"
+   ],
+   "week": 5,
+   "q": "Independent losses are recorded only as counts $n_j$ in disjoint intervals $(c_{j-1},c_j]$, $j=1,\\ldots,k$, covering the observation space. Under the cumulative distribution function (CDF) $F_\\theta$, what is the likelihood up to a constant factor?",
+   "a": "It is proportional to $\\prod_j p_j(\\theta)^{n_j}$, where $p_j(\\theta)=F_\\theta(c_j)-F_\\theta(c_{j-1})$ is the probability of interval $j$."
+  },
+  {
+   "id": "ri-grouped-data-likelihood-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/grouped-data-likelihood.html"
+   ],
+   "week": 5,
+   "q": "For grouped loss data, why is it wrong to replace each loss by its bin midpoint and use the density there?",
+   "a": "The observed event is only membership in a bin, so each loss must contribute the probability of its bin. Midpoint densities discard the actual observation mechanism and describe different data."
+  },
+  {
+   "id": "ri-truncated-loss-likelihood-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/truncated-loss-likelihood.html"
+   ],
+   "week": 5,
+   "q": "Losses are left-truncated at $d$: only losses with $X>d$ enter the dataset. What is the likelihood contribution of an exact observation $x_i>d$?",
+   "a": "$f_\\theta(x_i)/\\bar F_\\theta(d)$, where $f_\\theta$ is the density and $\\bar F_\\theta$ the survivor function, for independent observations from that conditional population, provided $\\bar F_\\theta(d)>0$."
+  },
+  {
+   "id": "ri-truncated-loss-likelihood-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/truncated-loss-likelihood.html"
+   ],
+   "week": 5,
+   "q": "Under left truncation at $d$, why must the likelihood renormalize the observed losses, unlike a likelihood that keeps small losses as censored observations?",
+   "a": "Under truncation, losses below $d$ are absent altogether, so the data come from the conditional population $X>d$; dividing by $\\bar F_\\theta(d)$ makes a proper density on $x>d$. Censored observations stay in the sample and contribute their own probability term instead."
+  },
+  {
+   "id": "ri-truncated-loss-likelihood-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/truncated-loss-likelihood.html"
+   ],
+   "week": 5,
+   "q": "A deductible dataset reports only the excesses $y_i=X_i-d$ of losses above $d$. What likelihood contribution does $y_i$ get under a ground-up density $f_\\theta$ with survivor function $\\bar F_\\theta$?",
+   "a": "$f_\\theta(y_i+d)/\\bar F_\\theta(d)$: add $d$ back before evaluating the ground-up density, and divide by the exceedance probability."
+  },
+  {
+   "id": "ri-exposure-offset-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/exposure-offset.html"
+   ],
+   "week": 6,
+   "q": "In a Poisson frequency model, claim count $N_i$ has positive exposure $e_i$ and claim rate $\\lambda_i=\\exp(\\boldsymbol{x}_i^{\\top}\\boldsymbol{\\beta})$. What is $\\log\\mathbb{E}[N_i\\mid \\boldsymbol{x}_i,e_i]$, and which term is the offset?",
+   "a": "Since $N_i\\mid \\boldsymbol{x}_i,e_i\\sim\\operatorname{Pois}(e_i\\lambda_i)$, it is $\\log e_i+\\boldsymbol{x}_i^{\\top}\\boldsymbol{\\beta}$. The known term $\\log e_i$ is the offset."
+  },
+  {
+   "id": "ri-exposure-offset-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/exposure-offset.html"
+   ],
+   "week": 6,
+   "q": "How does an exposure offset $\\log e_i$ in a Poisson frequency model differ from an ordinary covariate, and why?",
+   "a": "Its coefficient is fixed at one rather than estimated: at an unchanged claim rate, twice the exposure should give twice the expected count. The rating coefficients then describe differences in claim rates."
+  },
+  {
+   "id": "ri-information-criteria-for-risk-models-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/information-criteria-for-risk-models.html"
+   ],
+   "week": 6,
+   "q": "For a fitted likelihood model with maximized log-likelihood $\\hat\\ell$, $k$ estimated parameters and sample size $n$, state Akaike's information criterion (AIC) and the Bayesian information criterion (BIC).",
+   "a": "$\\operatorname{AIC}=-2\\hat\\ell+2k$ and $\\operatorname{BIC}=-2\\hat\\ell+k\\log n$; smaller values are preferred."
+  },
+  {
+   "id": "ri-information-criteria-for-risk-models-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/information-criteria-for-risk-models.html"
+   ],
+   "week": 6,
+   "q": "For which sample sizes $n$ does the Bayesian information criterion (BIC) penalize each added parameter more than Akaike's information criterion (AIC)?",
+   "a": "For $n>\\mathrm{e}^2\\approx7.39$, since BIC charges $\\log n$ per parameter and AIC charges 2."
+  },
+  {
+   "id": "ri-information-criteria-for-risk-models-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/information-criteria-for-risk-models.html"
+   ],
+   "week": 6,
+   "q": "When can you compare the Akaike information criterion (AIC) values of two fitted models?",
+   "a": "When the models use comparable likelihoods on the same observations, that is likelihoods of the same response. A model for $\\log Y$ gives a density of $\\log Y$, not of $Y$, so its AIC is not directly comparable with that of a model for $Y$."
+  },
+  {
+   "id": "ri-overdispersion-in-count-models-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/overdispersion-in-count-models.html"
+   ],
+   "week": 6,
+   "q": "When is a conditional count model for $Y$ given $x$ overdispersed relative to Poisson?",
+   "a": "When $\\operatorname{Var}(Y\\mid x)>\\mathbb{E}[Y\\mid x]$."
+  },
+  {
+   "id": "ri-overdispersion-in-count-models-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/overdispersion-in-count-models.html"
+   ],
+   "week": 6,
+   "q": "What variance does a quasi-Poisson model assign to a count with mean $\\mu$?",
+   "a": "$\\phi\\mu$ for a dispersion parameter $\\phi$: overdispersion when $\\phi>1$, underdispersion when $0<\\phi<1$. It specifies mean and variance only, not in general a full count distribution."
+  },
+  {
+   "id": "ri-overdispersion-in-count-models-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/overdispersion-in-count-models.html"
+   ],
+   "week": 6,
+   "q": "In the negative binomial count model with mean $\\mu$ and size parameter $r>0$, what is the variance, and what happens as $r\\to\\infty$?",
+   "a": "$\\mu+\\mu^2/r$. Larger $r$ reduces the excess variance, and $r\\to\\infty$ at fixed $\\mu$ gives the Poisson limit."
+  },
+  {
+   "id": "ri-overdispersion-in-count-models-4",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/overdispersion-in-count-models.html"
+   ],
+   "week": 6,
+   "q": "A Poisson regression is refitted as quasi-Poisson with estimated dispersion $\\hat\\phi$. What happens to the estimated coefficients and their standard errors?",
+   "a": "The coefficients are unchanged, since both fits solve the same equations for them, but the standard errors are multiplied by $\\sqrt{\\hat\\phi}$. With $\\hat\\phi>1$, ignoring overdispersion overstates the precision of rating factors."
+  },
+  {
+   "id": "ri-poisson-regression-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/poisson-regression.html"
+   ],
+   "week": 6,
+   "q": "State the Poisson regression model for counts $Y_i$ with covariate vector $\\boldsymbol{x}_i$ and coefficient vector $\\boldsymbol{\\beta}$.",
+   "a": "Conditionally independent counts with $Y_i\\mid \\boldsymbol{x}_i\\sim\\operatorname{Pois}(\\mu_i)$ and $\\log\\mu_i=\\boldsymbol{x}_i^{\\top}\\boldsymbol{\\beta}$, so $\\mu_i=\\exp(\\boldsymbol{x}_i^{\\top}\\boldsymbol{\\beta})>0$ and $\\operatorname{Var}(Y_i\\mid \\boldsymbol{x}_i)=\\mu_i$."
+  },
+  {
+   "id": "ri-poisson-regression-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/poisson-regression.html"
+   ],
+   "week": 6,
+   "q": "In Poisson regression with $\\log\\mu_i=\\boldsymbol{x}_i^{\\top}\\boldsymbol{\\beta}$, what does increasing covariate $x_{ij}$ by one do to the mean, and when does this reading hold?",
+   "a": "It multiplies the mean by $\\mathrm{e}^{\\beta_j}$, provided the model has no relevant interaction."
+  },
+  {
+   "id": "ri-poisson-regression-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/poisson-regression.html"
+   ],
+   "week": 6,
+   "q": "A Poisson regression has an intercept and one binary rating factor, and all policies have the same exposure. What are the fitted means of the two groups?",
+   "a": "Each group's fitted mean equals its average observed count, because the likelihood equations give $\\sum_i(y_i-\\hat\\mu_i)=0$ within each group. A finite estimate needs a positive average in both groups."
+  },
+  {
+   "id": "ri-rating-factors-and-interactions-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/rating-factors-and-interactions.html"
+   ],
+   "week": 6,
+   "q": "In an insurance generalized linear model (GLM) with an intercept, why is a categorical rating factor with $k$ levels coded by $k-1$ indicator variables rather than $k$?",
+   "a": "All $k$ indicators sum to the intercept column, so the design is redundant and the coefficients are not identifiable. Dropping a reference level is the constraint that removes this."
+  },
+  {
+   "id": "ri-rating-factors-and-interactions-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/rating-factors-and-interactions.html"
+   ],
+   "week": 6,
+   "q": "In $\\log\\lambda=\\beta_0+\\beta_AA+\\beta_BB+\\beta_{AB}AB$ with binary factors $A,B$, by what factor does the claim rate $\\lambda$ change when $A$ goes from 0 to 1?",
+   "a": "By $\\mathrm{e}^{\\beta_A+\\beta_{AB}B}$: $\\mathrm{e}^{\\beta_A}$ when $B=0$ and $\\mathrm{e}^{\\beta_A+\\beta_{AB}}$ when $B=1$. The interaction makes the effect of $A$ depend on $B$."
+  },
+  {
+   "id": "ri-rating-factors-and-interactions-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/rating-factors-and-interactions.html"
+   ],
+   "week": 6,
+   "q": "A log-rate model has an intercept, categorical factors with $k_1$ and $k_2$ levels, and their interaction. How many coefficients does it have?",
+   "a": "$k_1k_2$: the main effects give $1+(k_1-1)+(k_2-1)$ and the interaction adds the $(k_1-1)(k_2-1)$ products of non-reference indicators, one free rate for each combination of levels."
+  },
+  {
+   "id": "ri-absolute-risk-aversion-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/absolute-risk-aversion.html"
+   ],
+   "week": 7,
+   "q": "Define the absolute risk aversion coefficient $r(w)$ of a utility function $u$ at wealth $w$, with the conditions on $u$.",
+   "a": "For twice differentiable increasing $u$ with $u'(w)>0$, $r(w)=-u''(w)/u'(w)$."
+  },
+  {
+   "id": "ri-absolute-risk-aversion-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/absolute-risk-aversion.html"
+   ],
+   "week": 7,
+   "q": "What is the absolute risk aversion $r(w)$ of exponential utility $u(w)=-\\mathrm{e}^{-\\alpha w}$ with $\\alpha>0$?",
+   "a": "$r(w)=\\alpha$ at every wealth level: constant absolute risk aversion (CARA)."
+  },
+  {
+   "id": "ri-absolute-risk-aversion-4",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/absolute-risk-aversion.html"
+   ],
+   "week": 7,
+   "q": "A decision maker with utility $u$ and wealth $w$ faces a small mean-zero risk $\\varepsilon Z$. By about how much does the certainty equivalent of $w+\\varepsilon Z$ lie below $w$?",
+   "a": "By approximately $\\tfrac{1}{2}r(w)\\varepsilon^2\\operatorname{Var}(Z)$, where $r(w)=-u''(w)/u'(w)$, under smoothness and moment conditions for the Taylor approximation. It is not exact for large losses."
+  },
+  {
+   "id": "ri-expected-utility-and-risk-aversion-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/expected-utility-and-risk-aversion.html"
+   ],
+   "week": 7,
+   "q": "In the expected utility model, which utility functions $u$ represent risk aversion, and what inequality do they give for uncertain wealth $W$?",
+   "a": "Increasing concave $u$. For integrable $W$ with well-defined utilities, Jensen's inequality gives $\\mathbb{E}[u(W)]\\le u(\\mathbb{E}[W])$. A linear increasing $u$ represents risk neutrality."
+  },
+  {
+   "id": "ri-expected-utility-and-risk-aversion-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/expected-utility-and-risk-aversion.html"
+   ],
+   "week": 7,
+   "q": "With wealth 100 and logarithmic utility, which does an expected-utility maximizer prefer: a loss of 0 or 20 with equal probabilities, or a certain loss of 10?",
+   "a": "The certain loss of 10: both leave mean wealth 90, and by concavity of $\\log$, $\\log90>[\\log100+\\log80]/2$."
+  },
+  {
+   "id": "ri-insurance-indifference-premiums-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/insurance-indifference-premiums.html"
+   ],
+   "week": 8,
+   "q": "A policyholder with wealth $w$ and strictly increasing utility $u$ can fully insure a loss $X$. Which equation defines the maximum acceptable premium $P^+$?",
+   "a": "$u(w-P^+)=\\mathbb{E}[u(w-X)]$: paying $P^+$ for sure gives the same utility as bearing the loss uninsured."
+  },
+  {
+   "id": "ri-insurance-indifference-premiums-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/insurance-indifference-premiums.html"
+   ],
+   "week": 8,
+   "q": "An insurer with wealth $W$ and strictly increasing utility $U$ can fully insure a loss $X$. Which equation defines its minimum acceptable premium $P^-$?",
+   "a": "$U(W)=\\mathbb{E}[U(W+P^--X)]$: taking the contract at premium $P^-$ gives the same expected utility as taking no risk."
+  },
+  {
+   "id": "ri-insurance-indifference-premiums-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/insurance-indifference-premiums.html"
+   ],
+   "week": 8,
+   "q": "With strictly increasing concave utilities and well-defined expectations, how do the policyholder's maximum premium $P^+$ and the insurer's minimum premium $P^-$ for full insurance of a loss $X$ compare with $\\mathbb{E}[X]$?",
+   "a": "Both are at least $\\mathbb{E}[X]$: $P^+\\ge\\mathbb{E}[X]$ and $P^-\\ge\\mathbb{E}[X]$. A risk-neutral insurer has $P^-=\\mathbb{E}[X]$ in this expense-free model."
+  },
+  {
+   "id": "ri-stochastic-order-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/stochastic-order.html"
+   ],
+   "week": 8,
+   "q": "Define stochastic order $X\\le_{\\mathrm{st}}Y$ for loss variables $X$ and $Y$.",
+   "a": "$F_X(t)\\ge F_Y(t)$ for every real threshold $t$, where $F_X,F_Y$ are the cumulative distribution functions; equivalently $\\mathbb{P}(X>t)\\le\\mathbb{P}(Y>t)$ for every $t$."
+  },
+  {
+   "id": "ri-stochastic-order-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/stochastic-order.html"
+   ],
+   "week": 8,
+   "q": "For which test functions $h$ does $X\\le_{\\mathrm{st}}Y$ hold if and only if $\\mathbb{E}[h(X)]\\le\\mathbb{E}[h(Y)]$ for all of them?",
+   "a": "For all bounded increasing functions $h$."
+  },
+  {
+   "id": "ri-stochastic-order-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/stochastic-order.html"
+   ],
+   "week": 8,
+   "q": "Losses satisfy $X\\le_{\\mathrm{st}}Y$ and have equal finite means. What can you conclude?",
+   "a": "$X$ and $Y$ have the same distribution: stochastic order implies $\\mathbb{E}[X]\\le\\mathbb{E}[Y]$, and equal means then force equal distributions."
+  },
+  {
+   "id": "ri-single-crossing-order-criteria-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/single-crossing-order-criteria.html"
+   ],
+   "week": 9,
+   "q": "For absolutely continuous $X,Y$ with densities $f_X,f_Y$, what sign pattern of $f_X-f_Y$ is sufficient for $X\\le_{\\mathrm{st}}Y$?",
+   "a": "$f_X(t)-f_Y(t)$ nonnegative before some threshold and nonpositive after it. The criterion is sufficient, not necessary, for stochastic order."
+  },
+  {
+   "id": "ri-single-crossing-order-criteria-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/single-crossing-order-criteria.html"
+   ],
+   "week": 9,
+   "q": "Why does a density difference $f_X-f_Y$ that is nonnegative before a threshold and nonpositive after it give $F_X(t)\\ge F_Y(t)$ for all $t$?",
+   "a": "Integrating the signed difference, $F_X-F_Y$ rises from zero before the threshold and falls afterwards; since both densities integrate to one, it ends at zero, so it never becomes negative."
+  },
+  {
+   "id": "ri-single-crossing-order-criteria-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/single-crossing-order-criteria.html",
+    "Year-2/2b-Risk-Insurance/thicker-tailed-order.html"
+   ],
+   "week": 9,
+   "q": "Losses $X,Y$ have densities $f_X,f_Y$ and equal finite means. Which sign pattern of $f_Y-f_X$ shows that $Y$ is directly thicker-tailed than $X$?",
+   "a": "$f_Y-f_X\\ge0$, then $\\le0$, then $\\ge0$ on three consecutive intervals."
+  },
+  {
+   "id": "ri-stop-loss-order-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/stop-loss-order.html"
+   ],
+   "week": 9,
+   "q": "Define stop-loss order $X\\le_{\\mathrm{sl}}Y$ for integrable nonnegative losses $X,Y$.",
+   "a": "$\\mathbb{E}[(X-d)_+]\\le\\mathbb{E}[(Y-d)_+]$ for every retention $d\\ge0$, where $(x)_+=\\max(x,0)$: every excess-loss layer has no larger expected payment for $X$."
+  },
+  {
+   "id": "ri-stop-loss-order-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/stop-loss-order.html"
+   ],
+   "week": 9,
+   "q": "Stop-loss order $X\\le_{\\mathrm{sl}}Y$ is equivalent to $\\mathbb{E}[h(X)]\\le\\mathbb{E}[h(Y)]$ for which class of functions $h$?",
+   "a": "All increasing convex functions $h$ for which the expectations are defined (increasing convex order)."
+  },
+  {
+   "id": "ri-stop-loss-order-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/stop-loss-order.html"
+   ],
+   "week": 9,
+   "q": "Let $X=1$ surely and let $Y$ be 0 or 2 with equal probabilities. Why is $X\\le_{\\mathrm{sl}}Y$?",
+   "a": "For each $d\\ge0$ the payment $x\\mapsto(x-d)_+$ is convex, so by Jensen's inequality $\\mathbb{E}[(Y-d)_+]\\ge(\\mathbb{E}[Y]-d)_+=(1-d)_+=\\mathbb{E}[(X-d)_+]$."
+  },
+  {
+   "id": "ri-thicker-tailed-order-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/thicker-tailed-order.html"
+   ],
+   "week": 9,
+   "q": "For integrable losses $X,Y$ with equal means and cumulative distribution functions (CDFs) $F_X,F_Y$, when is $Y$ directly thicker-tailed than $X$?",
+   "a": "When some threshold $t_0$ has $F_Y(t)\\ge F_X(t)$ for $t<t_0$ and $F_Y(t)\\le F_X(t)$ for $t\\ge t_0$: the CDFs cross once."
+  },
+  {
+   "id": "ri-thicker-tailed-order-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/thicker-tailed-order.html"
+   ],
+   "week": 9,
+   "q": "What is the indirectly thicker-tailed relation between losses, and why is it introduced?",
+   "a": "It is the transitive closure of the directly thicker-tailed relation, which is not transitive in general."
+  },
+  {
+   "id": "ri-thicker-tailed-order-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/thicker-tailed-order.html",
+    "Year-2/2b-Risk-Insurance/stop-loss-order.html"
+   ],
+   "week": 9,
+   "q": "If $Y$ is directly thicker-tailed than $X$, which risk order between $X$ and $Y$ follows?",
+   "a": "Stop-loss order $X\\le_{\\mathrm{sl}}Y$, that is $\\mathbb{E}[(X-d)_+]\\le\\mathbb{E}[(Y-d)_+]$ for every $d\\ge0$."
+  },
+  {
+   "id": "ri-convex-order-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/convex-order.html",
+    "Year-2/2b-Risk-Insurance/stop-loss-order.html"
+   ],
+   "week": 10,
+   "q": "Define convex order $X\\le_{\\mathrm{cx}}Y$ for integrable losses $X,Y$.",
+   "a": "$\\mathbb{E}[h(X)]\\le\\mathbb{E}[h(Y)]$ for every convex function $h$ for which the comparison is defined. For nonnegative losses this is stop-loss order together with $\\mathbb{E}[X]=\\mathbb{E}[Y]$; $Y$ is then called more dangerous."
+  },
+  {
+   "id": "ri-convex-order-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/convex-order.html"
+   ],
+   "week": 10,
+   "q": "Why does convex order $X\\le_{\\mathrm{cx}}Y$ force $\\mathbb{E}[X]=\\mathbb{E}[Y]$?",
+   "a": "Both $h(x)=x$ and $h(x)=-x$ are convex, giving $\\mathbb{E}[X]\\le\\mathbb{E}[Y]$ and $-\\mathbb{E}[X]\\le-\\mathbb{E}[Y]$."
+  },
+  {
+   "id": "ri-convex-order-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/convex-order.html"
+   ],
+   "week": 10,
+   "q": "If $X\\le_{\\mathrm{cx}}Y$ and both have finite second moments, how do their variances compare?",
+   "a": "$\\operatorname{Var}(X)\\le\\operatorname{Var}(Y)$, strictly if the distributions differ. The converse fails: a variance ordering alone does not imply convex order."
+  },
+  {
+   "id": "ri-exponential-order-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/exponential-order.html"
+   ],
+   "week": 10,
+   "q": "For nonnegative losses $X$ and $Y$, what does the exponential order $X\\le_{\\mathrm{e}}Y$ mean?",
+   "a": "$\\mathbb{E}[\\mathrm{e}^{\\alpha X}]\\le\\mathbb{E}[\\mathrm{e}^{\\alpha Y}]$ for every $\\alpha>0$: the moment generating function of $X$ is at most that of $Y$ at every positive argument."
+  },
+  {
+   "id": "ri-exponential-order-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/exponential-order.html",
+    "Year-2/2b-Risk-Insurance/stop-loss-order.html"
+   ],
+   "week": 10,
+   "q": "Why does stop-loss order $X\\le_{\\mathrm{sl}}Y$ of nonnegative losses imply exponential order $X\\le_{\\mathrm{e}}Y$?",
+   "a": "Stop-loss order gives $\\mathbb{E}[h(X)]\\le\\mathbb{E}[h(Y)]$ for every increasing convex $h$, and for each $\\alpha>0$ the function $x\\mapsto\\mathrm{e}^{\\alpha x}$ is increasing and convex."
+  },
+  {
+   "id": "ri-exponential-order-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/exponential-order.html"
+   ],
+   "week": 10,
+   "q": "Let $M_X(\\alpha)=\\mathbb{E}[\\mathrm{e}^{\\alpha X}]$ and $M_Y(\\alpha)=\\mathbb{E}[\\mathrm{e}^{\\alpha Y}]$ be finite near zero. Why does $X\\le_{\\mathrm{e}}Y$ force $\\mathbb{E}[X]\\le\\mathbb{E}[Y]$?",
+   "a": "Both functions equal 1 at $\\alpha=0$. Dividing $M_X(\\alpha)-1\\le M_Y(\\alpha)-1$ by $\\alpha>0$ and letting $\\alpha\\to0$ compares the slopes at zero, which are $\\mathbb{E}[X]$ and $\\mathbb{E}[Y]$. The mean condition is necessary, not sufficient."
+  },
+  {
+   "id": "ri-second-order-stochastic-dominance-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/second-order-stochastic-dominance.html"
+   ],
+   "week": 10,
+   "q": "For nonnegative integrable gain variables $X,Y$ with cumulative distribution functions (CDFs) $F_X,F_Y$, state the integral condition for $Y$ to second-order stochastically dominate $X$.",
+   "a": "$\\int_0^tF_X(s)\\,\\mathrm{d}s\\ge\\int_0^tF_Y(s)\\,\\mathrm{d}s$ for every $t\\ge0$."
+  },
+  {
+   "id": "ri-second-order-stochastic-dominance-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/second-order-stochastic-dominance.html"
+   ],
+   "week": 10,
+   "q": "For gain variables $X,Y$, how is second-order stochastic dominance of $Y$ over $X$ expressed in terms of utilities?",
+   "a": "Every increasing concave utility $u$ weakly prefers $Y$ to $X$: $\\mathbb{E}[u(Y)]\\ge\\mathbb{E}[u(X)]$, with the expectations defined."
+  },
+  {
+   "id": "ri-second-order-stochastic-dominance-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/second-order-stochastic-dominance.html"
+   ],
+   "week": 10,
+   "q": "For integrable gain variables $X,Y$, which condition on the means is necessary for $Y$ to second-order dominate $X$?",
+   "a": "$\\mathbb{E}[Y]\\ge\\mathbb{E}[X]$ is necessary, but a larger mean alone does not establish second-order dominance."
+  },
+  {
+   "id": "ri-expected-value-premium-principle-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/expected-value-premium-principle.html"
+   ],
+   "week": 11,
+   "q": "State the expected value premium principle for an integrable loss $X\\ge0$.",
+   "a": "$\\Pi(X)=(1+\\theta)\\mathbb{E}[X]$ with a fixed loading coefficient $\\theta\\ge0$, so the loading $\\theta\\mathbb{E}[X]$ is a fixed proportion of the mean. At $\\theta=0$ it is the net premium principle $\\Pi(X)=\\mathbb{E}[X]$."
+  },
+  {
+   "id": "ri-expected-value-premium-principle-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/expected-value-premium-principle.html"
+   ],
+   "week": 11,
+   "q": "Which feature of a risk does the expected value premium principle $\\Pi(X)=(1+\\theta)\\mathbb{E}[X]$ ignore?",
+   "a": "Its dispersion: only the mean enters, so two risks with the same mean receive the same premium."
+  },
+  {
+   "id": "ri-expected-value-premium-principle-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/expected-value-premium-principle.html"
+   ],
+   "week": 11,
+   "q": "Why does the expected value premium principle $\\Pi(X)=(1+\\theta)\\mathbb{E}[X]$ with $\\theta>0$ fail translation consistency, $\\Pi(X+c)=\\Pi(X)+c$ for a certain cost $c$?",
+   "a": "The certain cost is loaded too: $\\Pi(X+c)=\\Pi(X)+(1+\\theta)c$. For example, with $\\theta=0.2$ and mean 100, adding a certain 10 raises the premium from 120 to 132, not 130."
+  },
+  {
+   "id": "ri-premium-principle-properties-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/premium-principle-properties.html"
+   ],
+   "week": 11,
+   "q": "Between which bounds do the properties nonnegative loading and no rip-off confine a premium $\\Pi(X)$ for a loss $X$?",
+   "a": "$\\mathbb{E}[X]\\le\\Pi(X)\\le\\operatorname{ess\\,sup}X$, where the essential supremum $\\operatorname{ess\\,sup}X$ is the smallest $m$ with $\\mathbb{P}(X\\le m)=1$, the largest possible loss."
+  },
+  {
+   "id": "ri-premium-principle-properties-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/premium-principle-properties.html"
+   ],
+   "week": 11,
+   "q": "What does iterativity of a premium principle $\\Pi$ require, for a loss $X$ and another random variable $Y$?",
+   "a": "$\\Pi(X)=\\Pi(\\Pi(X\\mid Y))$: applying the rule first conditionally on $Y$ and then to the random conditional premium gives the same price as applying it to $X$ directly."
+  },
+  {
+   "id": "ri-premium-principle-properties-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/premium-principle-properties.html"
+   ],
+   "week": 11,
+   "q": "Why does the premium $\\Pi(X)=1.2\\,\\mathbb{E}[X]$ violate the no rip-off property for the deterministic loss $X=10$?",
+   "a": "It charges 12, above the largest possible loss 10. For a deterministic loss, nonnegative loading and no rip-off leave only the premium 10."
+  },
+  {
+   "id": "ri-risk-orders-under-aggregation-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/risk-orders-under-aggregation.html"
+   ],
+   "week": 11,
+   "q": "Compound sums $\\sum_{i=1}^MX_i$ and $\\sum_{i=1}^NY_i$ have independent and identically distributed nonnegative severities, independent of their counts $M$ and $N$. Which ordering of the ingredients gives the stochastic order $\\sum_{i=1}^MX_i\\le_{\\mathrm{st}}\\sum_{i=1}^NY_i$?",
+   "a": "$X_i\\le_{\\mathrm{st}}Y_i$ and $M\\le_{\\mathrm{st}}N$: when both severities and counts are stochastically ordered, the aggregate losses inherit the order."
+  },
+  {
+   "id": "ri-risk-orders-under-aggregation-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/risk-orders-under-aggregation.html"
+   ],
+   "week": 11,
+   "q": "For independent and identically distributed nonnegative $X_i$ independent of a count $N$, when is a single claim $X_1$ below the compound sum $\\sum_{i=1}^NX_i$ in stop-loss order?",
+   "a": "When $\\mathbb{E}[N]\\ge1$."
+  },
+  {
+   "id": "ri-risk-orders-under-aggregation-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/risk-orders-under-aggregation.html",
+    "Year-2/2b-Risk-Insurance/compound-poisson-distribution.html"
+   ],
+   "week": 11,
+   "q": "An individual policy loss $IX$ (indicator $I$ with $\\mathbb{P}(I=1)=q$, severity $X\\ge0$ independent of $I$) is compared with a compound Poisson sum with rate $q$ and the same severity. Which is larger in stop-loss order, and why?",
+   "a": "The compound Poisson sum. The means agree, but the Poisson model allows two or more claims."
+  },
+  {
+   "id": "ri-stop-loss-separation-theorem-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/stop-loss-separation-theorem.html"
+   ],
+   "week": 11,
+   "q": "State the separation theorem for nonnegative integrable losses with $X\\le_{\\mathrm{sl}}Z$ and $\\mathbb{E}[X]<\\mathbb{E}[Z]$.",
+   "a": "There exists a loss law $Y$ with $X\\le_{\\mathrm{st}}Y\\le_{\\mathrm{sl}}Z$ and $\\mathbb{E}[Y]=\\mathbb{E}[Z]$. The theorem gives existence, not uniqueness, of $Y$."
+  },
+  {
+   "id": "ri-stop-loss-separation-theorem-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/stop-loss-separation-theorem.html",
+    "Year-2/2b-Risk-Insurance/convex-order.html"
+   ],
+   "week": 11,
+   "q": "How does the separation theorem split a stop-loss comparison $X\\le_{\\mathrm{sl}}Z$ with $\\mathbb{E}[X]<\\mathbb{E}[Z]$ into two steps?",
+   "a": "First an increase in loss size, $X\\le_{\\mathrm{st}}Y$; then an equal-mean spread, the convex order $Y\\le_{\\mathrm{cx}}Z$, which compares dispersion. For example, $X=0$, $Y=1$ and $Z$ equal to 0 or 2 with probability $\\tfrac{1}{2}$ each."
+  },
+  {
+   "id": "ri-bonus-malus-system-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/bonus-malus-system.html"
+   ],
+   "week": 12,
+   "q": "What does a bonus-malus system (BMS) specify?",
+   "a": "The rating levels, the initial level, the transition rules that update the level from the claim history, and the premium scale: the premium is a base premium times a level-specific premium relativity."
+  },
+  {
+   "id": "ri-bonus-malus-system-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/bonus-malus-system.html"
+   ],
+   "week": 12,
+   "q": "A two-level bonus-malus scheme charges $c$ after a claim-free year and $2c$ after a year with claims. With annual claim count $N_t\\sim\\operatorname{Pois}(\\lambda)$ at a fixed rate $\\lambda$, what is the probability that next year's premium is $c$?",
+   "a": "$\\mathrm{e}^{-\\lambda}$, the probability of zero claims. The next level depends only on whether the count is zero, not on the current level."
+  },
+  {
+   "id": "ri-exponential-premium-principle-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/exponential-premium-principle.html"
+   ],
+   "week": 12,
+   "q": "Define the exponential premium $\\Pi_\\alpha(X)$ of a loss $X$ for risk-aversion parameter $\\alpha>0$.",
+   "a": "For $\\mathbb{E}[\\mathrm{e}^{\\alpha X}]<\\infty$,\n\n$$\n\\Pi_\\alpha(X)=\\alpha^{-1}\\log\\mathbb{E}[\\mathrm{e}^{\\alpha X}]=K_X(\\alpha)/\\alpha,\n$$\n\nwhere $K_X$ is the cumulant generating function of $X$."
+  },
+  {
+   "id": "ri-exponential-premium-principle-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/exponential-premium-principle.html"
+   ],
+   "week": 12,
+   "q": "How does the exponential premium $\\Pi_\\alpha(X)$ behave for small risk-aversion parameter $\\alpha$ (sufficient moments, finite moment generating function)?",
+   "a": "$\\Pi_\\alpha(X)=\\mathbb{E}[X]+\\alpha\\operatorname{Var}(X)/2+o(\\alpha)$."
+  },
+  {
+   "id": "ri-exponential-premium-principle-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/exponential-premium-principle.html"
+   ],
+   "week": 12,
+   "q": "For an exponential loss $X$ with rate $\\lambda$, for which risk-aversion parameters $\\alpha>0$ is the exponential premium $\\Pi_\\alpha(X)$ infinite, and why?",
+   "a": "For $\\alpha\\ge\\lambda$, because then $\\mathbb{E}[\\mathrm{e}^{\\alpha X}]=\\infty$. For $0<\\alpha<\\lambda$ it is finite: $\\Pi_\\alpha(X)=\\alpha^{-1}\\log[\\lambda/(\\lambda-\\alpha)]$."
+  },
+  {
+   "id": "ri-standard-deviation-premium-principle-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/standard-deviation-premium-principle.html"
+   ],
+   "week": 12,
+   "q": "State the standard deviation premium principle for a loss $X$ with finite second moment.",
+   "a": "$\\Pi(X)=\\mathbb{E}[X]+\\alpha\\sqrt{\\operatorname{Var}(X)}$ with a fixed dimensionless loading $\\alpha>0$."
+  },
+  {
+   "id": "ri-standard-deviation-premium-principle-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/standard-deviation-premium-principle.html"
+   ],
+   "week": 12,
+   "q": "Why is the standard deviation premium principle generally not additive for independent losses $X$ and $Y$?",
+   "a": "Their variances add, so the standard deviations satisfy $\\sigma_{X+Y}=\\sqrt{\\sigma_X^2+\\sigma_Y^2}\\le\\sigma_X+\\sigma_Y$: the pooled loading is smaller than the sum of the separate loadings, which rewards diversification."
+  },
+  {
+   "id": "ri-variance-premium-principle-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/variance-premium-principle.html"
+   ],
+   "week": 12,
+   "q": "State the variance premium principle for a loss $X$ with finite second moment.",
+   "a": "$\\Pi(X)=\\mathbb{E}[X]+\\alpha\\operatorname{Var}(X)$ with a fixed coefficient $\\alpha>0$, whose units are inverse to those of the monetary loss."
+  },
+  {
+   "id": "ri-variance-premium-principle-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/variance-premium-principle.html"
+   ],
+   "week": 12,
+   "q": "Why is the variance premium principle $\\Pi(X)=\\mathbb{E}[X]+\\alpha\\operatorname{Var}(X)$ not proportional for fixed $\\alpha$?",
+   "a": "$\\Pi(aX)=a\\mathbb{E}[X]+\\alpha a^2\\operatorname{Var}(X)$: the loading grows like $a^2$, not $a$, so in general $\\Pi(aX)\\ne a\\Pi(X)$."
+  },
+  {
+   "id": "ri-variance-premium-principle-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/variance-premium-principle.html"
+   ],
+   "week": 12,
+   "q": "Why is the variance premium principle $\\Pi(X)=\\mathbb{E}[X]+\\alpha\\operatorname{Var}(X)$ additive for independent losses?",
+   "a": "Means always add, and the variances of independent losses add, so the loadings $\\alpha\\operatorname{Var}$ add as well. For dependent losses the covariance matters."
+  },
+  {
+   "id": "ri-zero-utility-premium-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/zero-utility-premium.html"
+   ],
+   "week": 12,
+   "q": "For a strictly increasing concave utility $u$, which equation defines the zero-utility premium $\\Pi(X)$ of a loss $X$?",
+   "a": "$\\mathbb{E}[u(\\Pi(X)-X)]=u(0)$, when a finite solution exists: the insurer's indifference price at reference wealth zero."
+  },
+  {
+   "id": "ri-zero-utility-premium-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/zero-utility-premium.html"
+   ],
+   "week": 12,
+   "q": "Why is the zero-utility premium $\\Pi(X)$ for a strictly increasing concave utility $u$ at least $\\mathbb{E}[X]$?",
+   "a": "By Jensen's inequality for concave $u$, $u(0)=\\mathbb{E}[u(\\Pi(X)-X)]\\le u(\\Pi(X)-\\mathbb{E}[X])$; since $u$ is increasing, $\\Pi(X)-\\mathbb{E}[X]\\ge0$ (under the needed integrability conditions)."
+  },
+  {
+   "id": "ri-zero-utility-premium-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/zero-utility-premium.html",
+    "Year-2/2b-Risk-Insurance/exponential-premium-principle.html"
+   ],
+   "week": 12,
+   "q": "Which premium does the zero-utility equation give for the exponential utility $u(w)=-\\mathrm{e}^{-\\alpha w}$ with $\\alpha>0$?",
+   "a": "The exponential premium $\\Pi(X)=\\alpha^{-1}\\log\\mathbb{E}[\\mathrm{e}^{\\alpha X}]$."
+  },
+  {
+   "id": "ri-bonus-malus-transition-matrix-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/bonus-malus-transition-matrix.html"
+   ],
+   "week": 13,
+   "q": "With $L_t$ the bonus-malus level in year $t$ and a fixed claim rate $\\lambda$, define the entries $p_{ij}(\\lambda)$ of the transition matrix $\\boldsymbol{P}(\\lambda)$.",
+   "a": "$p_{ij}(\\lambda)=\\mathbb{P}(L_{t+1}=j\\mid L_t=i,\\lambda)$. The entries are nonnegative and each row sums to one."
+  },
+  {
+   "id": "ri-bonus-malus-transition-matrix-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/bonus-malus-transition-matrix.html"
+   ],
+   "week": 13,
+   "q": "A bonus-malus system moves level $i$ to level $T(i,n)$ after a year with $n$ claims, and the annual count is $\\operatorname{Pois}(\\lambda)$. How do you compute $p_{ij}(\\lambda)$?",
+   "a": "Add the Poisson probabilities of all counts that send $i$ to $j$:\n\n$$\np_{ij}(\\lambda)=\\sum_{n\\colon T(i,n)=j}\\mathrm{e}^{-\\lambda}\\lambda^n/n!.\n$$"
+  },
+  {
+   "id": "ri-bonus-malus-transition-matrix-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/bonus-malus-transition-matrix.html"
+   ],
+   "week": 13,
+   "q": "At a fixed claim rate with independent yearly claims, how do the row vectors $\\boldsymbol{a}_t$ of level probabilities evolve under the bonus-malus transition matrix $\\boldsymbol{P}$?",
+   "a": "$\\boldsymbol{a}_{t+1}=\\boldsymbol{a}_t\\boldsymbol{P}$, so $\\boldsymbol{a}_t=\\boldsymbol{a}_0\\boldsymbol{P}^t$. The matrix must be oriented to match this row-vector convention."
+  },
+  {
+   "id": "ri-hunger-for-bonus-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/hunger-for-bonus.html"
+   ],
+   "week": 13,
+   "q": "What is hunger for bonus in a bonus-malus system?",
+   "a": "A policyholder's incentive not to report a small covered loss when reporting would increase expected future premiums by more than the current reimbursement."
+  },
+  {
+   "id": "ri-hunger-for-bonus-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/hunger-for-bonus.html"
+   ],
+   "week": 13,
+   "q": "How does hunger for bonus affect the claim data on which bonus-malus rating relies?",
+   "a": "The reported claim frequency can understate the accident frequency: unreported small losses change the observation process."
+  },
+  {
+   "id": "ri-stationary-bonus-malus-premium-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/stationary-bonus-malus-premium.html"
+   ],
+   "week": 13,
+   "q": "For a bonus-malus chain with transition matrix $\\boldsymbol{P}$ at claim rate $\\lambda$ and class premiums $c_l$, define the stationary mean premium $b(\\lambda)$.",
+   "a": "$b(\\lambda)=\\sum_l\\pi_l(\\lambda)c_l$, where the stationary distribution $\\boldsymbol{\\pi}(\\lambda)$ is a row vector with $\\boldsymbol{\\pi}\\boldsymbol{P}=\\boldsymbol{\\pi}$, $\\pi_l\\ge0$ and $\\sum_l\\pi_l=1$."
+  },
+  {
+   "id": "ri-stationary-bonus-malus-premium-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/stationary-bonus-malus-premium.html"
+   ],
+   "week": 13,
+   "q": "A three-state bonus-malus chain has rows $(p,q,0)$, $(p,0,q)$ and $(p,0,q)$, where $q=\\mathrm{e}^{-\\lambda}$ and $p=1-q$. What is its stationary distribution, and why?",
+   "a": "$\\boldsymbol{\\pi}=(p,pq,q^2)$. Every row sends probability $p$ to state 1, so $\\pi_1=p$; state 2 is entered only from state 1, so $\\pi_2=pq$; the remainder is $1-p-pq=q^2$."
+  },
+  {
+   "id": "ri-loimaranta-efficiency-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/loimaranta-efficiency.html"
+   ],
+   "week": 14,
+   "q": "Define the Loimaranta efficiency $e(\\lambda)$ of a bonus-malus system with positive differentiable stationary premium $b(\\lambda)$ at claim rate $\\lambda>0$.",
+   "a": "$e(\\lambda)=\\lambda b'(\\lambda)/b(\\lambda)=\\mathrm{d}\\log b(\\lambda)/\\mathrm{d}\\log\\lambda$, the elasticity of the long-run premium with respect to the claim rate."
+  },
+  {
+   "id": "ri-loimaranta-efficiency-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/loimaranta-efficiency.html"
+   ],
+   "week": 14,
+   "q": "A bonus-malus system has Loimaranta efficiency about 0.22 at claim rate $\\lambda=0.5$. How do you read this value?",
+   "a": "A one-percent rise in the claim rate raises the long-run premium by only about 0.22 percent. A proportional premium $b(\\lambda)=k\\lambda$ has efficiency 1; a flat premium has efficiency 0."
+  },
+  {
+   "id": "ri-optimal-bonus-malus-relativities-1",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/optimal-bonus-malus-relativities.html"
+   ],
+   "week": 14,
+   "q": "For random claim rate $\\Lambda$ and stationary class $L$, which unconstrained class values $r_l$ minimize $\\mathbb{E}[(\\Lambda-r_L)^2]$?",
+   "a": "$r_l=\\mathbb{E}[\\Lambda\\mid L=l]$, for classes of positive probability and finite second moments: each class is priced by the average claim rate of its members."
+  },
+  {
+   "id": "ri-optimal-bonus-malus-relativities-2",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/optimal-bonus-malus-relativities.html"
+   ],
+   "week": 14,
+   "q": "For random claim rate $\\Lambda$ and stationary class $L$ with $\\operatorname{Var}(L)>0$, which linear class values $r_l=a+bl$ minimize $\\mathbb{E}[(\\Lambda-r_L)^2]$?",
+   "a": "$b=\\operatorname{Cov}(\\Lambda,L)/\\operatorname{Var}(L)$ and $a=\\mathbb{E}[\\Lambda]-b\\mathbb{E}[L]$, the least-squares regression line of $\\Lambda$ on $L$."
+  },
+  {
+   "id": "ri-optimal-bonus-malus-relativities-3",
+   "concepts": [
+    "Year-2/2b-Risk-Insurance/optimal-bonus-malus-relativities.html"
+   ],
+   "week": 14,
+   "q": "Two equally frequent bonus-malus classes have optimal claim-frequency values $r_1=0.1$ and $r_2=0.3$. With the mean claim rate $\\mathbb{E}[\\Lambda]$ as base rate, what are the dimensionless premium relativities?",
+   "a": "$\\mathbb{E}[\\Lambda]=\\mathbb{E}[r_L]=\\tfrac{1}{2}(0.1)+\\tfrac{1}{2}(0.3)=0.2$, so dividing by this base rate gives the relativities 0.5 and 1.5."
+  }
+ ]
+}

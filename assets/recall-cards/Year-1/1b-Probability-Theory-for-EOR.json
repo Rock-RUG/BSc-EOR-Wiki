@@ -1,0 +1,2001 @@
+{
+ "schemaVersion": 1,
+ "course": "Year-1/1b-Probability-Theory-for-EOR",
+ "cards": [
+  {
+   "id": "pt-axioms-of-probability-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/axioms-of-probability.html"
+   ],
+   "week": 1,
+   "q": "State the three axioms of probability for a function $\\mathbb{P}$ on the events of a sample space $S$.",
+   "a": "$\\mathbb{P}(A)\\geq 0$ for every event $A$; $\\mathbb{P}(S)=1$; and for pairwise disjoint events $A_1,A_2,\\ldots$,\n\n$$\n\\mathbb{P}\\left(\\bigcup_{i=1}^{\\infty}A_i\\right)=\\sum_{i=1}^{\\infty}\\mathbb{P}(A_i).\n$$"
+  },
+  {
+   "id": "pt-axioms-of-probability-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/axioms-of-probability.html"
+   ],
+   "week": 1,
+   "q": "Why does the additivity axiom of probability require the events to be disjoint? Give a fair-die example.",
+   "a": "Otherwise outcomes in the overlap are counted twice: $\\mathbb{P}(\\{1,2\\})+\\mathbb{P}(\\{2,3\\})=\\frac{4}{6}$, but $\\mathbb{P}(\\{1,2,3\\})=\\frac{3}{6}$, because outcome $2$ is counted twice."
+  },
+  {
+   "id": "pt-axioms-of-probability-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/axioms-of-probability.html"
+   ],
+   "week": 1,
+   "q": "Why does the third axiom of probability ask for additivity over **countably many** disjoint events, not just finitely many?",
+   "a": "Infinite sample spaces need it. Tossing a fair coin until the first head, “a head eventually appears” is the disjoint union of “first head at toss $k$”, $k=1,2,\\ldots$, with probability $\\frac{1}{2}+\\frac{1}{4}+\\cdots=1$."
+  },
+  {
+   "id": "pt-binomial-coefficient-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/binomial-coefficient.html"
+   ],
+   "week": 1,
+   "q": "What does the binomial coefficient $\\binom{n}{k}$ count, and what is its formula in factorials?",
+   "a": "The number of ways to choose $k$ objects from $n$ distinct objects when order does not matter (the subsets with $k$ elements):\n\n$$\n\\binom{n}{k}=\\frac{n!}{k!\\,(n-k)!}.\n$$"
+  },
+  {
+   "id": "pt-binomial-coefficient-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/binomial-coefficient.html"
+   ],
+   "week": 1,
+   "q": "Explain the formula $\\binom{n}{k}=\\frac{n!}{k!\\,(n-k)!}$ as “order, then forget the order”.",
+   "a": "$n!/(n-k)!$ counts the ordered selections of $k$ distinct objects. Each unordered group of $k$ objects appears $k!$ times among them, so dividing by $k!$ gives the number of unordered groups."
+  },
+  {
+   "id": "pt-binomial-coefficient-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/binomial-coefficient.html"
+   ],
+   "week": 1,
+   "q": "Why is $\\sum_{k=0}^{n}\\binom{n}{k}=2^n$?",
+   "a": "Both sides count all subsets of a set with $n$ elements: the left side by size $k$, the right side by deciding for each element whether it is in the subset or not."
+  },
+  {
+   "id": "pt-birthday-problem-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/birthday-problem.html"
+   ],
+   "week": 1,
+   "q": "Birthdays of $n\\leq 365$ people are independent and uniform over $365$ days. What is the probability that at least two share a birthday, and how is it found?",
+   "a": "Via the complement “all birthdays different”:\n\n$$\n1-\\frac{365\\cdot 364\\cdots(365-n+1)}{365^n}.\n$$"
+  },
+  {
+   "id": "pt-birthday-problem-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/birthday-problem.html"
+   ],
+   "week": 1,
+   "q": "In the birthday problem (birthdays independent and uniform over $365$ days), from how many people on is a shared birthday more likely than not, and why so few?",
+   "a": "From $23$ people. A match can occur in any pair, and $23$ people already form $\\binom{23}{2}=253$ pairs."
+  },
+  {
+   "id": "pt-combination-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/combination.html"
+   ],
+   "week": 1,
+   "q": "What is a $k$-combination of a finite set, and how does it differ from a $k$-permutation?",
+   "a": "A selection of $k$ distinct elements in which order is not taken into account, so simply a subset with $k$ elements. A $k$-permutation records the order: rearranging the chosen elements gives a new permutation but the same combination."
+  },
+  {
+   "id": "pt-combination-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/combination.html"
+   ],
+   "week": 1,
+   "q": "How do you decide whether a selection should be counted with combinations or with permutations?",
+   "a": "Ask whether swapping two chosen objects changes the result. Choosing a committee: no, so count combinations. Choosing a president and a secretary: yes, so count permutations."
+  },
+  {
+   "id": "pt-combination-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/combination.html"
+   ],
+   "week": 1,
+   "q": "In naive probability $|A|/|S|$, what must hold for the way the numerator $|A|$ and the denominator $|S|$ are counted with respect to order?",
+   "a": "They must be counted the same way: both as ordered selections or both as unordered ones. Unordered selections in the numerator with ordered ones in the denominator give a wrong ratio."
+  },
+  {
+   "id": "pt-complement-of-an-event-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/complement-of-an-event.html"
+   ],
+   "week": 1,
+   "q": "Define the complement $A^c$ of an event $A$ in a sample space $S$.",
+   "a": "$A^c=\\{\\omega\\in S\\colon \\omega\\notin A\\}$, the event “$A$ does not happen”. Every outcome lies in exactly one of $A$ and $A^c$."
+  },
+  {
+   "id": "pt-complement-of-an-event-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/complement-of-an-event.html"
+   ],
+   "week": 1,
+   "q": "State the complement rule and explain why it follows from the axioms of probability.",
+   "a": "$\\mathbb{P}(A^c)=1-\\mathbb{P}(A)$. The events $A$ and $A^c$ are disjoint with union $S$, so additivity gives $\\mathbb{P}(A)+\\mathbb{P}(A^c)=\\mathbb{P}(S)=1$."
+  },
+  {
+   "id": "pt-complement-of-an-event-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/complement-of-an-event.html"
+   ],
+   "week": 1,
+   "q": "Why is the complement rule the natural tool for “at least one” events? Illustrate with sixes in four rolls of a fair die.",
+   "a": "The complement “none” is usually one simple count or product, with no case split: $\\mathbb{P}(\\text{at least one six})=1-\\left(\\frac{5}{6}\\right)^4\\approx 0.52$."
+  },
+  {
+   "id": "pt-complement-of-an-event-4",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/complement-of-an-event.html"
+   ],
+   "week": 1,
+   "q": "What is the complement of the event “all four rolls show a six”?",
+   "a": "“At least one roll is not a six”, not “no roll shows a six”."
+  },
+  {
+   "id": "pt-counting-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/counting.html"
+   ],
+   "week": 1,
+   "q": "State the addition rule for counting, and say what to use when the alternatives overlap.",
+   "a": "For disjoint finite sets, $|A\\cup B|=|A|+|B|$. When the alternatives overlap, use inclusion–exclusion: $|A\\cup B|=|A|+|B|-|A\\cap B|$."
+  },
+  {
+   "id": "pt-disjoint-events-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/disjoint-events.html"
+   ],
+   "week": 1,
+   "q": "When are two events $A$ and $B$ disjoint (mutually exclusive)?",
+   "a": "When $A\\cap B=\\varnothing$: they have no outcome in common, so they cannot happen on the same run of the experiment."
+  },
+  {
+   "id": "pt-disjoint-events-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/disjoint-events.html"
+   ],
+   "week": 1,
+   "q": "What does it mean for three or more events to be disjoint? Give die events with no outcome common to all three that are nevertheless not disjoint.",
+   "a": "Pairwise disjoint: every two of them have empty intersection. On a die, $\\{1,2\\}$, $\\{2,3\\}$ and $\\{1,3\\}$ share no outcome all together, yet no two of them are disjoint."
+  },
+  {
+   "id": "pt-disjoint-events-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/disjoint-events.html"
+   ],
+   "week": 1,
+   "q": "When can two disjoint events $A$ and $B$ be independent?",
+   "a": "Only if $\\mathbb{P}(A)=0$ or $\\mathbb{P}(B)=0$: disjointness gives $\\mathbb{P}(A\\cap B)=0$, which must equal $\\mathbb{P}(A)\\,\\mathbb{P}(B)$. Otherwise knowing that $A$ occurred tells you that $B$ did not."
+  },
+  {
+   "id": "pt-event-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/event.html"
+   ],
+   "week": 1,
+   "q": "What is an event in a sample space $S$, and when does it occur?",
+   "a": "A subset $A\\subseteq S$ that can be assigned a probability. It occurs exactly when the realized outcome belongs to $A$."
+  },
+  {
+   "id": "pt-event-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/event.html"
+   ],
+   "week": 1,
+   "q": "For events $A$ and $B$, what does $A\\subseteq B$ mean in words?",
+   "a": "$A$ implies $B$: in every run in which $A$ occurs, $B$ occurs too. On a die, “the roll is $6$” implies “the roll is even”, since $\\{6\\}\\subseteq\\{2,4,6\\}$."
+  },
+  {
+   "id": "pt-inclusion-exclusion-principle-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/inclusion-exclusion-principle.html"
+   ],
+   "week": 1,
+   "q": "State the inclusion–exclusion principle for two events $A$ and $B$.",
+   "a": "$\\mathbb{P}(A\\cup B)=\\mathbb{P}(A)+\\mathbb{P}(B)-\\mathbb{P}(A\\cap B)$: the overlap is counted twice by the first two terms, so it is subtracted once."
+  },
+  {
+   "id": "pt-inclusion-exclusion-principle-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/inclusion-exclusion-principle.html"
+   ],
+   "week": 1,
+   "q": "State the inclusion–exclusion principle for three events $A$, $B$ and $C$.",
+   "a": "$$\n\\begin{aligned}\n\\mathbb{P}(A\\cup B\\cup C)&=\\mathbb{P}(A)+\\mathbb{P}(B)+\\mathbb{P}(C)\\\\\n&\\quad-\\mathbb{P}(A\\cap B)-\\mathbb{P}(A\\cap C)-\\mathbb{P}(B\\cap C)\\\\\n&\\quad+\\mathbb{P}(A\\cap B\\cap C).\n\\end{aligned}\n$$"
+  },
+  {
+   "id": "pt-inclusion-exclusion-principle-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/inclusion-exclusion-principle.html"
+   ],
+   "week": 1,
+   "q": "In inclusion–exclusion for three events, why is the triple intersection $A\\cap B\\cap C$ added back?",
+   "a": "The sum $\\mathbb{P}(A)+\\mathbb{P}(B)+\\mathbb{P}(C)$ counts it $3$ times, and subtracting the three pairwise intersections removes it $3$ times, so it would be counted $0$ times. Adding it back counts it once."
+  },
+  {
+   "id": "pt-multiplication-rule-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/multiplication-rule.html"
+   ],
+   "week": 1,
+   "q": "State the multiplication rule for counting for an experiment of $k$ successive stages.",
+   "a": "If stage $i$ offers $n_i$ choices for every outcome of the earlier stages, there are $n_1n_2\\cdots n_k$ ordered outcomes."
+  },
+  {
+   "id": "pt-multiplication-rule-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/multiplication-rule.html"
+   ],
+   "week": 1,
+   "q": "What condition must hold for the multiplication rule for counting to apply when later choices depend on earlier ones?",
+   "a": "The **number** of choices at a stage must not depend on the earlier outcomes, although the choices themselves may. Ordering $n$ distinct objects: $n$, then $n-1$, …, so $n!$ ways."
+  },
+  {
+   "id": "pt-multiplication-rule-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/multiplication-rule.html"
+   ],
+   "week": 1,
+   "q": "State the multiplication rule for probabilities of two events $A$ and $B$, with its condition.",
+   "a": "If $\\mathbb{P}(A)>0$, then $\\mathbb{P}(A\\cap B)=\\mathbb{P}(A)\\,\\mathbb{P}(B\\mid A)$. Two aces without replacement: $\\frac{4}{52}\\cdot\\frac{3}{51}=\\frac{1}{221}$."
+  },
+  {
+   "id": "pt-naive-probability-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/naive-probability.html"
+   ],
+   "week": 1,
+   "q": "State the naive definition of probability of an event $A$, including when it may be used.",
+   "a": "If the sample space $S$ is finite and all its outcomes are equally likely, then $\\mathbb{P}(A)=|A|/|S|$: favourable outcomes divided by all outcomes."
+  },
+  {
+   "id": "pt-naive-probability-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/naive-probability.html"
+   ],
+   "week": 1,
+   "q": "Two fair dice are rolled. Why is $\\mathbb{P}(\\text{sum}=7)=\\frac{1}{11}$, from the eleven sums $2,\\ldots,12$, wrong?",
+   "a": "The sums are not equally likely. Among the $36$ equally likely ordered pairs, $6$ give sum $7$ but only $1$ gives sum $2$, so $\\mathbb{P}(\\text{sum}=7)=\\frac{6}{36}=\\frac{1}{6}$."
+  },
+  {
+   "id": "pt-naive-probability-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/naive-probability.html"
+   ],
+   "week": 1,
+   "q": "Why can naive probability (all outcomes equally likely) not be used on an infinite sample space?",
+   "a": "Infinitely many outcomes cannot all have the same probability $c$ and total probability $1$: if $c>0$, the probabilities add up to more than $1$; if $c=0$, countably many of them add up to $0$."
+  },
+  {
+   "id": "pt-outcome-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/outcome.html"
+   ],
+   "week": 1,
+   "q": "What is an outcome of a random experiment, and how does it differ from an event?",
+   "a": "An element $\\omega$ of the sample space $S$: one complete result, and each run produces exactly one. An event is a set of outcomes."
+  },
+  {
+   "id": "pt-permutation-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/permutation.html"
+   ],
+   "week": 1,
+   "q": "How many $k$-permutations (ordered selections of $k$ distinct objects) of $n$ distinct objects are there, and why?",
+   "a": "$n(n-1)\\cdots(n-k+1)=\\frac{n!}{(n-k)!}$: $n$ choices for the first position, and each later position has one choice fewer, because a used object cannot be chosen again."
+  },
+  {
+   "id": "pt-permutation-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/permutation.html"
+   ],
+   "week": 1,
+   "q": "How many four-digit personal identification numbers (PINs) are there, and why is $10\\cdot 9\\cdot 8\\cdot 7$ wrong?",
+   "a": "$10^4=10\\,000$. Digits may repeat, while $10\\cdot 9\\cdot 8\\cdot 7=5040$ counts only selections of distinct digits."
+  },
+  {
+   "id": "pt-permutation-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/permutation.html"
+   ],
+   "week": 1,
+   "q": "How many orders of six distinct books on a shelf have two particular books next to each other?",
+   "a": "Glue the two books into one block: $5$ objects give $5!=120$ orders, and the block has $2$ inner orders, so $2\\cdot 5!=240$."
+  },
+  {
+   "id": "pt-probability-function-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/probability-function.html"
+   ],
+   "week": 1,
+   "q": "What is a probability function?",
+   "a": "A function $\\mathbb{P}\\colon\\mathcal{F}\\to[0,1]$ on a sigma-algebra $\\mathcal{F}$ of events (containing the sample space $S$, closed under complements and countable unions) that satisfies the axioms of probability."
+  },
+  {
+   "id": "pt-probability-function-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/probability-function.html"
+   ],
+   "week": 1,
+   "q": "On a finite sample space, what determines the probability function completely, and why?",
+   "a": "The probabilities of the single outcomes: by additivity, $\\mathbb{P}(A)=\\sum_{\\omega\\in A}\\mathbb{P}(\\{\\omega\\})$ for every event $A$."
+  },
+  {
+   "id": "pt-probability-function-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/probability-function.html"
+   ],
+   "week": 1,
+   "q": "A fair die and a loaded die: what do their probability models share, and what differs?",
+   "a": "Same sample space and same events, but different probability functions. The axioms restrict which functions are allowed; choosing one is a modelling decision."
+  },
+  {
+   "id": "pt-sample-space-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/sample-space.html"
+   ],
+   "week": 1,
+   "q": "What is the sample space of a random experiment?",
+   "a": "The set $S$ of all possible outcomes of the experiment; each run produces exactly one of its elements."
+  },
+  {
+   "id": "pt-sample-space-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/sample-space.html"
+   ],
+   "week": 1,
+   "q": "For two coin tosses, $\\{0,1,2\\}$ (number of heads) is a valid sample space. What can it not express that $\\{HH,HT,TH,TT\\}$ can?",
+   "a": "Events about individual tosses, such as “the first toss is heads”; its outcomes are also not equally likely."
+  },
+  {
+   "id": "pt-sample-space-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/sample-space.html"
+   ],
+   "week": 1,
+   "q": "Give an experiment with an infinite sample space.",
+   "a": "Tossing a coin until the first head and recording the number of tosses gives $S=\\{1,2,3,\\ldots\\}$."
+  },
+  {
+   "id": "pt-sampling-with-and-without-replacement-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/sampling-with-and-without-replacement.html"
+   ],
+   "week": 1,
+   "q": "How many **unordered** samples of size $k$ can be drawn from $n$ distinct objects, with and without replacement?",
+   "a": "Without replacement: $\\binom{n}{k}$. With replacement: $\\binom{n+k-1}{k}$, by stars and bars."
+  },
+  {
+   "id": "pt-sampling-with-and-without-replacement-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/sampling-with-and-without-replacement.html"
+   ],
+   "week": 1,
+   "q": "Why must probabilities for unordered samples with replacement not be computed by treating those samples as equally likely?",
+   "a": "They are not equally likely. Two draws with replacement from $\\{1,2\\}$ give $\\{1,1\\},\\{1,2\\},\\{2,2\\}$ with probabilities $\\frac{1}{4},\\frac{1}{2},\\frac{1}{4}$, since $\\{1,2\\}$ arises from $(1,2)$ and $(2,1)$. Compute from ordered samples instead."
+  },
+  {
+   "id": "pt-sampling-with-and-without-replacement-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/sampling-with-and-without-replacement.html"
+   ],
+   "week": 1,
+   "q": "Drawing without replacement from $n$ distinct objects, what is the distribution of the $j$th draw on its own?",
+   "a": "Uniform over all $n$ objects, just like the first draw: by symmetry, as many ordered samples have a given object in place $j$ as in place $1$. Only the joint behaviour of the draws changes."
+  },
+  {
+   "id": "pt-sampling-with-and-without-replacement-4",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/sampling-with-and-without-replacement.html"
+   ],
+   "week": 1,
+   "q": "In $k$ draws from $n$ distinct objects, with what probability is a particular object included, with and without replacement?",
+   "a": "Without replacement: $k/n$. With replacement: $1-(1-1/n)^k$, which is smaller for $k\\geq 2$ because repeats waste draws."
+  },
+  {
+   "id": "pt-stars-and-bars-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/stars-and-bars.html"
+   ],
+   "week": 1,
+   "q": "How many nonnegative integer solutions does $x_1+\\cdots+x_n=k$ have, and why?",
+   "a": "$\\binom{k+n-1}{n-1}$. Each solution is an arrangement of $k$ stars and $n-1$ bars in a row of $k+n-1$ places; choose the places of the bars."
+  },
+  {
+   "id": "pt-stars-and-bars-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/stars-and-bars.html"
+   ],
+   "week": 1,
+   "q": "How does stars and bars count the **positive** integer solutions of $x_1+\\cdots+x_n=k$?",
+   "a": "First give one object to each box. Then count the nonnegative solutions for the remaining $k-n$ objects: $\\binom{k-1}{n-1}$."
+  },
+  {
+   "id": "pt-stars-and-bars-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/stars-and-bars.html"
+   ],
+   "week": 1,
+   "q": "How do you count the nonnegative integer solutions of the inequality $x_1+\\cdots+x_n\\leq k$ with stars and bars?",
+   "a": "Add a slack variable $x_{n+1}=k-(x_1+\\cdots+x_n)$ for the unused objects, turning it into $x_1+\\cdots+x_{n+1}=k$: $\\binom{k+n}{n}$ solutions."
+  },
+  {
+   "id": "pt-union-and-intersection-of-events-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/union-and-intersection-of-events.html"
+   ],
+   "week": 1,
+   "q": "For events $A$ and $B$, when do $A\\cup B$ and $A\\cap B$ occur?",
+   "a": "$A\\cup B$ occurs when at least one of $A$ and $B$ occurs; $A\\cap B$ occurs when both occur."
+  },
+  {
+   "id": "pt-union-and-intersection-of-events-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/union-and-intersection-of-events.html"
+   ],
+   "week": 1,
+   "q": "State De Morgan's laws for two events $A$ and $B$.",
+   "a": "$(A\\cup B)^c=A^c\\cap B^c$ and $(A\\cap B)^c=A^c\\cup B^c$, where $^c$ denotes the complement."
+  },
+  {
+   "id": "pt-bayes-rule-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/bayes-rule.html"
+   ],
+   "week": 2,
+   "q": "State Bayes' rule for events $A$ and $B$, with its conditions.",
+   "a": "If $\\mathbb{P}(A)>0$ and $\\mathbb{P}(B)>0$, then\n\n$$\n\\mathbb{P}(A\\mid B)=\\frac{\\mathbb{P}(B\\mid A)\\,\\mathbb{P}(A)}{\\mathbb{P}(B)}.\n$$"
+  },
+  {
+   "id": "pt-bayes-rule-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/bayes-rule.html"
+   ],
+   "week": 2,
+   "q": "How is Bayes' rule derived from the definition of conditional probability?",
+   "a": "Write $\\mathbb{P}(A\\cap B)$ in two ways, $\\mathbb{P}(A\\mid B)\\,\\mathbb{P}(B)=\\mathbb{P}(B\\mid A)\\,\\mathbb{P}(A)$, and divide by $\\mathbb{P}(B)>0$."
+  },
+  {
+   "id": "pt-bayes-rule-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/bayes-rule.html",
+    "Year-1/1b-Probability-Theory-for-EOR/law-of-total-probability.html"
+   ],
+   "week": 2,
+   "q": "State Bayes' rule for a partition $A_1,\\ldots,A_n$ of the sample space with $\\mathbb{P}(A_j)>0$ for all $j$, and an event $B$ with $\\mathbb{P}(B)>0$.",
+   "a": "$$\n\\mathbb{P}(A_i\\mid B)=\\frac{\\mathbb{P}(B\\mid A_i)\\,\\mathbb{P}(A_i)}{\\sum_j\\mathbb{P}(B\\mid A_j)\\,\\mathbb{P}(A_j)},\n$$\n\nwhere the denominator is $\\mathbb{P}(B)$ by the law of total probability."
+  },
+  {
+   "id": "pt-bayes-rule-4",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/bayes-rule.html"
+   ],
+   "week": 2,
+   "q": "A disease $D$ has prevalence $1\\%$, the test detects it with probability $0.9$, and healthy people test positive with probability $0.05$. Why is $\\mathbb{P}(D\\mid +)$ only about $0.15$?",
+   "a": "$\\mathbb{P}(D\\mid +)=\\frac{0.9\\cdot 0.01}{0.9\\cdot 0.01+0.05\\cdot 0.99}\\approx 0.15$. Healthy people are so much more numerous that their false positives outnumber the true positives: the base rate matters."
+  },
+  {
+   "id": "pt-conditional-independence-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/conditional-independence.html"
+   ],
+   "week": 2,
+   "q": "When are events $A$ and $B$ conditionally independent given an event $C$ with $\\mathbb{P}(C)>0$?",
+   "a": "When $\\mathbb{P}(A\\cap B\\mid C)=\\mathbb{P}(A\\mid C)\\,\\mathbb{P}(B\\mid C)$: independence inside the model restricted to $C$."
+  },
+  {
+   "id": "pt-conditional-independence-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/conditional-independence.html"
+   ],
+   "week": 2,
+   "q": "Give an example of two events that are conditionally independent given which coin is used, but not independent.",
+   "a": "Pick a fair coin or a coin with head probability $0.9$, each with probability $\\frac{1}{2}$, and toss it twice. Given the coin, the two heads are independent; overall $\\mathbb{P}(H_1\\cap H_2)=0.53\\neq 0.49=\\mathbb{P}(H_1)\\,\\mathbb{P}(H_2)$, since a first head makes the biased coin more likely."
+  },
+  {
+   "id": "pt-conditional-probability-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/conditional-probability.html"
+   ],
+   "week": 2,
+   "q": "With equally likely outcomes, how is $\\mathbb{P}(A\\mid B)$ computed by counting? Illustrate with two fair dice: at least one six, given sum $7$.",
+   "a": "Count inside $B$: $\\mathbb{P}(A\\mid B)=|A\\cap B|/|B|$. Of the $6$ pairs with sum $7$, exactly $2$ contain a six, so the answer is $\\frac{1}{3}$ (compared with $\\frac{11}{36}$ unconditionally)."
+  },
+  {
+   "id": "pt-conditional-probability-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/conditional-probability.html"
+   ],
+   "week": 2,
+   "q": "For a fixed event $B$ with $\\mathbb{P}(B)>0$, what kind of function is $A\\mapsto\\mathbb{P}(A\\mid B)$, and why?",
+   "a": "A probability function: conditioning discards the outcomes outside $B$ and rescales the rest by $1/\\mathbb{P}(B)$, so the axioms hold again with $B$ as the new sample space."
+  },
+  {
+   "id": "pt-independent-events-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/independent-events.html"
+   ],
+   "week": 2,
+   "q": "Give three events from two fair coin tosses that are pairwise independent but not mutually independent.",
+   "a": "“First toss heads”, “second toss heads” and “both tosses equal”: each pair is independent, but all three together have probability $\\frac{1}{4}$, not $\\frac{1}{8}$. Mutual independence needs the product rule for every finite subcollection."
+  },
+  {
+   "id": "pt-independent-events-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/independent-events.html"
+   ],
+   "week": 2,
+   "q": "Give two fair-die events that overlap yet are independent.",
+   "a": "$A=\\{1,2\\}$ and $B=\\{2,4,6\\}$ overlap, yet $\\mathbb{P}(A\\cap B)=\\frac{1}{6}=\\frac{1}{3}\\cdot\\frac{1}{2}$. Independence is a property of the probability function, not of the sets."
+  },
+  {
+   "id": "pt-law-of-total-probability-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/law-of-total-probability.html"
+   ],
+   "week": 2,
+   "q": "In the law of total probability over a partition $\\{B_i\\}$, what is done with blocks of probability zero, and why?",
+   "a": "They are left out of $\\sum_i\\mathbb{P}(A\\mid B_i)\\,\\mathbb{P}(B_i)$: they contribute nothing to $\\mathbb{P}(A)$, and $\\mathbb{P}(A\\mid B_i)$ is undefined for them."
+  },
+  {
+   "id": "pt-law-of-total-probability-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/law-of-total-probability.html"
+   ],
+   "week": 2,
+   "q": "Factories supply $60\\%$ and $40\\%$ of products, with defect rates $0.01$ and $0.03$. What is the defect probability, and how does the law of total probability read here?",
+   "a": "$0.6\\cdot 0.01+0.4\\cdot 0.03=0.018$: a weighted average of the defect rates in each case, weighted by how likely each case is."
+  },
+  {
+   "id": "pt-partition-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/partition.html"
+   ],
+   "week": 2,
+   "q": "For $\\mathbb{P}(A)=\\sum_i\\mathbb{P}(A\\cap B_i)$, why must the blocks $B_i$ be both disjoint and cover the sample space?",
+   "a": "If two blocks overlapped, outcomes in the overlap would be counted twice; if the blocks missed part of the sample space, outcomes there would be lost and the sum could be too small."
+  },
+  {
+   "id": "pt-prosecutors-fallacy-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/prosecutors-fallacy.html"
+   ],
+   "week": 2,
+   "q": "What is the prosecutor's fallacy?",
+   "a": "Swapping the two sides of a conditional probability: reading $\\mathbb{P}(\\text{evidence}\\mid\\text{innocent})$, how surprising the evidence would be under innocence, as $\\mathbb{P}(\\text{innocent}\\mid\\text{evidence})$, the quantity a court needs."
+  },
+  {
+   "id": "pt-prosecutors-fallacy-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/prosecutors-fallacy.html"
+   ],
+   "week": 2,
+   "q": "In a population of $1\\,000\\,000$ there is one culprit, who matches the evidence, and each innocent person matches with probability $10^{-5}$. Roughly what is $\\mathbb{P}(\\text{innocent}\\mid\\text{match})$, and why?",
+   "a": "About $\\frac{10}{11}\\approx 0.91$. About $10$ innocent people match by chance, plus the culprit, so most matches are innocent although $\\mathbb{P}(\\text{match}\\mid\\text{innocent})=10^{-5}$."
+  },
+  {
+   "id": "pt-bernoulli-distribution-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/bernoulli-distribution.html"
+   ],
+   "week": 3,
+   "q": "How are Bernoulli random variables related to indicators of events?",
+   "a": "The indicator of any event with probability $p$ has the $\\operatorname{Bern}(p)$ distribution; conversely, $X\\sim\\operatorname{Bern}(p)$ is the indicator of the event $\\{X=1\\}$."
+  },
+  {
+   "id": "pt-binomial-distribution-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/binomial-distribution.html"
+   ],
+   "week": 3,
+   "q": "Explain the two factors in the binomial probability mass function $\\mathbb{P}(X=k)=\\binom{n}{k}p^kq^{n-k}$, where $q=1-p$.",
+   "a": "By independence, one fixed sequence with $k$ successes and $n-k$ failures has probability $p^kq^{n-k}$; $\\binom{n}{k}$ counts such sequences, one per choice of the success positions. For three fair tosses, $\\mathbb{P}(X=2)=\\frac{3}{8}$, not $\\frac{1}{8}$."
+  },
+  {
+   "id": "pt-binomial-distribution-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/binomial-distribution.html"
+   ],
+   "week": 3,
+   "q": "Which three conditions make a count of successes $\\operatorname{Bin}(n,p)$ distributed?",
+   "a": "A fixed number $n$ of trials; the trials are independent; every trial succeeds with the same probability $p$."
+  },
+  {
+   "id": "pt-cumulative-distribution-function-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/cumulative-distribution-function.html"
+   ],
+   "week": 3,
+   "q": "Express $\\mathbb{P}(a<X\\leq b)$, for $a<b$, in terms of the cumulative distribution function $F_X$ of $X$, and explain why.",
+   "a": "$\\mathbb{P}(a<X\\leq b)=F_X(b)-F_X(a)$: the event $\\{X\\leq b\\}$ is the disjoint union of $\\{X\\leq a\\}$ and $\\{a<X\\leq b\\}$."
+  },
+  {
+   "id": "pt-cumulative-distribution-function-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/cumulative-distribution-function.html"
+   ],
+   "week": 3,
+   "q": "Why is a cumulative distribution function $F_X(x)=\\mathbb{P}(X\\leq x)$ right-continuous, and which value does it take at a jump?",
+   "a": "Because $\\leq$ includes the threshold itself, so the mass at a jump point already counts. At a jump $F_X(x)$ is the top of the step: for $X\\sim\\operatorname{Bin}(3,\\frac{1}{2})$, $F_X(1)=\\frac{1}{2}$, not $\\frac{1}{8}$."
+  },
+  {
+   "id": "pt-discrete-random-variable-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/discrete-random-variable.html"
+   ],
+   "week": 3,
+   "q": "Give a discrete random variable that is not integer-valued, and say why it is still discrete.",
+   "a": "A variable that takes only the values $0.5$ and $2.5$: all its probability sits on a finite or countably infinite set of values, and these need not be integers."
+  },
+  {
+   "id": "pt-discrete-random-variable-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/discrete-random-variable.html"
+   ],
+   "week": 3,
+   "q": "Why is an exactly measured waiting time not a discrete random variable?",
+   "a": "Its probability is spread over a whole interval and every single value has probability zero, so no countable set of values carries probability $1$."
+  },
+  {
+   "id": "pt-discrete-uniform-distribution-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/discrete-uniform-distribution.html"
+   ],
+   "week": 3,
+   "q": "What is the variance of $X$ discrete uniform on the integers $a,a+1,\\ldots,b$?",
+   "a": "With $n=b-a+1$ values, $\\operatorname{Var}(X)=\\frac{n^2-1}{12}=\\frac{(b-a+1)^2-1}{12}$. A fair die gives $\\frac{35}{12}$."
+  },
+  {
+   "id": "pt-distribution-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/distribution.html"
+   ],
+   "week": 3,
+   "q": "What is the distribution of a real random variable $X$?",
+   "a": "The probability assignment $B\\mapsto\\mathbb{P}(X\\in B)$ on sets $B$ of real numbers: it records where the probability of $X$ lies and forgets the sample space."
+  },
+  {
+   "id": "pt-distribution-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/distribution.html"
+   ],
+   "week": 3,
+   "q": "Give two random variables that have the same distribution but are not equal.",
+   "a": "For one fair coin toss, the indicators of heads and of tails are both $\\operatorname{Bern}(\\frac{1}{2})$, yet they never take the same value."
+  },
+  {
+   "id": "pt-distribution-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/distribution.html"
+   ],
+   "week": 3,
+   "q": "Which single function determines the distribution of every real random variable $X$?",
+   "a": "The cumulative distribution function $F_X(x)=\\mathbb{P}(X\\leq x)$: it fixes all probabilities $\\mathbb{P}(X\\in B)$."
+  },
+  {
+   "id": "pt-first-success-distribution-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/first-success-distribution.html"
+   ],
+   "week": 3,
+   "q": "For $T\\sim\\operatorname{FS}(p)$ with $0<p\\leq 1$, why do the masses $q^{k-1}p$, $k=1,2,\\ldots$, add up to $1$, where $q=1-p$, and what does that mean?",
+   "a": "Geometric series: $p(1+q+q^2+\\cdots)=p/(1-q)=1$. So a success eventually occurs with probability one."
+  },
+  {
+   "id": "pt-first-success-distribution-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/first-success-distribution.html"
+   ],
+   "week": 3,
+   "q": "What is the variance of $T\\sim\\operatorname{FS}(p)$, the trial of the first success?",
+   "a": "$\\operatorname{Var}(T)=\\frac{1-p}{p^2}$, the same as for the geometric count of failures, since $T$ is that count plus $1$."
+  },
+  {
+   "id": "pt-function-of-a-random-variable-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/function-of-a-random-variable.html"
+   ],
+   "week": 3,
+   "q": "For a discrete random variable $X$ and $Y=g(X)$, how do you find $\\mathbb{P}(Y=y)$?",
+   "a": "Add the masses of all values sent to $y$:\n\n$$\n\\mathbb{P}(Y=y)=\\sum_{x\\colon g(x)=y}\\mathbb{P}(X=x).\n$$"
+  },
+  {
+   "id": "pt-function-of-a-random-variable-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/function-of-a-random-variable.html"
+   ],
+   "week": 3,
+   "q": "For a discrete random variable $X$ and a one-to-one function $g$, how does the distribution of $g(X)$ relate to that of $X$?",
+   "a": "No masses merge: $g(X)$ has the same masses as $X$, placed at the new values, $\\mathbb{P}(g(X)=g(x))=\\mathbb{P}(X=x)$."
+  },
+  {
+   "id": "pt-function-of-a-random-variable-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/function-of-a-random-variable.html"
+   ],
+   "week": 3,
+   "q": "$X$ is uniform on $\\{-2,-1,0,1,2\\}$. What is the distribution of $Y=X^2$?",
+   "a": "$\\mathbb{P}(Y=0)=\\frac{1}{5}$, $\\mathbb{P}(Y=1)=\\frac{2}{5}$, $\\mathbb{P}(Y=4)=\\frac{2}{5}$: the masses of $\\pm 1$ and of $\\pm 2$ add, so $Y$ is not uniform."
+  },
+  {
+   "id": "pt-generated-event-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/generated-event.html"
+   ],
+   "week": 3,
+   "q": "What is the event generated by a random variable $X\\colon S\\to\\mathbb{R}$ and a set $B\\subseteq\\mathbb{R}$?",
+   "a": "$\\{\\omega\\in S\\colon X(\\omega)\\in B\\}$, written $\\{X\\in B\\}$ or $X^{-1}(B)$: the outcomes whose value lies in $B$."
+  },
+  {
+   "id": "pt-generated-event-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/generated-event.html"
+   ],
+   "week": 3,
+   "q": "What does the notation $X^{-1}(B)$ for a generated event mean when the random variable $X$ has no inverse function?",
+   "a": "It only names the preimage: the set of outcomes $\\omega$ that $X$ sends into $B$. No inverse function is needed."
+  },
+  {
+   "id": "pt-generated-event-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/generated-event.html"
+   ],
+   "week": 3,
+   "q": "How do complements and intersections of sets of values carry over to generated events $\\{X\\in B\\}$?",
+   "a": "Directly: $\\{X\\in B\\}^c=\\{X\\notin B\\}$ and $\\{X\\in B\\}\\cap\\{X\\in C\\}=\\{X\\in B\\cap C\\}$."
+  },
+  {
+   "id": "pt-geometric-distribution-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/geometric-distribution.html"
+   ],
+   "week": 3,
+   "q": "For $X\\sim\\operatorname{Geo}(p)$, the number of failures before the first success, what is $\\mathbb{P}(X\\geq m)$ for an integer $m\\geq 0$, and why?",
+   "a": "$\\mathbb{P}(X\\geq m)=(1-p)^m$: at least $m$ failures occur exactly when the first $m$ independent trials all fail."
+  },
+  {
+   "id": "pt-geometric-distribution-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/geometric-distribution.html"
+   ],
+   "week": 3,
+   "q": "What is the most likely value of $X\\sim\\operatorname{Geo}(p)$ with $0<p<1$, the number of failures before the first success, and how does it compare with the mean?",
+   "a": "$0$: each bar of the probability mass function is $q=1-p$ times the previous one. The mean $q/p$ lies further right because of the long tail."
+  },
+  {
+   "id": "pt-hypergeometric-distribution-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/hypergeometric-distribution.html"
+   ],
+   "week": 3,
+   "q": "$n$ objects are drawn without replacement from $N$ objects, $K$ of them successes. What is the probability mass function of the number $X$ of successes drawn?",
+   "a": "$$\n\\mathbb{P}(X=k)=\\frac{\\binom{K}{k}\\binom{N-K}{n-k}}{\\binom{N}{n}},\n$$\n\nfor $\\max(0,n-N+K)\\leq k\\leq\\min(n,K)$: choose $k$ successes and $n-k$ failures, divided by all samples of size $n$."
+  },
+  {
+   "id": "pt-hypergeometric-distribution-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/hypergeometric-distribution.html"
+   ],
+   "week": 3,
+   "q": "How do the mean and variance of the hypergeometric count ($n$ draws without replacement from $N>1$ objects, $K$ successes) compare with $\\operatorname{Bin}(n,K/N)$?",
+   "a": "Same mean $nK/N$. The variance is the binomial variance times the finite population correction $\\frac{N-n}{N-1}$, which is below $1$ for $n\\geq 2$ and close to $1$ when $N$ is much larger than $n$."
+  },
+  {
+   "id": "pt-hypergeometric-distribution-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/hypergeometric-distribution.html"
+   ],
+   "week": 3,
+   "q": "Why are the success indicators of the draws dependent in the hypergeometric setting, unlike in the binomial one?",
+   "a": "The draws are without replacement, so each draw changes what remains: after a success, fewer successes are left for the next draw."
+  },
+  {
+   "id": "pt-iid-random-variables-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/iid-random-variables.html"
+   ],
+   "week": 3,
+   "q": "When are random variables $X_1,X_2,\\ldots$ independent and identically distributed (i.i.d.)?",
+   "a": "When they are mutually independent and all have the same distribution: $\\mathbb{P}(X_1\\in A_1,\\ldots,X_n\\in A_n)=\\prod_{i=1}^{n}\\mathbb{P}(X_i\\in A_i)$ for every $n$ and all sets $A_i$."
+  },
+  {
+   "id": "pt-iid-random-variables-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/iid-random-variables.html"
+   ],
+   "week": 3,
+   "q": "Give random variables that are identically distributed but not independent and identically distributed.",
+   "a": "$X_1=X_2=Z$ with $Z\\sim\\operatorname{Bern}(\\frac{1}{2})$: both are $\\operatorname{Bern}(\\frac{1}{2})$, but $\\mathbb{P}(X_1=1,X_2=0)=0$ rather than $\\frac{1}{4}$."
+  },
+  {
+   "id": "pt-independent-random-variables-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/independent-random-variables.html"
+   ],
+   "week": 3,
+   "q": "If $X$ and $Y$ are independent and both have finite expectations, what is $\\mathbb{E}[XY]$?",
+   "a": "$XY$ also has a finite expectation, and $\\mathbb{E}[XY]=\\mathbb{E}X\\,\\mathbb{E}Y$."
+  },
+  {
+   "id": "pt-independent-random-variables-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/independent-random-variables.html"
+   ],
+   "week": 3,
+   "q": "What does independence of random variables $X$ and $Y$ say about conditional distributions?",
+   "a": "Learning $Y$ does not change the distribution of $X$: the conditional law of $X$ given $Y$ equals the marginal law of $X$, wherever the conditioning denominator is positive."
+  },
+  {
+   "id": "pt-indicator-random-variable-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/indicator-random-variable.html"
+   ],
+   "week": 3,
+   "q": "Write the indicator $\\indicator_{A\\cup B}$ of a union in terms of $\\indicator_A$ and $\\indicator_B$.",
+   "a": "$\\indicator_{A\\cup B}=\\indicator_A+\\indicator_B-\\indicator_A\\indicator_B$, using $\\indicator_{A\\cap B}=\\indicator_A\\indicator_B$: the indicator form of inclusion–exclusion."
+  },
+  {
+   "id": "pt-indicator-random-variable-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/indicator-random-variable.html"
+   ],
+   "week": 3,
+   "q": "How do indicators count how many of the events $A_1,\\ldots,A_n$ occur, and does this need independence?",
+   "a": "The count is $\\indicator_{A_1}+\\cdots+\\indicator_{A_n}$. No independence is needed: it holds for dependent events too."
+  },
+  {
+   "id": "pt-mixture-distribution-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/mixture-distribution.html"
+   ],
+   "week": 3,
+   "q": "Describe how to draw $X$ from a mixture distribution with a random group index $Z$, and give $\\mathbb{P}(X\\in B)$.",
+   "a": "First pick the group $Z=i$ at random, then draw $X$ from that group's distribution. By the law of total probability,\n\n$$\n\\mathbb{P}(X\\in B)=\\sum_{i\\colon\\mathbb{P}(Z=i)>0}\\mathbb{P}(Z=i)\\,\\mathbb{P}(X\\in B\\mid Z=i).\n$$"
+  },
+  {
+   "id": "pt-mixture-distribution-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/mixture-distribution.html"
+   ],
+   "week": 3,
+   "q": "A coin is fair with probability $\\frac{1}{2}$ and two-headed with probability $\\frac{1}{2}$. What is the probability of heads on one toss?",
+   "a": "Mix the two groups: $\\frac{1}{2}\\cdot\\frac{1}{2}+\\frac{1}{2}\\cdot 1=\\frac{3}{4}$."
+  },
+  {
+   "id": "pt-mixture-distribution-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/mixture-distribution.html"
+   ],
+   "week": 3,
+   "q": "How does a mixture of two groups differ from the sum of one value from each group?",
+   "a": "A mixture takes the value of one randomly chosen group; a sum adds a value from each. Groups around $-1.5$ and $1.5$ give a mixture near $\\pm 1.5$, but sums near $0$."
+  },
+  {
+   "id": "pt-negative-binomial-distribution-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/negative-binomial-distribution.html"
+   ],
+   "week": 3,
+   "q": "In the trial-count convention, what does a negative binomial random variable $X$ with parameters $r$ and $p$ count, and what is its probability mass function?",
+   "a": "The trial on which the $r$th success occurs in independent trials with success probability $p$:\n\n$$\n\\mathbb{P}(X=k)=\\binom{k-1}{r-1}p^r(1-p)^{k-r},\\qquad k=r,r+1,\\ldots.\n$$"
+  },
+  {
+   "id": "pt-negative-binomial-distribution-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/negative-binomial-distribution.html"
+   ],
+   "week": 3,
+   "q": "Why does the negative binomial probability $\\mathbb{P}(X=k)$ for the trial of the $r$th success contain $\\binom{k-1}{r-1}$ rather than $\\binom{k}{r}$?",
+   "a": "Trial $k$ itself must be the $r$th success. Only the other $r-1$ successes can be placed freely among the first $k-1$ trials."
+  },
+  {
+   "id": "pt-negative-binomial-distribution-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/negative-binomial-distribution.html"
+   ],
+   "week": 3,
+   "q": "How is the negative binomial distribution (trial of the $r$th success in independent trials with success probability $p$) related to the first success distribution, and what is its mean?",
+   "a": "For $r=1$ it is the first success distribution $\\operatorname{FS}(p)$, with mean $1/p$. In general the mean is $r/p$."
+  },
+  {
+   "id": "pt-probability-mass-function-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/probability-mass-function.html"
+   ],
+   "week": 3,
+   "q": "How is the cumulative distribution function $F_X$ of a discrete random variable obtained from its probability mass function $p_X$?",
+   "a": "By summing the masses up to the threshold: $F_X(t)=\\sum_{x\\leq t}p_X(x)$."
+  },
+  {
+   "id": "pt-probability-mass-function-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/probability-mass-function.html"
+   ],
+   "week": 3,
+   "q": "Why do the masses $p_X(x)=\\mathbb{P}(X=x)$ of a discrete random variable add up to $1$?",
+   "a": "The events $\\{X=x\\}$ for different values $x$ are disjoint and together make up the whole sample space, so additivity gives total probability $1$."
+  },
+  {
+   "id": "pt-random-variable-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/random-variable.html"
+   ],
+   "week": 3,
+   "q": "What is a random variable on a sample space $S$?",
+   "a": "A function $X\\colon S\\to\\mathbb{R}$ assigning a number to each outcome, such that $\\{\\omega\\in S\\colon X(\\omega)\\leq x\\}$ is an event for every $x\\in\\mathbb{R}$."
+  },
+  {
+   "id": "pt-random-variable-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/random-variable.html"
+   ],
+   "week": 3,
+   "q": "A random variable $X$ is a fixed function on the sample space. Where does its randomness lie?",
+   "a": "In which outcome $\\omega$ occurs. Once $\\omega$ is known, $X(\\omega)$ is an ordinary number."
+  },
+  {
+   "id": "pt-random-variable-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/random-variable.html"
+   ],
+   "week": 3,
+   "q": "On a finite sample space in which every subset is an event, which functions $S\\to\\mathbb{R}$ are random variables?",
+   "a": "All of them: the condition that $\\{X\\leq x\\}$ is an event for every $x$ holds automatically."
+  },
+  {
+   "id": "pt-support-of-a-random-variable-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/support-of-a-random-variable.html"
+   ],
+   "week": 3,
+   "q": "Define the topological support of a random variable $X$.",
+   "a": "$$\n\\operatorname{supp}(X)=\\{x\\colon \\mathbb{P}(|X-x|<\\varepsilon)>0\\text{ for every }\\varepsilon>0\\},\n$$\n\nthe points $x$ for which every interval $(x-\\varepsilon,x+\\varepsilon)$ has positive probability."
+  },
+  {
+   "id": "pt-support-of-a-random-variable-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/support-of-a-random-variable.html"
+   ],
+   "week": 3,
+   "q": "For $X\\sim\\operatorname{Unif}(0,1)$, compare the positive-density region with the topological support.",
+   "a": "The density is positive on $(0,1)$, but the topological support is $[0,1]$: every interval around $0$ or $1$ has positive probability."
+  },
+  {
+   "id": "pt-conditional-expectation-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/conditional-expectation.html"
+   ],
+   "week": 5,
+   "q": "Express $\\mathbb{E}[Y\\mid A]$, for an event $A$ with $\\mathbb{P}(A)>0$, using the indicator $\\indicator_A$. What is the common slip?",
+   "a": "$\\mathbb{E}[Y\\mid A]=\\mathbb{E}[Y\\indicator_A]/\\mathbb{P}(A)$. The slip is to stop at $\\mathbb{E}[Y\\indicator_A]$, which averages over all outcomes with $Y$ set to $0$ outside $A$; dividing by $\\mathbb{P}(A)$ renormalizes."
+  },
+  {
+   "id": "pt-conditional-expectation-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/conditional-expectation.html"
+   ],
+   "week": 5,
+   "q": "For an event $A$ with $0<\\mathbb{P}(A)<1$, how do $\\mathbb{E}[Y\\mid A]$ and $\\mathbb{E}[Y\\mid A^c]$ combine to give $\\mathbb{E}[Y]$?",
+   "a": "$\\mathbb{E}[Y]=\\mathbb{P}(A)\\,\\mathbb{E}[Y\\mid A]+\\mathbb{P}(A^c)\\,\\mathbb{E}[Y\\mid A^c]$: the expectation version of the law of total probability."
+  },
+  {
+   "id": "pt-conditional-variance-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/conditional-variance.html"
+   ],
+   "week": 5,
+   "q": "Define the conditional variance $\\operatorname{Var}(X\\mid B)$ of $X$ given an event $B$ with $\\mathbb{P}(B)>0$.",
+   "a": "$\\operatorname{Var}(X\\mid B)=\\mathbb{E}[(X-\\mathbb{E}[X\\mid B])^2\\mid B]$: the variance under the conditional probabilities given $B$, centred at the conditional mean, not at $\\mathbb{E}[X]$."
+  },
+  {
+   "id": "pt-conditional-variance-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/conditional-variance.html"
+   ],
+   "week": 5,
+   "q": "Give the shortcut formula for the conditional variance $\\operatorname{Var}(X\\mid B)$ given an event $B$ with $\\mathbb{P}(B)>0$.",
+   "a": "$\\operatorname{Var}(X\\mid B)=\\mathbb{E}[X^2\\mid B]-(\\mathbb{E}[X\\mid B])^2$: conditioning gives a new probability model, so every variance rule holds after conditioning."
+  },
+  {
+   "id": "pt-conditional-variance-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/conditional-variance.html"
+   ],
+   "week": 5,
+   "q": "Give an example where conditioning on an event increases the variance.",
+   "a": "$X$ takes $1,2,3,4$ with probabilities $0.1,0.2,0.3,0.4$, so $\\operatorname{Var}(X)=1$; given $X\\in\\{1,4\\}$ the variance is $1.44$. Only averaged over the events of a partition do conditional variances not exceed $\\operatorname{Var}(X)$."
+  },
+  {
+   "id": "pt-expectation-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/expectation.html"
+   ],
+   "week": 5,
+   "q": "When does a random variable $X$ have a finite expectation?",
+   "a": "When $\\mathbb{E}|X|<\\infty$: $\\sum_x|x|\\,p_X(x)<\\infty$ for discrete $X$, or $\\int_{\\mathbb{R}}|x|\\,f_X(x)\\,\\mathrm{d}x<\\infty$ when $X$ has a density $f_X$."
+  },
+  {
+   "id": "pt-expectation-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/expectation.html"
+   ],
+   "week": 5,
+   "q": "For a nonnegative random variable $X$, express $\\mathbb{E}X$ through the tail probabilities $\\mathbb{P}(X>t)$.",
+   "a": "$$\n\\mathbb{E}X=\\int_0^{\\infty}\\mathbb{P}(X>t)\\,\\mathrm{d}t,\n$$\n\npossibly $+\\infty$."
+  },
+  {
+   "id": "pt-fundamental-bridge-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/fundamental-bridge.html",
+    "Year-1/1b-Probability-Theory-for-EOR/linearity-of-expectation.html"
+   ],
+   "week": 5,
+   "q": "$n$ letters are put into $n$ addressed envelopes, one letter per envelope, with all arrangements equally likely. What is the expected number of letters in their own envelope, and why?",
+   "a": "$1$ for every $n$. Letter $i$ is in its own envelope with probability $\\frac{1}{n}$, which is the expectation of its indicator (fundamental bridge); by linearity the expected count is $n\\cdot\\frac{1}{n}=1$, although these events are dependent."
+  },
+  {
+   "id": "pt-lotus-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/lotus.html"
+   ],
+   "week": 5,
+   "q": "What does the law of the unconscious statistician (LOTUS) let you skip when computing $\\mathbb{E}[g(X)]$?",
+   "a": "Finding the distribution of $g(X)$: apply $g$ to each value of $X$ and weight by the original distribution of $X$."
+  },
+  {
+   "id": "pt-lotus-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/lotus.html"
+   ],
+   "week": 5,
+   "q": "Which choice of $g$ in the law of the unconscious statistician (LOTUS) turns $\\mathbb{E}[g(X)]$ into $\\mathbb{P}(X\\in A)$?",
+   "a": "The indicator $g(x)=\\indicator_{\\{x\\in A\\}}$: then $\\mathbb{E}[g(X)]=\\mathbb{P}(X\\in A)$, computed as a sum or an integral."
+  },
+  {
+   "id": "pt-monotonicity-of-expectation-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/monotonicity-of-expectation.html"
+   ],
+   "week": 5,
+   "q": "State monotonicity of expectation.",
+   "a": "If $X$ and $Y$ have finite expectations and $X\\leq Y$ almost surely, that is $\\mathbb{P}(X\\leq Y)=1$, then $\\mathbb{E}[X]\\leq\\mathbb{E}[Y]$."
+  },
+  {
+   "id": "pt-monotonicity-of-expectation-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/monotonicity-of-expectation.html"
+   ],
+   "week": 5,
+   "q": "Give a die example showing that $\\mathbb{E}[X]\\leq\\mathbb{E}[Y]$ does not imply $X\\leq Y$.",
+   "a": "For a fair die roll $X$ and $Y=7-X$, the means are equal, yet $X>Y$ whenever $X\\geq 4$."
+  },
+  {
+   "id": "pt-monotonicity-of-expectation-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/monotonicity-of-expectation.html"
+   ],
+   "week": 5,
+   "q": "For $X\\geq 0$ and a constant $c>0$, which bound on $\\mathbb{P}(X\\geq c)$ does monotonicity of expectation give, and how?",
+   "a": "$c\\,\\mathbb{P}(X\\geq c)\\leq\\mathbb{E}[X]$: take expectations in $c\\,\\indicator_{\\{X\\geq c\\}}\\leq X$ and use the fundamental bridge."
+  },
+  {
+   "id": "pt-poisson-distribution-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/poisson-distribution.html"
+   ],
+   "week": 5,
+   "q": "Which binomial distributions does $\\operatorname{Pois}(\\lambda)$ approximate, and what kind of counts does that make it suited for?",
+   "a": "$\\operatorname{Bin}(n,\\lambda/n)$ for large $n$: many trials, each with a small success probability. So it fits counts of rare events among many independent opportunities."
+  },
+  {
+   "id": "pt-poisson-distribution-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/poisson-distribution.html"
+   ],
+   "week": 5,
+   "q": "For $X\\sim\\operatorname{Pois}(\\lambda)$ and an integer $k\\geq 1$, what is $\\mathbb{P}(X=k)/\\mathbb{P}(X=k-1)$, and what does it say about the shape?",
+   "a": "$\\lambda/k$. The bars increase while $k<\\lambda$ and decrease once $k>\\lambda$; for integer $\\lambda$ the bars at $\\lambda-1$ and $\\lambda$ are equal."
+  },
+  {
+   "id": "pt-sum-of-independent-random-variables-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/sum-of-independent-random-variables.html"
+   ],
+   "week": 5,
+   "q": "For independent discrete random variables $X$ and $Y$, how do you compute $\\mathbb{P}(X+Y=s)$?",
+   "a": "Add over all ways to reach $s$; independence turns each joint probability into a product:\n\n$$\n\\mathbb{P}(X+Y=s)=\\sum_x\\mathbb{P}(X=x)\\,\\mathbb{P}(Y=s-x).\n$$\n\nThis is the convolution."
+  },
+  {
+   "id": "pt-sum-of-independent-random-variables-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/sum-of-independent-random-variables.html"
+   ],
+   "week": 5,
+   "q": "Why do the distributions of $X$ and $Y$ alone not determine the distribution of $X+Y$ without independence? Use a fair die $X$.",
+   "a": "$7-X$ and $X$ are both fair dice, yet $X+(7-X)=7$ always, while $X+X$ takes only even values: the dependence matters."
+  },
+  {
+   "id": "pt-sum-of-independent-random-variables-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/sum-of-independent-random-variables.html"
+   ],
+   "week": 5,
+   "q": "Why is the sum of independent $X\\sim\\operatorname{Bin}(2,0.5)$ and $Y\\sim\\operatorname{Bin}(2,0.3)$ not binomial?",
+   "a": "The only candidate with the right values and mean is $\\operatorname{Bin}(4,0.4)$, but $\\mathbb{P}(X+Y=0)=0.5^2\\cdot 0.7^2=0.1225\\neq 0.6^4$. Independent binomials add to a binomial only with the same $p$."
+  },
+  {
+   "id": "pt-sum-of-independent-random-variables-4",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/sum-of-independent-random-variables.html",
+    "Year-1/1b-Probability-Theory-for-EOR/negative-binomial-distribution.html"
+   ],
+   "week": 5,
+   "q": "What is the distribution of the sum of $r$ independent first success waiting times $T_i\\sim\\operatorname{FS}(p)$?",
+   "a": "Negative binomial with parameters $r$ and $p$: the number of trials needed for the $r$th success."
+  },
+  {
+   "id": "pt-variance-and-standard-deviation-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/variance-and-standard-deviation.html"
+   ],
+   "week": 5,
+   "q": "Why does adding a constant $a$ to $X$ not change its variance?",
+   "a": "Variance is centred at the mean: $a+X$ has mean $a+\\mathbb{E}X$, so every deviation from the mean is unchanged and $\\operatorname{Var}(a+X)=\\operatorname{Var}(X)$."
+  },
+  {
+   "id": "pt-variance-and-standard-deviation-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/variance-and-standard-deviation.html"
+   ],
+   "week": 5,
+   "q": "When is $\\operatorname{Var}(X)=0$?",
+   "a": "Exactly when $X$ is almost surely constant: $\\mathbb{P}(X=\\mathbb{E}X)=1$."
+  },
+  {
+   "id": "pt-absolutely-continuous-distribution-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/absolutely-continuous-distribution.html"
+   ],
+   "week": 6,
+   "q": "When is the distribution of a real random variable $X$ absolutely continuous?",
+   "a": "When there is a nonnegative integrable density $f_X$ with $\\int_{-\\infty}^{\\infty}f_X(t)\\,\\mathrm{d}t=1$ and\n\n$$\nF_X(x)=\\int_{-\\infty}^{x}f_X(t)\\,\\mathrm{d}t\\quad\\text{for all }x,\n$$\n\nwhere $F_X$ is the cumulative distribution function."
+  },
+  {
+   "id": "pt-absolutely-continuous-distribution-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/absolutely-continuous-distribution.html"
+   ],
+   "week": 6,
+   "q": "How are “has a density” and “has a continuous cumulative distribution function” related?",
+   "a": "A density gives a continuous cumulative distribution function, but not conversely: some continuous cumulative distribution functions have no density."
+  },
+  {
+   "id": "pt-continuous-random-variable-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/continuous-random-variable.html"
+   ],
+   "week": 6,
+   "q": "Every single value of a continuous random variable $X$ has probability $0$. Why does that not make every value impossible?",
+   "a": "In each run $X$ takes some value, although that value had probability $0$: probability zero does not mean impossible."
+  },
+  {
+   "id": "pt-continuous-random-variable-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/continuous-random-variable.html"
+   ],
+   "week": 6,
+   "q": "For a continuous random variable $X$ with density $f_X$, why is $\\mathbb{P}(a<X<b)=\\mathbb{P}(a\\leq X\\leq b)$?",
+   "a": "Every single value has probability zero, $\\mathbb{P}(X=c)=\\int_c^c f_X(x)\\,\\mathrm{d}x=0$, so including the endpoints adds nothing."
+  },
+  {
+   "id": "pt-exponential-distribution-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/exponential-distribution.html"
+   ],
+   "week": 6,
+   "q": "For $X\\sim\\operatorname{Exp}(\\lambda)$, what are $\\mathbb{P}(X>x)$ and the cumulative distribution function for $x\\geq 0$?",
+   "a": "$\\mathbb{P}(X>x)=\\mathrm{e}^{-\\lambda x}$ and $F_X(x)=1-\\mathrm{e}^{-\\lambda x}$."
+  },
+  {
+   "id": "pt-exponential-distribution-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/exponential-distribution.html"
+   ],
+   "week": 6,
+   "q": "A waiting time is $X\\sim\\operatorname{Exp}(\\lambda)$ in hours. What is the distribution of the same wait in minutes, $Y=60X$?",
+   "a": "$\\mathbb{P}(Y>t)=\\mathbb{P}(X>t/60)=\\mathrm{e}^{-(\\lambda/60)t}$, so $Y\\sim\\operatorname{Exp}(\\lambda/60)$: a rate of $6$ per hour is $\\frac{1}{10}$ per minute."
+  },
+  {
+   "id": "pt-folded-normal-distribution-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/folded-normal-distribution.html"
+   ],
+   "week": 6,
+   "q": "What is a folded normal random variable?",
+   "a": "$X=|Y|$ for a normally distributed $Y$: negative values are reflected to the positive side, so $X\\geq 0$."
+  },
+  {
+   "id": "pt-folded-normal-distribution-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/folded-normal-distribution.html"
+   ],
+   "week": 6,
+   "q": "If $Y\\sim\\mathcal{N}(0,\\sigma^2)$ has density $f_Y$, what is the density of $X=|Y|$, and what is this distribution called?",
+   "a": "The half-normal distribution, with density $2f_Y(x)$ for $x\\geq 0$ (and $0$ for $x<0$): the mass near $x$ and near $-x$ is combined."
+  },
+  {
+   "id": "pt-memoryless-property-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/memoryless-property.html"
+   ],
+   "week": 6,
+   "q": "For a nonnegative waiting time $T$ with $\\mathbb{P}(T>s)>0$ for every $s\\geq 0$, write the memoryless property without conditional probabilities, and explain why this is equivalent.",
+   "a": "$\\mathbb{P}(T>s+t)=\\mathbb{P}(T>s)\\,\\mathbb{P}(T>t)$ for all $s,t\\geq 0$. Since $\\{T>s+t\\}\\subseteq\\{T>s\\}$, $\\mathbb{P}(T>s+t\\mid T>s)=\\mathbb{P}(T>s+t)/\\mathbb{P}(T>s)$."
+  },
+  {
+   "id": "pt-memoryless-property-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/memoryless-property.html"
+   ],
+   "week": 6,
+   "q": "Show that $T\\sim\\operatorname{Unif}(0,1)$ is not memoryless.",
+   "a": "$\\mathbb{P}(T>0.75\\mid T>0.5)=\\frac{0.25}{0.5}=0.5$, but $\\mathbb{P}(T>0.25)=0.75$: having waited makes the end nearer."
+  },
+  {
+   "id": "pt-normal-distribution-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/normal-distribution.html"
+   ],
+   "week": 6,
+   "q": "What is the density of $X\\sim\\mathcal{N}(\\mu,\\sigma^2)$?",
+   "a": "$$\nf_X(x)=\\frac{1}{\\sigma\\sqrt{2\\pi}}\\exp\\left(-\\frac{(x-\\mu)^2}{2\\sigma^2}\\right),\\qquad x\\in\\mathbb{R}.\n$$"
+  },
+  {
+   "id": "pt-normal-distribution-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/normal-distribution.html"
+   ],
+   "week": 6,
+   "q": "For $X\\sim\\mathcal{N}(\\mu,\\sigma^2)$, roughly how much probability lies within $\\mu\\pm\\sigma$ and within $\\mu\\pm 2\\sigma$?",
+   "a": "About $68\\%$ within $\\mu\\pm\\sigma$ and about $95\\%$ within $\\mu\\pm 2\\sigma$."
+  },
+  {
+   "id": "pt-normal-distribution-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/normal-distribution.html"
+   ],
+   "week": 6,
+   "q": "What is the distribution of a sum of independent normal random variables?",
+   "a": "Normal again, with mean the sum of the means and variance the sum of the variances (a normal distribution is determined by its mean and variance)."
+  },
+  {
+   "id": "pt-order-statistic-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/order-statistic.html"
+   ],
+   "week": 6,
+   "q": "$X_1,\\ldots,X_n$ are independent with common cumulative distribution function $F$. What are $\\mathbb{P}(X_{(n)}\\leq x)$ for the maximum and $\\mathbb{P}(X_{(1)}>x)$ for the minimum?",
+   "a": "$\\mathbb{P}(X_{(n)}\\leq x)=F(x)^n$, since the maximum is at most $x$ exactly when every observation is; $\\mathbb{P}(X_{(1)}>x)=(1-F(x))^n$, since the minimum exceeds $x$ exactly when every observation does."
+  },
+  {
+   "id": "pt-order-statistic-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/order-statistic.html"
+   ],
+   "week": 6,
+   "q": "$X_1,\\ldots,X_n$ are independent and identically distributed with cumulative distribution function $F$. How do you find $\\mathbb{P}(X_{(k)}\\leq x)$ for the $k$th smallest value?",
+   "a": "$X_{(k)}\\leq x$ means that at least $k$ of the $n$ observations are at most $x$. That number is $\\operatorname{Bin}(n,F(x))$, so add its probabilities for $k,\\ldots,n$."
+  },
+  {
+   "id": "pt-order-statistic-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/order-statistic.html"
+   ],
+   "week": 6,
+   "q": "$X_1,\\ldots,X_n$ ($n\\geq 2$) are independent and identically distributed and not constant. Why are the order statistics $X_{(1)},\\ldots,X_{(n)}$ not independent and identically distributed?",
+   "a": "They are ordered, $X_{(1)}\\leq X_{(2)}\\leq\\cdots$, which makes them dependent and gives them different marginal distributions (the minimum tends to be small, the maximum large)."
+  },
+  {
+   "id": "pt-point-mass-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/point-mass.html"
+   ],
+   "week": 6,
+   "q": "When does a distribution have a point mass (atom) at $a$, and how does it show on the cumulative distribution function $F_X$?",
+   "a": "When $p_a=\\mathbb{P}(X=a)>0$. Then $F_X$ jumps at $a$ by $p_a=F_X(a)-F_X(a^-)$, where $F_X(a^-)=\\mathbb{P}(X<a)$ is the left limit."
+  },
+  {
+   "id": "pt-point-mass-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/point-mass.html"
+   ],
+   "week": 6,
+   "q": "$X=0$ with probability $0.3$ and otherwise $X\\sim\\operatorname{Unif}(0,1)$. What are $F_X(0^-)$ and $F_X(0)$?",
+   "a": "$F_X(0^-)=0$ and $F_X(0)=0.3$: a point mass $0.3$ at zero, with the remaining $0.7$ spread over $(0,1)$ by a density."
+  },
+  {
+   "id": "pt-probability-density-function-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/probability-density-function.html"
+   ],
+   "week": 6,
+   "q": "A density $f_X$ can exceed $1$, as $\\operatorname{Unif}(0,\\frac{1}{2})$ with height $2$ shows. How should the height $f_X(x)$ be read?",
+   "a": "As probability per unit length, not a probability: where $f_X$ is continuous, $\\mathbb{P}(x<X\\leq x+h)\\approx f_X(x)\\,h$ for small $h$. Only areas are probabilities."
+  },
+  {
+   "id": "pt-probability-density-function-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/probability-density-function.html"
+   ],
+   "week": 6,
+   "q": "Why do two densities that agree except at finitely many points describe the same distribution?",
+   "a": "Changing a density on a set of zero length changes no integral, hence no probability: densities are determined only almost everywhere."
+  },
+  {
+   "id": "pt-quantile-function-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/quantile-function.html"
+   ],
+   "week": 6,
+   "q": "How does the generalized inverse $F^{-1}(u)=\\inf\\{x\\colon F(x)\\geq u\\}$ of a cumulative distribution function $F$ handle a jump over the level $u$, and a flat part at height $u$?",
+   "a": "A jump over $u$: $F^{-1}(u)$ is the location of the jump. A flat part with $F(x)=u$ on an interval: the infimum picks the left end of that interval."
+  },
+  {
+   "id": "pt-quantile-function-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/quantile-function.html"
+   ],
+   "week": 6,
+   "q": "$X$ has a continuous, strictly increasing cumulative distribution function and quantile function $Q_X$. What is the quantile function of $-X$?",
+   "a": "$Q_{-X}(u)=-Q_X(1-u)$, since a decreasing map reverses the levels. So the $95\\%$ quantile of $-X$ is $-Q_X(0.05)$, not $-Q_X(0.95)$."
+  },
+  {
+   "id": "pt-random-interval-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/random-interval.html"
+   ],
+   "week": 6,
+   "q": "For a random interval $[A,B]$ with $A\\leq B$ and a fixed number $\\theta$, express the coverage probability $\\mathbb{P}(A\\leq\\theta\\leq B)$ through the two ways of missing $\\theta$.",
+   "a": "$\\mathbb{P}(A\\leq\\theta\\leq B)=1-\\mathbb{P}(A>\\theta)-\\mathbb{P}(B<\\theta)$: the interval misses $\\theta$ by lying entirely to its right or entirely to its left, and these are disjoint."
+  },
+  {
+   "id": "pt-random-interval-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/random-interval.html"
+   ],
+   "week": 6,
+   "q": "A random interval $[A,B]$ covers a fixed $\\theta$ with probability $0.95$. After one run, what is the probability that the observed interval contains $\\theta$?",
+   "a": "It is no longer a probability question: the observed interval is fixed and either contains the fixed $\\theta$ or not. The $0.95$ describes the procedure before the run."
+  },
+  {
+   "id": "pt-rayleigh-distribution-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/rayleigh-distribution.html"
+   ],
+   "week": 6,
+   "q": "Where does the Rayleigh distribution with parameter $\\sigma$ arise?",
+   "a": "As the distance $\\sqrt{Y_1^2+Y_2^2}$ from the origin of a random point whose coordinates $Y_1,Y_2$ are independent $\\mathcal{N}(0,\\sigma^2)$. So $\\sigma$ is the standard deviation of each coordinate, not of the distance."
+  },
+  {
+   "id": "pt-rayleigh-distribution-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/rayleigh-distribution.html"
+   ],
+   "week": 6,
+   "q": "For $X$ Rayleigh with parameter $\\sigma$, what is $\\mathbb{P}(X>x)$ for $x\\geq 0$?",
+   "a": "$$\n\\mathbb{P}(X>x)=\\exp\\left(-\\frac{x^2}{2\\sigma^2}\\right).\n$$"
+  },
+  {
+   "id": "pt-rayleigh-distribution-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/rayleigh-distribution.html"
+   ],
+   "week": 6,
+   "q": "Where is the peak (mode) of the Rayleigh density with parameter $\\sigma$, and where is the mean?",
+   "a": "The mode is at $x=\\sigma$; the mean $\\sigma\\sqrt{\\pi/2}\\approx 1.25\\sigma$ lies to its right, because the right side of the density is longer."
+  },
+  {
+   "id": "pt-standardization-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/standardization.html"
+   ],
+   "week": 6,
+   "q": "Define the standardization $Z$ of a random variable $X$ with mean $\\mu$ and standard deviation $\\sigma>0$, and give its mean and variance.",
+   "a": "$Z=\\frac{X-\\mu}{\\sigma}$, with $\\mathbb{E}[Z]=0$ and $\\operatorname{Var}(Z)=1$: it measures the distance from the mean in units of $\\sigma$."
+  },
+  {
+   "id": "pt-standardization-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/standardization.html"
+   ],
+   "week": 6,
+   "q": "What does standardizing a random variable change about its distribution, and what does it leave unchanged?",
+   "a": "It removes location and scale (mean $0$, variance $1$) but keeps the shape. So the result is standard normal only if $X$ was normal."
+  },
+  {
+   "id": "pt-transformation-of-a-continuous-random-variable-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/transformation-of-a-continuous-random-variable.html"
+   ],
+   "week": 6,
+   "q": "$X$ has density $f_X$ and $Y=a+bX$ with $b\\neq 0$. What is the density of $Y$?",
+   "a": "$$\nf_Y(y)=\\frac{1}{|b|}\\,f_X\\!\\left(\\frac{y-a}{b}\\right).\n$$"
+  },
+  {
+   "id": "pt-transformation-of-a-continuous-random-variable-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/transformation-of-a-continuous-random-variable.html"
+   ],
+   "week": 6,
+   "q": "$X$ has density $f_X$ and $Y=g(X)$ with $g$ strictly monotone and differentiable. In the change-of-variables formula $f_Y(y)=f_X(g^{-1}(y))\\left|\\frac{\\mathrm{d}}{\\mathrm{d}y}g^{-1}(y)\\right|$, where does the absolute value come from?",
+   "a": "From the decreasing case. Then $\\{g(X)\\leq y\\}=\\{X\\geq g^{-1}(y)\\}$, so the cumulative distribution functions satisfy $F_Y(y)=1-F_X(g^{-1}(y))$, and differentiating gives a minus sign times the negative derivative of $g^{-1}$."
+  },
+  {
+   "id": "pt-uniform-distribution-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/uniform-distribution.html"
+   ],
+   "week": 6,
+   "q": "$X\\sim\\operatorname{Unif}(a,b)$ and $a\\leq c<d\\leq b$. What is the distribution of $X$ given $c<X<d$? Use it for $\\mathbb{P}(X>8\\mid X>6)$ with $X\\sim\\operatorname{Unif}(0,12)$.",
+   "a": "$\\operatorname{Unif}(c,d)$: conditioning on a subinterval keeps it uniform. So $\\mathbb{P}(X>8\\mid X>6)=\\frac{4}{6}=\\frac{2}{3}$."
+  },
+  {
+   "id": "pt-uniform-distribution-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/uniform-distribution.html"
+   ],
+   "week": 6,
+   "q": "How do you turn $U\\sim\\operatorname{Unif}(0,1)$ into a $\\operatorname{Unif}(a,b)$ random variable?",
+   "a": "Take $a+(b-a)U$."
+  },
+  {
+   "id": "pt-universality-of-the-uniform-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/universality-of-the-uniform.html"
+   ],
+   "week": 6,
+   "q": "Let $F$ be a cumulative distribution function with generalized inverse $Q(u)=\\inf\\{x\\colon F(x)\\geq u\\}$ and $U\\sim\\operatorname{Unif}(0,1)$. Why does $Q(U)$ have cumulative distribution function $F$?",
+   "a": "For $0<u<1$, $Q(u)\\leq x$ exactly when $u\\leq F(x)$, so $\\mathbb{P}(Q(U)\\leq x)=\\mathbb{P}(U\\leq F(x))=F(x)$."
+  },
+  {
+   "id": "pt-universality-of-the-uniform-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/universality-of-the-uniform.html"
+   ],
+   "week": 6,
+   "q": "If $X$ has cumulative distribution function $F$, what is the distribution of $F(X)$, and when does this fail?",
+   "a": "If $F$ is continuous, $F(X)\\sim\\operatorname{Unif}(0,1)$ (the probability integral transform). It fails when $F$ has jumps, since $F(X)$ then takes some values with positive probability."
+  },
+  {
+   "id": "pt-arrival-rate-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/arrival-rate.html"
+   ],
+   "week": 7,
+   "q": "What is the arrival rate $\\lambda$ of a Poisson process $\\{N_t\\colon t\\geq 0\\}$?",
+   "a": "The parameter $\\lambda>0$ with $\\mathbb{E}[N_t]=\\lambda t$: the expected number of arrivals per unit of time."
+  },
+  {
+   "id": "pt-arrival-rate-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/arrival-rate.html"
+   ],
+   "week": 7,
+   "q": "Why can an arrival rate exceed $1$, and how does its value depend on the time unit?",
+   "a": "It is a rate, not a probability. Its value depends on the time unit: $12$ per hour is $0.2$ per minute."
+  },
+  {
+   "id": "pt-arrival-rate-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/arrival-rate.html"
+   ],
+   "week": 7,
+   "q": "Customers arrive through two doors as independent Poisson processes with rates $\\lambda_1$ and $\\lambda_2$. What is the total arrival rate?",
+   "a": "$\\lambda_1+\\lambda_2$: rates of independent Poisson arrival streams add."
+  },
+  {
+   "id": "pt-arrival-rate-4",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/arrival-rate.html",
+    "Year-1/1b-Probability-Theory-for-EOR/exponential-distribution.html"
+   ],
+   "week": 7,
+   "q": "In a Poisson process $\\{N_t\\colon t\\geq 0\\}$ with rate $\\lambda$, what is the probability of no arrival in $[0,t]$, and what does it say about the first arrival time?",
+   "a": "$\\mathbb{P}(N_t=0)=\\mathrm{e}^{-\\lambda t}$, since $N_t\\sim\\operatorname{Pois}(\\lambda t)$. This is also the probability that the first arrival comes after $t$, so the first waiting time is $\\operatorname{Exp}(\\lambda)$, with mean $1/\\lambda$."
+  },
+  {
+   "id": "pt-half-life-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/half-life.html"
+   ],
+   "week": 7,
+   "q": "What is a half-life $h$ of a nonnegative lifetime $X$, and which summary measure is it?",
+   "a": "A time $h$ with $\\mathbb{P}(X>h)=\\frac{1}{2}$: half of the lifetimes have ended by $h$. Every half-life is a median of $X$."
+  },
+  {
+   "id": "pt-half-life-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/half-life.html",
+    "Year-1/1b-Probability-Theory-for-EOR/exponential-distribution.html"
+   ],
+   "week": 7,
+   "q": "What is the half-life of $X\\sim\\operatorname{Exp}(\\lambda)$, and how does it compare with the mean lifetime?",
+   "a": "$h=\\ln 2/\\lambda\\approx 0.69/\\lambda$, shorter than the mean $1/\\lambda$: a few very long lifetimes pull the mean up, but not the median."
+  },
+  {
+   "id": "pt-half-life-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/half-life.html"
+   ],
+   "week": 7,
+   "q": "For an exponential lifetime $X$ with half-life $h$, what is $\\mathbb{P}(X>kh)$ for integers $k\\geq 0$, and which property explains the pattern?",
+   "a": "$2^{-k}$: each further $h$ halves the survival probability. This is the memoryless property; for a lifetime that is not exponential, the time from survival probability $\\frac{1}{2}$ to $\\frac{1}{4}$ need not equal $h$."
+  },
+  {
+   "id": "pt-half-life-4",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/half-life.html"
+   ],
+   "week": 7,
+   "q": "Give a lifetime that has a median but no half-life.",
+   "a": "Failing at time $1$ with probability $0.6$ and at time $5$ otherwise gives $\\mathbb{P}(X>t)=0.4$ for $1\\leq t<5$: it jumps from $1$ to $0.4$ and never equals $\\frac{1}{2}$, yet $1$ is the median."
+  },
+  {
+   "id": "pt-lognormal-distribution-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/lognormal-distribution.html"
+   ],
+   "week": 7,
+   "q": "When does $X$ have a lognormal distribution with parameters $\\mu$ and $\\sigma^2$, and what do these parameters describe?",
+   "a": "When $X=\\mathrm{e}^{Y}$ with $Y\\sim\\mathcal{N}(\\mu,\\sigma^2)$. So $\\mu$ and $\\sigma^2$ are the mean and variance of $\\ln X$, not of $X$."
+  },
+  {
+   "id": "pt-lognormal-distribution-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/lognormal-distribution.html"
+   ],
+   "week": 7,
+   "q": "$X=\\mathrm{e}^{Y}$ with $Y\\sim\\mathcal{N}(\\mu,\\sigma^2)$. Express the cumulative distribution function of $X$ through the standard normal cumulative distribution function $\\Phi$.",
+   "a": "For $x>0$, $X\\leq x$ exactly when $Y\\leq\\ln x$, so\n\n$$\nF_X(x)=\\Phi\\left(\\frac{\\ln x-\\mu}{\\sigma}\\right).\n$$"
+  },
+  {
+   "id": "pt-lognormal-distribution-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/lognormal-distribution.html"
+   ],
+   "week": 7,
+   "q": "$X=\\mathrm{e}^{Y}$ with $Y\\sim\\mathcal{N}(\\mu,\\sigma^2)$. What are the median and the mean of $X$, and why do they differ?",
+   "a": "Median $\\mathrm{e}^{\\mu}$, since quantiles carry over through the increasing map $\\exp$. Mean $\\mathrm{e}^{\\mu+\\sigma^2/2}$, larger: expectations do not carry over, and the long right tail pulls the mean up."
+  },
+  {
+   "id": "pt-median-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/median.html"
+   ],
+   "week": 7,
+   "q": "Define a median $m$ of a random variable $X$.",
+   "a": "A real number $m$ with $\\mathbb{P}(X\\leq m)\\geq\\frac{1}{2}$ and $\\mathbb{P}(X\\geq m)\\geq\\frac{1}{2}$."
+  },
+  {
+   "id": "pt-median-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/median.html"
+   ],
+   "week": 7,
+   "q": "Why is a median defined by two inequalities rather than by the equation $F_X(m)=\\frac{1}{2}$, where $F_X$ is the cumulative distribution function?",
+   "a": "The equation can have no solution or many. For $\\operatorname{Bern}(0.3)$, $F_X$ jumps from $0$ to $0.7$ at $0$, yet $0$ is the unique median; for $\\operatorname{Bin}(3,\\frac{1}{2})$, every $m\\in[1,2]$ is a median."
+  },
+  {
+   "id": "pt-median-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/median.html"
+   ],
+   "week": 7,
+   "q": "If $m$ is a median of $Y$ and $g$ is strictly increasing, what is a median of $g(Y)$, and why does the mean not behave this way?",
+   "a": "$g(m)$: a median depends only on the order of the values, which $g$ preserves. The mean depends on how far out the values lie, so in general $\\mathbb{E}[g(Y)]\\neq g(\\mathbb{E}Y)$."
+  },
+  {
+   "id": "pt-minimum-of-independent-exponentials-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/minimum-of-independent-exponentials.html"
+   ],
+   "week": 7,
+   "q": "$X_1,\\ldots,X_n$ are independent with $X_i\\sim\\operatorname{Exp}(\\lambda_i)$. What is the distribution of $\\min(X_1,\\ldots,X_n)$, and why?",
+   "a": "$\\operatorname{Exp}(\\lambda_1+\\cdots+\\lambda_n)$. The minimum exceeds $t$ exactly when every $X_i$ does, so by independence\n\n$$\n\\mathbb{P}(\\min_i X_i>t)=\\prod_{i=1}^{n}\\mathrm{e}^{-\\lambda_it}=\\mathrm{e}^{-(\\lambda_1+\\cdots+\\lambda_n)t}.\n$$"
+  },
+  {
+   "id": "pt-minimum-of-independent-exponentials-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/minimum-of-independent-exponentials.html"
+   ],
+   "week": 7,
+   "q": "Independent exponential clocks have rates $\\lambda_1,\\ldots,\\lambda_n$. With what probability does clock $i$ ring first?",
+   "a": "$\\dfrac{\\lambda_i}{\\lambda_1+\\cdots+\\lambda_n}$: its rate divided by the total rate."
+  },
+  {
+   "id": "pt-minimum-of-independent-exponentials-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/minimum-of-independent-exponentials.html"
+   ],
+   "week": 7,
+   "q": "Why does the result “the minimum of exponentials is exponential with the rates added” need independence?",
+   "a": "Independence factors $\\mathbb{P}(\\text{all }X_i>t)$ into a product. Without it the result can fail: if $X_2=X_1\\sim\\operatorname{Exp}(\\lambda_1)$, the minimum is just $X_1$, with rate $\\lambda_1$, not $2\\lambda_1$."
+  },
+  {
+   "id": "pt-mode-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/mode.html"
+   ],
+   "week": 7,
+   "q": "What is a mode of a random variable $X$?",
+   "a": "A value where the probability mass function (discrete case) or the probability density function (continuous case) attains its maximum: the location of the highest peak."
+  },
+  {
+   "id": "pt-mode-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/mode.html"
+   ],
+   "week": 7,
+   "q": "Give a distribution with several modes, and one whose mode lies at the edge of its support.",
+   "a": "Every face of a fair die is a mode, and the exponential density has its mode at $0$, the smallest possible value."
+  },
+  {
+   "id": "pt-mode-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/mode.html"
+   ],
+   "week": 7,
+   "q": "How do you find the mode of a density? Illustrate with $f(x)=x\\mathrm{e}^{-x}$ for $x\\geq 0$.",
+   "a": "Maximize: look for a stationary point or an endpoint of the support. Here $f'(x)=(1-x)\\mathrm{e}^{-x}=0$ at $x=1$, so the mode is $1$."
+  },
+  {
+   "id": "pt-poisson-process-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/poisson-process.html"
+   ],
+   "week": 7,
+   "q": "When is a counting process $\\{N_t\\colon t\\geq 0\\}$ with $N_0=0$ a Poisson process with rate $\\lambda>0$?",
+   "a": "When it has independent increments (counts in disjoint time intervals are independent) and $N_{t+s}-N_s\\sim\\operatorname{Pois}(\\lambda t)$ for all $s,t\\geq 0$."
+  },
+  {
+   "id": "pt-poisson-process-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/poisson-process.html"
+   ],
+   "week": 7,
+   "q": "What is the distribution of the times between consecutive arrivals in a Poisson process with rate $\\lambda$?",
+   "a": "They are independent and identically distributed $\\operatorname{Exp}(\\lambda)$, with mean $1/\\lambda$."
+  },
+  {
+   "id": "pt-sample-moment-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/sample-moment.html"
+   ],
+   "week": 7,
+   "q": "Define the $k$th sample moment of $X_1,\\ldots,X_n$, and say of which distribution it is a moment.",
+   "a": "$M_k=\\frac{1}{n}\\sum_{j=1}^{n}X_j^k$. It is the $k$th moment of the distribution that puts mass $\\frac{1}{n}$ on each observation."
+  },
+  {
+   "id": "pt-sample-moment-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/sample-moment.html"
+   ],
+   "week": 7,
+   "q": "For data $x_1,\\ldots,x_n$ with mean $\\bar{x}$, how does the second sample moment relate to the average squared deviation?",
+   "a": "$$\n\\frac{1}{n}\\sum_{j=1}^{n}x_j^2-\\bar{x}^2=\\frac{1}{n}\\sum_{j=1}^{n}(x_j-\\bar{x})^2,\n$$\n\nthe data version of $\\operatorname{Var}(X)=\\mathbb{E}[X^2]-(\\mathbb{E}X)^2$."
+  },
+  {
+   "id": "pt-sample-standard-deviation-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/sample-standard-deviation.html"
+   ],
+   "week": 7,
+   "q": "Why report the sample standard deviation $S_n=\\sqrt{S_n^2}$ rather than the sample variance $S_n^2$?",
+   "a": "It measures the spread in the units of the data: delivery times in minutes give a standard deviation in minutes, not in squared minutes."
+  },
+  {
+   "id": "pt-sample-standard-deviation-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/sample-standard-deviation.html"
+   ],
+   "week": 7,
+   "q": "For independent and identically distributed observations with variance $\\sigma^2$, the sample variance has $\\mathbb{E}[S_n^2]=\\sigma^2$. How does $\\mathbb{E}[S_n]$ compare with $\\sigma$, and why?",
+   "a": "$\\mathbb{E}S_n\\leq\\sigma$: a variance is never negative, so $(\\mathbb{E}S_n)^2\\leq\\mathbb{E}[S_n^2]=\\sigma^2$. Equality holds only when $S_n$ is constant, so $S_n$ is on average slightly too small."
+  },
+  {
+   "id": "pt-sample-standard-deviation-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/sample-standard-deviation.html"
+   ],
+   "week": 7,
+   "q": "Data $x_1,\\ldots,x_n$ have sample standard deviation $s$. What is the sample standard deviation of $a+bx_1,\\ldots,a+bx_n$?",
+   "a": "$|b|\\,s$: shifting changes nothing, and scaling multiplies the spread by $|b|$."
+  },
+  {
+   "id": "pt-sample-variance-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/sample-variance.html"
+   ],
+   "week": 7,
+   "q": "Define the sample variance $S_n^2$ of $X_1,\\ldots,X_n$ with $n\\geq 2$ and sample mean $\\bar{X}_n$.",
+   "a": "$$\nS_n^2=\\frac{1}{n-1}\\sum_{j=1}^{n}(X_j-\\bar{X}_n)^2.\n$$"
+  },
+  {
+   "id": "pt-sample-variance-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/sample-variance.html"
+   ],
+   "week": 7,
+   "q": "Why does the sample variance divide by $n-1$ rather than $n$?",
+   "a": "The deviations are measured from $\\bar{X}_n$, computed from the same data and closer to them than the true mean, so the squared deviations are too small on average. Dividing by $n-1$ corrects this exactly: $\\mathbb{E}[S_n^2]=\\sigma^2$ for independent and identically distributed data with variance $\\sigma^2$."
+  },
+  {
+   "id": "pt-sample-variance-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/sample-variance.html"
+   ],
+   "week": 7,
+   "q": "For two observations $x_1,x_2$, what is the sample variance?",
+   "a": "$s^2=\\frac{(x_1-x_2)^2}{2}$."
+  },
+  {
+   "id": "pt-skewness-and-kurtosis-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/skewness-and-kurtosis.html"
+   ],
+   "week": 7,
+   "q": "Define the skewness, kurtosis and excess kurtosis of $X$ with mean $\\mu$ and standard deviation $\\sigma>0$.",
+   "a": "With $Z=(X-\\mu)/\\sigma$: skewness $\\mathbb{E}[Z^3]$, kurtosis $\\mathbb{E}[Z^4]$, and excess kurtosis $\\mathbb{E}[Z^4]-3$."
+  },
+  {
+   "id": "pt-skewness-and-kurtosis-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/skewness-and-kurtosis.html"
+   ],
+   "week": 7,
+   "q": "Why is the excess kurtosis defined as the kurtosis minus $3$, and why must you check conventions?",
+   "a": "A normal distribution has kurtosis $3$, so its excess kurtosis is $0$. Many books call $\\mathbb{E}[Z^4]-3$ itself the kurtosis, so numbers can differ by $3$ between sources."
+  },
+  {
+   "id": "pt-skewness-and-kurtosis-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/skewness-and-kurtosis.html"
+   ],
+   "week": 7,
+   "q": "Give a distribution with skewness $0$ that is not symmetric.",
+   "a": "$X$ with values $-3,-1,2$ and probabilities $0.1,0.5,0.4$ has $\\mathbb{E}X=0$ and $\\mathbb{E}[X^3]=-2.7-0.5+3.2=0$, so skewness $0$, yet it is not symmetric about $0$."
+  },
+  {
+   "id": "pt-standardized-moment-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/standardized-moment.html"
+   ],
+   "week": 7,
+   "q": "Define the $r$th standardized moment of $X$ with mean $\\mu$ and standard deviation $\\sigma>0$.",
+   "a": "$$\n\\mathbb{E}\\left[\\left(\\frac{X-\\mu}{\\sigma}\\right)^r\\right]=\\frac{\\mathbb{E}[(X-\\mu)^r]}{\\sigma^r},\n$$\n\nthe $r$th central moment divided by $\\sigma^r$; it has no units and describes only the shape."
+  },
+  {
+   "id": "pt-standardized-moment-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/standardized-moment.html"
+   ],
+   "week": 7,
+   "q": "Why is the fourth standardized moment always at least $1$, and when is it exactly $1$?",
+   "a": "With $Z=(X-\\mu)/\\sigma$, $\\operatorname{Var}(Z^2)\\geq 0$ gives $\\mathbb{E}[Z^4]\\geq(\\mathbb{E}[Z^2])^2=1$. Equality holds exactly when $X$ takes the two values $\\mu\\pm\\sigma$ with probability $\\frac{1}{2}$ each."
+  },
+  {
+   "id": "pt-standardized-moment-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/standardized-moment.html"
+   ],
+   "week": 7,
+   "q": "How do the standardized moments of $a+bX$ compare with those of $X$, for constants $a$ and $b\\neq 0$?",
+   "a": "For $b>0$ they are the same. For $b<0$ the odd standardized moments change sign and the even ones stay the same."
+  },
+  {
+   "id": "pt-stochastic-process-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/stochastic-process.html"
+   ],
+   "week": 7,
+   "q": "What is a stochastic process?",
+   "a": "A collection of random variables $\\{X_t\\colon t\\in T\\}$, indexed by time or another index set $T$, all defined on one common probability space."
+  },
+  {
+   "id": "pt-stochastic-process-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/stochastic-process.html"
+   ],
+   "week": 7,
+   "q": "For a stochastic process $\\{X_t\\colon t\\in T\\}$, what do you get by fixing the outcome $\\omega$, and by fixing the time $t$?",
+   "a": "Fixing $\\omega$ gives a sample path, the function $t\\mapsto X_t(\\omega)$. Fixing $t$ gives the random variable $X_t$."
+  },
+  {
+   "id": "pt-stochastic-process-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/stochastic-process.html"
+   ],
+   "week": 7,
+   "q": "Why do the distributions of the single variables $X_t$ of a stochastic process not determine probabilities such as $\\mathbb{P}(X_5>0\\text{ and }X_6>0)$?",
+   "a": "Such probabilities also depend on the dependence between different times. That is why all $X_t$ must be defined on one common probability space."
+  },
+  {
+   "id": "pt-summary-measures-of-a-distribution-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/summary-measures-of-a-distribution.html"
+   ],
+   "week": 7,
+   "q": "Compare the mean, the median and the mode as measures of centre.",
+   "a": "The mean is the balance point and reacts to extreme values; the median depends only on the order of the values; the mode marks where values are most concentrated."
+  },
+  {
+   "id": "pt-summary-measures-of-a-distribution-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/summary-measures-of-a-distribution.html"
+   ],
+   "week": 7,
+   "q": "Give two distributions with the same mean and variance but very different shapes.",
+   "a": "$\\operatorname{Unif}(-\\sqrt{3},\\sqrt{3})$ and $\\mathcal{N}(0,1)$: both have mean $0$ and variance $1$, but one is flat on a bounded interval and the other a bell curve. Mean and variance do not determine a distribution."
+  },
+  {
+   "id": "pt-summary-measures-of-a-distribution-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/summary-measures-of-a-distribution.html"
+   ],
+   "week": 7,
+   "q": "Which measure of centre exists for every distribution, and when can the mean fail to exist?",
+   "a": "A median always exists. The mean is undefined when the positive part $\\max(X,0)$ and the negative part $\\max(-X,0)$ both have infinite expectation, which can happen even for a symmetric distribution."
+  },
+  {
+   "id": "pt-symmetric-distribution-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/symmetric-distribution.html"
+   ],
+   "week": 7,
+   "q": "When is the distribution of $X$ symmetric about $a$? Give an equivalent condition with tails.",
+   "a": "When $X-a$ and $a-X$ have the same distribution. Equivalently, $\\mathbb{P}(X\\leq a-t)=\\mathbb{P}(X\\geq a+t)$ for all $t$."
+  },
+  {
+   "id": "pt-symmetric-distribution-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/symmetric-distribution.html"
+   ],
+   "week": 7,
+   "q": "If the distribution of $X$ is symmetric about $a$, what are its median and mean?",
+   "a": "$a$ is a median, and the mean equals $a$ whenever it exists: $\\mathbb{E}[X-a]=\\mathbb{E}[a-X]=-\\mathbb{E}[X-a]$, so $\\mathbb{E}[X-a]=0$."
+  },
+  {
+   "id": "pt-symmetric-distribution-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/symmetric-distribution.html",
+    "Year-1/1b-Probability-Theory-for-EOR/standard-normal-distribution.html"
+   ],
+   "week": 7,
+   "q": "What identity for the standard normal cumulative distribution function $\\Phi$ follows from symmetry about $0$?",
+   "a": "$\\Phi(-z)=1-\\Phi(z)$ for all $z$: the lower tail below $-z$ equals the upper tail above $z$."
+  },
+  {
+   "id": "pt-symmetry-of-iid-continuous-random-variables-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/symmetry-of-iid-continuous-random-variables.html"
+   ],
+   "week": 7,
+   "q": "$X_1,\\ldots,X_n$ ($n\\geq 2$) are independent and identically distributed continuous random variables. What is the probability of any particular ordering, such as $X_3<X_1<\\cdots$?",
+   "a": "$\\frac{1}{n!}$. Ties have probability $0$, and swapping labels changes no probability, so all $n!$ strict orderings are equally likely."
+  },
+  {
+   "id": "pt-symmetry-of-iid-continuous-random-variables-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/symmetry-of-iid-continuous-random-variables.html"
+   ],
+   "week": 7,
+   "q": "For independent and identically distributed continuous $X_1,X_2,\\ldots$, what is the expected number of records (values larger than all earlier ones) among the first $n$?",
+   "a": "$X_j$ is a record with probability $\\frac{1}{j}$, so by linearity the expectation is $1+\\frac{1}{2}+\\cdots+\\frac{1}{n}=H_n$, which grows slowly, roughly like $\\ln n$."
+  },
+  {
+   "id": "pt-symmetry-of-iid-continuous-random-variables-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/symmetry-of-iid-continuous-random-variables.html"
+   ],
+   "week": 7,
+   "q": "Why is continuity needed for “all orderings of independent and identically distributed variables are equally likely”? Use two fair dice.",
+   "a": "Discrete variables can tie: two fair dice tie with probability $\\frac{1}{6}$, so symmetry only gives $\\mathbb{P}(X_1<X_2)=\\frac{1}{2}\\left(1-\\frac{1}{6}\\right)=\\frac{5}{12}$, not $\\frac{1}{2}$."
+  },
+  {
+   "id": "pt-symmetry-of-iid-continuous-random-variables-4",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/symmetry-of-iid-continuous-random-variables.html"
+   ],
+   "week": 7,
+   "q": "For independent and identically distributed continuous $X_1,\\ldots,X_n$, with what probability is $X_i$ the $k$th smallest?",
+   "a": "$\\frac{1}{n}$ for every $k$: exactly $(n-1)!$ of the $n!$ equally likely orderings put $X_i$ in position $k$."
+  },
+  {
+   "id": "pt-unimodal-and-multimodal-distribution-1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/unimodal-and-multimodal-distribution.html"
+   ],
+   "week": 7,
+   "q": "When is a distribution unimodal, and when multimodal?",
+   "a": "Unimodal: its probability mass function or density has a single peak (one local maximum). Multimodal: several separated peaks, not necessarily equally high; with two peaks it is bimodal."
+  },
+  {
+   "id": "pt-unimodal-and-multimodal-distribution-2",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/unimodal-and-multimodal-distribution.html"
+   ],
+   "week": 7,
+   "q": "An equal-weight mixture of two normal distributions with the same standard deviation $\\sigma$: when does its density have two peaks?",
+   "a": "Exactly when the two means are more than $2\\sigma$ apart. Closer means give overlapping bells that add up to one wider peak."
+  },
+  {
+   "id": "pt-unimodal-and-multimodal-distribution-3",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/unimodal-and-multimodal-distribution.html"
+   ],
+   "week": 7,
+   "q": "Why is the mean a poor summary of a bimodal distribution?",
+   "a": "It can fall in the dip between the peaks, a region where few values lie."
+  },
+  {
+   "id": "pt-moment-1",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/moment.html"
+   ],
+   "week": 7,
+   "q": "Define the $r$th moment and the $r$th central moment of $X$, and say when they exist.",
+   "a": "Raw moment $\\mathbb{E}[X^r]$ and central moment $\\mathbb{E}[(X-\\mu)^r]$ with $\\mu=\\mathbb{E}X$. They exist when $\\mathbb{E}|X|^r<\\infty$."
+  },
+  {
+   "id": "pt-moment-2",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/moment.html"
+   ],
+   "week": 7,
+   "q": "Express the third central moment $\\mathbb{E}[(X-\\mu)^3]$, where $\\mu=\\mathbb{E}X$, in terms of raw moments.",
+   "a": "$\\mathbb{E}[(X-\\mu)^3]=\\mathbb{E}[X^3]-3\\mu\\,\\mathbb{E}[X^2]+2\\mu^3$. The cross terms do not cancel: it is not $\\mathbb{E}[X^3]-\\mu^3$."
+  },
+  {
+   "id": "pt-moment-3",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/moment.html"
+   ],
+   "week": 7,
+   "q": "If the $s$th moment of $X$ exists, which lower moments exist, and does the converse hold?",
+   "a": "Every $r$th moment with $r\\leq s$ exists, since $|x|^r\\leq 1+|x|^s$. The converse fails: the density $2x^{-3}$ on $x\\geq 1$ has mean $2$ but $\\mathbb{E}[X^2]=\\infty$."
+  },
+  {
+   "id": "pt-sample-mean-1",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/sample-mean.html"
+   ],
+   "week": 7,
+   "q": "Define the sample mean $\\bar{X}_n$ of $X_1,\\ldots,X_n$. If every $X_i$ has mean $\\mu$, what is $\\mathbb{E}\\bar{X}_n$, and is independence needed?",
+   "a": "$\\bar{X}_n=\\frac{1}{n}\\sum_{i=1}^{n}X_i$, and $\\mathbb{E}\\bar{X}_n=\\mu$ by linearity of expectation, without independence."
+  },
+  {
+   "id": "pt-sample-mean-2",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/sample-mean.html"
+   ],
+   "week": 7,
+   "q": "For independent $X_1,\\ldots,X_n$ with common variance $\\sigma^2$, what is $\\operatorname{Var}(\\bar{X}_n)$ of the sample mean, and how many times more data halve its standard deviation?",
+   "a": "$\\operatorname{Var}(\\bar{X}_n)=\\sigma^2/n$, so the standard deviation is $\\sigma/\\sqrt{n}$: four times as many observations halve it."
+  },
+  {
+   "id": "pt-sample-mean-3",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/sample-mean.html"
+   ],
+   "week": 7,
+   "q": "Give an example showing that, without independence, the variance of the sample mean $\\bar{X}_n$ need not shrink as $n$ grows.",
+   "a": "If all $X_i$ equal $X_1$, with variance $\\sigma^2$, then $\\bar{X}_n=X_1$ has variance $\\sigma^2$ for every $n$."
+  }
+ ]
+}

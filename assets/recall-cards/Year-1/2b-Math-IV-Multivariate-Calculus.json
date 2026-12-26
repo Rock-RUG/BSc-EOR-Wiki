@@ -1,0 +1,1409 @@
+{
+ "schemaVersion": 1,
+ "course": "Year-1/2b-Math-IV-Multivariate-Calculus",
+ "cards": [
+  {
+   "id": "m4mc-chain-rule-on-a-curve-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/chain-rule-on-a-curve.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/multivariable-chain-rule.html"
+   ],
+   "week": 1,
+   "q": "Let $\\boldsymbol{\\gamma}\\colon I\\to B$ be a differentiable curve in open $B\\subseteq\\mathbb{R}^n$. If $f\\colon B\\to\\mathbb{R}$ is differentiable at $\\boldsymbol{\\gamma}(t_0)$, what is $(f\\circ\\boldsymbol{\\gamma})'(t_0)$?",
+   "a": "$\\boldsymbol{\\nabla}f(\\boldsymbol{\\gamma}(t_0))^{\\top}\\boldsymbol{\\gamma}'(t_0)$, the gradient at the current position dotted with the velocity."
+  },
+  {
+   "id": "m4mc-chain-rule-on-a-curve-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/chain-rule-on-a-curve.html"
+   ],
+   "week": 1,
+   "q": "When does the rate of change of a differentiable scalar function along a differentiable curve equal its directional derivative in the direction of motion?",
+   "a": "When the velocity vector has unit length."
+  },
+  {
+   "id": "m4mc-chain-rule-on-a-curve-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/chain-rule-on-a-curve.html"
+   ],
+   "week": 1,
+   "q": "What happens to a differentiable scalar function along a curve when the velocity has a positive component along the gradient?",
+   "a": "The function increases along the curve at that instant because the gradient and velocity have a positive dot product."
+  },
+  {
+   "id": "m4mc-hessian-matrix-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/hessian-matrix.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/second-order-partial-derivative.html"
+   ],
+   "week": 1,
+   "q": "For a scalar function $f$ of $n$ variables whose second-order partial derivatives exist at $\\boldsymbol{x}_0$, what is the Hessian $\\boldsymbol{H}_f(\\boldsymbol{x}_0)$?",
+   "a": "It is the $n\\times n$ matrix whose entry in row $i$ and column $j$ is $\\frac{\\partial^2 f}{\\partial x_i\\partial x_j}(\\boldsymbol{x}_0)$, where $x_i$ and $x_j$ are coordinate variables."
+  },
+  {
+   "id": "m4mc-hessian-matrix-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/hessian-matrix.html"
+   ],
+   "week": 1,
+   "q": "How does a definite Hessian classify a stationary point of a scalar function that is $C^2$ on an open neighbourhood of that point?",
+   "a": "A positive definite Hessian gives a strict local minimum. A negative definite Hessian gives a strict local maximum."
+  },
+  {
+   "id": "m4mc-hessian-matrix-4",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/hessian-matrix.html"
+   ],
+   "week": 1,
+   "q": "What does an indefinite Hessian imply at a stationary point of a scalar function that is $C^2$ on an open neighbourhood of that point?",
+   "a": "The stationary point is a saddle point."
+  },
+  {
+   "id": "m4mc-multivariable-chain-rule-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/multivariable-chain-rule.html"
+   ],
+   "week": 1,
+   "q": "Let $\\boldsymbol{g}\\colon A\\to B$ and $\\boldsymbol{f}\\colon B\\to\\mathbb{R}^k$, with $A\\subseteq\\mathbb{R}^n$ and $B\\subseteq\\mathbb{R}^m$. State the multivariable chain rule at $\\boldsymbol{x}_0\\in\\operatorname{int}(A)$.",
+   "a": "If $\\boldsymbol{g}$ is differentiable at $\\boldsymbol{x}_0$, $\\boldsymbol{g}(\\boldsymbol{x}_0)\\in\\operatorname{int}(B)$ and $\\boldsymbol{f}$ is differentiable there, the composition is differentiable at $\\boldsymbol{x}_0$ with\n\n$$\n\\boldsymbol{D}(\\boldsymbol{f}\\circ\\boldsymbol{g})(\\boldsymbol{x}_0)=\\boldsymbol{D}\\boldsymbol{f}(\\boldsymbol{g}(\\boldsymbol{x}_0))\\boldsymbol{D}\\boldsymbol{g}(\\boldsymbol{x}_0).\n$$"
+  },
+  {
+   "id": "m4mc-multivariable-chain-rule-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/multivariable-chain-rule.html"
+   ],
+   "week": 1,
+   "q": "Why does the inner map's Jacobian appear on the right in the multivariable chain rule?",
+   "a": "An input change passes through the inner map's linear approximation first. The outer map's linear approximation then acts on the resulting change."
+  },
+  {
+   "id": "m4mc-multivariable-chain-rule-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/multivariable-chain-rule.html"
+   ],
+   "week": 1,
+   "q": "For differentiable maps $\\boldsymbol{g}\\colon\\mathbb{R}^n\\to\\mathbb{R}^m$ and $\\boldsymbol{f}\\colon\\mathbb{R}^m\\to\\mathbb{R}^k$, what size is the Jacobian of $\\boldsymbol{f}\\circ\\boldsymbol{g}$?",
+   "a": "It is $k\\times n$, the product of a $k\\times m$ matrix and an $m\\times n$ matrix."
+  },
+  {
+   "id": "m4mc-second-order-partial-derivative-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/second-order-partial-derivative.html"
+   ],
+   "week": 1,
+   "q": "For a function $\\boldsymbol{f}$ with coordinate variables $x_i$ and $x_j$, how do you compute $\\frac{\\partial^2\\boldsymbol{f}}{\\partial x_j\\partial x_i}$?",
+   "a": "Differentiate $\\boldsymbol{f}$ first with respect to $x_i$, then differentiate the result with respect to $x_j$."
+  },
+  {
+   "id": "m4mc-second-order-partial-derivative-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/second-order-partial-derivative.html"
+   ],
+   "week": 1,
+   "q": "What distinguishes a mixed second-order partial derivative from a pure one?",
+   "a": "A mixed partial differentiates with respect to two different coordinate variables. A pure partial differentiates twice with respect to the same variable."
+  },
+  {
+   "id": "m4mc-second-order-partial-derivative-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/second-order-partial-derivative.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/hessian-matrix.html"
+   ],
+   "week": 1,
+   "q": "How are the second-order partial derivatives of a vector-valued function organized into Hessian matrices?",
+   "a": "Each scalar component has its own Hessian matrix."
+  },
+  {
+   "id": "m4mc-steepest-ascent-direction-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/steepest-ascent-direction.html"
+   ],
+   "week": 1,
+   "q": "If a scalar function $f$ is differentiable at $\\boldsymbol{a}$ with nonzero gradient, which unit vector maximizes its directional derivative there?",
+   "a": "The normalized gradient\n\n$$\n\\boldsymbol{u}=\\frac{\\boldsymbol{\\nabla}f(\\boldsymbol{a})}{\\|\\boldsymbol{\\nabla}f(\\boldsymbol{a})\\|}.\n$$"
+  },
+  {
+   "id": "m4mc-steepest-ascent-direction-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/steepest-ascent-direction.html"
+   ],
+   "week": 1,
+   "q": "For a scalar function $f$ differentiable at $\\boldsymbol{a}$ with nonzero gradient, what are the extreme directional derivatives over all unit vectors?",
+   "a": "The maximum is $\\|\\boldsymbol{\\nabla}f(\\boldsymbol{a})\\|$ and the minimum is $-\\|\\boldsymbol{\\nabla}f(\\boldsymbol{a})\\|$."
+  },
+  {
+   "id": "m4mc-steepest-ascent-direction-4",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/steepest-ascent-direction.html"
+   ],
+   "week": 1,
+   "q": "Why is the existence of all first partial derivatives at a point insufficient to justify the steepest ascent theorem?",
+   "a": "Without differentiability, directional derivatives need not equal the gradient dotted with the unit direction. Both partial derivatives can vanish while a directional derivative is positive."
+  },
+  {
+   "id": "m4mc-symmetry-of-second-derivatives-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/symmetry-of-second-derivatives.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/second-order-partial-derivative.html"
+   ],
+   "week": 1,
+   "q": "For $\\boldsymbol{f}\\colon E\\to\\mathbb{R}^k$ on open $E\\subseteq\\mathbb{R}^n$, what local conditions guarantee that two mixed second partials agree in opposite orders at $\\boldsymbol{x}_0\\in E$?",
+   "a": "Both mixed partials must exist on a neighbourhood of $\\boldsymbol{x}_0$ and be continuous at $\\boldsymbol{x}_0$."
+  },
+  {
+   "id": "m4mc-symmetry-of-second-derivatives-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/symmetry-of-second-derivatives.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/hessian-matrix.html"
+   ],
+   "week": 1,
+   "q": "Why is the Hessian of a $C^2$ scalar function symmetric?",
+   "a": "Its mixed second partials are continuous, so exchanging the order of differentiation leaves their values unchanged. Entries reflected across the main diagonal therefore agree."
+  },
+  {
+   "id": "m4mc-twice-continuous-differentiability-on-rn-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/twice-continuous-differentiability-on-rn.html"
+   ],
+   "week": 1,
+   "q": "What does it mean for $\\boldsymbol{f}\\colon E\\to\\mathbb{R}^k$ to be twice continuously differentiable ($C^2$) on an open set $E\\subseteq\\mathbb{R}^n$?",
+   "a": "All second-order partial derivatives of $\\boldsymbol{f}$ exist and are continuous on $E$."
+  },
+  {
+   "id": "m4mc-twice-continuous-differentiability-on-rn-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/twice-continuous-differentiability-on-rn.html"
+   ],
+   "week": 1,
+   "q": "What does continuous differentiability on an open set guarantee about total differentiability?",
+   "a": "The function is totally differentiable at every point of the set."
+  },
+  {
+   "id": "m4mc-twice-continuous-differentiability-on-rn-4",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/twice-continuous-differentiability-on-rn.html"
+   ],
+   "week": 1,
+   "q": "Why is $f(x)=x|x|$ continuously differentiable but not twice continuously differentiable on $\\mathbb{R}$?",
+   "a": "Its derivative $f'(x)=2|x|$ is continuous but has a corner at $0$, so $f''(0)$ does not exist."
+  },
+  {
+   "id": "m4mc-velocity-vector-of-a-curve-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/velocity-vector-of-a-curve.html"
+   ],
+   "week": 1,
+   "q": "How do you compute the velocity vector of a differentiable curve $\\boldsymbol{\\gamma}\\colon I\\to\\mathbb{R}^n$ at time $t_0$ in the interval $I$?",
+   "a": "Differentiate each coordinate function $\\gamma_i$ and arrange the derivatives in a column.\n\n$$\n\\boldsymbol{\\gamma}'(t_0)=\\begin{pmatrix}\\gamma_1'(t_0)\\\\\\vdots\\\\\\gamma_n'(t_0)\\end{pmatrix}.\n$$"
+  },
+  {
+   "id": "m4mc-velocity-vector-of-a-curve-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/velocity-vector-of-a-curve.html"
+   ],
+   "week": 1,
+   "q": "How do you obtain the speed of a differentiable curve $\\boldsymbol{\\gamma}$ at time $t_0$ from its velocity?",
+   "a": "Take the norm of the velocity, $\\|\\boldsymbol{\\gamma}'(t_0)\\|$."
+  },
+  {
+   "id": "m4mc-velocity-vector-of-a-curve-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/velocity-vector-of-a-curve.html"
+   ],
+   "week": 1,
+   "q": "For a differentiable curve $\\boldsymbol{\\gamma}$ with nonzero velocity at time $t_0$, what is the tangent line at $\\boldsymbol{\\gamma}(t_0)$?",
+   "a": "$\\boldsymbol{\\gamma}(t_0)+s\\boldsymbol{\\gamma}'(t_0)$, where $s\\in\\mathbb{R}$ is the line parameter."
+  },
+  {
+   "id": "m4mc-exogenous-and-endogenous-variables-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/exogenous-and-endogenous-variables.html"
+   ],
+   "week": 2,
+   "q": "In an equation system $\\boldsymbol{F}(\\boldsymbol{x},\\boldsymbol{y})=0$, what distinguishes exogenous variables $\\boldsymbol{x}$ from endogenous variables $\\boldsymbol{y}$?",
+   "a": "The exogenous variables are freely chosen inputs. The system determines the endogenous variables as functions of those inputs."
+  },
+  {
+   "id": "m4mc-exogenous-and-endogenous-variables-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/exogenous-and-endogenous-variables.html"
+   ],
+   "week": 2,
+   "q": "Why can the same price be endogenous in an equilibrium model but exogenous for a price-taker?",
+   "a": "The equilibrium model solves for the price, whereas the price-taker treats it as a given input. The distinction depends on how the model is used."
+  },
+  {
+   "id": "m4mc-exogenous-and-endogenous-variables-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/exogenous-and-endogenous-variables.html"
+   ],
+   "week": 2,
+   "q": "If endogenous variables satisfy $\\boldsymbol{y}=\\boldsymbol{g}(\\boldsymbol{x})$ for exogenous inputs $\\boldsymbol{x}$, what does comparative statics study?",
+   "a": "It studies how the endogenous variables respond to changes in the exogenous inputs, as measured by the derivatives of $\\boldsymbol{g}$."
+  },
+  {
+   "id": "m4mc-higher-order-partial-derivative-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/higher-order-partial-derivative.html"
+   ],
+   "week": 2,
+   "q": "How is a higher-order partial derivative obtained?",
+   "a": "By differentiating a partial derivative again with respect to one or more variables."
+  },
+  {
+   "id": "m4mc-higher-order-partial-derivative-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/higher-order-partial-derivative.html"
+   ],
+   "week": 2,
+   "q": "Under the convention that each new differentiation adds a subscript on the left, in what order do you compute $f_{xyz}$ for a function $f(x,y,z)$?",
+   "a": "Differentiate first with respect to $z$, then $y$, then $x$."
+  },
+  {
+   "id": "m4mc-higher-order-partial-derivative-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/higher-order-partial-derivative.html"
+   ],
+   "week": 2,
+   "q": "How many ordered partial derivatives of order $k$ are there for a function of $n$ variables?",
+   "a": "There are $n^k$, since each of the $k$ differentiations has $n$ possible coordinate directions."
+  },
+  {
+   "id": "m4mc-higher-order-symmetry-of-partials-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/higher-order-symmetry-of-partials.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/higher-order-partial-derivative.html"
+   ],
+   "week": 2,
+   "q": "State the higher-order symmetry theorem for the $k$th-order partial derivatives of a function $f$ at a point $\\boldsymbol{a}$.",
+   "a": "If all partial derivatives through order $k$ are continuous on an open neighbourhood of $\\boldsymbol{a}$, then any two $k$th-order partials using each variable equally often are equal at $\\boldsymbol{a}$."
+  },
+  {
+   "id": "m4mc-higher-order-symmetry-of-partials-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/higher-order-symmetry-of-partials.html"
+   ],
+   "week": 2,
+   "q": "Why is the existence of mixed partial derivatives alone insufficient to interchange the order of differentiation?",
+   "a": "Without the required continuity, mixed partial derivatives can exist but have different values when the order of differentiation changes."
+  },
+  {
+   "id": "m4mc-higher-order-symmetry-of-partials-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/higher-order-symmetry-of-partials.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/third-order-derivative-tensor.html"
+   ],
+   "week": 2,
+   "q": "For a $C^3$ function $f(x,y)$, which third-order partials represent all possible distinct values at a given point?",
+   "a": "The four representatives are $f_{xxx}$, $f_{xxy}$, $f_{xyy}$ and $f_{yyy}$. Symmetry makes all rearrangements of each set of subscripts equal."
+  },
+  {
+   "id": "m4mc-implicit-function-theorem-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/implicit-function-theorem.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/partial-jacobians.html"
+   ],
+   "week": 2,
+   "q": "At a solution $(\\boldsymbol{x}_0,\\boldsymbol{y}_0)$ of a $C^1$ system $\\boldsymbol{G}(\\boldsymbol{x},\\boldsymbol{y})=\\boldsymbol{0}$ with $m$ equations and $m$ endogenous variables, what Jacobian condition does the implicit function theorem require?",
+   "a": "The partial Jacobian with respect to the endogenous variables $\\boldsymbol{y}$ must be invertible, so $\\det(\\boldsymbol{D}_y\\boldsymbol{G}(\\boldsymbol{x}_0,\\boldsymbol{y}_0))\\neq 0$."
+  },
+  {
+   "id": "m4mc-implicit-function-theorem-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/implicit-function-theorem.html"
+   ],
+   "week": 2,
+   "q": "Let $\\boldsymbol{G}\\colon A\\subseteq\\mathbb{R}^{n+m}\\to\\mathbb{R}^m$ be $C^1$ on open $A$. At a zero $(\\boldsymbol{x}_0,\\boldsymbol{y}_0)$ with invertible $\\boldsymbol{D}_y\\boldsymbol{G}$, what local solution does the implicit function theorem guarantee?",
+   "a": "There is a $C^1$ function $\\boldsymbol{\\varphi}$ near $\\boldsymbol{x}_0$ with $\\boldsymbol{\\varphi}(\\boldsymbol{x}_0)=\\boldsymbol{y}_0$. For each nearby $\\boldsymbol{x}$, $\\boldsymbol{y}=\\boldsymbol{\\varphi}(\\boldsymbol{x})$ is the unique solution of $\\boldsymbol{G}(\\boldsymbol{x},\\boldsymbol{y})=0$ in a neighbourhood of $\\boldsymbol{y}_0$."
+  },
+  {
+   "id": "m4mc-implicit-function-theorem-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/implicit-function-theorem.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/partial-jacobians.html"
+   ],
+   "week": 2,
+   "q": "Under the implicit function theorem, what is the Jacobian of the local solution $\\boldsymbol{y}=\\boldsymbol{\\varphi}(\\boldsymbol{x})$ to $\\boldsymbol{G}(\\boldsymbol{x},\\boldsymbol{y})=\\boldsymbol{0}$ at $\\boldsymbol{x}_0$?",
+   "a": "$$\n\\boldsymbol{D}\\boldsymbol{\\varphi}(\\boldsymbol{x}_0)=-(\\boldsymbol{D}_y\\boldsymbol{G})^{-1}\\boldsymbol{D}_x\\boldsymbol{G}\n$$\n\nBoth partial Jacobians are evaluated at $(\\boldsymbol{x}_0,\\boldsymbol{\\varphi}(\\boldsymbol{x}_0))$."
+  },
+  {
+   "id": "m4mc-implicit-function-theorem-4",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/implicit-function-theorem.html"
+   ],
+   "week": 2,
+   "q": "Why does the implicit function theorem fail to give the circle $G(x,y)=x^2+y^2-1=0$ locally as $y=\\varphi(x)$ near $(1,0)$?",
+   "a": "The partial derivative $G_y=2y$ vanishes at $(1,0)$. The circle has a vertical tangent there and cannot locally be written as a graph of $y$ against $x$."
+  },
+  {
+   "id": "m4mc-multivariate-taylor-approximations-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/multivariate-taylor-approximations.html"
+   ],
+   "week": 2,
+   "q": "What is the first-order Taylor approximation of a differentiable scalar function $f$ at $\\boldsymbol{x}_0$ for a small displacement $\\boldsymbol{h}$?",
+   "a": "$$\nf(\\boldsymbol{x}_0+\\boldsymbol{h})\\approx f(\\boldsymbol{x}_0)+\\boldsymbol{D}f(\\boldsymbol{x}_0)\\boldsymbol{h}\n$$\n\nHere $\\boldsymbol{D}f(\\boldsymbol{x}_0)$ is the row Jacobian of $f$."
+  },
+  {
+   "id": "m4mc-multivariate-taylor-approximations-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/multivariate-taylor-approximations.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/tensor-contraction-for-taylor-terms.html"
+   ],
+   "week": 2,
+   "q": "For a scalar function $f$ that is $C^2$ near $\\boldsymbol{x}_0$, what term does the second-order Taylor approximation add for displacement $\\boldsymbol{h}$?",
+   "a": "It adds the quadratic correction $\\frac{1}{2}\\boldsymbol{h}^{\\top}\\boldsymbol{H}_f(\\boldsymbol{x}_0)\\boldsymbol{h}$, where $\\boldsymbol{H}_f(\\boldsymbol{x}_0)$ is the Hessian of $f$."
+  },
+  {
+   "id": "m4mc-multivariate-taylor-approximations-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/multivariate-taylor-approximations.html"
+   ],
+   "week": 2,
+   "q": "Why is the quadratic Taylor term the first potentially nonzero correction at a critical point of a $C^2$ scalar function?",
+   "a": "The first derivative vanishes at a critical point, so the linear term is zero. If the quadratic term also vanishes, higher-order information is needed."
+  },
+  {
+   "id": "m4mc-partial-jacobians-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/partial-jacobians.html"
+   ],
+   "week": 2,
+   "q": "For a differentiable function $\\boldsymbol{F}(\\boldsymbol{x},\\boldsymbol{y})$, how do you form the partial Jacobian $\\boldsymbol{D}_x\\boldsymbol{F}$?",
+   "a": "Differentiate each component of $\\boldsymbol{F}$ with respect to each coordinate of $\\boldsymbol{x}$ while holding $\\boldsymbol{y}$ fixed. Each component gives one row and each coordinate one column."
+  },
+  {
+   "id": "m4mc-partial-jacobians-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/partial-jacobians.html"
+   ],
+   "week": 2,
+   "q": "If $\\boldsymbol{F}(\\boldsymbol{x},\\boldsymbol{y})$ has $m$ components, $\\boldsymbol{x}\\in\\mathbb{R}^p$ and $\\boldsymbol{y}\\in\\mathbb{R}^q$, how is its full Jacobian partitioned?",
+   "a": "$$\n\\boldsymbol{D}\\boldsymbol{F}=\\begin{pmatrix}\\boldsymbol{D}_x\\boldsymbol{F}&\\boldsymbol{D}_y\\boldsymbol{F}\\end{pmatrix}\n$$\n\nThe two column blocks have dimensions $m\\times p$ and $m\\times q$, respectively."
+  },
+  {
+   "id": "m4mc-partial-jacobians-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/partial-jacobians.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/implicit-function-theorem.html"
+   ],
+   "week": 2,
+   "q": "If differentiable functions $\\boldsymbol{F}$ and $\\boldsymbol{g}$ satisfy $\\boldsymbol{F}(\\boldsymbol{x},\\boldsymbol{g}(\\boldsymbol{x}))=\\boldsymbol{0}$, what equation does the chain rule give for the Jacobian $\\boldsymbol{D}\\boldsymbol{g}$?",
+   "a": "$$\n\\boldsymbol{D}_x\\boldsymbol{F}+\\boldsymbol{D}_y\\boldsymbol{F}\\,\\boldsymbol{D}\\boldsymbol{g}=\\boldsymbol{0}\n$$\n\nThe partial Jacobians of $\\boldsymbol{F}$ are evaluated at $(\\boldsymbol{x},\\boldsymbol{g}(\\boldsymbol{x}))$, and $\\boldsymbol{D}\\boldsymbol{g}$ at $\\boldsymbol{x}$."
+  },
+  {
+   "id": "m4mc-tensor-contraction-for-taylor-terms-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/tensor-contraction-for-taylor-terms.html"
+   ],
+   "week": 2,
+   "q": "How do you contract the $k$th derivative $\\boldsymbol{D}^k f(\\boldsymbol{a})$ of a scalar function $f$ with a displacement $\\boldsymbol{h}$?",
+   "a": "Insert $\\boldsymbol{h}$ into all $k$ slots of the $k$-linear map to obtain the scalar $\\boldsymbol{D}^k f(\\boldsymbol{a})[\\boldsymbol{h},\\ldots,\\boldsymbol{h}]$."
+  },
+  {
+   "id": "m4mc-tensor-contraction-for-taylor-terms-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/tensor-contraction-for-taylor-terms.html"
+   ],
+   "week": 2,
+   "q": "How do you convert the contraction of a scalar function's $k$th derivative with a displacement into the $k$th-order Taylor term?",
+   "a": "Divide the contraction by $k!$. The factorial corrects for repeated counting in the Taylor expansion."
+  },
+  {
+   "id": "m4mc-tensor-contraction-for-taylor-terms-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/tensor-contraction-for-taylor-terms.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/third-order-derivative-tensor.html"
+   ],
+   "week": 2,
+   "q": "For a $C^3$ scalar function $f$ of $n$ variables, how is its third-order contraction at $\\boldsymbol{a}$ expressed using the components of a displacement $\\boldsymbol{h}$?",
+   "a": "$$\n\\boldsymbol{D}^3f(\\boldsymbol{a})[\\boldsymbol{h},\\boldsymbol{h},\\boldsymbol{h}]=\\sum_{i,j,k=1}^n f_{x_i x_j x_k}(\\boldsymbol{a})h_i h_j h_k\n$$\n\nEach ordered triple of coordinate indices contributes a term."
+  },
+  {
+   "id": "m4mc-third-order-derivative-tensor-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/third-order-derivative-tensor.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/higher-order-partial-derivative.html"
+   ],
+   "week": 2,
+   "q": "What is the third-order derivative tensor of a scalar function $f$ of $n$ variables that is $C^3$ near $\\boldsymbol{a}$?",
+   "a": "It is the $n\\times n\\times n$ array of third-order partial derivatives\n\n$$\n\\boldsymbol{D}^3f(\\boldsymbol{a})=\\left(f_{x_i x_j x_k}(\\boldsymbol{a})\\right)_{i,j,k=1}^n.\n$$"
+  },
+  {
+   "id": "m4mc-third-order-derivative-tensor-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/third-order-derivative-tensor.html"
+   ],
+   "week": 2,
+   "q": "What does it mean for the third derivative of a scalar function to be a trilinear map?",
+   "a": "It takes three vectors as inputs and returns a scalar. It is linear in each vector separately when the other two are held fixed."
+  },
+  {
+   "id": "m4mc-third-order-derivative-tensor-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/third-order-derivative-tensor.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/higher-order-symmetry-of-partials.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/tensor-contraction-for-taylor-terms.html"
+   ],
+   "week": 2,
+   "q": "For a $C^3$ function $f(x,y)$, why does $f_{xyy}$ contribute three times when contracting the third derivative tensor with a displacement $\\boldsymbol{h}=(h_1,h_2)$?",
+   "a": "The separate entries $f_{xyy}$, $f_{yxy}$ and $f_{yyx}$ are equal by symmetry. Each is multiplied by $h_1h_2^2$, giving a combined contribution of $3f_{xyy}h_1h_2^2$."
+  },
+  {
+   "id": "m4mc-bordered-matrix-test-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/bordered-matrix-test.html"
+   ],
+   "week": 3,
+   "q": "For a quadratic form with symmetric matrix $\\boldsymbol{A}$ and $m$ independent constraints $\\boldsymbol{B}\\boldsymbol{x}=\\boldsymbol{0}$, how is the bordered matrix constructed?",
+   "a": "$\\boldsymbol{H}=\\begin{pmatrix}\\boldsymbol{0}_m&\\boldsymbol{B}\\\\\\boldsymbol{B}^{\\top}&\\boldsymbol{A}\\end{pmatrix}$, where $\\boldsymbol{0}_m$ is the $m\\times m$ zero matrix."
+  },
+  {
+   "id": "m4mc-bordered-matrix-test-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/bordered-matrix-test.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/quadratic-form-on-a-constraint-set.html"
+   ],
+   "week": 3,
+   "q": "For a symmetric quadratic form in $n$ variables with $m$ independent homogeneous linear constraints, what bordered matrix condition guarantees positive definiteness on the constraint set?",
+   "a": "$(-1)^m\\det(\\boldsymbol{H}_k)>0$ for every $k=2m+1,\\ldots,m+n$, where $\\boldsymbol{H}_k$ is the top-left $k\\times k$ block of the bordered matrix."
+  },
+  {
+   "id": "m4mc-bordered-matrix-test-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/bordered-matrix-test.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/quadratic-form-on-a-constraint-set.html"
+   ],
+   "week": 3,
+   "q": "For a symmetric quadratic form in $n$ variables with $m$ independent homogeneous linear constraints, what bordered matrix condition guarantees negative definiteness on the constraint set?",
+   "a": "$(-1)^{k-m}\\det(\\boldsymbol{H}_k)>0$ for every $k=2m+1,\\ldots,m+n$, where $\\boldsymbol{H}_k$ is the top-left $k\\times k$ block of the bordered matrix."
+  },
+  {
+   "id": "m4mc-bordered-matrix-test-4",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/bordered-matrix-test.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/independent-linear-constraint-system.html"
+   ],
+   "week": 3,
+   "q": "Why does the bordered matrix test break down when the rows of the constraint matrix $\\boldsymbol{B}$ are linearly dependent?",
+   "a": "Some $\\boldsymbol{w}\\neq\\boldsymbol{0}$ satisfies $\\boldsymbol{B}^{\\top}\\boldsymbol{w}=\\boldsymbol{0}$. Hence the bordered matrix sends $(\\boldsymbol{w},\\boldsymbol{0})$ to zero and has determinant zero regardless of the quadratic form."
+  },
+  {
+   "id": "m4mc-independent-linear-constraint-system-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/independent-linear-constraint-system.html"
+   ],
+   "week": 3,
+   "q": "When are the constraints in $\\boldsymbol{A}\\boldsymbol{x}=\\boldsymbol{b}$ independent, where $\\boldsymbol{A}\\in\\mathbb{R}^{m\\times n}$?",
+   "a": "The rows of $\\boldsymbol{A}$ must be linearly independent, equivalently $\\operatorname{rank}\\boldsymbol{A}=m$."
+  },
+  {
+   "id": "m4mc-independent-linear-constraint-system-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/independent-linear-constraint-system.html"
+   ],
+   "week": 3,
+   "q": "What is the local independence condition at $\\boldsymbol{a}$ for differentiable equality constraints $g_1(\\boldsymbol{x})=0,\\ldots,g_m(\\boldsymbol{x})=0$?",
+   "a": "The gradients $\\boldsymbol{\\nabla}g_1(\\boldsymbol{a}),\\ldots,\\boldsymbol{\\nabla}g_m(\\boldsymbol{a})$ must be linearly independent."
+  },
+  {
+   "id": "m4mc-independent-linear-constraint-system-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/independent-linear-constraint-system.html"
+   ],
+   "week": 3,
+   "q": "What is the dimension of the space of linearized feasible directions under $m$ independent equality constraints in $\\mathbb{R}^n$?",
+   "a": "It is $n-m$ by the rank-nullity theorem, since the constraint matrix or Jacobian has rank $m$."
+  },
+  {
+   "id": "m4mc-jacobian-rank-local-behavior-theorem-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/jacobian-rank-local-behavior-theorem.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/local-injectivity-surjectivity-and-bijectivity.html"
+   ],
+   "week": 3,
+   "q": "Let $\\boldsymbol{f}\\colon U\\subseteq\\mathbb{R}^n\\to\\mathbb{R}^m$ be continuously differentiable near $\\boldsymbol{a}$, with $n\\leq m$. What Jacobian rank guarantees local injectivity there?",
+   "a": "Full column rank, meaning $\\operatorname{rank}\\boldsymbol{D}\\boldsymbol{f}(\\boldsymbol{a})=n$."
+  },
+  {
+   "id": "m4mc-jacobian-rank-local-behavior-theorem-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/jacobian-rank-local-behavior-theorem.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/local-injectivity-surjectivity-and-bijectivity.html"
+   ],
+   "week": 3,
+   "q": "Let $\\boldsymbol{f}\\colon U\\subseteq\\mathbb{R}^n\\to\\mathbb{R}^m$ be continuously differentiable near $\\boldsymbol{a}$, with $m\\leq n$. What Jacobian rank guarantees local surjectivity there?",
+   "a": "Full row rank, meaning $\\operatorname{rank}\\boldsymbol{D}\\boldsymbol{f}(\\boldsymbol{a})=m$."
+  },
+  {
+   "id": "m4mc-left-and-right-inverses-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/left-and-right-inverses.html"
+   ],
+   "week": 3,
+   "q": "What makes $\\ell\\colon B\\to A$ a left inverse of $f\\colon A\\to B$?",
+   "a": "$\\ell\\circ f=\\operatorname{id}_A$, meaning $\\ell(f(x))=x$ for every $x\\in A$."
+  },
+  {
+   "id": "m4mc-left-and-right-inverses-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/left-and-right-inverses.html"
+   ],
+   "week": 3,
+   "q": "What makes $r\\colon B\\to A$ a right inverse of $f\\colon A\\to B$?",
+   "a": "$f\\circ r=\\operatorname{id}_B$, meaning $f(r(y))=y$ for every $y\\in B$."
+  },
+  {
+   "id": "m4mc-left-and-right-inverses-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/left-and-right-inverses.html"
+   ],
+   "week": 3,
+   "q": "Why must a function with a left inverse be injective?",
+   "a": "The left inverse must recover each original input from its image. If two distinct inputs shared an image, it could not recover both."
+  },
+  {
+   "id": "m4mc-left-and-right-inverses-4",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/left-and-right-inverses.html"
+   ],
+   "week": 3,
+   "q": "When does a function $f\\colon A\\to B$ have a right inverse?",
+   "a": "If and only if $f$ is surjective. A right inverse chooses one preimage in $A$ for every element of $B$."
+  },
+  {
+   "id": "m4mc-local-injectivity-surjectivity-and-bijectivity-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/local-injectivity-surjectivity-and-bijectivity.html"
+   ],
+   "week": 3,
+   "q": "What does local injectivity of $\\boldsymbol{f}\\colon A\\to\\mathbb{R}^m$ at an interior point $\\boldsymbol{x}_0$ mean in terms of solutions?",
+   "a": "There is a neighbourhood $U\\subseteq A$ of $\\boldsymbol{x}_0$ such that, for every $\\boldsymbol{b}\\in\\mathbb{R}^m$, the equation $\\boldsymbol{f}(\\boldsymbol{x})=\\boldsymbol{b}$ has at most one solution in $U$."
+  },
+  {
+   "id": "m4mc-local-injectivity-surjectivity-and-bijectivity-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/local-injectivity-surjectivity-and-bijectivity.html"
+   ],
+   "week": 3,
+   "q": "What does local surjectivity of a map $\\boldsymbol{f}$ at an interior point $\\boldsymbol{x}_0$ mean in terms of solutions?",
+   "a": "For every neighbourhood $U$ of $\\boldsymbol{x}_0$ there is a neighbourhood $W$ of $\\boldsymbol{f}(\\boldsymbol{x}_0)$ such that, for every $\\boldsymbol{b}\\in W$, the equation $\\boldsymbol{f}(\\boldsymbol{x})=\\boldsymbol{b}$ has at least one solution in $U$."
+  },
+  {
+   "id": "m4mc-local-injectivity-surjectivity-and-bijectivity-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/local-injectivity-surjectivity-and-bijectivity.html"
+   ],
+   "week": 3,
+   "q": "What does local bijectivity of a map $\\boldsymbol{f}$ at an interior point $\\boldsymbol{x}_0$ mean in terms of solutions?",
+   "a": "It is both locally injective and locally surjective. Then there are neighbourhoods $U$ of $\\boldsymbol{x}_0$ and $W$ of $\\boldsymbol{f}(\\boldsymbol{x}_0)$ such that, for every $\\boldsymbol{b}\\in W$, the equation $\\boldsymbol{f}(\\boldsymbol{x})=\\boldsymbol{b}$ has exactly one solution in $U$."
+  },
+  {
+   "id": "m4mc-local-injectivity-surjectivity-and-bijectivity-4",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/local-injectivity-surjectivity-and-bijectivity.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/jacobian-rank-local-behavior-theorem.html"
+   ],
+   "week": 3,
+   "q": "Give an example showing that full Jacobian rank is unnecessary for local bijectivity.",
+   "a": "The function $f(x)=x^3$ is bijective on $\\mathbb{R}$ and locally bijective at $0$, although $f'(0)=0$."
+  },
+  {
+   "id": "m4mc-multivariable-inverse-function-theorem-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/multivariable-inverse-function-theorem.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/local-injectivity-surjectivity-and-bijectivity.html"
+   ],
+   "week": 3,
+   "q": "Let $A\\subseteq\\mathbb{R}^n$ be open and $\\boldsymbol{f}\\colon A\\to\\mathbb{R}^n$ be $C^1$. If $\\det\\boldsymbol{D}\\boldsymbol{f}(\\boldsymbol{x}_0)\\neq0$ at $\\boldsymbol{x}_0\\in A$, what local inverse exists?",
+   "a": "There is an open neighbourhood $V\\subseteq A$ of $\\boldsymbol{x}_0$ such that $\\boldsymbol{f}|_V$ maps $V$ bijectively onto an open neighbourhood $\\boldsymbol{f}(V)$ of $\\boldsymbol{f}(\\boldsymbol{x}_0)$. Its inverse is $C^1$."
+  },
+  {
+   "id": "m4mc-multivariable-inverse-function-theorem-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/multivariable-inverse-function-theorem.html"
+   ],
+   "week": 3,
+   "q": "For a $C^1$ map $\\boldsymbol{f}$ with invertible Jacobian at $\\boldsymbol{x}_0$, what is the derivative of its local inverse at $\\boldsymbol{y}_0=\\boldsymbol{f}(\\boldsymbol{x}_0)$?",
+   "a": "$\\boldsymbol{D}(\\boldsymbol{f}|_V^{-1})(\\boldsymbol{y}_0)=\\left(\\boldsymbol{D}\\boldsymbol{f}(\\boldsymbol{x}_0)\\right)^{-1}$, where $V$ is an open neighbourhood of $\\boldsymbol{x}_0$ that $\\boldsymbol{f}$ maps bijectively onto its image."
+  },
+  {
+   "id": "m4mc-multivariable-inverse-function-theorem-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/multivariable-inverse-function-theorem.html"
+   ],
+   "week": 3,
+   "q": "Why is differentiability alone insufficient for the inverse function theorem, even with an invertible derivative at the point?",
+   "a": "The derivative can change sign arbitrarily close to the point. For $f(x)=x+2x^2\\sin(1/x)$ when $x\\neq0$ and $f(0)=0$, we have $f'(0)=1$, yet $f$ is not injective on any interval around $0$."
+  },
+  {
+   "id": "m4mc-multivariable-inverse-function-theorem-4",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/multivariable-inverse-function-theorem.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/local-injectivity-surjectivity-and-bijectivity.html"
+   ],
+   "week": 3,
+   "q": "Why does $\\boldsymbol{f}(x,y)=(\\mathrm{e}^x\\cos y,\\mathrm{e}^x\\sin y)$ lack a global inverse despite having a nonzero Jacobian determinant everywhere?",
+   "a": "The inputs $(x,y)$ and $(x,y+2\\pi)$ have the same image. The map is locally bijective everywhere but fails global injectivity."
+  },
+  {
+   "id": "m4mc-principal-minors-and-sylvesters-criterion-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/principal-minors-and-sylvesters-criterion.html"
+   ],
+   "week": 3,
+   "q": "What distinguishes a leading principal minor of order $k$ from a general principal minor of a square matrix?",
+   "a": "A principal minor keeps the same index set for rows and columns. A leading principal minor specifically uses the first $k$ rows and columns."
+  },
+  {
+   "id": "m4mc-principal-minors-and-sylvesters-criterion-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/principal-minors-and-sylvesters-criterion.html"
+   ],
+   "week": 3,
+   "q": "State Sylvester's criterion for positive definiteness of a real symmetric $n\\times n$ matrix $\\boldsymbol{A}$.",
+   "a": "$\\boldsymbol{A}$ is positive definite if and only if $\\det(\\boldsymbol{A}_k)>0$ for every $k=1,\\ldots,n$, where $\\boldsymbol{A}_k$ is its top-left $k\\times k$ block."
+  },
+  {
+   "id": "m4mc-principal-minors-and-sylvesters-criterion-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/principal-minors-and-sylvesters-criterion.html"
+   ],
+   "week": 3,
+   "q": "State Sylvester's criterion for negative definiteness of a real symmetric $n\\times n$ matrix $\\boldsymbol{A}$.",
+   "a": "$\\boldsymbol{A}$ is negative definite if and only if $(-1)^k\\det(\\boldsymbol{A}_k)>0$ for every $k=1,\\ldots,n$, where $\\boldsymbol{A}_k$ is its top-left $k\\times k$ block."
+  },
+  {
+   "id": "m4mc-principal-minors-and-sylvesters-criterion-4",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/principal-minors-and-sylvesters-criterion.html"
+   ],
+   "week": 3,
+   "q": "Why do nonnegative leading principal minors alone fail to establish positive semidefiniteness of a symmetric matrix?",
+   "a": "All principal minors must be nonnegative. For $\\operatorname{diag}(0,-1)$, both leading principal minors are zero, but the principal minor from row and column $2$ is $-1$."
+  },
+  {
+   "id": "m4mc-quadratic-form-on-a-constraint-set-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/quadratic-form-on-a-constraint-set.html"
+   ],
+   "week": 3,
+   "q": "For differentiable equality constraints $\\boldsymbol{g}(\\boldsymbol{x})=\\boldsymbol{0}$ in $\\mathbb{R}^n$, what is the linearized feasible direction space at a feasible point $\\boldsymbol{a}$?",
+   "a": "$T=\\{\\boldsymbol{h}\\in\\mathbb{R}^n\\colon\\boldsymbol{D}\\boldsymbol{g}(\\boldsymbol{a})\\boldsymbol{h}=\\boldsymbol{0}\\}$, the kernel of the constraint Jacobian at $\\boldsymbol{a}$."
+  },
+  {
+   "id": "m4mc-quadratic-form-on-a-constraint-set-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/quadratic-form-on-a-constraint-set.html"
+   ],
+   "week": 3,
+   "q": "When is a quadratic form $q(\\boldsymbol{h})=\\boldsymbol{h}^{\\top}\\boldsymbol{A}\\boldsymbol{h}$ positive definite on a constraint set with linearized feasible direction space $T$?",
+   "a": "When $\\boldsymbol{h}^{\\top}\\boldsymbol{A}\\boldsymbol{h}>0$ for every nonzero $\\boldsymbol{h}\\in T$. The condition concerns feasible directions to first order."
+  },
+  {
+   "id": "m4mc-quadratic-form-on-a-constraint-set-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/quadratic-form-on-a-constraint-set.html"
+   ],
+   "week": 3,
+   "q": "How can the indefinite form $q(h_1,h_2)=h_1^2-h_2^2$ become negative definite under the constraint $h_1=0$?",
+   "a": "Every nonzero allowed direction has $h_2\\neq0$, so the restricted form is $-h_2^2<0$."
+  },
+  {
+   "id": "m4mc-restriction-of-a-function-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/restriction-of-a-function.html"
+   ],
+   "week": 3,
+   "q": "Given $f\\colon A\\to B$ and $S\\subseteq A$, what is the restriction of $f$ to $S$?",
+   "a": "It is the function $f|_S\\colon S\\to B$ defined by $f|_S(x)=f(x)$ for every $x\\in S$."
+  },
+  {
+   "id": "m4mc-restriction-of-a-function-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/restriction-of-a-function.html"
+   ],
+   "week": 3,
+   "q": "Why can searching only for stationary points of $f$ miss extrema of its restriction to a constraint set $S$?",
+   "a": "The restriction compares only feasible points. It can have an extremum where the gradient of $f$ is nonzero."
+  },
+  {
+   "id": "m4mc-restriction-of-a-function-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/restriction-of-a-function.html"
+   ],
+   "week": 3,
+   "q": "Give a restriction of $f(x)=x^2$ on $\\mathbb{R}$ that makes it injective.",
+   "a": "Restrict the domain to $[0,\\infty)$. Each value is then attained at most once."
+  },
+  {
+   "id": "m4mc-convex-and-concave-functions-on-rn-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/convex-and-concave-functions-on-rn.html"
+   ],
+   "week": 4,
+   "q": "Let $C\\subseteq\\mathbb{R}^n$ be convex. What inequality defines convexity of $f\\colon C\\to\\mathbb{R}$?",
+   "a": "For all $\\boldsymbol{x},\\boldsymbol{y}\\in C$ and $\\lambda\\in[0,1]$,\n\n$$\nf(\\lambda\\boldsymbol{x}+(1-\\lambda)\\boldsymbol{y})\\leq\\lambda f(\\boldsymbol{x})+(1-\\lambda)f(\\boldsymbol{y}).\n$$"
+  },
+  {
+   "id": "m4mc-convex-and-concave-functions-on-rn-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/convex-and-concave-functions-on-rn.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/local-maximum-and-minimum.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/global-maximum-and-minimum.html"
+   ],
+   "week": 4,
+   "q": "What does convexity of a function on a convex domain imply about its local minima?",
+   "a": "Every local minimum is a global minimum."
+  },
+  {
+   "id": "m4mc-convex-and-concave-functions-on-rn-4",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/convex-and-concave-functions-on-rn.html"
+   ],
+   "week": 4,
+   "q": "What does strict concavity imply about the number of maximizers on a convex domain?",
+   "a": "There is at most one maximizer. Strict concavity alone does not guarantee existence."
+  },
+  {
+   "id": "m4mc-convex-set-in-rn-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/convex-set-in-rn.html"
+   ],
+   "week": 4,
+   "q": "What condition on pairs of points defines a convex set $C\\subseteq\\mathbb{R}^n$?",
+   "a": "For every $\\boldsymbol{x},\\boldsymbol{y}\\in C$ and every $\\lambda\\in[0,1]$,\n\n$$\n\\lambda\\boldsymbol{x}+(1-\\lambda)\\boldsymbol{y}\\in C.\n$$"
+  },
+  {
+   "id": "m4mc-convex-set-in-rn-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/convex-set-in-rn.html"
+   ],
+   "week": 4,
+   "q": "Why is the unit circle $\\{(x,y)\\colon x^2+y^2=1\\}$ not convex?",
+   "a": "The segment joining two opposite points, such as $(1,0)$ and $(-1,0)$, passes through the origin, which is not a point of the circle."
+  },
+  {
+   "id": "m4mc-convex-set-in-rn-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/convex-set-in-rn.html"
+   ],
+   "week": 4,
+   "q": "Why is a feasible region defined by weak linear inequalities convex?",
+   "a": "Each inequality defines a convex half-space, and intersections of convex sets are convex."
+  },
+  {
+   "id": "m4mc-global-maximum-and-minimum-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/global-maximum-and-minimum.html"
+   ],
+   "week": 4,
+   "q": "For $f\\colon A\\to\\mathbb{R}$ with $A\\subseteq\\mathbb{R}^n$ and $\\boldsymbol{x}^\\ast\\in A$, when is $f(\\boldsymbol{x}^\\ast)$ a global maximum?",
+   "a": "When $f(\\boldsymbol{x}^\\ast)\\geq f(\\boldsymbol{x})$ for every $\\boldsymbol{x}\\in A$."
+  },
+  {
+   "id": "m4mc-global-maximum-and-minimum-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/global-maximum-and-minimum.html"
+   ],
+   "week": 4,
+   "q": "What makes a global minimum of $f$ at $\\boldsymbol{x}^\\ast$ on a feasible set $A$ strict?",
+   "a": "The inequality $f(\\boldsymbol{x}^\\ast)<f(\\boldsymbol{x})$ holds for every $\\boldsymbol{x}\\in A\\setminus\\{\\boldsymbol{x}^\\ast\\}$. Thus the minimizer is unique."
+  },
+  {
+   "id": "m4mc-global-maximum-and-minimum-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/global-maximum-and-minimum.html"
+   ],
+   "week": 4,
+   "q": "Under what conditions does the extreme value theorem guarantee that a function attains both global extrema?",
+   "a": "The function must be continuous on a nonempty compact feasible set."
+  },
+  {
+   "id": "m4mc-hessian-test-for-convexity-and-concavity-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/hessian-test-for-convexity-and-concavity.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/convex-and-concave-functions-on-rn.html"
+   ],
+   "week": 4,
+   "q": "Let $f\\colon C\\to\\mathbb{R}$ be twice continuously differentiable on an open convex set $C\\subseteq\\mathbb{R}^n$. What is the Hessian criterion for convexity?",
+   "a": "The function $f$ is convex if and only if its Hessian $\\boldsymbol{H}_f(\\boldsymbol{x})$ is positive semidefinite for every $\\boldsymbol{x}\\in C$."
+  },
+  {
+   "id": "m4mc-hessian-test-for-convexity-and-concavity-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/hessian-test-for-convexity-and-concavity.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/convex-and-concave-functions-on-rn.html"
+   ],
+   "week": 4,
+   "q": "Let $f$ be twice continuously differentiable on an open convex domain. How does the Hessian test distinguish concavity from strict concavity?",
+   "a": "A negative semidefinite Hessian everywhere is necessary and sufficient for concavity. A negative definite Hessian everywhere is sufficient for strict concavity."
+  },
+  {
+   "id": "m4mc-hessian-test-for-convexity-and-concavity-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/hessian-test-for-convexity-and-concavity.html"
+   ],
+   "week": 4,
+   "q": "Give a strictly convex function on $\\mathbb{R}^2$ whose Hessian is not positive definite at every point.",
+   "a": "$f(x,y)=x^4+y^4$. Its Hessian $\\operatorname{diag}(12x^2,12y^2)$ is only positive semidefinite on the coordinate axes, where $x=0$ or $y=0$."
+  },
+  {
+   "id": "m4mc-hessian-test-for-convexity-and-concavity-4",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/hessian-test-for-convexity-and-concavity.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/convex-set-in-rn.html"
+   ],
+   "week": 4,
+   "q": "Why does $f''(x)>0$ for $f(x)=1/x^2$ on $\\mathbb{R}\\setminus\\{0\\}$ fail to establish convexity on that domain?",
+   "a": "The domain is not convex. The segment joining $-1$ and $1$ contains $0$, where $f$ is undefined."
+  },
+  {
+   "id": "m4mc-lagrange-multiplier-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/lagrange-multiplier.html"
+   ],
+   "week": 4,
+   "q": "What signs are permitted for a Lagrange multiplier attached to an equality constraint?",
+   "a": "It may be positive, negative or zero."
+  },
+  {
+   "id": "m4mc-lagrange-multiplier-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/lagrange-multiplier.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/lagrangian-function.html"
+   ],
+   "week": 4,
+   "q": "For $L(\\boldsymbol{x},\\mu)=f(\\boldsymbol{x})+\\mu(c-h(\\boldsymbol{x}))$, how does the multiplier $\\mu$ relate the objective and constraint gradients at a regular constrained optimum $\\boldsymbol{x}^\\ast$?",
+   "a": "$\\boldsymbol{\\nabla}f(\\boldsymbol{x}^\\ast)=\\mu\\boldsymbol{\\nabla}h(\\boldsymbol{x}^\\ast)$."
+  },
+  {
+   "id": "m4mc-lagrange-multiplier-4",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/lagrange-multiplier.html"
+   ],
+   "week": 4,
+   "q": "Under the envelope theorem's sensitivity assumptions, what does the multiplier $\\mu$ in $L(\\boldsymbol{x},\\mu)=f(\\boldsymbol{x})+\\mu(c-h(\\boldsymbol{x}))$ measure?",
+   "a": "It measures the marginal change in the optimal value $V(c)$ as the constraint level $c$ changes, so $\\mu=\\frac{\\mathrm{d}V}{\\mathrm{d}c}$."
+  },
+  {
+   "id": "m4mc-lagrangian-function-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/lagrangian-function.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/lagrange-multiplier.html"
+   ],
+   "week": 4,
+   "q": "How is the Lagrangian formed for objective $f$ and equality constraints $h_j(\\boldsymbol{x})=c_j$, $j=1,\\ldots,m$, using the course sign convention?",
+   "a": "With one multiplier $\\mu_j$ per constraint, collected in $\\boldsymbol{\\mu}$,\n\n$$\nL(\\boldsymbol{x},\\boldsymbol{\\mu})=f(\\boldsymbol{x})+\\sum_{j=1}^m\\mu_j(c_j-h_j(\\boldsymbol{x})).\n$$"
+  },
+  {
+   "id": "m4mc-lagrangian-function-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/lagrangian-function.html"
+   ],
+   "week": 4,
+   "q": "Why does setting the partial derivative of a Lagrangian with respect to an equality multiplier to zero recover its constraint?",
+   "a": "The partial derivative equals the constraint residual. Setting that residual to zero enforces the equality."
+  },
+  {
+   "id": "m4mc-lagrangian-function-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/lagrangian-function.html"
+   ],
+   "week": 4,
+   "q": "What happens to the candidate points when the sign convention for equality constraints in a Lagrangian is reversed consistently?",
+   "a": "The candidate points remain unchanged because the corresponding multiplier signs reverse."
+  },
+  {
+   "id": "m4mc-local-maximum-and-minimum-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/local-maximum-and-minimum.html"
+   ],
+   "week": 4,
+   "q": "For $f\\colon A\\to\\mathbb{R}$ with $A\\subseteq\\mathbb{R}^n$ and $\\boldsymbol{x}^\\ast\\in A$, when is $f(\\boldsymbol{x}^\\ast)$ a local minimum?",
+   "a": "There exists a neighbourhood $U$ of $\\boldsymbol{x}^\\ast$ such that $f(\\boldsymbol{x}^\\ast)\\leq f(\\boldsymbol{x})$ for every $\\boldsymbol{x}\\in U\\cap A$."
+  },
+  {
+   "id": "m4mc-local-maximum-and-minimum-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/local-maximum-and-minimum.html"
+   ],
+   "week": 4,
+   "q": "What makes a local maximum of $f$ at a feasible point $\\boldsymbol{x}^\\ast$ strict?",
+   "a": "For every sufficiently nearby feasible point $\\boldsymbol{x}\\neq\\boldsymbol{x}^\\ast$, the inequality $f(\\boldsymbol{x}^\\ast)>f(\\boldsymbol{x})$ must hold."
+  },
+  {
+   "id": "m4mc-method-of-lagrange-for-equality-constraints-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/method-of-lagrange-for-equality-constraints.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/nondegenerate-constraint-qualification.html"
+   ],
+   "week": 4,
+   "q": "Let $f$ and $h_1,\\ldots,h_m$ be $C^1$ on an open subset of $\\mathbb{R}^n$, with $m<n$. What must hold at a local extremum $\\boldsymbol{x}^\\ast$ of $f$ subject to $h_j(\\boldsymbol{x})=c_j$?",
+   "a": "Either the nondegenerate constraint qualification fails at $\\boldsymbol{x}^\\ast$ (the constraint gradients are linearly dependent), or there are multipliers $\\mu_1^\\ast,\\ldots,\\mu_m^\\ast\\in\\mathbb{R}$ with\n\n$$\n\\boldsymbol{\\nabla}f(\\boldsymbol{x}^\\ast)=\\sum_{j=1}^m\\mu_j^\\ast\\boldsymbol{\\nabla}h_j(\\boldsymbol{x}^\\ast).\n$$"
+  },
+  {
+   "id": "m4mc-method-of-lagrange-for-equality-constraints-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/method-of-lagrange-for-equality-constraints.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/nondegenerate-constraint-qualification.html"
+   ],
+   "week": 4,
+   "q": "Why does the Lagrange multiplier equation miss the minimum of $f(x,y)=x$ subject to $h(x,y)=x^3-y^2=0$?",
+   "a": "At the minimizer $(0,0)$, the constraint gradient is $\\boldsymbol{0}$ while the objective gradient is $(1,0)$. No multiplier $\\mu$ can satisfy $(1,0)=\\mu\\boldsymbol{0}$."
+  },
+  {
+   "id": "m4mc-nondegenerate-constraint-qualification-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/nondegenerate-constraint-qualification.html"
+   ],
+   "week": 4,
+   "q": "For $m$ equality constraints with constraint map $\\boldsymbol{h}=(h_1,\\ldots,h_m)$, what is the nondegenerate constraint qualification at $\\boldsymbol{x}^\\ast$?",
+   "a": "The constraint Jacobian must satisfy $\\operatorname{rank}(\\boldsymbol{D}\\boldsymbol{h}(\\boldsymbol{x}^\\ast))=m$. Equivalently, the $m$ constraint gradients must be linearly independent."
+  },
+  {
+   "id": "m4mc-nondegenerate-constraint-qualification-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/nondegenerate-constraint-qualification.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/binding-and-nonbinding-constraints.html"
+   ],
+   "week": 4,
+   "q": "Which constraint gradients enter the nondegenerate constraint qualification when both equalities and inequalities are present?",
+   "a": "The gradients of all equality constraints and only the binding inequality constraints at the point being checked."
+  },
+  {
+   "id": "m4mc-nondegenerate-constraint-qualification-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/nondegenerate-constraint-qualification.html"
+   ],
+   "week": 4,
+   "q": "How should a feasible point be treated if the nondegenerate constraint qualification fails there?",
+   "a": "Keep it as a candidate and check it separately. The regular Lagrange necessary conditions may miss it."
+  },
+  {
+   "id": "m4mc-saddle-point-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/saddle-point.html"
+   ],
+   "week": 4,
+   "q": "What is a saddle point of a real-valued function $f$?",
+   "a": "A stationary point $\\boldsymbol{a}$ that is neither a local maximum nor a local minimum. Every neighbourhood of $\\boldsymbol{a}$ contains values of $f$ both above and below $f(\\boldsymbol{a})$."
+  },
+  {
+   "id": "m4mc-saddle-point-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/saddle-point.html"
+   ],
+   "week": 4,
+   "q": "Why is the origin a saddle point of $f(x,y)=x^2-y^2$?",
+   "a": "The gradient vanishes at the origin. Moving away from it along the $x$-axis gives positive values, while moving along the $y$-axis gives negative values."
+  },
+  {
+   "id": "m4mc-saddle-point-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/saddle-point.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/unconstrained-extrema-conditions.html"
+   ],
+   "week": 4,
+   "q": "Give an example of a function with a saddle point at the origin where the Hessian is zero.",
+   "a": "For $f(x,y)=x^4-y^4$, the gradient and Hessian vanish at the origin, yet $f$ takes both positive and negative values arbitrarily close to it."
+  },
+  {
+   "id": "m4mc-unconstrained-extrema-conditions-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/unconstrained-extrema-conditions.html"
+   ],
+   "week": 4,
+   "q": "What first-order condition must a $C^1$ function $f$ satisfy at an interior unconstrained local extremum $\\boldsymbol{x}^\\ast$?",
+   "a": "Its derivative must vanish, so $\\boldsymbol{D}f(\\boldsymbol{x}^\\ast)=(0,\\ldots,0)$."
+  },
+  {
+   "id": "m4mc-unconstrained-extrema-conditions-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/unconstrained-extrema-conditions.html"
+   ],
+   "week": 4,
+   "q": "Why does the first-order necessary condition for an unconstrained extremum require an interior point?",
+   "a": "At a boundary point, movement in some directions may be impossible. For example, $f(x)=x$ on $[0,1]$ has its maximum at $1$, where its one-sided derivative is $1$."
+  },
+  {
+   "id": "m4mc-unconstrained-extrema-conditions-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/unconstrained-extrema-conditions.html"
+   ],
+   "week": 4,
+   "q": "What Hessian conditions are necessary at an interior unconstrained local extremum of a $C^2$ function?",
+   "a": "The Hessian must be negative semidefinite at a local maximum and positive semidefinite at a local minimum."
+  },
+  {
+   "id": "m4mc-unconstrained-extrema-conditions-4",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/unconstrained-extrema-conditions.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/saddle-point.html"
+   ],
+   "week": 4,
+   "q": "How does the Hessian classify an interior critical point of an unconstrained $C^2$ function?",
+   "a": "- A negative definite Hessian gives a strict local maximum.\n- A positive definite Hessian gives a strict local minimum.\n- An indefinite Hessian gives a saddle point.\n- A semidefinite Hessian that is not definite can be inconclusive."
+  },
+  {
+   "id": "m4mc-binding-and-nonbinding-constraints-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/binding-and-nonbinding-constraints.html"
+   ],
+   "week": 5,
+   "q": "How do you classify the constraint $g_i(\\boldsymbol{x})\\leq b_i$ as binding or nonbinding at a feasible point $\\boldsymbol{x}^\\ast$?",
+   "a": "It is binding if $g_i(\\boldsymbol{x}^\\ast)=b_i$ and nonbinding or slack if $g_i(\\boldsymbol{x}^\\ast)<b_i$."
+  },
+  {
+   "id": "m4mc-binding-and-nonbinding-constraints-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/binding-and-nonbinding-constraints.html"
+   ],
+   "week": 5,
+   "q": "Give an example of an inequality that binds at a point inside its feasible set.",
+   "a": "The constraint $-x^2\\leq 0$ binds at $x=0$ because equality holds there. Every real number is feasible, so $0$ is an interior point."
+  },
+  {
+   "id": "m4mc-complementary-slackness-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/complementary-slackness.html"
+   ],
+   "week": 5,
+   "q": "State complementary slackness at a feasible point $\\boldsymbol{x}^\\ast$ for an inequality $c_i(\\boldsymbol{x})\\leq 0$ with multiplier $\\lambda_i\\geq 0$.",
+   "a": "$\\lambda_i c_i(\\boldsymbol{x}^\\ast)=0$."
+  },
+  {
+   "id": "m4mc-complementary-slackness-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/complementary-slackness.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/binding-and-nonbinding-constraints.html"
+   ],
+   "week": 5,
+   "q": "Under complementary slackness, why can a binding inequality $c_i(\\boldsymbol{x})\\leq 0$ still have multiplier $\\lambda_i=0$?",
+   "a": "At a binding point $\\boldsymbol{x}^\\ast$, $c_i(\\boldsymbol{x}^\\ast)=0$, so the product $\\lambda_i c_i(\\boldsymbol{x}^\\ast)$ is zero for every $\\lambda_i\\geq 0$, including $\\lambda_i=0$. Only a slack constraint forces its multiplier to be zero."
+  },
+  {
+   "id": "m4mc-method-of-lagrange-for-constrained-minimization-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/method-of-lagrange-for-constrained-minimization.html"
+   ],
+   "week": 5,
+   "q": "What Lagrangian is used to minimize $f(\\boldsymbol{x})$ subject to $g_i(\\boldsymbol{x})\\geq b_i$ and $h_j(\\boldsymbol{x})=c_j$?",
+   "a": "With inequality multipliers $\\lambda_i\\geq 0$ and unrestricted equality multipliers $\\mu_j$,\n\n$$\nL=f(\\boldsymbol{x})+\\sum_i\\lambda_i(b_i-g_i(\\boldsymbol{x}))+\\sum_j\\mu_j(c_j-h_j(\\boldsymbol{x})).\n$$"
+  },
+  {
+   "id": "m4mc-method-of-lagrange-for-constrained-minimization-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/method-of-lagrange-for-constrained-minimization.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/complementary-slackness.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/nondegenerate-constraint-qualification.html"
+   ],
+   "week": 5,
+   "q": "For $C^1$ data on an open set, what multiplier conditions hold at a local minimizer $\\boldsymbol{x}^\\ast$ under $g_i\\geq b_i$, $h_j=c_j$ if the nondegenerate constraint qualification holds?",
+   "a": "There exist inequality multipliers $\\lambda_i^\\ast\\geq 0$ and unrestricted equality multipliers $\\mu_j^\\ast$ satisfying\n\n$$\n\\boldsymbol{\\nabla}f=\\sum_i\\lambda_i^\\ast\\boldsymbol{\\nabla}g_i+\\sum_j\\mu_j^\\ast\\boldsymbol{\\nabla}h_j,\\qquad\n\\lambda_i^\\ast(g_i(\\boldsymbol{x}^\\ast)-b_i)=0.\n$$\n\nAll gradients are evaluated at $\\boldsymbol{x}^\\ast$, and $f$ is the objective."
+  },
+  {
+   "id": "m4mc-method-of-lagrange-for-inequality-constrained-maximization-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/method-of-lagrange-for-inequality-constrained-maximization.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/complementary-slackness.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/nondegenerate-constraint-qualification.html"
+   ],
+   "week": 5,
+   "q": "For $C^1$ data on an open set, what multiplier conditions hold at a local maximizer $\\boldsymbol{x}^\\ast$ of $f$ under $g_i\\leq b_i$ if the nondegenerate constraint qualification holds?",
+   "a": "There exist multipliers $\\lambda_i^\\ast\\geq 0$ such that, for every $i$,\n\n$$\n\\boldsymbol{\\nabla}f(\\boldsymbol{x}^\\ast)=\\sum_i\\lambda_i^\\ast\\boldsymbol{\\nabla}g_i(\\boldsymbol{x}^\\ast),\\qquad\\lambda_i^\\ast(g_i(\\boldsymbol{x}^\\ast)-b_i)=0.\n$$\n\nThe second condition is complementary slackness."
+  },
+  {
+   "id": "m4mc-method-of-lagrange-for-inequality-constrained-maximization-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/method-of-lagrange-for-inequality-constrained-maximization.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/complementary-slackness.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/unconstrained-extrema-conditions.html"
+   ],
+   "week": 5,
+   "q": "What happens to the Lagrange stationarity condition when all inequalities are slack at a local maximum of $f$ and there are no equalities?",
+   "a": "Complementary slackness forces every multiplier to zero, leaving the unconstrained condition $\\boldsymbol{\\nabla}f(\\boldsymbol{x}^\\ast)=\\boldsymbol{0}$ at the maximizer $\\boldsymbol{x}^\\ast$."
+  },
+  {
+   "id": "m4mc-method-of-lagrange-for-inequality-constrained-maximization-4",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/method-of-lagrange-for-inequality-constrained-maximization.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/saddle-point.html"
+   ],
+   "week": 5,
+   "q": "How does maximizing $xy$ subject to $x+y\\leq 10$ show that the Lagrange necessary conditions are insufficient for a local maximum?",
+   "a": "The origin satisfies all the conditions with multiplier $\\lambda=0$, yet it is a saddle point of $xy$."
+  },
+  {
+   "id": "m4mc-method-of-lagrange-for-mixed-constraints-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/method-of-lagrange-for-mixed-constraints.html"
+   ],
+   "week": 5,
+   "q": "What Lagrangian is used to maximize $f(\\boldsymbol{x})$ subject to $g_i(\\boldsymbol{x})\\leq b_i$ and $h_j(\\boldsymbol{x})=c_j$?",
+   "a": "With inequality multipliers $\\lambda_i$ and equality multipliers $\\mu_j$,\n\n$$\nL=f(\\boldsymbol{x})+\\sum_i\\lambda_i(b_i-g_i(\\boldsymbol{x}))+\\sum_j\\mu_j(c_j-h_j(\\boldsymbol{x})).\n$$\n\nThe $\\lambda_i$ are nonnegative and the $\\mu_j$ are unrestricted."
+  },
+  {
+   "id": "m4mc-method-of-lagrange-for-mixed-constraints-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/method-of-lagrange-for-mixed-constraints.html"
+   ],
+   "week": 5,
+   "q": "For $C^1$ functions on an open set, what two alternatives hold at a local maximizer of $f$ subject to $g_i(\\boldsymbol{x})\\leq b_i$ and $h_j(\\boldsymbol{x})=c_j$?",
+   "a": "Either the gradients of the binding inequalities and of all equalities are linearly dependent there, or multipliers exist that satisfy stationarity and complementary slackness, with nonnegative inequality multipliers and unrestricted equality multipliers."
+  },
+  {
+   "id": "m4mc-method-of-lagrange-for-mixed-constraints-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/method-of-lagrange-for-mixed-constraints.html"
+   ],
+   "week": 5,
+   "q": "How does the mixed-constraint Lagrange method treat an inequality that is nonbinding at the optimum?",
+   "a": "Complementary slackness forces its multiplier to be zero. Its gradient is excluded from the active constraint rank test."
+  },
+  {
+   "id": "m4mc-bordered-hessian-matrix-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/bordered-hessian-matrix.html"
+   ],
+   "week": 6,
+   "q": "How is the bordered Hessian constructed from the equality-constraint Jacobian $\\boldsymbol{D}\\boldsymbol{g}$ and the Lagrangian Hessian $\\boldsymbol{H}_xL$ at a candidate?",
+   "a": "With constraint gradients written as rows, the bordered Hessian is\n\n$$\n\\begin{pmatrix}\n\\boldsymbol{0}&\\boldsymbol{D}\\boldsymbol{g}\\\\\n(\\boldsymbol{D}\\boldsymbol{g})^{\\top}&\\boldsymbol{H}_xL\n\\end{pmatrix}.\n$$\n\nFor $m$ constraints and $n$ choice variables, its size is $(m+n)\\times(m+n)$."
+  },
+  {
+   "id": "m4mc-bordered-hessian-matrix-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/bordered-hessian-matrix.html"
+   ],
+   "week": 6,
+   "q": "Why does the bordered Hessian use the Hessian of the Lagrangian instead of the Hessian of the objective alone?",
+   "a": "The curvature of the constraints also matters. The Lagrangian Hessian accounts for this when testing curvature along feasible tangent directions."
+  },
+  {
+   "id": "m4mc-bordered-hessian-matrix-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/bordered-hessian-matrix.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/second-order-sufficient-conditions-for-constrained-optimization.html"
+   ],
+   "week": 6,
+   "q": "With $m<n$ independent equality-constraint gradients in $n$ variables, which leading principal minors of the bordered Hessian test curvature?",
+   "a": "Only the last $n-m$ leading principal minors. The first $2m$ do not depend on the Hessian block."
+  },
+  {
+   "id": "m4mc-envelope-theorem-for-constrained-optimization-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/envelope-theorem-for-constrained-optimization.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/value-function.html"
+   ],
+   "week": 6,
+   "q": "For an equality-constrained problem with parameters $\\boldsymbol{\\alpha}$ and Lagrangian $L(\\boldsymbol{x},\\boldsymbol{\\mu};\\boldsymbol{\\alpha})$, let smooth $\\boldsymbol{\\gamma}(\\boldsymbol{\\alpha})$ and $\\widetilde{\\boldsymbol{\\mu}}(\\boldsymbol{\\alpha})$ be the optimizer and its multipliers. What does the envelope theorem give for $\\partial F/\\partial\\alpha_\\ell$, with $F$ the value function?",
+   "a": "The direct partial derivative of $L$ with respect to the parameter, evaluated at the optimizer and its multipliers:\n\n$$\n\\frac{\\partial F}{\\partial\\alpha_\\ell}(\\boldsymbol{\\alpha})=\\frac{\\partial L}{\\partial\\alpha_\\ell}\\big(\\boldsymbol{\\gamma}(\\boldsymbol{\\alpha}),\\widetilde{\\boldsymbol{\\mu}}(\\boldsymbol{\\alpha});\\boldsymbol{\\alpha}\\big).\n$$"
+  },
+  {
+   "id": "m4mc-envelope-theorem-for-constrained-optimization-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/envelope-theorem-for-constrained-optimization.html"
+   ],
+   "week": 6,
+   "q": "Why does the constrained envelope theorem avoid differentiating the optimizer explicitly?",
+   "a": "Stationarity and differentiated feasibility cancel the chain-rule terms involving movements of the optimizer."
+  },
+  {
+   "id": "m4mc-envelope-theorem-for-constrained-optimization-4",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/envelope-theorem-for-constrained-optimization.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/shadow-price.html"
+   ],
+   "week": 6,
+   "q": "Under the envelope theorem, suppose the objective is parameter-independent and parameter $\\alpha_j$ enters only through the Lagrangian term $\\mu_j(\\alpha_j-\\widetilde h_j(\\boldsymbol{x}))$. What is its effect on optimal value $F$?",
+   "a": "The marginal effect equals the optimal multiplier $\\widetilde\\mu_j$, the shadow price of the constraint:\n\n$$\n\\frac{\\partial F}{\\partial\\alpha_j}=\\widetilde\\mu_j.\n$$"
+  },
+  {
+   "id": "m4mc-parametric-constrained-optimization-problem-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/parametric-constrained-optimization-problem.html"
+   ],
+   "week": 6,
+   "q": "What makes a constrained optimization problem parametric?",
+   "a": "Its objective, constraints or feasible set depend on a parameter. The parameter is held fixed when solving each optimization problem."
+  },
+  {
+   "id": "m4mc-parametric-constrained-optimization-problem-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/parametric-constrained-optimization-problem.html"
+   ],
+   "week": 6,
+   "q": "A consumer maximizes utility over consumption bundles subject to a budget constraint. How does income differ from the consumption choices in this parametric problem?",
+   "a": "Income is an external parameter that determines the budget constraint. The consumer chooses the bundle optimally for each given income."
+  },
+  {
+   "id": "m4mc-second-order-sufficient-conditions-for-constrained-optimization-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/second-order-sufficient-conditions-for-constrained-optimization.html"
+   ],
+   "week": 6,
+   "q": "At a first-order candidate of a twice continuously differentiable constrained problem, what regularity and multiplier conditions are required for the bordered Hessian sufficiency test?",
+   "a": "The gradients of all equalities and binding inequalities must be linearly independent. Every binding inequality must have a nonzero multiplier with the correct sign for the optimization direction."
+  },
+  {
+   "id": "m4mc-second-order-sufficient-conditions-for-constrained-optimization-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/second-order-sufficient-conditions-for-constrained-optimization.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/bordered-hessian-matrix.html"
+   ],
+   "week": 6,
+   "q": "Under the bordered Hessian test assumptions, what sign pattern guarantees a strict local maximum at a maximization candidate with $n$ variables and $r$ active constraints?",
+   "a": "The last $n-r$ leading principal minors must alternate in sign, with the final minor having sign $(-1)^n$."
+  },
+  {
+   "id": "m4mc-second-order-sufficient-conditions-for-constrained-optimization-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/second-order-sufficient-conditions-for-constrained-optimization.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/bordered-hessian-matrix.html"
+   ],
+   "week": 6,
+   "q": "Under the bordered Hessian test assumptions, what sign pattern guarantees a strict local minimum at a minimization candidate with $n$ variables and $r$ active constraints?",
+   "a": "The last $n-r$ leading principal minors must all have sign $(-1)^r$."
+  },
+  {
+   "id": "m4mc-shadow-price-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/shadow-price.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/value-function.html"
+   ],
+   "week": 6,
+   "q": "What is the shadow price of a constraint in an optimization problem?",
+   "a": "It is the marginal change in the optimal value when the constraint is relaxed slightly, allowing the decision variables to adjust optimally."
+  },
+  {
+   "id": "m4mc-shadow-price-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/shadow-price.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/envelope-theorem-for-constrained-optimization.html"
+   ],
+   "week": 6,
+   "q": "For objective $f$ and constraint $g(\\boldsymbol{x})=b$, suppose the optimizer varies differentiably with $b$. With $L=f+\\lambda(g-b)$, how does optimal value $V$ change with $b$?",
+   "a": "With $\\lambda$ the optimal multiplier, $\\frac{\\mathrm{d}V}{\\mathrm{d}b}=-\\lambda$. The minus sign comes from the way $b$ enters the Lagrangian."
+  },
+  {
+   "id": "m4mc-shadow-price-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/shadow-price.html"
+   ],
+   "week": 6,
+   "q": "Why might the shadow price overstate the actual gain from one extra resource unit when the value function bends downwards?",
+   "a": "The shadow price gives the slope of the tangent at the current resource level. Over a finite increase, the value function can rise less than its tangent predicts."
+  },
+  {
+   "id": "m4mc-value-function-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/value-function.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/parametric-constrained-optimization-problem.html"
+   ],
+   "week": 6,
+   "q": "For objective $f(\\boldsymbol{x},s)$ with optimizer $\\boldsymbol{x}^\\ast(s)$ at parameter $s$, what is the value function?",
+   "a": "$V(s)=f(\\boldsymbol{x}^\\ast(s),s)$. It assigns each parameter value the best attainable objective value."
+  },
+  {
+   "id": "m4mc-value-function-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/value-function.html"
+   ],
+   "week": 6,
+   "q": "Why is the value function well defined when several global optimizers exist at the same parameter value?",
+   "a": "All global optimizers attain the same objective value, even if their choices differ."
+  },
+  {
+   "id": "m4mc-value-function-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/value-function.html"
+   ],
+   "week": 6,
+   "q": "What changes in a parametric optimization problem can make its value function nonsmooth?",
+   "a": "The optimizer may change abruptly, or a constraint may switch between binding and nonbinding."
+  },
+  {
+   "id": "m4mc-general-method-of-lagrange-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/general-method-of-lagrange.html"
+   ],
+   "week": 7,
+   "q": "How does the general method of Lagrange orient inequality constraints $g_i(\\boldsymbol{x})$ when their multipliers enter the Lagrangian as $+\\lambda_i g_i(\\boldsymbol{x})$ with $\\lambda_i\\geq0$?",
+   "a": "Write $g_i(\\boldsymbol{x})\\leq0$ for minimization and $g_i(\\boldsymbol{x})\\geq0$ for maximization."
+  },
+  {
+   "id": "m4mc-general-method-of-lagrange-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/general-method-of-lagrange.html"
+   ],
+   "week": 7,
+   "q": "For continuously differentiable objectives and constraints on an open domain, what multiplier conditions does the general method of Lagrange guarantee at a local constrained optimum?",
+   "a": "There exist an objective multiplier $\\lambda_0\\in\\{0,1\\}$, nonnegative inequality multipliers and unrestricted equality multipliers, not all zero, satisfying stationarity, feasibility and complementary slackness."
+  },
+  {
+   "id": "m4mc-general-method-of-lagrange-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/general-method-of-lagrange.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/method-of-lagrange-for-mixed-constraints.html"
+   ],
+   "week": 7,
+   "q": "Why do linearly independent active constraint gradients rule out a zero objective multiplier in the general method of Lagrange?",
+   "a": "With a zero objective multiplier, stationarity would force every active constraint multiplier to vanish. Complementary slackness already forces the inactive ones to vanish, contradicting the requirement that the multipliers are not all zero."
+  },
+  {
+   "id": "m4mc-kuhn-tucker-conditions-with-nonnegativity-constraints-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/kuhn-tucker-conditions-with-nonnegativity-constraints.html"
+   ],
+   "week": 7,
+   "q": "For maximizing $f(\\boldsymbol{x})$ subject to $g_i(\\boldsymbol{x})\\leq b_i$ and $x_h\\geq0$, what regularity assumptions guarantee the Kuhn-Tucker conditions at a local maximum?",
+   "a": "The objective $f$ and finitely many constraint functions $g_i$ must be $C^1$ on an open domain. The gradients of all active inequalities, including active bounds $-x_h\\leq0$, must be linearly independent at the local maximum."
+  },
+  {
+   "id": "m4mc-kuhn-tucker-conditions-with-nonnegativity-constraints-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/kuhn-tucker-conditions-with-nonnegativity-constraints.html"
+   ],
+   "week": 7,
+   "q": "Maximize $f$ subject to $g_i(\\boldsymbol{x})\\leq b_i$ and $x_h\\geq0$, with $\\widetilde L=f+\\sum_i\\lambda_i(b_i-g_i)$. At a regular local maximum $\\boldsymbol{x}^\\ast$, what must $\\partial\\widetilde L/\\partial x_h$ satisfy?",
+   "a": "At the optimum, $\\frac{\\partial\\widetilde L}{\\partial x_h}\\leq0$ and $x_h^\\ast\\frac{\\partial\\widetilde L}{\\partial x_h}=0$. So the derivative is zero if $x_h^\\ast>0$ and can be negative only if $x_h^\\ast=0$."
+  },
+  {
+   "id": "m4mc-kuhn-tucker-conditions-with-nonnegativity-constraints-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/kuhn-tucker-conditions-with-nonnegativity-constraints.html",
+    "Year-1/2b-Math-IV-Multivariate-Calculus/kuhn-tucker-lagrangian.html"
+   ],
+   "week": 7,
+   "q": "At a regular local maximum $\\boldsymbol{x}^\\ast$, what conditions link the multiplier $\\lambda_i^\\ast$ to the inequality $g_i(\\boldsymbol{x})\\leq b_i$ under the nonnegative multiplier convention?",
+   "a": "$\\lambda_i^\\ast\\geq0$, $b_i-g_i(\\boldsymbol{x}^\\ast)\\geq0$ and $\\lambda_i^\\ast(b_i-g_i(\\boldsymbol{x}^\\ast))=0$. A positive multiplier requires a binding constraint."
+  },
+  {
+   "id": "m4mc-kuhn-tucker-lagrangian-1",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/kuhn-tucker-lagrangian.html"
+   ],
+   "week": 7,
+   "q": "To maximize $f(\\boldsymbol{x})$ subject to $g_i(\\boldsymbol{x})\\leq b_i$ for $i=1,\\dots,k$ and $h_j(\\boldsymbol{x})=c_j$ for $j=1,\\dots,m$, what is the Kuhn-Tucker Lagrangian and what signs do its multipliers have?",
+   "a": "$$\nL(\\boldsymbol{x},\\boldsymbol{\\lambda},\\boldsymbol{\\mu})=f(\\boldsymbol{x})+\\sum_{i=1}^k\\lambda_i\\bigl(b_i-g_i(\\boldsymbol{x})\\bigr)+\\sum_{j=1}^m\\mu_j\\bigl(c_j-h_j(\\boldsymbol{x})\\bigr),\n$$\n\nwith $\\lambda_i\\geq0$ for the inequalities and $\\mu_j$ unrestricted in sign for the equalities."
+  },
+  {
+   "id": "m4mc-kuhn-tucker-lagrangian-2",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/kuhn-tucker-lagrangian.html"
+   ],
+   "week": 7,
+   "q": "How do the sign restrictions on equality and inequality multipliers differ in a Kuhn-Tucker Lagrangian?",
+   "a": "Equality multipliers are usually unrestricted in sign. Inequality multiplier signs depend on how the constraint residuals are written and whether the problem is a maximization or minimization."
+  },
+  {
+   "id": "m4mc-kuhn-tucker-lagrangian-3",
+   "concepts": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus/kuhn-tucker-lagrangian.html"
+   ],
+   "week": 7,
+   "q": "When maximizing $f(x)$ subject to $g(x)\\leq0$, how do you write the Kuhn-Tucker Lagrangian using a nonnegative multiplier $\\lambda$?",
+   "a": "$L(x,\\lambda)=f(x)-\\lambda g(x)$, with $\\lambda\\geq0$."
+  }
+ ]
+}

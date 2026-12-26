@@ -1,0 +1,1208 @@
+{
+ "schemaVersion": 1,
+ "course": "Year-1/2b-Probability-Distributions",
+ "cards": [
+  {
+   "id": "ref-65b846879ec9",
+   "concepts": [
+    "Year-1/2a-Math-III-Analysis/taylor-series.html"
+   ],
+   "week": 1,
+   "q": "What is the Taylor series of $\\mathrm{e}^{x}$?",
+   "a": "$$\n\\mathrm{e}^{x} = \\sum_{k=0}^{\\infty} \\frac{x^{k}}{k!}.\n$$"
+  },
+  {
+   "id": "ref-cb20c3961232",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/binomial-theorem.html"
+   ],
+   "week": 1,
+   "q": "Simplify $\\sum_{i=0}^{n} \\binom{n}{i} a^{i} b^{n-i}$.",
+   "a": "By the binomial theorem, $\\sum_{i=0}^{n} \\binom{n}{i} a^{i} b^{n-i} = (a + b)^{n}$."
+  },
+  {
+   "id": "ref-c7b60f54ff87",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/exponential-limit.html"
+   ],
+   "week": 1,
+   "q": "What is $\\lim_{n \\to \\infty} \\left(1 + \\frac{x}{n}\\right)^{n}$?",
+   "a": "$\\mathrm{e}^{x}$."
+  },
+  {
+   "id": "ref-3f9a2e7b1c84",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/geometric-series.html"
+   ],
+   "week": 1,
+   "q": "What is the value of the geometric series $\\sum_{i=0}^{\\infty} \\alpha^{i}$ when $|\\alpha| < 1$?",
+   "a": "$\\sum_{i=0}^{\\infty} \\alpha^{i} = \\frac{1}{1-\\alpha}$."
+  },
+  {
+   "id": "ref-09d860e13e87",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/discrete-random-variable.html"
+   ],
+   "week": 1,
+   "q": "When is a random variable $X$ called discrete?",
+   "a": "When it takes values in a finite or (at most) countable set $\\{x_1, x_2, \\dots\\}$."
+  },
+  {
+   "id": "ref-ce8a5b4df7d1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/discrete-random-variable.html",
+    "Year-1/1b-Probability-Theory-for-EOR/probability-mass-function.html"
+   ],
+   "week": 1,
+   "q": "What is the PMF $p_X(x)$ of a discrete random variable $X$?",
+   "a": "$p_X(x) = \\mathbb{P}(X = x)$."
+  },
+  {
+   "id": "ref-640a0e049c5b",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/discrete-random-variable.html",
+    "Year-1/1b-Probability-Theory-for-EOR/probability-mass-function.html"
+   ],
+   "week": 1,
+   "q": "What does $\\sum_{x \\in A} p_X(x)$ equal?",
+   "a": "$\\sum_{x \\in A} p_X(x) = \\mathbb{P}(X \\in A)$."
+  },
+  {
+   "id": "ref-b1ab7d20ca51",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/discrete-random-variable.html",
+    "Year-1/1b-Probability-Theory-for-EOR/probability-mass-function.html",
+    "Year-1/1b-Probability-Theory-for-EOR/support-of-a-random-variable.html"
+   ],
+   "week": 1,
+   "q": "What is the support $\\operatorname{supp}(X)$ of a discrete random variable?",
+   "a": "$\\operatorname{supp}(X) = \\{x \\colon p_X(x) > 0\\}$."
+  },
+  {
+   "id": "ref-322f2e129f1c",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/probability-mass-function.html",
+    "Year-1/1b-Probability-Theory-for-EOR/support-of-a-random-variable.html"
+   ],
+   "week": 1,
+   "q": "What does $\\sum_{x \\in \\operatorname{supp}(X)} p_X(x)$ equal?",
+   "a": "$1$."
+  },
+  {
+   "id": "ref-f958534b61bc",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/cumulative-distribution-function.html"
+   ],
+   "week": 1,
+   "q": "What is the CDF of a random variable $X$?",
+   "a": "$F_X(x) = \\mathbb{P}(X \\leq x)$."
+  },
+  {
+   "id": "ref-f1b9d361bf4e",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/cumulative-distribution-function.html"
+   ],
+   "week": 1,
+   "q": "What is $\\lim_{x \\to -\\infty} F_X(x)$?",
+   "a": "$0$."
+  },
+  {
+   "id": "ref-c6c69239b302",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/cumulative-distribution-function.html"
+   ],
+   "week": 1,
+   "q": "What is $\\lim_{x \\to \\infty} F_X(x)$?",
+   "a": "$1$."
+  },
+  {
+   "id": "ref-590dd9510b12",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/independent-events.html"
+   ],
+   "week": 1,
+   "q": "When are two events $A$ and $B$ called **independent**?",
+   "a": "When $\\mathbb{P}(A \\cap B) = \\mathbb{P}(A)\\, \\mathbb{P}(B)$."
+  },
+  {
+   "id": "ref-f0688dc8cffe",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/conditional-probability.html"
+   ],
+   "week": 1,
+   "q": "Define the **conditional probability** $\\mathbb{P}(A \\mid  B)$ of an event $A$ given an event $B$.",
+   "a": "$\\mathbb{P}(A \\mid  B) = \\mathbb{P}(A \\cap B) / \\mathbb{P}(B)$, provided $\\mathbb{P}(B) > 0$."
+  },
+  {
+   "id": "ref-7c7b4dedc0e1",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/indicator-random-variable.html"
+   ],
+   "week": 1,
+   "q": "What is the **indicator** $\\indicator_{A}$ of an event $A$?",
+   "a": "The random variable $\\indicator_{A}$ equals $1$ if $A$ occurs and $0$ otherwise."
+  },
+  {
+   "id": "ref-ce0a7209d72f",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/probability-mass-function.html",
+    "Year-1/1b-Probability-Theory-for-EOR/lotus.html"
+   ],
+   "week": 1,
+   "q": "State LOTUS for a discrete random variable $X$ and function $g$.",
+   "a": "$\\mathbb{E}[g(X)] = \\sum_{x \\in \\operatorname{supp}(X)} g(x) p_X(x)$."
+  },
+  {
+   "id": "ref-85149b39eac5",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/indicator-random-variable.html",
+    "Year-1/1b-Probability-Theory-for-EOR/lotus.html",
+    "Year-1/1b-Probability-Theory-for-EOR/fundamental-bridge.html"
+   ],
+   "week": 1,
+   "q": "State the fundamental bridge.",
+   "a": "$\\mathbb{P}(A) = \\mathbb{E}[\\indicator_{A}]$."
+  },
+  {
+   "id": "ref-2d27e5674fe8",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/probability-mass-function.html",
+    "Year-1/1b-Probability-Theory-for-EOR/expectation.html",
+    "Year-1/1b-Probability-Theory-for-EOR/lotus.html"
+   ],
+   "week": 1,
+   "q": "Express $\\mathbb{E}[X^{2}]$ for a discrete random variable via LOTUS.",
+   "a": "$\\mathbb{E}[X^{2}] = \\sum_{x \\in \\operatorname{supp}(X)} x^{2} p_X(x)$."
+  },
+  {
+   "id": "ref-3b90e8e8662c",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/expectation.html",
+    "Year-1/1b-Probability-Theory-for-EOR/variance-and-standard-deviation.html"
+   ],
+   "week": 1,
+   "q": "Define the variance $\\operatorname{Var}(X)$.",
+   "a": "$\\operatorname{Var}(X) = \\mathbb{E}[(X - \\mathbb{E}X)^{2}]$."
+  },
+  {
+   "id": "ref-df23f3b57999",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/expectation.html",
+    "Year-1/1b-Probability-Theory-for-EOR/variance-and-standard-deviation.html"
+   ],
+   "week": 1,
+   "q": "Give the shortcut formula for $\\operatorname{Var}(X)$.",
+   "a": "$\\operatorname{Var}(X) = \\mathbb{E}[X^{2}] - (\\mathbb{E}X)^{2}$."
+  },
+  {
+   "id": "ref-6f4d2a1c8b73",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/expectation.html",
+    "Year-1/1b-Probability-Theory-for-EOR/variance-and-standard-deviation.html"
+   ],
+   "week": 1,
+   "q": "How does the variance change under scaling: what is $\\operatorname{Var}(cX)$ for a constant $c$?",
+   "a": "$\\operatorname{Var}(cX) = c^2 \\operatorname{Var}(X)$. Indeed,\n\n$$\n\\begin{aligned}\n\\operatorname{Var}(cX)\n&= \\mathbb{E}[(cX - \\mathbb{E}[cX])^2] \\\\\n&= \\mathbb{E}[(cX - c\\mathbb{E}X)^2] \\\\\n&= \\mathbb{E}[c^2 (X - \\mathbb{E}X)^2] \\\\\n&= c^2 \\operatorname{Var}(X).\n\\end{aligned}\n$$"
+  },
+  {
+   "id": "ref-4f8c2b7e1a9d",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/expectation.html",
+    "Year-1/1b-Probability-Theory-for-EOR/linearity-of-expectation.html"
+   ],
+   "week": 1,
+   "q": "Does **linearity of expectation** $\\mathbb{E}[c X+Y] = c \\mathbb{E}X + \\mathbb{E}Y$, for $c\\in \\mathbb{R}$, require independence of $X$ and $Y$?",
+   "a": "No. It holds for any random variables $X$ and $Y$, independent or not. The expectation is a **linear operator**."
+  },
+  {
+   "id": "ref-e4a0b3ade38b",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/discrete-random-variable.html",
+    "Year-1/1b-Probability-Theory-for-EOR/probability-mass-function.html",
+    "Year-1/1b-Probability-Theory-for-EOR/bernoulli-distribution.html"
+   ],
+   "week": 1,
+   "q": "**Bernoulli:** what is the PMF $p_X(x)$ of $X \\sim \\operatorname{Bern}(p)$?",
+   "a": "$\\mathbb{P}(X = 1) = p$, $\\mathbb{P}(X = 0) = q = 1 - p$, with $p \\in (0, 1)$."
+  },
+  {
+   "id": "ref-196bda046347",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/bernoulli-distribution.html",
+    "Year-1/1b-Probability-Theory-for-EOR/expectation.html"
+   ],
+   "week": 1,
+   "q": "What is the mean $\\mathbb{E}X$ of $X \\sim \\operatorname{Bern}(p)$?",
+   "a": "$\\mathbb{E}X = p$."
+  },
+  {
+   "id": "ref-09e86e6afee7",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/bernoulli-distribution.html",
+    "Year-1/1b-Probability-Theory-for-EOR/variance-and-standard-deviation.html"
+   ],
+   "week": 1,
+   "q": "What is the variance $\\operatorname{Var}(X)$ of $X \\sim \\operatorname{Bern}(p)$?",
+   "a": "$\\operatorname{Var}(X) = pq$, where $q = 1 - p$."
+  },
+  {
+   "id": "ref-4e9f02d16f25",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/discrete-random-variable.html",
+    "Year-1/1b-Probability-Theory-for-EOR/probability-mass-function.html",
+    "Year-1/1b-Probability-Theory-for-EOR/binomial-distribution.html"
+   ],
+   "week": 1,
+   "q": "**Binomial:** what is the PMF $p_X(k)$ of $X \\sim \\operatorname{Bin}(n, p)$?",
+   "a": "$$\n\\mathbb{P}(X = k) = \\binom{n}{k} p^{k} q^{n-k}, \\quad k = 0, 1, \\dots, n,\n$$\n\nwith $n \\in \\{1, 2, \\dots\\}$, $p \\in (0, 1)$ and $q = 1 - p$."
+  },
+  {
+   "id": "ref-df564dfd3f78",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/binomial-distribution.html",
+    "Year-1/1b-Probability-Theory-for-EOR/bernoulli-distribution.html",
+    "Year-1/1b-Probability-Theory-for-EOR/indicator-random-variable.html"
+   ],
+   "week": 1,
+   "q": "Write $X \\sim \\operatorname{Bin}(n, p)$ as a sum of simpler random variables.",
+   "a": "$X = \\sum_{i=1}^{n} I_i$ where $I_1, \\dots, I_n \\overset{\\text{iid}}{\\sim} \\operatorname{Bern}(p)$: $I_i$ is the indicator that trial $i$ is a success."
+  },
+  {
+   "id": "ref-07f8ca356cae",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/binomial-distribution.html",
+    "Year-1/1b-Probability-Theory-for-EOR/expectation.html",
+    "Year-1/1b-Probability-Theory-for-EOR/linearity-of-expectation.html"
+   ],
+   "week": 1,
+   "q": "What is the mean $\\mathbb{E}X$ of $X \\sim \\operatorname{Bin}(n, p)$?",
+   "a": "Write $X = \\sum_{i=1}^{n} I_i$ with $I_i \\overset{\\text{iid}}{\\sim} \\operatorname{Bern}(p)$; by linearity of expectation,\n\n$$\n\\mathbb{E}X = \\sum_{i=1}^{n} \\mathbb{E}[I_i] = n p.\n$$"
+  },
+  {
+   "id": "ref-92c9ecdfdc56",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/binomial-distribution.html",
+    "Year-1/1b-Probability-Theory-for-EOR/variance-and-standard-deviation.html",
+    "Year-1/1b-Probability-Theory-for-EOR/independent-events.html"
+   ],
+   "week": 1,
+   "q": "What is the variance $\\operatorname{Var}(X)$ of $X \\sim \\operatorname{Bin}(n, p)$?",
+   "a": "Write $X = \\sum_{i=1}^{n} I_i$ with $I_i \\overset{\\text{iid}}{\\sim} \\operatorname{Bern}(p)$ and $q = 1 - p$; since the $I_i$ are **independent**, the variance of the sum is the sum of variances:\n\n$$\n\\operatorname{Var}(X) = \\sum_{i=1}^{n} \\operatorname{Var}(I_i) = n p q.\n$$"
+  },
+  {
+   "id": "ref-e923f216be1b",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/discrete-random-variable.html",
+    "Year-1/1b-Probability-Theory-for-EOR/probability-mass-function.html",
+    "Year-1/1b-Probability-Theory-for-EOR/geometric-distribution.html"
+   ],
+   "week": 1,
+   "q": "**Geometric:** what is the PMF $p_X(k)$ of $X \\sim \\operatorname{Geo}(p)$?",
+   "a": "$\\mathbb{P}(X = k) = q^{k} p$, $k = 0, 1, 2, \\dots$, with $p \\in (0, 1)$ and $q = 1 - p$."
+  },
+  {
+   "id": "ref-f82d4fb339c6",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/geometric-distribution.html",
+    "Year-1/1b-Probability-Theory-for-EOR/expectation.html"
+   ],
+   "week": 1,
+   "q": "What is the mean $\\mathbb{E}X$ of $X \\sim \\operatorname{Geo}(p)$?",
+   "a": "$\\mathbb{E}X = q/p$, where $q = 1 - p$."
+  },
+  {
+   "id": "ref-06148812a802",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/discrete-random-variable.html",
+    "Year-1/1b-Probability-Theory-for-EOR/probability-mass-function.html",
+    "Year-1/1b-Probability-Theory-for-EOR/first-success-distribution.html"
+   ],
+   "week": 1,
+   "q": "**First Success:** what is the PMF $p_X(k)$ of $X \\sim \\operatorname{FS}(p)$?",
+   "a": "$\\mathbb{P}(X = k) = q^{k-1} p$, $k = 1, 2, \\dots$, with $p \\in (0, 1)$ and $q = 1 - p$."
+  },
+  {
+   "id": "ref-612d55b95fc0",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/first-success-distribution.html",
+    "Year-1/1b-Probability-Theory-for-EOR/expectation.html"
+   ],
+   "week": 1,
+   "q": "What is the mean $\\mathbb{E}X$ of $X \\sim \\operatorname{FS}(p)$?",
+   "a": "$\\mathbb{E}X = 1/p$."
+  },
+  {
+   "id": "ref-5d8e1a3f9b2c",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/geometric-distribution.html",
+    "Year-1/1b-Probability-Theory-for-EOR/first-success-distribution.html"
+   ],
+   "week": 1,
+   "q": "What is the difference between $X \\sim \\operatorname{Geo}(p)$ and $Y \\sim \\operatorname{FS}(p)$, and how are they related?",
+   "a": "$X \\sim \\operatorname{Geo}(p)$ counts the number of **failures** before the first success in a sequence of iid Bernoulli$(p)$ trials; its support is $\\{0, 1, 2, \\dots\\}$. $Y \\sim \\operatorname{FS}(p)$ counts the number of **attempts** (trials) until and including the first success; its support is $\\{1, 2, 3, \\dots\\}$. Since $Y$ is simply $X$ plus the final successful trial, $Y = X + 1$, and consequently, with $q = 1 - p$,\n\n$$\n\\begin{aligned}\n\\mathbb{E}[Y] &= \\mathbb{E}[X] + 1 = \\frac{q}{p} + 1 = \\frac{1}{p}, \\\\\n\\operatorname{Var}(Y) &= \\operatorname{Var}(X) = \\frac{q}{p^2}.\n\\end{aligned}\n$$"
+  },
+  {
+   "id": "ref-4710f0d64925",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/discrete-random-variable.html",
+    "Year-1/1b-Probability-Theory-for-EOR/probability-mass-function.html",
+    "Year-1/1b-Probability-Theory-for-EOR/poisson-distribution.html"
+   ],
+   "week": 1,
+   "q": "**Poisson:** what is the PMF $p_X(k)$ of $X \\sim \\operatorname{Pois}(\\lambda)$?",
+   "a": "$$\n\\mathbb{P}(X = k) = \\mathrm{e}^{-\\lambda} \\frac{\\lambda^{k}}{k!}, \\quad k = 0, 1, 2, \\dots,\n$$\n\nwith $\\lambda > 0$."
+  },
+  {
+   "id": "ref-ed2d920a1b2d",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/poisson-distribution.html",
+    "Year-1/1b-Probability-Theory-for-EOR/expectation.html"
+   ],
+   "week": 1,
+   "q": "What is the mean $\\mathbb{E}X$ of $X \\sim \\operatorname{Pois}(\\lambda)$?",
+   "a": "$\\mathbb{E}X = \\lambda$."
+  },
+  {
+   "id": "ref-26ded903ced8",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/poisson-distribution.html",
+    "Year-1/1b-Probability-Theory-for-EOR/variance-and-standard-deviation.html"
+   ],
+   "week": 1,
+   "q": "What is the variance $\\operatorname{Var}(X)$ of $X \\sim \\operatorname{Pois}(\\lambda)$?",
+   "a": "$\\operatorname{Var}(X) = \\lambda$."
+  },
+  {
+   "id": "ref-29b65cf3af1f",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/discrete-random-variable.html",
+    "Year-1/1b-Probability-Theory-for-EOR/probability-mass-function.html",
+    "Year-1/1b-Probability-Theory-for-EOR/discrete-uniform-distribution.html"
+   ],
+   "week": 1,
+   "q": "**Discrete Uniform:** what is the PMF $p_X(k)$ of $X \\sim \\operatorname{DUnif}(a, \\dots, b)$?",
+   "a": "$\\mathbb{P}(X = k) = \\frac{1}{b-a+1}$ for $k = a, a+1, \\dots, b$, with $a, b \\in \\mathbb{N}$ and $a \\leq b$."
+  },
+  {
+   "id": "ref-b3c7d2e4f1a8",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/discrete-uniform-distribution.html",
+    "Year-1/1b-Probability-Theory-for-EOR/expectation.html"
+   ],
+   "week": 1,
+   "q": "What is the mean $\\mathbb{E}X$ of $X \\sim \\operatorname{DUnif}(a, \\dots, b)$?",
+   "a": "$$\n\\mathbb{E}X = \\frac{a+b}{2}.\n$$"
+  },
+  {
+   "id": "ref-c1a2b3d4e5f6",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/lotus-two-dimensional-discrete.html"
+   ],
+   "week": 1,
+   "q": "State the 2D LOTUS for discrete random variables $X$ and $Y$ with joint PMF $p_{X,Y}$ and function $g$.",
+   "a": "$\\mathbb{E}[g(X, Y)] = \\sum_x \\sum_y g(x, y)\\, p_{X,Y}(x, y)$."
+  },
+  {
+   "id": "ref-d2e3f4a5b6c7",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/joint-cdf-discrete.html"
+   ],
+   "week": 1,
+   "q": "What is the joint CDF of random variables $X$ and $Y$?",
+   "a": "$F_{X,Y}(x, y) = \\mathbb{P}(X \\leq x,\\, Y \\leq y)$."
+  },
+  {
+   "id": "ref-e3f4a5b6c7d8",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/joint-probability-mass-function.html"
+   ],
+   "week": 1,
+   "q": "What is the joint PMF of discrete random variables $X$ and $Y$?",
+   "a": "$p_{X,Y}(x, y) = \\mathbb{P}(X = x,\\, Y = y)$."
+  },
+  {
+   "id": "ref-f4a5b6c7d8e9",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/joint-probability-mass-function.html",
+    "Year-1/2b-Probability-Distributions/marginal-probability-mass-function.html"
+   ],
+   "week": 1,
+   "q": "How do you obtain the marginal PMF $p_X(x)$ from the joint PMF $p_{X,Y}$?",
+   "a": "By summing out $Y$: $p_X(x) = \\sum_y p_{X,Y}(x, y)$."
+  },
+  {
+   "id": "ref-a5b6c7d8e9f0",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/joint-probability-mass-function.html",
+    "Year-1/2b-Probability-Distributions/conditional-probability-mass-function.html"
+   ],
+   "week": 1,
+   "q": "What is the conditional PMF $p_{X \\mid Y}(x \\mid  y)$?",
+   "a": "$p_{X \\mid Y}(x \\mid  y) = \\dfrac{p_{X,Y}(x, y)}{p_Y(y)}$, provided $p_Y(y) > 0$."
+  },
+  {
+   "id": "ref-b6c7d8e9f0a1",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/joint-cdf-discrete.html",
+    "Year-1/1b-Probability-Theory-for-EOR/independent-random-variables.html"
+   ],
+   "week": 1,
+   "q": "When are random variables $X$ and $Y$ called independent (in terms of the joint CDF)?",
+   "a": "When $F_{X,Y}(x, y) = F_X(x) \\cdot F_Y(y)$ for all $x, y$."
+  },
+  {
+   "id": "ref-c7d8e9f0a1b2",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/joint-probability-mass-function.html",
+    "Year-1/1b-Probability-Theory-for-EOR/independent-random-variables.html"
+   ],
+   "week": 1,
+   "q": "For discrete $X$ and $Y$, what does independence mean in terms of the joint PMF?",
+   "a": "$p_{X,Y}(x, y) = p_X(x) \\cdot p_Y(y)$ for all $x, y$."
+  },
+  {
+   "id": "ref-d8e9f0a1b2c3",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/moment-generating-function.html"
+   ],
+   "week": 1,
+   "q": "What is the moment generating function (MGF) $M_X(t)$ of a random variable $X$?",
+   "a": "$M_X(t) = \\mathbb{E}[\\mathrm{e}^{tX}]$, provided this expectation exists in a neighbourhood of $t = 0$."
+  },
+  {
+   "id": "ref-e9f0a1b2c3d4",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/moment-generating-function.html",
+    "Year-1/2b-Probability-Distributions/moments-from-the-mgf.html",
+    "Year-1/1b-Probability-Theory-for-EOR/expectation.html"
+   ],
+   "week": 1,
+   "q": "How do you obtain the $n$th moment $\\mathbb{E}[X^n]$ from the MGF $M_X$?",
+   "a": "$\\mathbb{E}[X^n] = M_X^{(n)}(0)$, the $n$th derivative of $M_X$ evaluated at $t = 0$."
+  },
+  {
+   "id": "ref-f0a1b2c3d4e5",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/moment-generating-function.html",
+    "Year-1/2b-Probability-Distributions/mgf-uniqueness.html"
+   ],
+   "week": 1,
+   "q": "If $M_X(t) = M_Y(t)$ on an **open interval** around $t = 0$, what can you conclude?",
+   "a": "$X$ and $Y$ have the same distribution."
+  },
+  {
+   "id": "ref-a1b2c3d4e5f6",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/mgf-of-an-independent-sum.html",
+    "Year-1/1b-Probability-Theory-for-EOR/independent-events.html"
+   ],
+   "week": 1,
+   "q": "If $X$ and $Y$ are independent, what is $M_{X+Y}(t)$?",
+   "a": "$M_{X+Y}(t) = M_X(t) \\cdot M_Y(t)$."
+  },
+  {
+   "id": "ref-b2c3d4e5f6a7",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/moment-generating-function.html",
+    "Year-1/2b-Probability-Distributions/mgf-location-scale.html"
+   ],
+   "week": 1,
+   "q": "What is the location-scale property of MGFs: express $M_{a + bX}(t)$ in terms of $M_X$.",
+   "a": "$M_{a + bX}(t) = \\mathrm{e}^{a t} M_X(b t)$."
+  },
+  {
+   "id": "ref-c3d4e5f6a7b8",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/poisson-distribution.html",
+    "Year-1/1b-Probability-Theory-for-EOR/binomial-distribution.html",
+    "Year-1/2b-Probability-Distributions/chicken-egg-theorem.html"
+   ],
+   "week": 1,
+   "q": "State the chicken–egg result: if $N \\sim \\operatorname{Pois}(\\lambda)$ and $X \\mid N = n \\sim \\operatorname{Bin}(n, p)$, what are the distributions of $X$ and $Y = N - X$?",
+   "a": "$X \\sim \\operatorname{Pois}(\\lambda p)$ and $Y = N - X \\sim \\operatorname{Pois}(\\lambda q)$ with $q = 1 - p$, and $X$ and $Y$ are independent."
+  },
+  {
+   "id": "ref-d4e5f6a7b8c9",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/poisson-distribution.html",
+    "Year-1/2b-Probability-Distributions/poisson-splitting.html"
+   ],
+   "week": 1,
+   "q": "What does **Poisson splitting** say? If $N \\sim \\operatorname{Pois}(\\lambda)$ and each arrival is independently labelled type 1 with probability $p$, what are the distributions of the type-1 and type-2 counts?",
+   "a": "The type-1 count is $\\operatorname{Pois}(\\lambda p)$ and the type-2 count is $\\operatorname{Pois}(\\lambda q)$ with $q = 1 - p$, and they are independent."
+  },
+  {
+   "id": "ref-e5f6a7b8c9d0",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/poisson-distribution.html",
+    "Year-1/2b-Probability-Distributions/poisson-merging.html"
+   ],
+   "week": 1,
+   "q": "What does **Poisson merging** say?",
+   "a": "The sum of independent $\\operatorname{Pois}(\\lambda_1)$ and $\\operatorname{Pois}(\\lambda_2)$ random variables is $\\operatorname{Pois}(\\lambda_1 + \\lambda_2)$."
+  },
+  {
+   "id": "ref-7e5c9f038d7d",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/probability-density-function.html",
+    "Year-1/1b-Probability-Theory-for-EOR/expectation.html",
+    "Year-1/1b-Probability-Theory-for-EOR/lotus.html"
+   ],
+   "week": 1,
+   "q": "Express $\\mathbb{E}[X^{2}]$ for a continuous random variable via LOTUS.",
+   "a": "$\\mathbb{E}[X^{2}] = \\int_{\\operatorname{supp}(X)} x^{2}\\, f_X(x)\\, \\mathrm{d}x$."
+  },
+  {
+   "id": "ref-db93b5baf28d",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/probability-density-function.html",
+    "Year-1/1b-Probability-Theory-for-EOR/support-of-a-random-variable.html"
+   ],
+   "week": 1,
+   "q": "What does $\\int_{\\operatorname{supp}(X)} f_X(x)\\, \\mathrm{d}x$ equal?",
+   "a": "$1$."
+  },
+  {
+   "id": "ref-f67f54988e4d",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/conditional-probability.html",
+    "Year-1/1b-Probability-Theory-for-EOR/memoryless-property.html"
+   ],
+   "week": 1,
+   "q": "When is a random variable $X$ called **memoryless**?",
+   "a": "When $\\mathbb{P}(X \\geq s + t \\mid  X \\geq s) = \\mathbb{P}(X \\geq t)$ for all $s, t \\geq 0$."
+  },
+  {
+   "id": "ref-385d28b5c6b4",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/geometric-distribution.html",
+    "Year-1/1b-Probability-Theory-for-EOR/exponential-distribution.html",
+    "Year-1/1b-Probability-Theory-for-EOR/memoryless-property.html"
+   ],
+   "week": 1,
+   "q": "Which discrete random variable is memoryless, and which continuous random variable?",
+   "a": "Discrete: the geometric $X \\sim \\operatorname{Geo}(p)$. Continuous: the exponential $X \\sim \\operatorname{Exp}(\\lambda)$."
+  },
+  {
+   "id": "ref-6c1d7b2e8f3a",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/expectation.html",
+    "Year-1/2b-Probability-Distributions/covariance.html"
+   ],
+   "week": 1,
+   "q": "Define the covariance $\\operatorname{Cov}(X,Y)$ and give the shortcut formula.",
+   "a": "$\\operatorname{Cov}(X,Y) = \\mathbb{E}[(X - \\mathbb{E}X)(Y - \\mathbb{E}Y)] = \\mathbb{E}[X Y] - \\mathbb{E}X\\,\\mathbb{E}Y$."
+  },
+  {
+   "id": "ref-9f4a0e5b1c6d",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/independent-random-variables.html",
+    "Year-1/2b-Probability-Distributions/covariance.html"
+   ],
+   "week": 1,
+   "q": "If $X$ and $Y$ are independent, what is $\\operatorname{Cov}(X,Y)$? Does the converse hold?",
+   "a": "$\\operatorname{Cov}(X,Y) = 0$. The converse is false in general: zero covariance does not imply independence."
+  },
+  {
+   "id": "ref-0a5b1f6c2d7e",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/binomial-distribution.html",
+    "Year-1/2b-Probability-Distributions/covariance.html",
+    "Year-1/2b-Probability-Distributions/multinomial-distribution.html"
+   ],
+   "week": 1,
+   "q": "What is the joint PMF of $\\boldsymbol{X} \\sim \\operatorname{Mult}(n,\\boldsymbol{p})$, and what are the marginal distributions?",
+   "a": "$\\mathbb{P}(\\boldsymbol{X} = \\boldsymbol{n}) = \\dfrac{n!}{n_1!\\cdots n_k!}p_1^{n_1}\\cdots p_k^{n_k}$, with $n_{1} + n_{2} + \\cdots + n_{k} = n$. Each marginal $X_j \\sim \\operatorname{Bin}(n,p_j)$."
+  },
+  {
+   "id": "ref-1b6c2d7e3f8a",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/cumulative-distribution-function.html",
+    "Year-1/1b-Probability-Theory-for-EOR/universality-of-the-uniform.html"
+   ],
+   "week": 1,
+   "q": "What does it mean that every CDF $F$ is realizable?",
+   "a": "Given any valid CDF $F$ (right-continuous, non-decreasing, with limits 0 and 1), there exists a probability space and a random variable $X$ defined on it such that $\\mathbb{P}(X \\leq x) = F(x)$ for all $x \\in \\mathbb{R}$."
+  },
+  {
+   "id": "ref-2c7d3e8f4a9b",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/cumulative-distribution-function.html",
+    "Year-1/1b-Probability-Theory-for-EOR/uniform-distribution.html",
+    "Year-1/1b-Probability-Theory-for-EOR/quantile-function.html"
+   ],
+   "week": 1,
+   "q": "Let $U \\sim \\operatorname{Unif}([0,1])$ and let $F$ be a CDF. Define $X = F^{-1}(U)$. What is the distribution of $X$, and how is $F^{-1}$ defined?",
+   "a": "$X$ has CDF $F$. The **generalized inverse** is $F^{-1}(u) = \\inf\\{x \\in \\mathbb{R} \\colon F(x) \\geq u\\}$. This is the **inverse-CDF (quantile) method** for simulating from any distribution given a uniform random variable."
+  },
+  {
+   "id": "ref-4a6b8c0d2e3f",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/conditional-probability.html",
+    "Year-1/1b-Probability-Theory-for-EOR/partition.html",
+    "Year-1/1b-Probability-Theory-for-EOR/law-of-total-probability.html"
+   ],
+   "week": 1,
+   "q": "State the law of total probability (LOTP) for a partition $\\{B_1, B_2, \\dots\\}$ of the sample space.",
+   "a": "$\\mathbb{P}(A) = \\sum_i \\mathbb{P}(A \\mid  B_i)\\,\\mathbb{P}(B_i)$."
+  },
+  {
+   "id": "ref-7e2a5f8b3c1d",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/bayes-and-total-probability-four-forms.html",
+    "Year-1/2b-Probability-Distributions/continuous-bayes-rule.html"
+   ],
+   "week": 2,
+   "q": "Write LOTP and Bayes' rule for the case where both $X$ and $Y$ are discrete.",
+   "a": "$$\n\\begin{aligned}\np_X(x) &= \\sum_y p_{X\\mid Y}(x\\mid  y)p_Y(y),\\\\\np_{Y\\mid X}(y\\mid  x)\n&= \\frac{p_{X\\mid Y}(x\\mid  y)p_Y(y)}{p_X(x)}.\n\\end{aligned}\n$$\n\nHere $p_X(x)$ is the normalizing constant from LOTP."
+  },
+  {
+   "id": "ref-6a9c31e4f0d2",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/bayes-and-total-probability-four-forms.html",
+    "Year-1/2b-Probability-Distributions/continuous-bayes-rule.html"
+   ],
+   "week": 2,
+   "q": "Write LOTP and Bayes' rule for the case where both $X$ and $Y$ are continuous.",
+   "a": "$$\n\\begin{aligned}\nf_X(x) &= \\int f_{X\\mid Y}(x\\mid  y) f_Y(y)\\,\\mathrm{d}y,\\\\\nf_{Y\\mid X}(y\\mid  x)\n&= \\frac{f_{X\\mid Y}(x\\mid  y)f_Y(y)}{f_X(x)}.\n\\end{aligned}\n$$\n\nHere $f_X(x)$ is the normalizing constant from LOTP."
+  },
+  {
+   "id": "ref-bd48291a7c5e",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/bayes-and-total-probability-four-forms.html",
+    "Year-1/2b-Probability-Distributions/continuous-bayes-rule.html"
+   ],
+   "week": 2,
+   "q": "Write LOTP and Bayes' rule for the hybrid case where $X$ is discrete and $Y$ is continuous.",
+   "a": "$$\n\\begin{aligned}\np_X(x) &= \\int p_{X\\mid Y}(x\\mid  y) f_Y(y)\\,\\mathrm{d}y,\\\\\nf_{Y\\mid X}(y\\mid  x)\n&= \\frac{p_{X\\mid Y}(x\\mid  y)f_Y(y)}{p_X(x)}.\n\\end{aligned}\n$$\n\nHere $p_X(x)$ is the normalizing constant from LOTP."
+  },
+  {
+   "id": "ref-4f1c8a0d2b97",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/bayes-and-total-probability-four-forms.html",
+    "Year-1/2b-Probability-Distributions/continuous-bayes-rule.html"
+   ],
+   "week": 2,
+   "q": "Write LOTP and Bayes' rule for the hybrid case where $X$ is continuous and $Y$ is discrete.",
+   "a": "$$\n\\begin{aligned}\nf_X(x) &= \\sum_y f_{X\\mid Y}(x\\mid  y)p_Y(y),\\\\\np_{Y\\mid X}(y\\mid  x)\n&= \\frac{f_{X\\mid Y}(x\\mid  y)p_Y(y)}{f_X(x)}.\n\\end{aligned}\n$$\n\nHere $f_X(x)$ is the normalizing constant from LOTP."
+  },
+  {
+   "id": "ref-42a61e857e97",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/continuous-random-variable.html",
+    "Year-1/1b-Probability-Theory-for-EOR/probability-density-function.html",
+    "Year-1/1b-Probability-Theory-for-EOR/lotus.html"
+   ],
+   "week": 2,
+   "q": "State LOTUS for a continuous random variable $X$ with PDF $f_X$ and function $g$.",
+   "a": "$\\mathbb{E}[g(X)] = \\int_{\\operatorname{supp}(X)} g(x)\\, f_X(x)\\, \\mathrm{d}x$."
+  },
+  {
+   "id": "ref-f32ce0ddf254",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/continuous-random-variable.html",
+    "Year-1/1b-Probability-Theory-for-EOR/probability-density-function.html",
+    "Year-1/1b-Probability-Theory-for-EOR/exponential-distribution.html"
+   ],
+   "week": 2,
+   "q": "**Exponential:** what is the PDF $f_X(x)$ of $X \\sim \\operatorname{Exp}(\\lambda)$?",
+   "a": "$$\nf_X(x) = \\lambda \\mathrm{e}^{-\\lambda x}, \\quad x > 0,\n$$\n\nwith $\\lambda > 0$, and $f_X(x)=0$ otherwise."
+  },
+  {
+   "id": "ref-a3034505538a",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/exponential-distribution.html",
+    "Year-1/1b-Probability-Theory-for-EOR/expectation.html"
+   ],
+   "week": 2,
+   "q": "What is the mean $\\mathbb{E}X$ of $X \\sim \\operatorname{Exp}(\\lambda)$?",
+   "a": "$\\mathbb{E}X = 1/\\lambda$."
+  },
+  {
+   "id": "ref-ab27f48cc80d",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/exponential-distribution.html",
+    "Year-1/1b-Probability-Theory-for-EOR/variance-and-standard-deviation.html"
+   ],
+   "week": 2,
+   "q": "What is the variance $\\operatorname{Var}(X)$ of $X \\sim \\operatorname{Exp}(\\lambda)$?",
+   "a": "$\\operatorname{Var}(X) = 1/\\lambda^{2}$."
+  },
+  {
+   "id": "ref-93c6ada92497",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/continuous-random-variable.html"
+   ],
+   "week": 2,
+   "q": "When is a random variable $X$ called continuous?",
+   "a": "When there is a function $f_X \\geq 0$ with $\\mathbb{P}(X \\in A) = \\int_A f_X(x)\\,\\mathrm{d}x$ for any measurable $A \\subseteq \\mathbb{R}$."
+  },
+  {
+   "id": "ref-09583bae8e7c",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/continuous-random-variable.html",
+    "Year-1/1b-Probability-Theory-for-EOR/probability-density-function.html"
+   ],
+   "week": 2,
+   "q": "Express $\\mathbb{P}(X \\in A)$ in terms of the PDF $f_X$.",
+   "a": "$\\mathbb{P}(X \\in A) = \\int_A f_X(x)\\, \\mathrm{d}x$."
+  },
+  {
+   "id": "ref-53bf6f460990",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/continuous-random-variable.html",
+    "Year-1/1b-Probability-Theory-for-EOR/probability-density-function.html",
+    "Year-1/1b-Probability-Theory-for-EOR/support-of-a-random-variable.html"
+   ],
+   "week": 2,
+   "q": "What is the support $\\operatorname{supp}(X)$ of a continuous random variable?",
+   "a": "$\\operatorname{supp}(X) = \\{x \\colon f_X(x) > 0\\}$."
+  },
+  {
+   "id": "ref-9a853fb75264",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/continuous-random-variable.html",
+    "Year-1/1b-Probability-Theory-for-EOR/cumulative-distribution-function.html",
+    "Year-1/1b-Probability-Theory-for-EOR/probability-density-function.html"
+   ],
+   "week": 2,
+   "q": "For continuous $X$, how do you recover the PDF $f_X$ from the CDF $F_X$?",
+   "a": "$f_X = F_X'$ wherever the derivative exists (almost everywhere, for absolutely continuous distributions)."
+  },
+  {
+   "id": "ref-c9541a97acc6",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/continuous-random-variable.html",
+    "Year-1/1b-Probability-Theory-for-EOR/probability-density-function.html",
+    "Year-1/1b-Probability-Theory-for-EOR/uniform-distribution.html"
+   ],
+   "week": 2,
+   "q": "**Uniform:** what is the PDF $f_X(x)$ of $X \\sim \\operatorname{Unif}(a, b)$?",
+   "a": "$$\nf_X(x) = \\frac{1}{b - a}, \\quad a < x < b,\n$$\n\nwith $a < b$; the density is zero otherwise."
+  },
+  {
+   "id": "ref-7bc962d5e288",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/uniform-distribution.html",
+    "Year-1/1b-Probability-Theory-for-EOR/expectation.html"
+   ],
+   "week": 2,
+   "q": "What is the mean $\\mathbb{E}X$ of $X \\sim \\operatorname{Unif}(a, b)$?",
+   "a": "$\\mathbb{E}X = (a+b)/2$."
+  },
+  {
+   "id": "ref-741425a251c0",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/uniform-distribution.html",
+    "Year-1/1b-Probability-Theory-for-EOR/variance-and-standard-deviation.html"
+   ],
+   "week": 2,
+   "q": "What is the variance $\\operatorname{Var}(X)$ of $X \\sim \\operatorname{Unif}(a, b)$?",
+   "a": "$\\operatorname{Var}(X) = (b-a)^{2}/12$."
+  },
+  {
+   "id": "ref-7f2a8e3b9c4d",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/joint-probability-density-function.html"
+   ],
+   "week": 2,
+   "q": "What is the joint PDF $f_{X,Y}$ of continuous random variables $X$ and $Y$?",
+   "a": "$f_{X,Y}$ is the function satisfying $\\mathbb{P}((X,Y) \\in B) = \\iint_B f_{X,Y}(x,y)\\,\\mathrm{d}x\\,\\mathrm{d}y$ for all (suitable) regions $B$."
+  },
+  {
+   "id": "ref-8a3b9f4c0d5e",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/joint-probability-density-function.html",
+    "Year-1/2b-Probability-Distributions/marginal-probability-density-function.html"
+   ],
+   "week": 2,
+   "q": "How do you obtain the marginal PDF $f_X(x)$ from the joint PDF $f_{X,Y}$?",
+   "a": "By integrating out $Y$: $f_X(x) = \\int f_{X,Y}(x,y)\\,\\mathrm{d}y$."
+  },
+  {
+   "id": "ref-9b4c0a5d1e6f",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/joint-probability-density-function.html",
+    "Year-1/2b-Probability-Distributions/conditional-probability-density-function.html"
+   ],
+   "week": 2,
+   "q": "What is the conditional PDF $f_{X \\mid Y}(x \\mid  y)$?",
+   "a": "$f_{X \\mid Y}(x \\mid  y) = \\dfrac{f_{X,Y}(x,y)}{f_Y(y)}$, provided $f_Y(y) > 0$."
+  },
+  {
+   "id": "ref-0c5d1b6e2f7a",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/conditional-probability-density-function.html",
+    "Year-1/2b-Probability-Distributions/conditional-cumulative-distribution-function.html"
+   ],
+   "week": 2,
+   "q": "What is the conditional CDF $F_{X \\mid Y}(x \\mid  y)$, and how is it related to the conditional PDF?",
+   "a": "$$\nF_{X \\mid Y}(x \\mid  y)\n=\\int_{-\\infty}^x f_{X \\mid Y}(t \\mid  y)\\,\\mathrm{d}t.\n$$\n\nWe write this as $\\mathbb{P}(X \\leq x \\mid  Y = y)$. For continuous $Y$, this notation is not based on the elementary formula $\\mathbb{P}(A\\mid  B)=\\mathbb{P}(A\\cap B)/\\mathbb{P}(B)$, because $\\mathbb{P}(Y=y)=0$."
+  },
+  {
+   "id": "ref-1d6e2c7f3a8b",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/joint-probability-density-function.html",
+    "Year-1/1b-Probability-Theory-for-EOR/independent-random-variables.html"
+   ],
+   "week": 2,
+   "q": "For continuous $X$ and $Y$, what does independence mean in terms of the joint PDF?",
+   "a": "$f_{X,Y}(x,y) = f_X(x) \\cdot f_Y(y)$ for all $x, y$."
+  },
+  {
+   "id": "ref-2e7f3d8a4b9c",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/lotus-two-dimensional-continuous.html"
+   ],
+   "week": 2,
+   "q": "State the 2D LOTUS for continuous random variables $X$ and $Y$ with joint PDF $f_{X,Y}$ and function $g$.",
+   "a": "$\\mathbb{E}[g(X,Y)] = \\iint g(x,y)\\,f_{X,Y}(x,y)\\,\\mathrm{d}x\\,\\mathrm{d}y$."
+  },
+  {
+   "id": "ref-4a9b5f0c6d1e",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/conditional-probability-density-function.html",
+    "Year-1/2b-Probability-Distributions/continuous-law-of-total-probability.html"
+   ],
+   "week": 2,
+   "q": "State the continuous law of total probability (LOTP) for marginalising $f_X$ over $Y$.",
+   "a": "$f_X(x) = \\int f_{X \\mid Y}(x \\mid  y)\\,f_Y(y)\\,\\mathrm{d}y$."
+  },
+  {
+   "id": "ref-5b0c6a1d7e2f",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/conditional-probability-density-function.html",
+    "Year-1/2b-Probability-Distributions/continuous-bayes-rule.html"
+   ],
+   "week": 2,
+   "q": "State continuous Bayes' rule: express $f_{Y \\mid X}(y \\mid  x)$ in terms of $f_{X \\mid Y}$, $f_Y$, and $f_X$.",
+   "a": "$f_{Y \\mid X}(y \\mid  x) = \\dfrac{f_{X \\mid Y}(x \\mid  y)\\,f_Y(y)}{f_X(x)}$."
+  },
+  {
+   "id": "ref-e10e72c22c0e",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/covariance.html",
+    "Year-1/1b-Probability-Theory-for-EOR/variance-and-standard-deviation.html"
+   ],
+   "week": 2,
+   "q": "What is the relation between the variance and the covariance?",
+   "a": "$$\n\\begin{aligned}\n\\operatorname{Cov}(X,X) &= \\operatorname{Var}(X),\\\\\n\\operatorname{Var}(X+Y) &= \\operatorname{Var}(X)+\\operatorname{Var}(Y)+2\\operatorname{Cov}(X,Y).\n\\end{aligned}\n$$"
+  },
+  {
+   "id": "ref-7d2e8c3f9a4b",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/covariance.html"
+   ],
+   "week": 2,
+   "q": "State two key covariance properties.",
+   "a": "Symmetry and linearity.\n\n$$\n\\begin{aligned}\n\\operatorname{Cov}(X,Y) &= \\operatorname{Cov}(Y, X), \\\\\n\\operatorname{Cov}(aX+bY,Z) &= a\\operatorname{Cov}(X,Z) + b\\operatorname{Cov}(Y,Z).\n\\end{aligned}\n$$"
+  },
+  {
+   "id": "ref-8e3f9d4a0b5c",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/covariance.html",
+    "Year-1/1b-Probability-Theory-for-EOR/variance-and-standard-deviation.html",
+    "Year-1/2b-Probability-Distributions/correlation.html"
+   ],
+   "week": 2,
+   "q": "Define the correlation $\\operatorname{Corr}(X,Y)$ and state its range.",
+   "a": "$\\operatorname{Corr}(X,Y) = \\dfrac{\\operatorname{Cov}(X,Y)}{\\sqrt{\\operatorname{Var}(X) \\cdot \\operatorname{Var}(Y)}} \\in [-1,1]$."
+  },
+  {
+   "id": "ref-9a8828f90d5a",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/covariance.html",
+    "Year-1/1b-Probability-Theory-for-EOR/variance-and-standard-deviation.html"
+   ],
+   "week": 2,
+   "q": "When can you simplify $\\operatorname{Var}(X + Y) = \\operatorname{Var}(X) + \\operatorname{Var}(Y)$?",
+   "a": "In general, $\\operatorname{Var}(X + Y) = \\operatorname{Var}(X) + \\operatorname{Var}(Y) + 2\\operatorname{Cov}(X, Y)$. So $\\operatorname{Var}(X + Y) = \\operatorname{Var}(X) + \\operatorname{Var}(Y)$ only when $\\operatorname{Cov}(X, Y) = 0$ — in particular when $X$ and $Y$ are **independent**."
+  },
+  {
+   "id": "ref-4f7a2b9c1e3d",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/survivor-function.html",
+    "Year-1/1b-Probability-Theory-for-EOR/cumulative-distribution-function.html"
+   ],
+   "week": 2,
+   "q": "Define the survivor function $\\overline{F}(x)$ and express it via the CDF and as a probability.",
+   "a": "$\\overline{F}(x) = 1 - F(x) = \\mathbb{P}(X > x)$."
+  },
+  {
+   "id": "ref-partition-definition",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/partition.html"
+   ],
+   "week": 3,
+   "q": "What does it mean for events $B_1,B_2,\\dots$ to form a partition of the sample space?",
+   "a": "They are pairwise disjoint and their union is the sample space: $B_i\\cap B_j=\\varnothing$ for $i\\neq j$, and $\\bigcup_i B_i=S$."
+  },
+  {
+   "id": "ref-f1e2d3c4b5a6",
+   "concepts": [
+    "Year-1/1b-Probability-Theory-for-EOR/transformation-of-a-continuous-random-variable.html"
+   ],
+   "week": 3,
+   "q": "State the change-of-variables formula: if $Y = g(X)$ with $g$ monotone and differentiable, express $f_Y(y)$ in terms of $f_X(x)$.",
+   "a": "$f_Y(y) = f_X\\bigl(g^{-1}(y)\\bigr)\\,\\left|\\dfrac{\\mathrm{d}g^{-1}(y)}{\\mathrm{d}y}\\right|$."
+  },
+  {
+   "id": "ref-e2d3c4b5a6f7",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/convolution.html"
+   ],
+   "week": 3,
+   "q": "State the convolution formula for the PDF of $X + Y$ when $X$ and $Y$ are independent continuous random variables.",
+   "a": "$f_{X+Y}(t) = \\int f_X(x)\\,f_Y(t-x)\\,\\mathrm{d}x$."
+  },
+  {
+   "id": "ref-d3c4b5a6f7e8",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/density-of-an-order-statistic.html"
+   ],
+   "week": 3,
+   "q": "Give the density of the $k$th order statistic $X_{(k)}$ for iid continuous $X_1,\\dots,X_n$ with PDF $f$ and CDF $F$.",
+   "a": "$f_{X_{(k)}}(x) = n f(x)\\, {\\binom{n-1}{k-1}} \\,F(x)^{k-1}\\,\\bar F(x)^{n-k}$, where $\\bar F = 1 - F$."
+  },
+  {
+   "id": "ref-c4b5a6f7e8d9",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/sum-of-two-iid-uniforms.html",
+    "Year-1/2b-Probability-Distributions/convolution.html"
+   ],
+   "week": 3,
+   "q": "For $X, Y$ iid $\\operatorname{Unif}(0,1)$, what is the distribution of $X + Y$?",
+   "a": "$X + Y$ has a triangular PDF on $(0,2)$ that peaks at $1$, obtained via the convolution formula."
+  },
+  {
+   "id": "ref-b5a6f7e8d9c0",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/conditional-density-given-an-event.html",
+    "Year-1/1b-Probability-Theory-for-EOR/conditional-expectation.html"
+   ],
+   "week": 4,
+   "q": "How is the conditional expectation $\\mathbb{E}[Y \\mid A]$ defined for an event $A$ with $\\mathbb{P}(A) > 0$?",
+   "a": "$\\mathbb{E}[Y \\mid A] = \\sum_y y\\,\\mathbb{P}(Y = y \\mid A)$ (discrete) or $\\int y\\,f_{Y \\mid A}(y)\\,\\mathrm{d}y$ (continuous)."
+  },
+  {
+   "id": "ref-a6f7e8d9c0b1",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/conditional-expectation-given-a-random-variable.html"
+   ],
+   "week": 4,
+   "q": "What is the difference between $\\mathbb{E}[Y \\mid X = x]$ and $\\mathbb{E}[Y \\mid X]$?",
+   "a": "$\\mathbb{E}[Y \\mid X = x]$ is a number (a function of $x$); $\\mathbb{E}[Y \\mid X]$ is the random variable $g(X)$ where $g(x) = \\mathbb{E}[Y \\mid X = x]$."
+  },
+  {
+   "id": "ref-f7e8d9c0b1a2",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/conditional-expectation-given-a-random-variable.html"
+   ],
+   "week": 4,
+   "q": "Write down the formula for $\\mathbb{E}[Y \\mid X = x]$ in the discrete case and in the continuous case.",
+   "a": "Discrete: $\\mathbb{E}[Y \\mid X = x] = \\sum_y y\\,p_{Y \\mid X}(y \\mid  x)$. Continuous: $\\mathbb{E}[Y \\mid X = x] = \\int y\\,f_{Y \\mid X}(y \\mid  x)\\,\\mathrm{d}y$."
+  },
+  {
+   "id": "ref-e8d9c0b1a2f3",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/adams-law.html"
+   ],
+   "week": 4,
+   "q": "State Adam's Law (law of total expectation).",
+   "a": "$\\mathbb{E}[\\mathbb{E}[Y \\mid X]] = \\mathbb{E}[Y]$."
+  },
+  {
+   "id": "ref-d9c0b1a2f3e4",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/law-of-total-expectation-partition.html"
+   ],
+   "week": 4,
+   "q": "Express $\\mathbb{P}(B)$ using the law of total probability via conditioning on a discrete random variable $X$.",
+   "a": "$\\mathbb{P}(B) = \\sum_x \\mathbb{P}(B \\mid X = x)\\,\\mathbb{P}(X = x)$."
+  },
+  {
+   "id": "ref-c0b1a2f3e4d5",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/taking-out-what-is-known.html"
+   ],
+   "week": 4,
+   "q": "State the \"taking out what is known\" property of conditional expectation.",
+   "a": "If $h$ is a function of $X$, then $\\mathbb{E}[h(X)\\,Y \\mid X] = h(X)\\,\\mathbb{E}[Y \\mid X]$."
+  },
+  {
+   "id": "ref-b1a2f3e4d5c6",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/conditional-expectation-and-independence.html"
+   ],
+   "week": 4,
+   "q": "What is $\\mathbb{E}[Y \\mid X]$ when $X$ and $Y$ are independent?",
+   "a": "$\\mathbb{E}[Y \\mid X] = \\mathbb{E}[Y]$: knowing $X$ gives no information about $Y$."
+  },
+  {
+   "id": "ref-a2f3e4d5c6b7",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/conditional-variance-given-a-random-variable.html"
+   ],
+   "week": 6,
+   "q": "Define the conditional variance $\\operatorname{Var}(Y \\mid X)$.",
+   "a": "$\\operatorname{Var}(Y \\mid X) = \\mathbb{E}[(Y - \\mathbb{E}[Y \\mid  X])^2 \\mid X] = \\mathbb{E}[Y^2 \\mid X] - (\\mathbb{E}[Y \\mid  X])^2$."
+  },
+  {
+   "id": "ref-f3e4d5c6b7a8",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/eves-law.html"
+   ],
+   "week": 6,
+   "q": "State Eve's Law (law of total variance).",
+   "a": "$\\operatorname{Var}(Y) = \\mathbb{E}[\\operatorname{Var}(Y \\mid X)] + \\operatorname{Var}(\\mathbb{E}[Y \\mid X])$."
+  },
+  {
+   "id": "ref-e4d5c6b7a8f9",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/eves-law.html"
+   ],
+   "week": 6,
+   "q": "What is the covariance between the residual $Y - \\mathbb{E}[Y \\mid X]$ and any function $h(X)$?",
+   "a": "$\\operatorname{Cov}(Y - \\mathbb{E}[Y \\mid X],\\, h(X)) = 0$: the residual $Y - \\mathbb{E}[Y \\mid X]$ is uncorrelated with every function of $X$."
+  },
+  {
+   "id": "ref-d5c6b7a8f9e0",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/total-probability-with-extra-conditioning.html"
+   ],
+   "week": 6,
+   "q": "State the LOTP with extra conditioning on event $C$ over a partition $\\{B_i\\}$.",
+   "a": "$\\mathbb{P}(A \\mid  C) = \\sum_i \\mathbb{P}(A \\mid  B_i, C)\\,\\mathbb{P}(B_i \\mid  C)$. Analogous versions hold for expectation, PMFs, and PDFs."
+  },
+  {
+   "id": "ref-b7a8f9e0d1c2",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/generalized-markov-inequality.html"
+   ],
+   "week": 7,
+   "q": "State the general version of Markov's inequality and prove it.",
+   "a": "If $f$ is non-negative and non-decreasing with $f(a)>0$, then\n\n$$\nf(x) \\geq f(a)\\indicator_{x\\geq a}\n$$\n\nfor all $x$. Applying this to the random variable $X$ and taking expectations gives\n\n$$\n\\mathbb{E}[f(X)] \\geq f(a)\\mathbb{P}(X\\geq a).\n$$\n\nThus\n\n$$\n\\mathbb{P}(X\\geq a)\\leq \\frac{\\mathbb{E}[f(X)]}{f(a)}.\n$$"
+  },
+  {
+   "id": "ref-a8f9e0d1c2b3",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/chebyshev-inequality.html"
+   ],
+   "week": 7,
+   "q": "State Chebyshev's inequality.",
+   "a": "For any random variable $X$ with finite variance and $a > 0$: $\\mathbb{P}(\\lvert X - \\mathbb{E}X\\rvert \\geq a) \\leq \\dfrac{\\operatorname{Var}(X)}{a^2}$."
+  },
+  {
+   "id": "ref-f9e0d1c2b3a4",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/jensen-inequality.html"
+   ],
+   "week": 7,
+   "q": "State Jensen's inequality and specify when the inequality reverses.",
+   "a": "If $g$ is convex: $\\mathbb{E}[g(X)] \\geq g(\\mathbb{E}X)$. For concave $g$ the inequality reverses: $\\mathbb{E}[g(X)] \\leq g(\\mathbb{E}X)$."
+  },
+  {
+   "id": "ref-e0d1c2b3a4f5",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/cauchy-schwarz-inequality.html"
+   ],
+   "week": 7,
+   "q": "State the Cauchy–Schwarz inequality for random variables.",
+   "a": "$(\\mathbb{E}[X Y])^2 \\leq \\mathbb{E}[X^2] \\cdot \\mathbb{E}[Y^2]$."
+  },
+  {
+   "id": "ref-a4f5e6d7c8b9",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/convergence-in-probability.html"
+   ],
+   "week": 7,
+   "q": "What does it mean that a sequence of random variables $X_n$ converges in probability to $X$, and how is this written?",
+   "a": "It means that, for every $\\epsilon > 0$,\n\n$$\n\\mathbb{P}(\\lvert X_n - X\\rvert > \\epsilon) \\to 0\n$$\n\nas $n\\to\\infty$. This is written as $X_n \\xrightarrow{P} X$."
+  },
+  {
+   "id": "ref-f5e6d7c8b9a0",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/almost-sure-convergence.html"
+   ],
+   "week": 7,
+   "q": "What does it mean that a sequence of random variables $X_n$ converges almost surely to $X$?",
+   "a": "It means that\n\n$$\n\\mathbb{P}(\\lim_{n\\to\\infty} X_n = X) = 1.\n$$\n\nThis is written as $X_n\\xrightarrow{\\text{a.s.}}X$. The term convergence with probability one, abbreviated w.p.o., is also used."
+  },
+  {
+   "id": "ref-d1c2b3a4f5e6",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/weak-law-of-large-numbers.html"
+   ],
+   "week": 7,
+   "q": "State the weak law of large numbers (WLLN).",
+   "a": "For iid $X_1, X_2, \\dots$ with mean $\\mu$ and finite variance, the sample mean $\\bar X_n = \\frac{1}{n}\\sum_{i=1}^n X_i$ satisfies $\\bar X_n \\xrightarrow{P} \\mu$."
+  },
+  {
+   "id": "ref-c2b3a4f5e6d7",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/strong-law-of-large-numbers.html",
+    "Year-1/2b-Probability-Distributions/weak-law-of-large-numbers.html"
+   ],
+   "week": 7,
+   "q": "How does the strong law of large numbers (SLLN) differ from the WLLN?",
+   "a": "The SLLN gives almost-sure convergence: $\\bar X_n\\xrightarrow{\\text{a.s.}}\\mu$, which is stronger than convergence in probability."
+  },
+  {
+   "id": "ref-b3a4f5e6d7c8",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/chernoff-bound.html",
+    "Year-1/2b-Probability-Distributions/moment-generating-function.html"
+   ],
+   "week": 7,
+   "q": "State the Chernoff bound for $\\mathbb{P}(X \\geq a)$.",
+   "a": "For any $t > 0$: $\\mathbb{P}(X \\geq a) \\leq \\mathrm{e}^{-ta}\\,M_X(t)$, where $M_X(t) = \\mathbb{E}[\\mathrm{e}^{tX}]$. Optimise over $t > 0$ for the tightest bound."
+  },
+  {
+   "id": "ref-c8b9a0f1e2d3",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/convergence-in-distribution.html"
+   ],
+   "week": 8,
+   "q": "What does it mean that a sequence of random variables $X_n$ converges in distribution to $X$, and how is this written?",
+   "a": "It means that the cdfs converge to the cdf of $X$:\n\n$$\nF_{X_n}(x)\\to F_X(x)\n$$\n\nfor every continuity point $x$ of $F_X$. This is written as $X_n\\xrightarrow{d}X$."
+  },
+  {
+   "id": "ref-3259b37f3423",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/central-limit-theorem.html"
+   ],
+   "week": 8,
+   "q": "State the central limit theorem for the sample mean $\\bar X_n$.",
+   "a": "For iid $X_1, X_2, \\dots$ with mean $\\mu$ and variance $\\sigma^2 \\in (0,\\infty)$: $\\dfrac{\\bar X_n - \\mu}{\\sigma/\\sqrt{n}}\\xrightarrow{d}\\mathcal{N}(0,1)$."
+  },
+  {
+   "id": "ref-d371a78a9537",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/central-limit-theorem.html"
+   ],
+   "week": 8,
+   "q": "State the CLT in terms of the sum $S_n = \\sum_{i=1}^n X_i$ of iid $X_1, X_2, \\dots$ with mean $\\mu$ and variance $\\sigma^2 \\in (0,\\infty)$.",
+   "a": "$\\dfrac{S_n - n\\mu}{\\sigma\\sqrt{n}}\\xrightarrow{d}\\mathcal{N}(0,1)$."
+  },
+  {
+   "id": "ref-e6d7c8b9a0f1",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/normal-approximation-to-binomial.html",
+    "Year-1/2b-Probability-Distributions/central-limit-theorem.html"
+   ],
+   "week": 8,
+   "q": "State the normal approximation to the Binomial for $S_n \\sim \\operatorname{Bin}(n,p)$ with large $n$.",
+   "a": "$S_{n} \\approx\\mathcal{N}(np, npq)$, where $q = 1 - p$."
+  },
+  {
+   "id": "ref-d7c8b9a0f1e2",
+   "concepts": [
+    "Year-1/2b-Probability-Distributions/continuity-correction.html",
+    "Year-1/2b-Probability-Distributions/normal-approximation-to-binomial.html"
+   ],
+   "week": 8,
+   "q": "What is the continuity correction when approximating $\\mathbb{P}(X \\leq k)$ for integer-valued $X$ with mean $\\mu$ and standard deviation $\\sigma$ by a Normal?",
+   "a": "Use $\\mathbb{P}(X \\leq k) \\approx \\Phi\\!\\left(\\dfrac{k + 1/2 - \\mu}{\\sigma}\\right)$ instead of $\\Phi\\!\\left(\\dfrac{k - \\mu}{\\sigma}\\right)$."
+  }
+ ]
+}

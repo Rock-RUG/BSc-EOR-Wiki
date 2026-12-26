@@ -1,0 +1,3936 @@
+{
+ "schemaVersion": 1,
+ "course": "Year-1/1a-OR-Modelling",
+ "cards": [
+  {
+   "id": "orm-algorithm-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/algorithm.html"
+   ],
+   "week": 1,
+   "q": "What is an algorithm?",
+   "a": "A prescribed sequence of computational rules for solving a problem."
+  },
+  {
+   "id": "orm-algorithm-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/algorithm.html"
+   ],
+   "week": 1,
+   "q": "How does an exact optimization algorithm differ from a heuristic in its guarantee?",
+   "a": "An exact method guarantees an optimal answer. A heuristic has no general guarantee of optimality."
+  },
+  {
+   "id": "orm-bin-packing-problem-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/bin-packing-problem.html"
+   ],
+   "week": 1,
+   "q": "What does the bin packing problem minimize?",
+   "a": "The number of containers used to pack every item whole exactly once without exceeding the common container capacity."
+  },
+  {
+   "id": "orm-bin-packing-problem-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/bin-packing-problem.html"
+   ],
+   "week": 1,
+   "q": "For items of weights $w_i$ and containers of capacity $C$, what is the total-weight lower bound on the number of containers?",
+   "a": "$\\left\\lceil\\frac{\\sum_i w_i}{C}\\right\\rceil$, where the sum runs over all items."
+  },
+  {
+   "id": "orm-bin-packing-problem-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/bin-packing-problem.html"
+   ],
+   "week": 1,
+   "q": "Three items of weight $30$ and container capacity $50$ give a total-weight lower bound of two containers. Why is this bound not attainable?",
+   "a": "No two items fit together because $60>50$. Since items cannot be split, three containers are needed."
+  },
+  {
+   "id": "orm-constraint-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/constraint.html"
+   ],
+   "week": 1,
+   "q": "What is a constraint in an optimization model?",
+   "a": "A requirement that an allowed decision must satisfy."
+  },
+  {
+   "id": "orm-constraint-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/constraint.html"
+   ],
+   "week": 1,
+   "q": "How do functional constraints differ from variable-domain restrictions?",
+   "a": "Functional constraints express requirements such as resource limits or demand requirements. Domain restrictions specify permitted signs or integrality."
+  },
+  {
+   "id": "orm-constraint-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/constraint.html"
+   ],
+   "week": 1,
+   "q": "Which inequality direction expresses a minimum requirement when the quantity supplied is on the left?",
+   "a": "Use $\\geq$, since the quantity supplied must be at least the required amount."
+  },
+  {
+   "id": "orm-corner-point-optimality-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/corner-point-optimality.html",
+    "Year-1/1a-OR-Modelling/corner-point.html"
+   ],
+   "week": 1,
+   "q": "What does corner point optimality guarantee for a linear program in nonnegative variables with a nonempty feasible region and a finite optimum?",
+   "a": "At least one feasible corner point attains the optimum."
+  },
+  {
+   "id": "orm-corner-point-optimality-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/corner-point-optimality.html"
+   ],
+   "week": 1,
+   "q": "Why can a linear program have optimal solutions that are not corner points?",
+   "a": "If an optimal objective line lies along a feasible edge, every point on that edge is optimal, including its interior points."
+  },
+  {
+   "id": "orm-corner-point-optimality-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/corner-point-optimality.html"
+   ],
+   "week": 1,
+   "q": "A linear program in nonnegative variables has a bounded feasible region and multiple optimal solutions. What follows about its corner points?",
+   "a": "At least two feasible corner points are optimal."
+  },
+  {
+   "id": "orm-corner-point-optimality-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/corner-point-optimality.html",
+    "Year-1/1a-OR-Modelling/corner-point.html"
+   ],
+   "week": 1,
+   "q": "Why does maximizing $x_1+x_2$ subject only to $x_1+x_2\\leq1$, with unrestricted variables $x_1,x_2$, show that sign restrictions matter for corner point optimality?",
+   "a": "The optimum $1$ is attained along the entire line $x_1+x_2=1$, but the feasible region has no corner because there is only one boundary line."
+  },
+  {
+   "id": "orm-corner-point-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/corner-point.html"
+   ],
+   "week": 1,
+   "q": "What defines a corner point of a linear program with $n$ decision variables?",
+   "a": "It is a point uniquely determined by $n$ independent constraint boundary equations, counting nonnegativity boundaries."
+  },
+  {
+   "id": "orm-corner-point-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/corner-point.html",
+    "Year-1/1a-OR-Modelling/feasible-region.html"
+   ],
+   "week": 1,
+   "q": "Why must a corner point be checked for feasibility after solving its defining boundary equations?",
+   "a": "It satisfies its defining constraints with equality but may violate other constraints. Feasibility requires every constraint to hold."
+  },
+  {
+   "id": "orm-corner-point-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/corner-point.html"
+   ],
+   "week": 1,
+   "q": "Why do two copies of the same boundary line fail to determine a corner point in two dimensions?",
+   "a": "Their equations are dependent, so they do not determine a unique point."
+  },
+  {
+   "id": "orm-decision-variable-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/decision-variable.html"
+   ],
+   "week": 1,
+   "q": "What is a decision variable in an optimization model?",
+   "a": "A quantity or choice whose value the model is intended to determine."
+  },
+  {
+   "id": "orm-decision-variable-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/decision-variable.html"
+   ],
+   "week": 1,
+   "q": "What must a clear definition of a decision variable specify?",
+   "a": "Its practical meaning, unit and allowed values."
+  },
+  {
+   "id": "orm-decision-variable-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/decision-variable.html"
+   ],
+   "week": 1,
+   "q": "Why are the available production hours a model parameter rather than a decision variable when their amount is given?",
+   "a": "They are input data. The model determines the decisions using those available hours."
+  },
+  {
+   "id": "orm-diet-problem-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/diet-problem.html",
+    "Year-1/1a-OR-Modelling/constraint.html"
+   ],
+   "week": 1,
+   "q": "Feeds A and B supply $800$ and $1000$ calories per pound. How do you require at least $8000$ calories from $x_A,x_B$ pounds of these feeds?",
+   "a": "$800x_A+1000x_B\\geq8000$."
+  },
+  {
+   "id": "orm-diet-problem-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/diet-problem.html",
+    "Year-1/1a-OR-Modelling/constraint.html"
+   ],
+   "week": 1,
+   "q": "With $x_A,x_B$ pounds of feeds A and B, how do you express linearly that feed A constitutes at most one third of the mixture?",
+   "a": "$2x_A-x_B\\leq0$, obtained by rearranging $x_A\\leq\\frac{1}{3}(x_A+x_B)$."
+  },
+  {
+   "id": "orm-diet-problem-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/diet-problem.html",
+    "Year-1/1a-OR-Modelling/feasible-region.html"
+   ],
+   "week": 1,
+   "q": "Why is feed cost bounded below even though the diet problem's feasible region is unbounded?",
+   "a": "Both feeds have positive prices and their quantities are nonnegative, so total cost cannot fall below zero."
+  },
+  {
+   "id": "orm-feasible-region-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/feasible-region.html",
+    "Year-1/1a-OR-Modelling/constraint.html"
+   ],
+   "week": 1,
+   "q": "What is the feasible region of an optimization model?",
+   "a": "The set of all decisions satisfying every constraint, including variable-domain restrictions."
+  },
+  {
+   "id": "orm-feasible-region-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/feasible-region.html"
+   ],
+   "week": 1,
+   "q": "How do you construct the feasible region of a two-variable linear program graphically?",
+   "a": "Intersect the allowed half-planes and equality lines, including the restrictions on the variables."
+  },
+  {
+   "id": "orm-feasible-region-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/feasible-region.html"
+   ],
+   "week": 1,
+   "q": "Why can adding a constraint never enlarge the feasible region?",
+   "a": "It intersects the existing region with another set of allowed decisions, so the region can only shrink or remain unchanged."
+  },
+  {
+   "id": "orm-feasible-solution-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/feasible-solution.html"
+   ],
+   "week": 1,
+   "q": "What is a feasible solution to an optimization model?",
+   "a": "An assignment of values to all decision variables that satisfies every constraint, including all variable domain restrictions."
+  },
+  {
+   "id": "orm-feasible-solution-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/feasible-solution.html"
+   ],
+   "week": 1,
+   "q": "Why can a production plan that uses exactly all available hours be feasible?",
+   "a": "A resource limit written with $\\leq$ allows equality. The plan is feasible provided all other constraints also hold."
+  },
+  {
+   "id": "orm-feasible-solution-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/feasible-solution.html"
+   ],
+   "week": 1,
+   "q": "What is the difference between a feasible solution and an optimal solution?",
+   "a": "A feasible solution satisfies all constraints. An optimal solution is a feasible solution with the best objective value."
+  },
+  {
+   "id": "orm-first-fit-heuristic-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/first-fit-heuristic.html"
+   ],
+   "week": 1,
+   "q": "How does the first-fit heuristic place each item in the given order, assuming every item fits in an empty container?",
+   "a": "Place it in the earliest opened container with enough unused capacity. If none has enough room, open a new container and place it there."
+  },
+  {
+   "id": "orm-first-fit-heuristic-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/first-fit-heuristic.html"
+   ],
+   "week": 1,
+   "q": "Why can changing the item order change the number of containers used by first fit?",
+   "a": "First fit never reconsiders a placement. Earlier items determine how much capacity remains in each container for later items."
+  },
+  {
+   "id": "orm-first-fit-heuristic-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/first-fit-heuristic.html",
+    "Year-1/1a-OR-Modelling/heuristic.html"
+   ],
+   "week": 1,
+   "q": "What does the number of containers used by first fit tell you about the minimum number needed?",
+   "a": "It gives an upper bound because the packing is feasible. First fit may use more containers than necessary."
+  },
+  {
+   "id": "orm-giapetto-production-model-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/giapetto-production-model.html",
+    "Year-1/1a-OR-Modelling/linear-program-formulation.html"
+   ],
+   "week": 1,
+   "q": "In Giapetto's model, a soldier needs $2$ finishing hours and a train $1$, with $100$ hours available. With $x_s$ soldiers and $x_t$ trains produced, what is the finishing constraint?",
+   "a": "$2x_s+x_t\\leq100$."
+  },
+  {
+   "id": "orm-giapetto-production-model-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/giapetto-production-model.html"
+   ],
+   "week": 1,
+   "q": "What production plan maximizes Giapetto's profit?",
+   "a": "Produce $20$ soldiers and $60$ trains, giving a profit of $180$."
+  },
+  {
+   "id": "orm-giapetto-production-model-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/giapetto-production-model.html"
+   ],
+   "week": 1,
+   "q": "Why does Giapetto's optimal plan produce more trains than soldiers even though soldiers earn more per toy?",
+   "a": "Finishing time is limited. A train earns $2$ per finishing hour, whereas a soldier earns only $1.5$."
+  },
+  {
+   "id": "orm-graphical-method-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/graphical-method.html"
+   ],
+   "week": 1,
+   "q": "How do you use a constant-objective line to locate an optimum graphically when a finite optimum exists?",
+   "a": "Move the line parallel to itself in the direction of improvement until it last touches the feasible region. The points of contact are optimal."
+  },
+  {
+   "id": "orm-graphical-method-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/graphical-method.html"
+   ],
+   "week": 1,
+   "q": "How do you obtain the exact coordinates of an optimal corner identified graphically?",
+   "a": "Solve the equations of the constraint boundaries that intersect at that corner."
+  },
+  {
+   "id": "orm-graphical-method-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/graphical-method.html"
+   ],
+   "week": 1,
+   "q": "What does it mean if the best objective line touches the feasible region along an entire line segment?",
+   "a": "Every point on that segment is an optimal solution."
+  },
+  {
+   "id": "orm-heuristic-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/heuristic.html",
+    "Year-1/1a-OR-Modelling/feasible-solution.html"
+   ],
+   "week": 1,
+   "q": "What is a heuristic in optimization?",
+   "a": "A method designed to find a good solution satisfying all original constraints without a general guarantee of optimality."
+  },
+  {
+   "id": "orm-heuristic-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/heuristic.html"
+   ],
+   "week": 1,
+   "q": "Why is a feasible heuristic value a lower bound on the optimum in a maximization problem?",
+   "a": "The heuristic solution is one of the feasible candidates, so the maximum must be at least as large as its value."
+  },
+  {
+   "id": "orm-heuristic-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/heuristic.html"
+   ],
+   "week": 1,
+   "q": "In maximization, a feasible heuristic gives value $z_H$ and a relaxation has optimal value $z_R$. How much can accepting the heuristic solution lose at most?",
+   "a": "At most $z_R-z_H$, because the true optimum lies between $z_H$ and $z_R$."
+  },
+  {
+   "id": "orm-linear-program-formulation-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/linear-program-formulation.html"
+   ],
+   "week": 1,
+   "q": "What are the five steps in formulating a linear program from a practical description?",
+   "a": "- Organize the data.\n- State the objective in words.\n- Define the decision variables.\n- Write the objective function.\n- Write all constraints, including variable restrictions."
+  },
+  {
+   "id": "orm-linear-program-formulation-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/linear-program-formulation.html"
+   ],
+   "week": 1,
+   "q": "Why is defining a production variable as '$x_s$ = soldiers' insufficient?",
+   "a": "It leaves the measurement period unclear. A precise definition would be that $x_s$ is the number of soldiers produced per week."
+  },
+  {
+   "id": "orm-linear-programming-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/linear-programming.html"
+   ],
+   "week": 1,
+   "q": "What defines a linear program?",
+   "a": "It maximizes or minimizes a linear objective function subject to linear equality or inequality constraints, with continuous decision variables."
+  },
+  {
+   "id": "orm-linear-programming-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/linear-programming.html"
+   ],
+   "week": 1,
+   "q": "Why is a product $x_1x_2$ of two decision variables excluded from a linear program?",
+   "a": "Each decision variable must be multiplied only by a constant. In $x_1x_2$, the multiplier of $x_1$ is itself a decision variable."
+  },
+  {
+   "id": "orm-linear-programming-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/linear-programming.html"
+   ],
+   "week": 1,
+   "q": "A production model has a linear objective and linear constraints. What changes if production quantities must be integers?",
+   "a": "Explicit integer restrictions are needed, making the model an integer linear program."
+  },
+  {
+   "id": "orm-model-parameter-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/model-parameter.html"
+   ],
+   "week": 1,
+   "q": "How does a model parameter differ from a decision variable?",
+   "a": "A parameter is a given numerical input treated as fixed, even if it is an estimate. The optimizer determines the value of a decision variable."
+  },
+  {
+   "id": "orm-model-parameter-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/model-parameter.html",
+    "Year-1/1a-OR-Modelling/giapetto-production-model.html"
+   ],
+   "week": 1,
+   "q": "In Giapetto's finishing constraint $2x_s+x_t\\leq100$, where $x_s$ and $x_t$ count soldiers and trains, what does the parameter $100$ represent?",
+   "a": "The number of finishing hours available."
+  },
+  {
+   "id": "orm-multiple-optimal-solutions-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/multiple-optimal-solutions.html",
+    "Year-1/1a-OR-Modelling/optimal-solution.html"
+   ],
+   "week": 1,
+   "q": "When does an optimization problem have multiple optimal solutions?",
+   "a": "When distinct feasible decision vectors attain the same optimal objective value."
+  },
+  {
+   "id": "orm-multiple-optimal-solutions-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/multiple-optimal-solutions.html"
+   ],
+   "week": 1,
+   "q": "If two distinct solutions of a linear program are optimal, what can you conclude about the segment joining them?",
+   "a": "Every point on the segment is optimal, since every convex combination of the two solutions is optimal."
+  },
+  {
+   "id": "orm-nonnegativity-constraint-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/nonnegativity-constraint.html"
+   ],
+   "week": 1,
+   "q": "What does the nonnegativity constraint $\\boldsymbol{x}\\geq 0$ mean for a decision vector $\\boldsymbol{x}$?",
+   "a": "Every component $x_j$ must satisfy $x_j\\geq 0$. Zero is allowed."
+  },
+  {
+   "id": "orm-nonnegativity-constraint-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/nonnegativity-constraint.html"
+   ],
+   "week": 1,
+   "q": "What does the nonnegativity constraint $x_j\\geq0$ on a continuous decision variable say about fractional values of $x_j$?",
+   "a": "Nothing beyond the sign: it excludes negative values only. Fractional values such as $2.5$ remain allowed; integrality needs a separate restriction."
+  },
+  {
+   "id": "orm-nonnegativity-constraint-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/nonnegativity-constraint.html"
+   ],
+   "week": 1,
+   "q": "When is the nonnegativity constraint $x_j\\geq 0$ binding at an optimum where the decision variable takes value $x_j^*$?",
+   "a": "It is binding when $x_j^*=0$ and slack when $x_j^*>0$."
+  },
+  {
+   "id": "orm-objective-function-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/objective-function.html"
+   ],
+   "week": 1,
+   "q": "What is the role of an objective function in an optimization problem?",
+   "a": "It assigns a numerical value to each decision vector so that feasible choices can be compared. The model specifies whether to maximize or minimize this value."
+  },
+  {
+   "id": "orm-objective-function-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/objective-function.html"
+   ],
+   "week": 1,
+   "q": "What is the general form of a linear objective function with decision variables $x_1,\\ldots,x_n$ and given coefficients $c_1,\\ldots,c_n$?",
+   "a": "The objective value is $z=c_1x_1+\\cdots+c_nx_n$."
+  },
+  {
+   "id": "orm-objective-function-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/objective-function.html"
+   ],
+   "week": 1,
+   "q": "How should a profit objective account for revenues and costs?",
+   "a": "Subtract all relevant costs from revenues."
+  },
+  {
+   "id": "orm-objective-line-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/objective-line.html",
+    "Year-1/1a-OR-Modelling/objective-function.html"
+   ],
+   "week": 1,
+   "q": "What is an objective line for a two-variable linear objective with at least one nonzero coefficient?",
+   "a": "The set of all points giving the same fixed objective value."
+  },
+  {
+   "id": "orm-objective-line-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/objective-line.html"
+   ],
+   "week": 1,
+   "q": "For the objective $z=c_1x_1+c_2x_2$ with $c_2\\neq 0$, what is the slope-intercept form of the objective line at value $\\bar z$?",
+   "a": "$x_2=-\\frac{c_1}{c_2}x_1+\\frac{\\bar z}{c_2}$."
+  },
+  {
+   "id": "orm-objective-line-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/objective-line.html"
+   ],
+   "week": 1,
+   "q": "For the objective $z=c_1x_1+c_2x_2$ with $c_2<0$, how does increasing the fixed objective value $\\bar z$ move the objective line?",
+   "a": "The line moves downwards because its vertical intercept $\\bar z/c_2$ decreases."
+  },
+  {
+   "id": "orm-operations-research-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/operations-research.html"
+   ],
+   "week": 1,
+   "q": "What is operations research?",
+   "a": "The use of mathematical models and analytical solution methods to support optimal or sufficiently good decisions in practical situations."
+  },
+  {
+   "id": "orm-operations-research-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/operations-research.html",
+    "Year-1/1a-OR-Modelling/optimization-bounds.html"
+   ],
+   "week": 1,
+   "q": "When a practical problem is too hard to solve exactly, how can a heuristic and a relaxation work together?",
+   "a": "A heuristic provides a usable decision, and a relaxation bounds how far that decision can be from optimal."
+  },
+  {
+   "id": "orm-optimal-solution-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/optimal-solution.html"
+   ],
+   "week": 1,
+   "q": "For a minimization problem with feasible set $F$ and objective function $f$, when is a decision vector $\\boldsymbol{x}^*$ optimal?",
+   "a": "It must satisfy $\\boldsymbol{x}^*\\in F$ and $f(\\boldsymbol{x}^*)\\leq f(\\boldsymbol{x})$ for every $\\boldsymbol{x}\\in F$."
+  },
+  {
+   "id": "orm-optimal-solution-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/optimal-solution.html",
+    "Year-1/1a-OR-Modelling/objective-function.html"
+   ],
+   "week": 1,
+   "q": "What is the difference between an optimal solution and the optimal value?",
+   "a": "An optimal solution is a feasible decision vector $\\boldsymbol{x}^*$ attaining the best objective value. The optimal value is the number $z^*=f(\\boldsymbol{x}^*)$, where $f$ is the objective function."
+  },
+  {
+   "id": "orm-optimal-solution-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/optimal-solution.html"
+   ],
+   "week": 1,
+   "q": "Give two reasons why an optimization problem may have no optimal solution.",
+   "a": "The feasible set may be empty, or the objective may improve without limit."
+  },
+  {
+   "id": "orm-optimization-bounds-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/optimization-bounds.html",
+    "Year-1/1a-OR-Modelling/optimal-solution.html"
+   ],
+   "week": 1,
+   "q": "How do a feasible value $z_H$ and the finite optimum $z_R$ of a relaxation with the same objective bound the finite optimum $z^*$?",
+   "a": "- For minimization, $z_R\\leq z^*\\leq z_H$.\n- For maximization, $z_H\\leq z^*\\leq z_R$."
+  },
+  {
+   "id": "orm-optimization-bounds-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/optimization-bounds.html"
+   ],
+   "week": 1,
+   "q": "Why does the finite optimum of a relaxation give a lower bound on the original minimum when the objective is unchanged?",
+   "a": "The relaxed feasible set contains every original feasible point, so minimizing over it can only decrease or preserve the minimum."
+  },
+  {
+   "id": "orm-optimization-bounds-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/optimization-bounds.html",
+    "Year-1/1a-OR-Modelling/optimal-solution.html"
+   ],
+   "week": 1,
+   "q": "What can you conclude if a feasible solution attains the optimal value of a relaxation with the same objective?",
+   "a": "The feasible solution is proven optimal for the original problem because the lower and upper bounds coincide."
+  },
+  {
+   "id": "orm-optimization-model-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/optimization-model.html",
+    "Year-1/1a-OR-Modelling/objective-function.html"
+   ],
+   "week": 1,
+   "q": "What three components must an optimization model specify?",
+   "a": "Decision variables, an objective function to maximize or minimize, and constraints defining the allowed decisions."
+  },
+  {
+   "id": "orm-or-study-cycle-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/or-study-cycle.html"
+   ],
+   "week": 1,
+   "q": "What are the six stages of the operations research study cycle, in order?",
+   "a": "Real situation, assumed representation, mathematical model, solution, validation and implementation."
+  },
+  {
+   "id": "orm-or-study-cycle-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/or-study-cycle.html"
+   ],
+   "week": 1,
+   "q": "Why can validation reject a mathematically correct solution in an operations research study?",
+   "a": "The model may omit something essential to the practical decision problem. Its assumptions or formulation may need revision."
+  },
+  {
+   "id": "orm-or-study-cycle-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/or-study-cycle.html"
+   ],
+   "week": 1,
+   "q": "What trade-off arises when adding detail to an operations research model?",
+   "a": "More detail may improve realism but increase data requirements and make the model harder to solve."
+  },
+  {
+   "id": "orm-relaxation-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/relaxation.html"
+   ],
+   "week": 1,
+   "q": "What is a relaxation of an optimization problem?",
+   "a": "It keeps the objective and removes or weakens constraints, so the original feasible set $F$ and relaxed feasible set $F_R$ satisfy $F\\subseteq F_R$."
+  },
+  {
+   "id": "orm-relaxation-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/relaxation.html"
+   ],
+   "week": 1,
+   "q": "What bound does the optimal value of a relaxation give on the original optimal value?",
+   "a": "A lower bound for minimization and an upper bound for maximization."
+  },
+  {
+   "id": "orm-relaxation-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/relaxation.html"
+   ],
+   "week": 1,
+   "q": "When can an optimal solution of a relaxation be accepted as optimal for the original problem?",
+   "a": "When it satisfies every constraint of the original problem."
+  },
+  {
+   "id": "orm-vehicle-routing-problem-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/vehicle-routing-problem.html"
+   ],
+   "week": 1,
+   "q": "What is the objective of the vehicle routing problem?",
+   "a": "Minimize the total distance travelled by routes that start and end at the depot, visit every required location and respect the vehicle's restrictions."
+  },
+  {
+   "id": "orm-vehicle-routing-problem-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/vehicle-routing-problem.html"
+   ],
+   "week": 1,
+   "q": "A vehicle can travel 100 miles between refuelling stops and refuel only at the depot. What restriction must each trip satisfy?",
+   "a": "Each trip from the depot back to the depot must be at most 100 miles long."
+  },
+  {
+   "id": "orm-vehicle-routing-problem-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/vehicle-routing-problem.html",
+    "Year-1/1a-OR-Modelling/relaxation.html"
+   ],
+   "week": 1,
+   "q": "A feasible routing plan covers 214 miles. Ignoring the fuel limit gives a minimum of 202 miles. What follows about the original minimum distance?",
+   "a": "It lies between 202 and 214 miles inclusive. The relaxed route may violate the fuel limit."
+  },
+  {
+   "id": "orm-ambulance-location-model-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/ambulance-location-model.html"
+   ],
+   "week": 2,
+   "q": "How is the objective of the six-town ambulance location model expressed using binary station decisions?",
+   "a": "Minimize $\\sum_{j=1}^{6}y_j$, where $y_j=1$ if a station is placed at town $j$ and $y_j=0$ otherwise."
+  },
+  {
+   "id": "orm-ambulance-location-model-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/ambulance-location-model.html"
+   ],
+   "week": 2,
+   "q": "Let $N_i$ contain towns that can serve town $i$ within 18 minutes, and let $y_j$ indicate a station at town $j$. What is the coverage constraint?",
+   "a": "$\\sum_{j\\in N_i}y_j\\geq1$. At least one selected station must be able to serve town $i$ in time."
+  },
+  {
+   "id": "orm-ambulance-location-model-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/ambulance-location-model.html"
+   ],
+   "week": 2,
+   "q": "Why would requiring exactly one covering station per town be too restrictive in the ambulance location model?",
+   "a": "It would forbid any town from being within reach of two selected stations. Overlapping coverage is harmless, so a good choice of stations would wrongly become infeasible."
+  },
+  {
+   "id": "orm-artificial-variable-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/artificial-variable.html"
+   ],
+   "week": 2,
+   "q": "What is an artificial variable in the simplex method?",
+   "a": "A temporary nonnegative variable $R_i$ added with coefficient $+1$ to an equality or a converted $\\geq$ constraint to construct an initial basis."
+  },
+  {
+   "id": "orm-artificial-variable-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/artificial-variable.html"
+   ],
+   "week": 2,
+   "q": "Why can a surplus variable alone fail to provide an initial basic variable for a $\\geq$ constraint with a positive right-hand side?",
+   "a": "The surplus is subtracted. Setting the decision variables to zero would make the surplus negative, violating its nonnegativity requirement."
+  },
+  {
+   "id": "orm-artificial-variable-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/artificial-variable.html"
+   ],
+   "week": 2,
+   "q": "Why must every artificial variable be zero when representing a solution of the original model?",
+   "a": "Artificial variables have no meaning in the original model. Setting them all to zero recovers the original augmented equations."
+  },
+  {
+   "id": "orm-augmented-form-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/augmented-form.html"
+   ],
+   "week": 2,
+   "q": "How do you put a system $\\boldsymbol{A}\\boldsymbol{x}\\leq\\boldsymbol{b}$ with nonnegative decision variables $\\boldsymbol{x}$ into augmented form?",
+   "a": "Write $\\boldsymbol{A}\\boldsymbol{x}+\\boldsymbol{s}=\\boldsymbol{b}$ with $\\boldsymbol{x}\\geq0$ and $\\boldsymbol{s}\\geq0$, where $\\boldsymbol{s}$ contains one slack variable per constraint. Keep the original objective."
+  },
+  {
+   "id": "orm-augmented-form-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/augmented-form.html"
+   ],
+   "week": 2,
+   "q": "Why must a slack variable added to a $\\leq$ constraint be nonnegative?",
+   "a": "A negative slack would allow the original left-hand side to exceed the right-hand side. Without nonnegativity, the equation would impose no restriction on the original variables."
+  },
+  {
+   "id": "orm-augmented-form-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/augmented-form.html"
+   ],
+   "week": 2,
+   "q": "How does a feasible choice of the original decision variables determine the slack in each $\\leq$ constraint?",
+   "a": "The slack is uniquely determined as the right-hand side minus the original left-hand side."
+  },
+  {
+   "id": "orm-basic-feasible-solution-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/basic-feasible-solution.html",
+    "Year-1/1a-OR-Modelling/basic-solution.html"
+   ],
+   "week": 2,
+   "q": "What is a basic feasible solution of an equality-form linear program?",
+   "a": "A basic solution in which every variable, including every slack variable, is nonnegative."
+  },
+  {
+   "id": "orm-basic-feasible-solution-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/basic-feasible-solution.html"
+   ],
+   "week": 2,
+   "q": "What does a basic feasible solution represent geometrically in a linear program?",
+   "a": "A corner point of the feasible region."
+  },
+  {
+   "id": "orm-basic-feasible-solution-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/basic-feasible-solution.html"
+   ],
+   "week": 2,
+   "q": "Under what conditions does corner point optimality guarantee an optimal basic feasible solution for an equality-form linear program with nonnegative variables?",
+   "a": "The linear program must be feasible and have a finite optimum."
+  },
+  {
+   "id": "orm-basic-solution-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/basic-solution.html"
+   ],
+   "week": 2,
+   "q": "How do you construct a basic solution for $m$ independent linear equalities in $n$ variables?",
+   "a": "Choose $n-m$ nonbasic variables and set them to zero, then solve uniquely for the remaining $m$ variables."
+  },
+  {
+   "id": "orm-basic-solution-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/basic-solution.html"
+   ],
+   "week": 2,
+   "q": "Why might a choice of two nonbasic variables in a two-dimensional linear programming model fail to yield a basic solution?",
+   "a": "The corresponding boundary lines may be parallel and distinct, so the equations have no intersection and hence no unique solution."
+  },
+  {
+   "id": "orm-basic-solution-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/basic-solution.html"
+   ],
+   "week": 2,
+   "q": "For $m$ independent linear equalities in $n$ variables, what is the maximum number of candidate basis choices?",
+   "a": "$\\binom{n}{m}$, since each candidate selects $m$ of the $n$ variables as basic."
+  },
+  {
+   "id": "orm-basic-variable-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/basic-variable.html"
+   ],
+   "week": 2,
+   "q": "What is a basic variable in an equality-form linear program?",
+   "a": "It is a variable in the selected basis. Its value is obtained by solving the constraint equations after setting the nonbasic variables to zero."
+  },
+  {
+   "id": "orm-basic-variable-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/basic-variable.html"
+   ],
+   "week": 2,
+   "q": "What does the column of a basic variable look like in a canonical simplex tableau?",
+   "a": "It has a $1$ in its own constraint row and zeros in every other row, including the objective row."
+  },
+  {
+   "id": "orm-basic-variable-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/basic-variable.html"
+   ],
+   "week": 2,
+   "q": "What does a zero-valued basic variable imply about a basic feasible solution?",
+   "a": "The basic feasible solution is degenerate."
+  },
+  {
+   "id": "orm-binary-integer-program-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/binary-integer-program.html",
+    "Year-1/1a-OR-Modelling/binary-variable.html"
+   ],
+   "week": 2,
+   "q": "What makes a linear optimization model a binary integer program?",
+   "a": "Every decision variable must take a value in $\\{0,1\\}$."
+  },
+  {
+   "id": "orm-binary-integer-program-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/binary-integer-program.html",
+    "Year-1/1a-OR-Modelling/binary-variable.html"
+   ],
+   "week": 2,
+   "q": "If binary variable $y_j$ equals $1$ when project $j$ is selected, how do you impose a limit of $k$ selected projects?",
+   "a": "$\\sum_j y_j\\leq k$, because the sum counts the selected projects."
+  },
+  {
+   "id": "orm-binary-integer-program-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/binary-integer-program.html"
+   ],
+   "week": 2,
+   "q": "Why does a binary integer program with at least one feasible assignment always have an optimal solution?",
+   "a": "There are only finitely many feasible assignments, so the objective attains a best value among them."
+  },
+  {
+   "id": "orm-binary-variable-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/binary-variable.html"
+   ],
+   "week": 2,
+   "q": "How does a binary decision variable $y_j$ encode a yes-or-no decision $j$?",
+   "a": "$y_j=1$ means yes and $y_j=0$ means no. These are its only allowed values."
+  },
+  {
+   "id": "orm-binary-variable-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/binary-variable.html"
+   ],
+   "week": 2,
+   "q": "Why do the continuous bounds $0\\leq y\\leq1$ fail to make a decision variable $y$ binary?",
+   "a": "They allow fractional values such as $0.4$, which represent neither yes nor no."
+  },
+  {
+   "id": "orm-binary-variable-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/binary-variable.html"
+   ],
+   "week": 2,
+   "q": "For binary variables $y_1,y_2$ indicating selection of alternatives 1 and 2, what does $y_2\\leq y_1$ enforce?",
+   "a": "Alternative 2 can be selected only if alternative 1 is selected."
+  },
+  {
+   "id": "orm-bus-scheduling-model-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/bus-scheduling-model.html",
+    "Year-1/1a-OR-Modelling/integer-linear-programming.html"
+   ],
+   "week": 2,
+   "q": "In the bus scheduling model with six four-hour intervals, what does the decision variable $x_i$ represent?",
+   "a": "The nonnegative integer number of buses starting their shift in interval $i$."
+  },
+  {
+   "id": "orm-bus-scheduling-model-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/bus-scheduling-model.html"
+   ],
+   "week": 2,
+   "q": "Each bus works two consecutive intervals. If $x_i$ counts shift starts and $d_i$ is demand in interval $i$, what coverage constraint applies for $i=2,\\ldots,6$?",
+   "a": "$x_{i-1}+x_i\\geq d_i$. Buses starting in the previous interval are still on duty."
+  },
+  {
+   "id": "orm-bus-scheduling-model-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/bus-scheduling-model.html"
+   ],
+   "week": 2,
+   "q": "In a repeating six-interval bus schedule with two-interval shifts, why do buses starting in interval 6 count towards demand in interval 1?",
+   "a": "Their shifts continue across midnight into interval 1 of the next day."
+  },
+  {
+   "id": "orm-entering-variable-rule-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/entering-variable-rule.html"
+   ],
+   "week": 2,
+   "q": "A maximization simplex tableau has objective row $z+\\sum_jq_jx_j=z_0$. Which variable does the entering variable rule select?",
+   "a": "A nonbasic variable with the most negative coefficient $q_j$. If several tie for most negative, any of them may enter."
+  },
+  {
+   "id": "orm-entering-variable-rule-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/entering-variable-rule.html"
+   ],
+   "week": 2,
+   "q": "In the objective row $z+\\sum_j q_jx_j=z_0$, where $z_0$ is constant, why does a negative coefficient $q_j$ indicate improvement in maximization?",
+   "a": "Increasing the nonbasic variable $x_j$ by one unit while holding the other nonbasic variables fixed raises the objective $z$ by $-q_j$."
+  },
+  {
+   "id": "orm-entering-variable-rule-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/entering-variable-rule.html"
+   ],
+   "week": 2,
+   "q": "Why might the entering variable with the greatest objective improvement per unit fail to give the greatest total improvement?",
+   "a": "The allowable step sizes can differ. The minimum-ratio test may permit only a small increase in the variable with the highest improvement rate."
+  },
+  {
+   "id": "orm-excel-solver-for-linear-programming-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/excel-solver-for-linear-programming.html"
+   ],
+   "week": 2,
+   "q": "What should the changing cells represent when setting up a linear program in Excel Solver?",
+   "a": "The decision variables whose values Solver can adjust."
+  },
+  {
+   "id": "orm-excel-solver-for-linear-programming-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/excel-solver-for-linear-programming.html"
+   ],
+   "week": 2,
+   "q": "What condition must the objective and constraint formulas satisfy for Excel Solver's Simplex LP method for linear programming?",
+   "a": "They must be linear in the changing cells."
+  },
+  {
+   "id": "orm-excel-solver-for-linear-programming-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/excel-solver-for-linear-programming.html",
+    "Year-1/1a-OR-Modelling/integer-linear-programming.html"
+   ],
+   "week": 2,
+   "q": "How do you enforce integer or binary decision variables in Excel Solver?",
+   "a": "Add explicit constraints of type `int` for integer variables or `bin` for binary variables to the relevant changing cells."
+  },
+  {
+   "id": "orm-infeasible-linear-program-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/infeasible-linear-program.html"
+   ],
+   "week": 2,
+   "q": "When is a linear program infeasible?",
+   "a": "When no decision vector satisfies all the constraints simultaneously, so the feasible region is empty."
+  },
+  {
+   "id": "orm-infeasible-linear-program-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/infeasible-linear-program.html"
+   ],
+   "week": 2,
+   "q": "How does an infeasible linear program differ from an unbounded linear program?",
+   "a": "An infeasible program has no feasible points. An unbounded program has feasible points whose objective values improve without limit."
+  },
+  {
+   "id": "orm-integer-linear-programming-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/integer-linear-programming.html"
+   ],
+   "week": 2,
+   "q": "What makes a linear optimization model an integer linear program?",
+   "a": "Some or all decision variables must take integer values, while the objective and functional constraints remain linear."
+  },
+  {
+   "id": "orm-integer-linear-programming-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/integer-linear-programming.html"
+   ],
+   "week": 2,
+   "q": "Why does the linear programming relaxation of an integer maximization problem give an upper bound on the integer optimum?",
+   "a": "Dropping the integrality restrictions retains every integer-feasible point and may admit additional points, so the maximum cannot decrease."
+  },
+  {
+   "id": "orm-integer-linear-programming-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/integer-linear-programming.html"
+   ],
+   "week": 2,
+   "q": "What can go wrong when rounding the optimum of a linear programming relaxation to obtain an integer solution?",
+   "a": "The rounded point may violate a constraint. Even if it is feasible, it may fail to be optimal among the integer solutions."
+  },
+  {
+   "id": "orm-minimization-to-maximization-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/minimization-to-maximization.html"
+   ],
+   "week": 2,
+   "q": "How do you convert a problem minimizing $f(\\boldsymbol{x})$ into an equivalent maximization problem?",
+   "a": "Maximize $-f(\\boldsymbol{x})$ while keeping all constraints unchanged. The optimal solution vectors remain the same."
+  },
+  {
+   "id": "orm-minimization-to-maximization-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/minimization-to-maximization.html"
+   ],
+   "week": 2,
+   "q": "Why does negating an objective turn its minimizers into maximizers over the same feasible set?",
+   "a": "Multiplying an inequality by $-1$ reverses its direction, so the smallest objective value becomes the largest negated value."
+  },
+  {
+   "id": "orm-minimization-to-maximization-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/minimization-to-maximization.html"
+   ],
+   "week": 2,
+   "q": "How do you recover the original minimum from the maximum of the negated objective?",
+   "a": "Change the sign of the optimal value back. For an objective $f$, $\\min f=-\\max(-f)$."
+  },
+  {
+   "id": "orm-minimum-ratio-test-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/minimum-ratio-test.html"
+   ],
+   "week": 2,
+   "q": "In a feasible canonical tableau, how does the minimum-ratio test select the leaving variable for entering column $k$?",
+   "a": "Choose the basic variable in a row attaining $\\min_{i\\colon a_{ik}>0}\\frac{b_i}{a_{ik}}$, where $b_i$ is row $i$'s right-hand side and $a_{ik}$ its entering-column coefficient."
+  },
+  {
+   "id": "orm-minimum-ratio-test-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/minimum-ratio-test.html"
+   ],
+   "week": 2,
+   "q": "Why does the minimum-ratio test skip rows with zero or negative entering-column coefficients?",
+   "a": "Their basic variables stay constant or increase as the entering variable increases, so they impose no upper limit on the step."
+  },
+  {
+   "id": "orm-minimum-ratio-test-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/minimum-ratio-test.html"
+   ],
+   "week": 2,
+   "q": "What happens in the minimum-ratio test if a row has a zero right-hand side and a positive entering-column coefficient?",
+   "a": "Its ratio is zero and is eligible for the minimum. The resulting step length is zero."
+  },
+  {
+   "id": "orm-mixed-integer-program-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/mixed-integer-program.html"
+   ],
+   "week": 2,
+   "q": "What makes an integer linear program a mixed integer program?",
+   "a": "It contains both integer-restricted decision variables and continuous decision variables."
+  },
+  {
+   "id": "orm-mixed-integer-program-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/mixed-integer-program.html"
+   ],
+   "week": 2,
+   "q": "How should a mixed integer program represent whether to buy a machine and how much divisible output to produce?",
+   "a": "Use a binary variable for the machine-purchase decision and continuous variables for the production quantities."
+  },
+  {
+   "id": "orm-mixed-integer-program-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/mixed-integer-program.html",
+    "Year-1/1a-OR-Modelling/pure-integer-program.html"
+   ],
+   "week": 2,
+   "q": "How do finite maximum values compare when integrality restrictions are successively removed from a pure integer program?",
+   "a": "The pure integer maximum is at most the mixed integer maximum, which is at most the continuous relaxation maximum. Removing restrictions allows more feasible points."
+  },
+  {
+   "id": "orm-negative-rhs-transformation-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/negative-rhs-transformation.html"
+   ],
+   "week": 2,
+   "q": "How do you make a negative right-hand side nonnegative without changing which points satisfy a constraint?",
+   "a": "Multiply the entire constraint by $-1$. Reverse the direction of an inequality and retain the equality sign for an equation."
+  },
+  {
+   "id": "orm-negative-rhs-transformation-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/negative-rhs-transformation.html"
+   ],
+   "week": 2,
+   "q": "Why does the elementary simplex starting construction require nonnegative right-hand sides for a slack basis?",
+   "a": "Setting the original variables to zero makes each slack equal its right-hand side. A negative right-hand side would give a negative slack and an infeasible starting solution."
+  },
+  {
+   "id": "orm-negative-rhs-transformation-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/negative-rhs-transformation.html"
+   ],
+   "week": 2,
+   "q": "What goes wrong if you change only the sign of the right-hand side in $-x_1+x_2\\leq-3$?",
+   "a": "The feasible half-plane changes. The origin satisfies $-x_1+x_2\\leq3$ but fails the original constraint."
+  },
+  {
+   "id": "orm-nonbasic-variable-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/nonbasic-variable.html"
+   ],
+   "week": 2,
+   "q": "What is a nonbasic variable in a basic solution?",
+   "a": "It is a variable outside the chosen basis, set to zero when reading the associated basic solution."
+  },
+  {
+   "id": "orm-nonbasic-variable-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/nonbasic-variable.html"
+   ],
+   "week": 2,
+   "q": "How many nonbasic variables are there for a basis of $m$ independent equations in $n$ variables?",
+   "a": "There are $n-m$ nonbasic variables."
+  },
+  {
+   "id": "orm-nonbasic-variable-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/nonbasic-variable.html"
+   ],
+   "week": 2,
+   "q": "Why does a variable having value zero in a basic solution fail to establish that it is nonbasic?",
+   "a": "A basic variable can also be zero. The chosen basis determines whether a variable is nonbasic."
+  },
+  {
+   "id": "orm-production-inventory-model-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/production-inventory-model.html"
+   ],
+   "week": 2,
+   "q": "What are the decision variables in a production-inventory model with known demands?",
+   "a": "For each period $t$, choose production $P_t$ and end-of-period inventory $I_t$."
+  },
+  {
+   "id": "orm-production-inventory-model-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/production-inventory-model.html"
+   ],
+   "week": 2,
+   "q": "What inventory balance links consecutive periods when production is $P_t$, demand is $d_t$ and end-of-period inventory is $I_t$?",
+   "a": "$I_{t-1}+P_t-d_t=I_t$, where $I_{t-1}$ is the stock carried into period $t$."
+  },
+  {
+   "id": "orm-production-inventory-model-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/production-inventory-model.html"
+   ],
+   "week": 2,
+   "q": "What does requiring nonnegative end-of-period inventory enforce in the production-inventory model?",
+   "a": "It rules out shortages, so demand must be met on time."
+  },
+  {
+   "id": "orm-project-selection-model-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/project-selection-model.html"
+   ],
+   "week": 2,
+   "q": "How does the project selection model represent the decision to fund a complete project $j$?",
+   "a": "Use a binary variable $y_j\\in\\{0,1\\}$, with $y_j=1$ if the project is selected and $y_j=0$ otherwise."
+  },
+  {
+   "id": "orm-project-selection-model-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/project-selection-model.html"
+   ],
+   "week": 2,
+   "q": "What is the project selection objective if project $j$ has return $r_j$ and binary selection variable $y_j$?",
+   "a": "Maximize total return, $\\max\\sum_j r_jy_j$."
+  },
+  {
+   "id": "orm-project-selection-model-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/project-selection-model.html"
+   ],
+   "week": 2,
+   "q": "How do you impose annual project budgets $B_t$ when project $j$ costs $a_{tj}$ in year $t$ and has binary selection variable $y_j$?",
+   "a": "Require $\\sum_j a_{tj}y_j\\leq B_t$ for every year $t$. The same $y_j$ applies in every year because selecting a project commits its full expenditure across years."
+  },
+  {
+   "id": "orm-pure-integer-program-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/pure-integer-program.html"
+   ],
+   "week": 2,
+   "q": "What makes an integer linear program a pure integer program?",
+   "a": "Every decision variable is restricted to integer values."
+  },
+  {
+   "id": "orm-pure-integer-program-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/pure-integer-program.html"
+   ],
+   "week": 2,
+   "q": "How are nonnegativity and upper bounds imposed in a pure integer program?",
+   "a": "They must be imposed as separate constraints. Integrality alone supplies neither restriction."
+  },
+  {
+   "id": "orm-simplex-method-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/simplex-method.html",
+    "Year-1/1a-OR-Modelling/slack-variable.html"
+   ],
+   "week": 2,
+   "q": "When can the simplex method start with the slack variables as its feasible basis?",
+   "a": "When all constraints are of type $\\leq$ with nonnegative right-hand sides. Set the decision variables to zero and take the slacks as basic."
+  },
+  {
+   "id": "orm-simplex-method-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/simplex-method.html"
+   ],
+   "week": 2,
+   "q": "How can the simplex method obtain a feasible starting basis when none is obvious?",
+   "a": "Use the two-phase method to find a feasible basis."
+  },
+  {
+   "id": "orm-simplex-method-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/simplex-method.html",
+    "Year-1/1a-OR-Modelling/simplex-pivot.html"
+   ],
+   "week": 2,
+   "q": "What happens to the current solution during a degenerate simplex pivot?",
+   "a": "The step length is zero, so the basis changes while the decision vector and objective value remain unchanged."
+  },
+  {
+   "id": "orm-simplex-optimality-test-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/simplex-optimality-test.html",
+    "Year-1/1a-OR-Modelling/simplex-tableau.html"
+   ],
+   "week": 2,
+   "q": "A feasible canonical maximization tableau has objective row $z+\\sum_jq_jx_j=z_0$, and all variables are nonnegative. What sign condition certifies optimality?",
+   "a": "$q_j\\geq0$ for every nonbasic variable $x_j$. The current basic feasible solution is then optimal."
+  },
+  {
+   "id": "orm-simplex-optimality-test-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/simplex-optimality-test.html"
+   ],
+   "week": 2,
+   "q": "Why does the simplex optimality test require the current basic solution to be feasible?",
+   "a": "The objective row establishes an upper bound. Feasibility ensures that the current solution actually attains that bound."
+  },
+  {
+   "id": "orm-simplex-optimality-test-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/simplex-optimality-test.html",
+    "Year-1/1a-OR-Modelling/simplex-method.html"
+   ],
+   "week": 2,
+   "q": "Why does a negative nonbasic coefficient in a maximization objective row with all variable terms on the left not guarantee a strict improvement?",
+   "a": "Degeneracy may allow only a zero-length step, leaving the objective value unchanged."
+  },
+  {
+   "id": "orm-simplex-pivot-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/simplex-pivot.html"
+   ],
+   "week": 2,
+   "q": "How do you locate the pivot element in a simplex tableau?",
+   "a": "It is the entry at the intersection of the entering variable's column and the leaving variable's row."
+  },
+  {
+   "id": "orm-simplex-pivot-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/simplex-pivot.html",
+    "Year-1/1a-OR-Modelling/simplex-tableau.html"
+   ],
+   "week": 2,
+   "q": "How do you turn the entering variable's column into a unit column during a simplex pivot?",
+   "a": "Divide the pivot row by the nonzero pivot element. Subtract suitable multiples of the normalized row from every other row, including the objective row, updating the right-hand sides too."
+  },
+  {
+   "id": "orm-simplex-pivot-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/simplex-pivot.html"
+   ],
+   "week": 2,
+   "q": "Why do the row operations of a simplex pivot preserve the solutions of the equations?",
+   "a": "Dividing an equation by a nonzero number and adding a multiple of one equation to another are both reversible operations."
+  },
+  {
+   "id": "orm-simplex-tableau-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/simplex-tableau.html"
+   ],
+   "week": 2,
+   "q": "What information does a simplex tableau record?",
+   "a": "It records the variable coefficients, right-hand sides and basic-variable labels of the current equations, with the objective equation in the first row."
+  },
+  {
+   "id": "orm-simplex-tableau-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/simplex-tableau.html"
+   ],
+   "week": 2,
+   "q": "What conditions make a simplex tableau canonical?",
+   "a": "The basic-variable columns form unit columns in the constraint rows, with their ones in different rows, and have zero objective-row coefficients."
+  },
+  {
+   "id": "orm-simplex-tableau-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/simplex-tableau.html"
+   ],
+   "week": 2,
+   "q": "How do you read the current basic solution from a canonical simplex tableau?",
+   "a": "Set the nonbasic variables to zero. Each labelled basic variable takes the right-hand side of its row, and the objective-row right-hand side gives the current objective value."
+  },
+  {
+   "id": "orm-slack-variable-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/slack-variable.html"
+   ],
+   "week": 2,
+   "q": "How do you rewrite the constraint $2x_1+x_2\\leq10$ on decision variables $x_1,x_2$ using a slack variable?",
+   "a": "Write $2x_1+x_2+s_1=10$, where $s_1\\geq0$ measures the unused allowance."
+  },
+  {
+   "id": "orm-slack-variable-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/slack-variable.html"
+   ],
+   "week": 2,
+   "q": "What does a zero slack variable tell you about its constraint at a feasible solution?",
+   "a": "The constraint is binding. The entire allowance is used."
+  },
+  {
+   "id": "orm-slack-variable-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/slack-variable.html"
+   ],
+   "week": 2,
+   "q": "Why must a slack variable be nonnegative?",
+   "a": "A negative slack would mean that the amount used exceeds the permitted upper bound, violating the original inequality."
+  },
+  {
+   "id": "orm-surplus-variable-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/surplus-variable.html"
+   ],
+   "week": 2,
+   "q": "How do you rewrite the constraint $2x_1+x_2\\geq4$ on decision variables $x_1,x_2$ using a surplus variable?",
+   "a": "Write $2x_1+x_2-S_1=4$, where $S_1\\geq0$ measures the excess over the required minimum."
+  },
+  {
+   "id": "orm-surplus-variable-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/surplus-variable.html",
+    "Year-1/1a-OR-Modelling/slack-variable.html"
+   ],
+   "week": 2,
+   "q": "What goes wrong if you add a nonnegative surplus variable instead of subtracting it when converting a lower-bound constraint into an equality?",
+   "a": "The inequality direction reverses. The resulting equality imposes an upper bound on the original left-hand side."
+  },
+  {
+   "id": "orm-surplus-variable-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/surplus-variable.html",
+    "Year-1/1a-OR-Modelling/simplex-method.html"
+   ],
+   "week": 2,
+   "q": "Why does a surplus variable alone fail to provide a feasible starting basis when the required minimum $b_i$ is positive?",
+   "a": "Setting all decision variables to zero forces the surplus variable to equal $S_i=-b_i<0$, violating nonnegativity."
+  },
+  {
+   "id": "orm-task-quota-assignment-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/task-quota-assignment.html"
+   ],
+   "week": 2,
+   "q": "In task quota assignment, let $x_{ij}=1$ if agent $i$ receives task $j$ and zero otherwise. How do you enforce agent $i$'s exact quota $q_i$?",
+   "a": "Impose $\\sum_jx_{ij}=q_i$ for each agent $i$."
+  },
+  {
+   "id": "orm-task-quota-assignment-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/task-quota-assignment.html"
+   ],
+   "week": 2,
+   "q": "Why must the agent quotas in a task quota assignment sum to the number of tasks?",
+   "a": "Each task is assigned exactly once, so counting assignments by agent must give the same total as counting them by task."
+  },
+  {
+   "id": "orm-task-quota-assignment-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/task-quota-assignment.html"
+   ],
+   "week": 2,
+   "q": "When assignment costs are execution times, what does the task quota assignment objective minimize?",
+   "a": "It minimizes the sum of all assigned task times. This can differ from minimizing the time at which the last agent finishes."
+  },
+  {
+   "id": "orm-transportation-problem-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/transportation-problem.html"
+   ],
+   "week": 2,
+   "q": "If $x_{ij}$ is the shipment from plant $i$ to centre $j$, how do you impose plant $i$'s capacity $s_i$?",
+   "a": "Use $\\sum_jx_{ij}\\leq s_i$. The plant may leave some capacity unused."
+  },
+  {
+   "id": "orm-transportation-problem-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/transportation-problem.html"
+   ],
+   "week": 2,
+   "q": "When every plant can ship to every distribution centre, what condition is necessary and sufficient for a feasible transportation plan?",
+   "a": "Total plant capacity must be at least total demand."
+  },
+  {
+   "id": "orm-transportation-problem-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/transportation-problem.html"
+   ],
+   "week": 2,
+   "q": "Why do minimum-delivery and exact-delivery constraints give the same optimal transportation plans when every unit transport cost is positive?",
+   "a": "Any excess delivery could be reduced while still meeting demand and respecting plant capacities. This would strictly lower total cost, so no optimal plan delivers excess quantities."
+  },
+  {
+   "id": "orm-two-phase-method-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/two-phase-method.html"
+   ],
+   "week": 2,
+   "q": "What objective does Phase I of the two-phase method maximize?",
+   "a": "$r=-\\sum_i R_i$, where the $R_i\\geq 0$ are the artificial variables."
+  },
+  {
+   "id": "orm-two-phase-method-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/two-phase-method.html"
+   ],
+   "week": 2,
+   "q": "Why does a negative Phase I optimum imply that the original linear program is infeasible?",
+   "a": "Every feasible solution of the augmented problem must have at least one positive artificial variable, so the original constraints cannot all be satisfied."
+  },
+  {
+   "id": "orm-two-phase-method-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/two-phase-method.html"
+   ],
+   "week": 2,
+   "q": "Why does a zero Phase I optimum establish feasibility but not necessarily optimality for the original linear program?",
+   "a": "All artificial variables are zero, so the original constraints hold. Phase I ignores the original objective."
+  },
+  {
+   "id": "orm-two-phase-method-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/two-phase-method.html"
+   ],
+   "week": 2,
+   "q": "How must the simplex tableau be prepared for Phase II after a zero Phase I optimum?",
+   "a": "Clean up any artificial variables still in the basis, remove the artificial columns, and restore the original objective row in canonical form for the resulting feasible basis."
+  },
+  {
+   "id": "orm-unbounded-linear-program-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/unbounded-linear-program.html"
+   ],
+   "week": 2,
+   "q": "When does a maximization linear program have an unbounded objective?",
+   "a": "When feasible solutions attain objective values greater than any prescribed finite bound."
+  },
+  {
+   "id": "orm-unbounded-linear-program-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/unbounded-linear-program.html"
+   ],
+   "week": 2,
+   "q": "What certifies unboundedness in a feasible maximization simplex tableau?",
+   "a": "An improving entering column with no strictly positive constraint coefficient."
+  },
+  {
+   "id": "orm-unbounded-linear-program-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/unbounded-linear-program.html"
+   ],
+   "week": 2,
+   "q": "Why does an unbounded feasible region alone fail to establish that a linear program has an unbounded objective?",
+   "a": "The objective may still have a finite optimum. For example, minimizing $x_1+x_2$ subject to $2x_1+x_2\\geq 40$ and $x_1,x_2\\geq 0$ gives a minimum of $20$ at $(20,0)$."
+  },
+  {
+   "id": "orm-unrestricted-variable-transformation-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/unrestricted-variable-transformation.html"
+   ],
+   "week": 2,
+   "q": "How do you replace an unrestricted variable $x_j$ when preparing a linear program for simplex?",
+   "a": "Substitute $x_j=x_j^+-x_j^-$ in the objective and every constraint, where $x_j^+,x_j^-\\geq 0$."
+  },
+  {
+   "id": "orm-unrestricted-variable-transformation-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/unrestricted-variable-transformation.html"
+   ],
+   "week": 2,
+   "q": "How can a variable restricted to $x_j\\leq 0$ be represented using just one nonnegative variable?",
+   "a": "Use $x_j=-x_j^-$, where $x_j^-\\geq 0$."
+  },
+  {
+   "id": "orm-unrestricted-variable-transformation-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/unrestricted-variable-transformation.html"
+   ],
+   "week": 2,
+   "q": "Why can both nonnegative parts of an unrestricted variable be positive without causing a modelling problem?",
+   "a": "The objective and constraints depend only on their difference. All representations of the same original value therefore give the same feasibility and objective value."
+  },
+  {
+   "id": "orm-branch-and-bound-pruning-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/branch-and-bound-pruning.html",
+    "Year-1/1a-OR-Modelling/branch-and-bound.html"
+   ],
+   "week": 3,
+   "q": "Under what three conditions can a branch-and-bound node be pruned in an integer maximization problem with incumbent value $L$?",
+   "a": "- Its linear programming relaxation is infeasible.\n- Its relaxed optimizer satisfies all integer restrictions, updating the incumbent if appropriate.\n- Its relaxed upper bound $U$ satisfies $U\\leq L$."
+  },
+  {
+   "id": "orm-branch-and-bound-pruning-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/branch-and-bound-pruning.html"
+   ],
+   "week": 3,
+   "q": "Why is it unsafe to use a rounded solution that violates a constraint as the incumbent in branch-and-bound?",
+   "a": "Its value may cause pruning of the subproblem containing the true optimum. The incumbent must be a feasible integer solution."
+  },
+  {
+   "id": "orm-branch-and-bound-pruning-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/branch-and-bound-pruning.html"
+   ],
+   "week": 3,
+   "q": "What can be lost by pruning a node whose relaxed bound equals the incumbent value?",
+   "a": "Other equally optimal solutions may be discarded, although pruning at equality is sufficient to find the optimal value."
+  },
+  {
+   "id": "orm-branch-and-bound-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/branch-and-bound.html"
+   ],
+   "week": 3,
+   "q": "How does branch-and-bound split a node when an integer-restricted variable $x_j$ has fractional value $v$ in the relaxed optimum?",
+   "a": "Create one child with $x_j\\leq\\lfloor v\\rfloor$ and another with $x_j\\geq\\lceil v\\rceil$."
+  },
+  {
+   "id": "orm-branch-and-bound-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/branch-and-bound.html"
+   ],
+   "week": 3,
+   "q": "Why does branching at the floor and ceiling of a fractional variable value preserve every integer solution?",
+   "a": "The excluded interval between the floor and ceiling contains no integer, so every integer value belongs to one of the two branches."
+  },
+  {
+   "id": "orm-branch-and-bound-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/branch-and-bound.html"
+   ],
+   "week": 3,
+   "q": "Which earlier branching constraints must be retained when solving a child node in branch-and-bound?",
+   "a": "All branching constraints imposed by its ancestors."
+  },
+  {
+   "id": "orm-capacity-expansion-model-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/capacity-expansion-model.html"
+   ],
+   "week": 3,
+   "q": "Production quantities $x_1,x_2$ share capacity $100$. Buying a machine adds $50$ units. How do you model the capacity restriction?",
+   "a": "$x_1+x_2\\leq 100+50y$, where $y\\in\\{0,1\\}$ equals $1$ if the machine is purchased and $0$ otherwise."
+  },
+  {
+   "id": "orm-capacity-expansion-model-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/capacity-expansion-model.html"
+   ],
+   "week": 3,
+   "q": "Why must the purchase variable for an indivisible machine be binary in a capacity expansion model?",
+   "a": "A fractional purchase variable would allow part of a machine to be bought and provide a corresponding fraction of its capacity."
+  },
+  {
+   "id": "orm-capacity-expansion-model-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/capacity-expansion-model.html"
+   ],
+   "week": 3,
+   "q": "How should a machine purchase cost $F$ enter a profit-maximizing objective when the binary variable $y$ indicates purchase?",
+   "a": "Include the term $-Fy$. The capacity constraint alone gives no incentive to avoid purchasing the machine."
+  },
+  {
+   "id": "orm-contingent-decisions-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/contingent-decisions.html"
+   ],
+   "week": 3,
+   "q": "Binary variables $y_1,y_2$ equal $1$ when their respective decisions are taken. How do you allow decision 2 only if decision 1 is taken?",
+   "a": "Use $y_2\\leq y_1$. This still permits decision 1 without decision 2."
+  },
+  {
+   "id": "orm-contingent-decisions-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/contingent-decisions.html"
+   ],
+   "week": 3,
+   "q": "Binary variables $y_1,y_2$ indicate whether decisions are taken. How do you require decision 2 whenever decision 1 is rejected?",
+   "a": "Use $y_1+y_2\\geq 1$."
+  },
+  {
+   "id": "orm-contingent-decisions-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/contingent-decisions.html"
+   ],
+   "week": 3,
+   "q": "Binary variables $y_1,y_2,y_3$ indicate whether decisions are taken. How do you allow decision 3 only when both decisions 1 and 2 are taken?",
+   "a": "Impose both $y_3\\leq y_1$ and $y_3\\leq y_2$."
+  },
+  {
+   "id": "orm-convex-combination-of-optimal-solutions-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/convex-combination-of-optimal-solutions.html"
+   ],
+   "week": 3,
+   "q": "For optimal solutions $\\boldsymbol{x}^{(1)},\\ldots,\\boldsymbol{x}^{(k)}$ of the same continuous linear program, what weighted combinations are guaranteed to be optimal?",
+   "a": "Every convex combination $\\sum_{j=1}^k\\alpha_j\\boldsymbol{x}^{(j)}$, where the weights satisfy $\\alpha_j\\geq 0$ and $\\sum_{j=1}^k\\alpha_j=1$."
+  },
+  {
+   "id": "orm-convex-combination-of-optimal-solutions-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/convex-combination-of-optimal-solutions.html"
+   ],
+   "week": 3,
+   "q": "Why does a convex combination of optimal solutions of the same linear program retain the optimal objective value?",
+   "a": "By linearity, its objective value is a weighted average of identical optimal values. The weights sum to one, so the value remains unchanged."
+  },
+  {
+   "id": "orm-convex-combination-of-optimal-solutions-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/convex-combination-of-optimal-solutions.html"
+   ],
+   "week": 3,
+   "q": "Why can the convex combination property of optimal solutions fail for integer programs?",
+   "a": "Averaging integer solutions can violate integrality. For example, the midpoint of the binary solutions $(1,0)$ and $(0,1)$ is $(\\tfrac{1}{2},\\tfrac{1}{2})$, which is not binary."
+  },
+  {
+   "id": "orm-degeneracy-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/degeneracy.html"
+   ],
+   "week": 3,
+   "q": "When is a basic feasible solution degenerate?",
+   "a": "When at least one basic variable equals zero."
+  },
+  {
+   "id": "orm-degeneracy-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/degeneracy.html"
+   ],
+   "week": 3,
+   "q": "Why can a tie in the simplex minimum-ratio test produce a degenerate basic feasible solution?",
+   "a": "Two basic variables reach zero simultaneously. Only one leaves the basis, so the other remains basic with value zero."
+  },
+  {
+   "id": "orm-degeneracy-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/degeneracy.html"
+   ],
+   "week": 3,
+   "q": "What happens during a degenerate simplex pivot?",
+   "a": "The step length is zero. The basis changes while the solution vector and objective value remain unchanged."
+  },
+  {
+   "id": "orm-degeneracy-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/degeneracy.html"
+   ],
+   "week": 3,
+   "q": "What risk do repeated degenerate pivots pose in the simplex method without an anti-cycling rule?",
+   "a": "The method can return to an earlier basis and repeat indefinitely. This is called cycling."
+  },
+  {
+   "id": "orm-either-or-constraints-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/either-or-constraints.html"
+   ],
+   "week": 3,
+   "q": "How do you model the requirement that at least one of $\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\leq b$ and $\\boldsymbol{d}^{\\top}\\boldsymbol{x}\\leq e$ holds?",
+   "a": "Introduce a binary variable $y$ and a sufficiently large finite constant $M$. Impose\n\n$$\n\\boldsymbol{a}^{\\top}\\boldsymbol{x}\\leq b+My,\\qquad \\boldsymbol{d}^{\\top}\\boldsymbol{x}\\leq e+M(1-y).\n$$"
+  },
+  {
+   "id": "orm-either-or-constraints-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/either-or-constraints.html"
+   ],
+   "week": 3,
+   "q": "How large must the constant $M$ be in an either-or formulation?",
+   "a": "It must cover the largest possible excess of either relaxed left-hand side over its original right-hand side throughout the relevant variable domain."
+  },
+  {
+   "id": "orm-either-or-constraints-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/either-or-constraints.html"
+   ],
+   "week": 3,
+   "q": "Why does an either-or formulation allow a point satisfying both original inequalities?",
+   "a": "The binary variable determines which inequality must hold. The relaxed inequality may still hold as well."
+  },
+  {
+   "id": "orm-excel-sensitivity-report-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/excel-sensitivity-report.html"
+   ],
+   "week": 3,
+   "q": "What does Final Value mean for a constraint in an Excel sensitivity report?",
+   "a": "It is the constraint's left-hand side evaluated at the optimal solution."
+  },
+  {
+   "id": "orm-excel-sensitivity-report-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/excel-sensitivity-report.html"
+   ],
+   "week": 3,
+   "q": "An Excel sensitivity report gives an objective coefficient of $5$ and an allowable increase of $2$. How high may that coefficient rise if everything else stays fixed?",
+   "a": "It may rise to $7$. The allowable increase is an increment added to the current coefficient."
+  },
+  {
+   "id": "orm-excel-sensitivity-report-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/excel-sensitivity-report.html"
+   ],
+   "week": 3,
+   "q": "What remains optimal when one objective coefficient changes within its allowable range in an Excel sensitivity report?",
+   "a": "The current variable values remain optimal, although the optimal objective value may change."
+  },
+  {
+   "id": "orm-finite-value-constraint-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/finite-value-constraint.html"
+   ],
+   "week": 3,
+   "q": "How do you restrict a linear expression $a_1x_1+\\cdots+a_nx_n$ to the fixed values $d_1,\\ldots,d_N$?",
+   "a": "Introduce binary selectors $y_1,\\ldots,y_N$ and impose\n\n$$\na_1x_1+\\cdots+a_nx_n=\\sum_{i=1}^{N}d_iy_i,\\qquad \\sum_{i=1}^{N}y_i=1.\n$$"
+  },
+  {
+   "id": "orm-finite-value-constraint-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/finite-value-constraint.html"
+   ],
+   "week": 3,
+   "q": "What can go wrong if the binary selectors in a finite-value constraint sum to at most one instead of exactly one?",
+   "a": "All selectors may equal zero, allowing the expression to equal zero even when zero is absent from the list."
+  },
+  {
+   "id": "orm-finite-value-constraint-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/finite-value-constraint.html"
+   ],
+   "week": 3,
+   "q": "Why must the selectors in a finite-value constraint be binary rather than continuous fractions summing to one?",
+   "a": "Fractional selectors can produce weighted averages between the listed values, allowing totals outside the list."
+  },
+  {
+   "id": "orm-graphical-integer-programming-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/graphical-integer-programming.html"
+   ],
+   "week": 3,
+   "q": "How do you solve a small bounded two-variable integer program graphically?",
+   "a": "Draw the continuous feasible region, mark all lattice points satisfying every restriction and compare their objective values to find the best one."
+  },
+  {
+   "id": "orm-graphical-integer-programming-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/graphical-integer-programming.html"
+   ],
+   "week": 3,
+   "q": "Why is checking only the corners of the continuous feasible region insufficient for an integer program?",
+   "a": "The best integer point can lie on an edge or in the interior, and the best continuous corner may have fractional coordinates."
+  },
+  {
+   "id": "orm-incumbent-solution-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/incumbent-solution.html"
+   ],
+   "week": 3,
+   "q": "What is the incumbent solution in branch-and-bound?",
+   "a": "It is the best solution found so far that satisfies every restriction of the original integer problem, including integrality."
+  },
+  {
+   "id": "orm-incumbent-solution-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/incumbent-solution.html"
+   ],
+   "week": 3,
+   "q": "What kind of bound does the incumbent objective value provide in branch-and-bound?",
+   "a": "It provides a lower bound for maximization and an upper bound for minimization."
+  },
+  {
+   "id": "orm-incumbent-solution-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/incumbent-solution.html"
+   ],
+   "week": 3,
+   "q": "When do the remaining node bounds prove that a maximization incumbent with objective value $L$ is optimal?",
+   "a": "When no unexplored node has an upper bound greater than $L$, so no remaining solution can improve on the incumbent."
+  },
+  {
+   "id": "orm-job-sequencing-model-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/job-sequencing-model.html",
+    "Year-1/1a-OR-Modelling/either-or-constraints.html"
+   ],
+   "week": 3,
+   "q": "How do you prevent jobs $i$ and $j$ with start times $s_i,s_j$ and durations $p_i,p_j$ from overlapping on one machine?",
+   "a": "Use a binary variable $y_{ij}$ equal to $1$ when $i$ precedes $j$, and a constant $M$ valid for the scheduling horizon. Impose\n\n$$\ns_i+p_i\\leq s_j+M(1-y_{ij}),\\qquad s_j+p_j\\leq s_i+My_{ij}.\n$$"
+  },
+  {
+   "id": "orm-job-sequencing-model-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/job-sequencing-model.html"
+   ],
+   "week": 3,
+   "q": "Job $i$ starts at $s_i$, takes $p_i$ time units and is due at $d_i$. What constraints model its tardiness $T_i$ under positive penalty rates?",
+   "a": "Impose $T_i\\geq 0$ and $T_i\\geq s_i+p_i-d_i$. Minimizing weighted tardiness pushes $T_i$ down to the larger of these two lower bounds."
+  },
+  {
+   "id": "orm-k-out-of-n-constraints-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/k-out-of-n-constraints.html"
+   ],
+   "week": 3,
+   "q": "How do you require at least $K$ of $N$ inequalities $\\boldsymbol{a}_i^{\\top}\\boldsymbol{x}\\leq d_i$ to hold, where $0\\leq K\\leq N$?",
+   "a": "Use binary relaxation indicators $y_i$ and a constant $M$ large enough to release each inequality. Impose\n\n$$\n\\begin{gathered}\n\\boldsymbol{a}_i^{\\top}\\boldsymbol{x}\\leq d_i+My_i\\quad(i=1,\\ldots,N),\\\\\n\\sum_{i=1}^{N}y_i\\leq N-K.\n\\end{gathered}\n$$"
+  },
+  {
+   "id": "orm-k-out-of-n-constraints-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/k-out-of-n-constraints.html"
+   ],
+   "week": 3,
+   "q": "Why does releasing exactly $N-K$ of $N$ inequalities fail to guarantee that exactly $K$ inequalities hold?",
+   "a": "A released inequality may still be satisfied. The remaining $K$ inequalities are enforced, so more than $K$ may hold."
+  },
+  {
+   "id": "orm-k-out-of-n-constraints-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/k-out-of-n-constraints.html",
+    "Year-1/1a-OR-Modelling/either-or-constraints.html"
+   ],
+   "week": 3,
+   "q": "How can you express the requirement that at least one of two inequalities holds using a single binary variable in the K-out-of-N formulation?",
+   "a": "Use $y$ and $1-y$ as the two relaxation indicators, where $y\\in\\{0,1\\}$. Exactly one inequality is released and the other is enforced."
+  },
+  {
+   "id": "orm-lp-relaxation-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/lp-relaxation.html"
+   ],
+   "week": 3,
+   "q": "How do you form the linear programming relaxation of an integer linear program?",
+   "a": "Remove the integrality requirements while keeping the objective and all other restrictions. In particular, a binary variable $x_j$ becomes continuous with $0\\leq x_j\\leq1$."
+  },
+  {
+   "id": "orm-lp-relaxation-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/lp-relaxation.html"
+   ],
+   "week": 3,
+   "q": "What bound does the linear programming relaxation give on the integer optimum?",
+   "a": "An upper bound for maximization and a lower bound for minimization, because the relaxation retains every integer-feasible point."
+  },
+  {
+   "id": "orm-lp-relaxation-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/lp-relaxation.html"
+   ],
+   "week": 3,
+   "q": "When can an optimizer of the linear programming relaxation be accepted directly as an integer optimum?",
+   "a": "When it satisfies every original integrality restriction. It is then integer-feasible, and no integer-feasible point can improve on it."
+  },
+  {
+   "id": "orm-lp-relaxation-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/lp-relaxation.html"
+   ],
+   "week": 3,
+   "q": "Why does feasibility of the linear programming relaxation fail to guarantee feasibility of the integer model?",
+   "a": "The relaxed feasible region may contain no integer point. For example, $0.2\\leq x\\leq0.8$ admits continuous values of $x$ but no integer value."
+  },
+  {
+   "id": "orm-mutually-exclusive-decisions-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/mutually-exclusive-decisions.html"
+   ],
+   "week": 3,
+   "q": "How do you require at most one of the binary decisions $y_1,\\ldots,y_k$ to equal $1$?",
+   "a": "Impose $\\sum_{j=1}^k y_j\\leq1$. Each binary variable contributes either $0$ or $1$, so the sum counts the yes decisions."
+  },
+  {
+   "id": "orm-mutually-exclusive-decisions-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/mutually-exclusive-decisions.html"
+   ],
+   "week": 3,
+   "q": "How must the mutual-exclusion constraint on binary decisions $y_1,\\ldots,y_k$ change if one alternative must be chosen?",
+   "a": "Use $\\sum_{j=1}^k y_j=1$. The equality rules out choosing none."
+  },
+  {
+   "id": "orm-nonconvex-region-modelling-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/nonconvex-region-modelling.html"
+   ],
+   "week": 3,
+   "q": "How do binary indicators represent a union of several allowed regions?",
+   "a": "Assign one binary indicator to each region and require exactly one indicator to equal $1$. Enforce all defining inequalities of the selected region and relax those specific to unselected regions."
+  },
+  {
+   "id": "orm-nonconvex-region-modelling-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/nonconvex-region-modelling.html"
+   ],
+   "week": 3,
+   "q": "Why can a single system of linear inequalities in continuous variables not describe a nonconvex region exactly?",
+   "a": "If two points satisfy every linear inequality, every point on the segment between them also satisfies each inequality. A gap along that segment cannot be excluded."
+  },
+  {
+   "id": "orm-nonconvex-region-modelling-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/nonconvex-region-modelling.html"
+   ],
+   "week": 3,
+   "q": "How should constraints shared by all allowed regions be handled when binary variables select a region?",
+   "a": "Keep the shared constraints outside the switches so that they remain active for every selection."
+  },
+  {
+   "id": "orm-objective-coefficient-range-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/objective-coefficient-range.html"
+   ],
+   "week": 3,
+   "q": "What is the objective coefficient range for one coefficient of a linear program?",
+   "a": "The interval of values for that coefficient over which the current optimal basis remains optimal, with all other data fixed."
+  },
+  {
+   "id": "orm-objective-coefficient-range-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/objective-coefficient-range.html"
+   ],
+   "week": 3,
+   "q": "If only objective coefficient $c_j$ changes by $\\Delta c_j$ within its range, how does the optimal value change?",
+   "a": "It changes by $x_j^*\\Delta c_j$, where $x_j^*$ is the current optimal quantity of variable $x_j$."
+  },
+  {
+   "id": "orm-objective-coefficient-range-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/objective-coefficient-range.html"
+   ],
+   "week": 3,
+   "q": "Why can simultaneous objective coefficient changes move the optimum even when each change lies within its reported range?",
+   "a": "Each range assumes that all other data stay fixed. The combined changes can make the current basis cease to be optimal."
+  },
+  {
+   "id": "orm-parity-constraint-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/parity-constraint.html"
+   ],
+   "week": 3,
+   "q": "How do you require an even number of yes decisions among three binary variables $y_1,y_2,y_3$?",
+   "a": "Impose $y_1+y_2+y_3=2x$ with an auxiliary binary variable $x\\in\\{0,1\\}$. This permits exactly the counts $0$ and $2$."
+  },
+  {
+   "id": "orm-parity-constraint-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/parity-constraint.html"
+   ],
+   "week": 3,
+   "q": "For binary decisions $y_1,y_2,y_3$ satisfying $y_1+y_2+y_3=2x$, what goes wrong if $x$ is continuous on $[0,1]$?",
+   "a": "One yes decision becomes feasible with $x=\\tfrac{1}{2}$, so evenness is lost. Three yes decisions remain excluded by the upper bound on $x$."
+  },
+  {
+   "id": "orm-reduced-cost-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/reduced-cost.html"
+   ],
+   "week": 3,
+   "q": "In a maximization sensitivity report, what does the reduced cost of a nonbasic variable, which is zero at the optimum, measure?",
+   "a": "The change in the objective per unit increase of that variable, when the other variables adjust through the current basis and the adjustment stays feasible."
+  },
+  {
+   "id": "orm-reduced-cost-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/reduced-cost.html"
+   ],
+   "week": 3,
+   "q": "In a maximization tableau with objective row $z+q_jx_j+\\cdots=z_0$, what is the reported reduced cost of the nonbasic variable $x_j$?",
+   "a": "It is $-q_j$. Solving the row for the objective $z$ reverses the sign of the coefficient of $x_j$."
+  },
+  {
+   "id": "orm-reduced-cost-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/reduced-cost.html"
+   ],
+   "week": 3,
+   "q": "How do you calculate an unused activity's reduced cost from its unit profit and the current resource shadow prices?",
+   "a": "Subtract the value of the resources used per unit, valued at their shadow prices, from the activity's unit profit."
+  },
+  {
+   "id": "orm-reduced-cost-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/reduced-cost.html",
+    "Year-1/1a-OR-Modelling/objective-coefficient-range.html"
+   ],
+   "week": 3,
+   "q": "In a maximization sensitivity report, how does a nonbasic variable's reduced cost determine its allowable objective coefficient increase?",
+   "a": "The allowable increase equals the magnitude of its reduced cost. At that increase, the activity breaks even."
+  },
+  {
+   "id": "orm-rhs-sensitivity-range-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/rhs-sensitivity-range.html"
+   ],
+   "week": 3,
+   "q": "What is the right-hand-side sensitivity range of a constraint in a linear program?",
+   "a": "The interval of values for that constraint's right-hand side over which the current optimal basis remains feasible and optimal, with all other parameters fixed."
+  },
+  {
+   "id": "orm-rhs-sensitivity-range-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/rhs-sensitivity-range.html"
+   ],
+   "week": 3,
+   "q": "Why can optimal production quantities change even while a resource's shadow price remains valid?",
+   "a": "The same basis can remain optimal while the intersection of the binding constraint lines moves as the resource amount changes."
+  },
+  {
+   "id": "orm-rhs-sensitivity-range-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/rhs-sensitivity-range.html"
+   ],
+   "week": 3,
+   "q": "Why is it generally unsafe to value an entire resource increase using the old shadow price if the increase exceeds the sensitivity range?",
+   "a": "Beyond the range, another basis may become optimal and the marginal value of the resource may change."
+  },
+  {
+   "id": "orm-rounding-heuristic-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/rounding-heuristic.html"
+   ],
+   "week": 3,
+   "q": "How does the rounding heuristic produce a candidate solution for an integer program?",
+   "a": "Solve its linear programming relaxation and replace fractional values in the relaxed optimum by nearby integers. Check the resulting candidate against every original constraint before accepting it as feasible."
+  },
+  {
+   "id": "orm-rounding-heuristic-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/rounding-heuristic.html"
+   ],
+   "week": 3,
+   "q": "Why can rounding each variable independently make a feasible relaxed solution infeasible?",
+   "a": "Constraints can couple the variables. For example, if $x_1+x_2=3$, rounding both coordinates of $(1.5,1.5)$ up or both down breaks the equality."
+  },
+  {
+   "id": "orm-rounding-heuristic-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/rounding-heuristic.html",
+    "Year-1/1a-OR-Modelling/lp-relaxation.html"
+   ],
+   "week": 3,
+   "q": "In integer maximization, how do a feasible rounded solution and the linear programming relaxation bound the integer optimum?",
+   "a": "The feasible rounded value is a lower bound, and the relaxed optimum is an upper bound. The rounded solution need not be optimal."
+  },
+  {
+   "id": "orm-sensitivity-analysis-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/sensitivity-analysis.html"
+   ],
+   "week": 3,
+   "q": "What does sensitivity analysis examine in a linear program?",
+   "a": "How changes in model parameters affect the optimal solution and the optimal objective value."
+  },
+  {
+   "id": "orm-sensitivity-analysis-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/sensitivity-analysis.html"
+   ],
+   "week": 3,
+   "q": "Why can changing an objective coefficient leave the optimal production plan unchanged while changing profit?",
+   "a": "The feasible region stays fixed. The objective line can change slope while the same corner remains optimal, even though its profit changes."
+  },
+  {
+   "id": "orm-shadow-price-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/shadow-price.html"
+   ],
+   "week": 3,
+   "q": "What is the shadow price $y_i^*$ of resource $i$ in a linear program?",
+   "a": "It is the rate of change of the optimal objective value when the resource right-hand side $b_i$ increases slightly."
+  },
+  {
+   "id": "orm-shadow-price-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/shadow-price.html",
+    "Year-1/1a-OR-Modelling/sensitivity-analysis.html"
+   ],
+   "week": 3,
+   "q": "Within the allowable range, how does a change $\\Delta$ in resource level $b_i$ affect the optimal value $z^*$ if the shadow price is $y_i^*$?",
+   "a": "$z^*(b_i+\\Delta)=z^*(b_i)+y_i^*\\Delta$. The change is exact within this range."
+  },
+  {
+   "id": "orm-shadow-price-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/shadow-price.html"
+   ],
+   "week": 3,
+   "q": "What can you infer about a resource's shadow price from positive slack at the optimum of a resource-allocation problem?",
+   "a": "The shadow price is $0$. Extra units cannot help when some of the resource is already unused."
+  },
+  {
+   "id": "orm-augmenting-path-algorithm-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/augmenting-path-algorithm.html"
+   ],
+   "week": 4,
+   "q": "How are residual capacities updated after augmenting a path by $\\delta$ units?",
+   "a": "Decrease each traversed residual capacity by $\\delta$ and increase the opposite residual capacity by $\\delta$."
+  },
+  {
+   "id": "orm-augmenting-path-algorithm-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/augmenting-path-algorithm.html",
+    "Year-1/1a-OR-Modelling/augmenting-path.html"
+   ],
+   "week": 4,
+   "q": "When does the augmenting path algorithm certify that the current feasible flow is maximum?",
+   "a": "When no source-to-sink path with strictly positive residual capacity in every traversed direction remains."
+  },
+  {
+   "id": "orm-augmenting-path-algorithm-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/augmenting-path-algorithm.html"
+   ],
+   "week": 4,
+   "q": "Why does the augmenting path algorithm terminate after finitely many steps with integer capacities and an integral starting flow?",
+   "a": "Each augmentation increases the flow value by at least $1$, and the capacities bound the total flow."
+  },
+  {
+   "id": "orm-augmenting-path-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/augmenting-path.html"
+   ],
+   "week": 4,
+   "q": "What makes a path in a residual network an augmenting path?",
+   "a": "It runs from the source to the sink and has strictly positive residual capacity in every traversed direction."
+  },
+  {
+   "id": "orm-augmenting-path-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/augmenting-path.html"
+   ],
+   "week": 4,
+   "q": "How is the bottleneck $\\delta$ of an augmenting path calculated from the residual capacity $r_e$ of each traversed direction $e$?",
+   "a": "$\\delta=\\min_{e\\text{ on the path}}r_e$. Sending more would overload at least one direction."
+  },
+  {
+   "id": "orm-augmenting-path-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/augmenting-path.html",
+    "Year-1/1a-OR-Modelling/augmenting-path-algorithm.html"
+   ],
+   "week": 4,
+   "q": "What happens to the flow on an original edge when an augmenting path traverses its reverse residual direction?",
+   "a": "The original flow decreases by the augmentation amount, allowing previously assigned flow to be rerouted."
+  },
+  {
+   "id": "orm-chinese-postman-problem-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/chinese-postman-problem.html"
+   ],
+   "week": 4,
+   "q": "What route does the Chinese postman problem seek in a connected undirected network with nonnegative edge lengths?",
+   "a": "A minimum-length closed route that traverses every edge at least once."
+  },
+  {
+   "id": "orm-chinese-postman-problem-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/chinese-postman-problem.html"
+   ],
+   "week": 4,
+   "q": "How are the odd-degree vertices paired when solving the Chinese postman problem?",
+   "a": "Find a minimum-weight perfect matching of the odd-degree vertices, using shortest-path distances as the pairing costs."
+  },
+  {
+   "id": "orm-chinese-postman-problem-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/chinese-postman-problem.html"
+   ],
+   "week": 4,
+   "q": "Why does duplicating a path between two odd-degree vertices help create an Euler tour?",
+   "a": "It makes both endpoints even in degree and leaves the degree parity of every intermediate vertex unchanged."
+  },
+  {
+   "id": "orm-chinese-postman-problem-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/chinese-postman-problem.html"
+   ],
+   "week": 4,
+   "q": "How do you obtain the optimal route length in the Chinese postman problem from the original edge lengths and the optimal pairing?",
+   "a": "Add the minimum pairing cost of the odd-degree vertices to the sum of all original edge lengths."
+  },
+  {
+   "id": "orm-connected-network-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/connected-network.html"
+   ],
+   "week": 4,
+   "q": "When is an undirected network connected?",
+   "a": "When every pair of vertices can be joined by a path."
+  },
+  {
+   "id": "orm-connected-network-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/connected-network.html"
+   ],
+   "week": 4,
+   "q": "How can an undirected network be disconnected even if no vertex is isolated?",
+   "a": "Its vertices can form separate groups with edges within each group but no edges between groups."
+  },
+  {
+   "id": "orm-cycle-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/cycle.html"
+   ],
+   "week": 4,
+   "q": "What is a cycle under the network convention that a path must use distinct edges?",
+   "a": "A path that starts and ends at the same vertex. It may revisit vertices, but no edge may be repeated."
+  },
+  {
+   "id": "orm-cycle-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/cycle.html",
+    "Year-1/1a-OR-Modelling/connected-network.html"
+   ],
+   "week": 4,
+   "q": "Why does removing one edge of a cycle from a connected undirected network preserve connectedness?",
+   "a": "The remainder of the cycle still provides a path between the endpoints of the removed edge."
+  },
+  {
+   "id": "orm-dijkstra-prim-method-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/dijkstra-prim-method.html"
+   ],
+   "week": 4,
+   "q": "What does the Dijkstra-Prim method construct in a connected undirected network with nonnegative edge lengths?",
+   "a": "A minimum spanning tree, which minimizes the total length of the selected tree edges."
+  },
+  {
+   "id": "orm-dijkstra-prim-method-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/dijkstra-prim-method.html"
+   ],
+   "week": 4,
+   "q": "Given the set $U$ of all reached vertices, how does the Dijkstra-Prim method choose the next edge?",
+   "a": "Choose a shortest edge with one endpoint in $U$ and the other outside $U$. Ties may be broken arbitrarily."
+  },
+  {
+   "id": "orm-dijkstra-prim-method-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/dijkstra-prim-method.html"
+   ],
+   "week": 4,
+   "q": "How does the quantity compared by the Dijkstra-Prim method differ from that compared by the shortest path algorithm?",
+   "a": "Dijkstra-Prim compares the crossing edge lengths alone. The shortest path algorithm compares the full distances from the origin through the candidate edges."
+  },
+  {
+   "id": "orm-directed-network-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/directed-network.html"
+   ],
+   "week": 4,
+   "q": "What defines a directed network?",
+   "a": "Every edge has a specified orientation. An edge $i\\to j$ permits traversal from vertex $i$ to vertex $j$ without implying that reverse traversal is possible."
+  },
+  {
+   "id": "orm-euclidean-network-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/euclidean-network.html"
+   ],
+   "week": 4,
+   "q": "In a Euclidean network, how is the edge length between cities $i$ and $j$ with coordinates $(x_i,y_i)$ and $(x_j,y_j)$ calculated?",
+   "a": "The edge length is the straight-line distance\n\n$$\nd_{ij}=\\sqrt{(x_i-x_j)^2+(y_i-y_j)^2}.\n$$"
+  },
+  {
+   "id": "orm-euclidean-network-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/euclidean-network.html"
+   ],
+   "week": 4,
+   "q": "How many edges does a complete Euclidean network with $n$ cities have?",
+   "a": "It has $\\frac{n(n-1)}{2}$ edges, one for each unordered pair of cities."
+  },
+  {
+   "id": "orm-euclidean-network-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/euclidean-network.html"
+   ],
+   "week": 4,
+   "q": "Why is the direct edge between two cities in a Euclidean network always a shortest path?",
+   "a": "Euclidean distances satisfy the triangle inequality, so going via other cities cannot shorten the direct route."
+  },
+  {
+   "id": "orm-euler-network-characterization-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/euler-network-characterization.html",
+    "Year-1/1a-OR-Modelling/euler-tour.html"
+   ],
+   "week": 4,
+   "q": "When does a finite connected undirected network have an Euler tour?",
+   "a": "It has an Euler tour if and only if every vertex has even degree."
+  },
+  {
+   "id": "orm-euler-network-characterization-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/euler-network-characterization.html",
+    "Year-1/1a-OR-Modelling/euler-tour.html"
+   ],
+   "week": 4,
+   "q": "Why must every vertex of an undirected network with an Euler tour have even degree?",
+   "a": "Each arrival pairs with a departure. At the starting vertex, the first departure pairs with the final arrival, so incident edges are used in pairs."
+  },
+  {
+   "id": "orm-euler-network-characterization-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/euler-network-characterization.html"
+   ],
+   "week": 4,
+   "q": "Give an undirected network in which every vertex has even degree but no Euler tour exists.",
+   "a": "Two disjoint triangles. Every vertex has degree $2$, but no single traversal can cover both triangles."
+  },
+  {
+   "id": "orm-euler-tour-algorithm-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/euler-tour-algorithm.html"
+   ],
+   "week": 4,
+   "q": "How does the Euler tour algorithm extend a closed traversal when unused edges remain?",
+   "a": "Choose a vertex on the traversal incident to an unused edge. Build a closed traversal of unused edges from that vertex and splice it into the existing traversal there."
+  },
+  {
+   "id": "orm-euler-tour-algorithm-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/euler-tour-algorithm.html",
+    "Year-1/1a-OR-Modelling/euler-network-characterization.html"
+   ],
+   "week": 4,
+   "q": "Why can the Euler tour algorithm never get stuck away from the starting vertex while building a cycle?",
+   "a": "On arrival, an odd number of incident edges have been used at that vertex. Its degree is even, so at least one unused edge remains for departure."
+  },
+  {
+   "id": "orm-euler-tour-algorithm-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/euler-tour-algorithm.html"
+   ],
+   "week": 4,
+   "q": "Why can the Euler tour algorithm always find a place to splice in another cycle while unused edges remain?",
+   "a": "Connectedness ensures that at least one unused edge touches a vertex already on the current tour."
+  },
+  {
+   "id": "orm-euler-tour-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/euler-tour.html"
+   ],
+   "week": 4,
+   "q": "What is an Euler tour?",
+   "a": "A closed traversal that uses every edge of a network exactly once. Vertices may be revisited."
+  },
+  {
+   "id": "orm-euler-tour-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/euler-tour.html"
+   ],
+   "week": 4,
+   "q": "What is the length of any Euler tour in a weighted Euler network?",
+   "a": "The sum of all edge lengths, because each edge is traversed exactly once."
+  },
+  {
+   "id": "orm-konigsberg-bridge-problem-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/konigsberg-bridge-problem.html"
+   ],
+   "week": 4,
+   "q": "How are the land regions and bridges represented in the Königsberg bridge network?",
+   "a": "Each land region is a vertex and each bridge is a separate edge, including parallel bridges between the same two regions."
+  },
+  {
+   "id": "orm-konigsberg-bridge-problem-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/konigsberg-bridge-problem.html",
+    "Year-1/1a-OR-Modelling/euler-network-characterization.html",
+    "Year-1/1a-OR-Modelling/euler-tour.html"
+   ],
+   "week": 4,
+   "q": "Why is it impossible to cross each of the seven Königsberg bridges exactly once and return to the start?",
+   "a": "The four vertex degrees are $5,3,3,3$. All are odd, whereas an Euler tour requires every degree to be even."
+  },
+  {
+   "id": "orm-konigsberg-bridge-problem-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/konigsberg-bridge-problem.html"
+   ],
+   "week": 4,
+   "q": "If repeated crossings are allowed, what is the minimum number of crossings needed for a closed walk covering all seven Königsberg bridges?",
+   "a": "Nine crossings. Two bridges must each be crossed twice to make all four odd degrees even."
+  },
+  {
+   "id": "orm-kruskal-method-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/kruskal-method.html"
+   ],
+   "week": 4,
+   "q": "How does Kruskal's method choose the next edge when constructing a minimum spanning tree?",
+   "a": "Choose a shortest unselected edge that does not create a cycle with the selected edges."
+  },
+  {
+   "id": "orm-kruskal-method-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/kruskal-method.html"
+   ],
+   "week": 4,
+   "q": "How can you tell whether adding an edge in Kruskal's method would create a cycle?",
+   "a": "Check whether its endpoints are already connected by selected edges. If they are, adding the edge would close a cycle."
+  },
+  {
+   "id": "orm-kruskal-method-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/kruskal-method.html"
+   ],
+   "week": 4,
+   "q": "When can Kruskal's method stop in a connected network with $n$ vertices?",
+   "a": "Once $n-1$ edges have been accepted. The selected edges then connect all vertices."
+  },
+  {
+   "id": "orm-maximum-flow-problem-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/maximum-flow-problem.html",
+    "Year-1/1a-OR-Modelling/directed-network.html"
+   ],
+   "week": 4,
+   "q": "What values may the flow $x_{ij}$ take on a directed edge $i\\to j$ with capacity $c_{ij}$?",
+   "a": "$0\\leq x_{ij}\\leq c_{ij}$. Flow must follow the edge direction and cannot exceed its capacity."
+  },
+  {
+   "id": "orm-maximum-flow-problem-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/maximum-flow-problem.html"
+   ],
+   "week": 4,
+   "q": "What does flow conservation require at every vertex other than the source and sink?",
+   "a": "Total incoming flow must equal total outgoing flow."
+  },
+  {
+   "id": "orm-maximum-flow-problem-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/maximum-flow-problem.html"
+   ],
+   "week": 4,
+   "q": "In the maximum flow problem, where the source has only outgoing edges and the sink only incoming edges, what quantity is maximized?",
+   "a": "Total source outflow, equivalently total sink inflow. Summing all edge flows would count a unit repeatedly as it travels through the network."
+  },
+  {
+   "id": "orm-maximum-flow-problem-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/maximum-flow-problem.html"
+   ],
+   "week": 4,
+   "q": "How can a cut separating the source from the sink certify that a feasible flow is maximum?",
+   "a": "Show that the flow value equals the total capacity of edges directed from the source side to the sink side. No feasible flow can exceed this bound."
+  },
+  {
+   "id": "orm-minimum-spanning-tree-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/minimum-spanning-tree.html",
+    "Year-1/1a-OR-Modelling/spanning-tree.html"
+   ],
+   "week": 4,
+   "q": "What is a minimum spanning tree of a connected undirected network with nonnegative edge lengths?",
+   "a": "A spanning tree whose total edge length is smallest among all spanning trees of the network."
+  },
+  {
+   "id": "orm-minimum-spanning-tree-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/minimum-spanning-tree.html",
+    "Year-1/1a-OR-Modelling/shortest-path-problem.html"
+   ],
+   "week": 4,
+   "q": "Why can the route between two vertices in a minimum spanning tree be longer than their shortest path?",
+   "a": "The tree minimizes the total length needed to connect all vertices. A shorter route between two particular vertices may require an edge omitted from the tree."
+  },
+  {
+   "id": "orm-minimum-spanning-tree-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/minimum-spanning-tree.html"
+   ],
+   "week": 4,
+   "q": "How can you look for alternative minimum spanning trees when applying the Kruskal or Dijkstra-Prim method?",
+   "a": "Explore different choices between tied edges. Several spanning trees may have the same minimum total length."
+  },
+  {
+   "id": "orm-minimum-weight-perfect-matching-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/minimum-weight-perfect-matching.html"
+   ],
+   "week": 4,
+   "q": "What does a minimum-weight perfect matching determine in the Chinese postman problem?",
+   "a": "It pairs the odd-degree vertices so that each has exactly one partner and the total length of the paths to be duplicated is minimized."
+  },
+  {
+   "id": "orm-minimum-weight-perfect-matching-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/minimum-weight-perfect-matching.html",
+    "Year-1/1a-OR-Modelling/shortest-path-problem.html"
+   ],
+   "week": 4,
+   "q": "Why is the cost of pairing two odd vertices in the Chinese postman problem their shortest-path distance?",
+   "a": "The duplicated route may pass through other vertices, so the cheapest connection need not be a direct edge."
+  },
+  {
+   "id": "orm-minimum-weight-perfect-matching-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/minimum-weight-perfect-matching.html"
+   ],
+   "week": 4,
+   "q": "Why can choosing the closest pair of odd vertices first fail to produce a minimum-weight perfect matching?",
+   "a": "A cheap first pair may leave expensive remaining pairs. The total cost of all pairs must be minimized jointly."
+  },
+  {
+   "id": "orm-network-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/network.html"
+   ],
+   "week": 4,
+   "q": "What is a network?",
+   "a": "A set of vertices and edges connecting specified pairs of vertices. Vertices represent entities or locations, and edges represent connections."
+  },
+  {
+   "id": "orm-network-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/network.html"
+   ],
+   "week": 4,
+   "q": "How does the permitted use of an edge differ between directed and undirected networks?",
+   "a": "A directed edge can be used only in its specified direction. An undirected edge can be used in either direction."
+  },
+  {
+   "id": "orm-network-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/network.html"
+   ],
+   "week": 4,
+   "q": "How does the interpretation of an edge value differ between distance and capacity?",
+   "a": "Distances are added along a path. A capacity limits how much can pass through an individual edge."
+  },
+  {
+   "id": "orm-path-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/path.html"
+   ],
+   "week": 4,
+   "q": "What is a path in a network under the course convention?",
+   "a": "A sequence of distinct edges connecting a starting vertex to an ending vertex, with consecutive edges meeting end to end. Directed edges must be traversed in their specified directions."
+  },
+  {
+   "id": "orm-path-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/path.html"
+   ],
+   "week": 4,
+   "q": "Under the course convention, when can a route revisit a vertex and still be a path?",
+   "a": "It may revisit a vertex provided it repeats no edge and respects any edge directions. This convention corresponds to what some texts call a trail."
+  },
+  {
+   "id": "orm-path-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/path.html"
+   ],
+   "week": 4,
+   "q": "How is the length of a path in a weighted network calculated?",
+   "a": "Add the lengths of all the edges traversed along the path."
+  },
+  {
+   "id": "orm-residual-network-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/residual-network.html"
+   ],
+   "week": 4,
+   "q": "An original edge $i\\to j$ has capacity $c_{ij}$ and flow $x_{ij}$. What residual capacities does it contribute in each direction?",
+   "a": "The forward capacity is $c_{ij}-x_{ij}$ and the reverse capacity is $x_{ij}$."
+  },
+  {
+   "id": "orm-residual-network-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/residual-network.html"
+   ],
+   "week": 4,
+   "q": "Why can a backward residual edge help increase the total flow when no forward route with spare capacity remains?",
+   "a": "It allows some previously assigned flow to be cancelled, freeing the network to route flow differently."
+  },
+  {
+   "id": "orm-residual-network-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/residual-network.html"
+   ],
+   "week": 4,
+   "q": "Which directions in a residual network may an augmenting path use?",
+   "a": "Only directions with strictly positive residual capacity."
+  },
+  {
+   "id": "orm-shortest-path-algorithm-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/shortest-path-algorithm.html"
+   ],
+   "week": 4,
+   "q": "With nonnegative edge lengths and settled set $U$, how does the shortest path algorithm choose the next vertex to settle?",
+   "a": "Choose an edge $u-v$ with $u\\in U$ and $v\\notin U$ minimizing $d(u)+\\ell_{uv}$, where $d(u)$ is the settled distance from the origin and $\\ell_{uv}$ is the edge length. Settle $v$ with that value."
+  },
+  {
+   "id": "orm-shortest-path-algorithm-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/shortest-path-algorithm.html"
+   ],
+   "week": 4,
+   "q": "Why can the shortest path algorithm finalize a vertex's distance as soon as it is settled when edge lengths are nonnegative?",
+   "a": "Every alternative route must leave the settled set at a cost at least as large as the smallest candidate distance. Further nonnegative edges cannot reduce that cost."
+  },
+  {
+   "id": "orm-shortest-path-algorithm-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/shortest-path-algorithm.html"
+   ],
+   "week": 4,
+   "q": "How do you recover a shortest route from the predecessors recorded by the shortest path algorithm?",
+   "a": "Follow the predecessors backwards from the destination to the origin, then reverse the resulting sequence."
+  },
+  {
+   "id": "orm-shortest-path-problem-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/shortest-path-problem.html",
+    "Year-1/1a-OR-Modelling/path.html"
+   ],
+   "week": 4,
+   "q": "What is the shortest path problem on a connected undirected network with nonnegative edge lengths?",
+   "a": "Find a path between a specified origin and destination that minimizes the sum of its edge lengths."
+  },
+  {
+   "id": "orm-shortest-path-problem-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/shortest-path-problem.html"
+   ],
+   "week": 4,
+   "q": "Why might a shortest path use more edges than another route between the same two vertices?",
+   "a": "Several short edges may have a smaller total length than a few long edges. The objective minimizes total length, regardless of the number of edges."
+  },
+  {
+   "id": "orm-shortest-path-problem-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/shortest-path-problem.html"
+   ],
+   "week": 4,
+   "q": "Why does optimizing the smallest capacity along a route fall outside the standard shortest path formulation?",
+   "a": "The smallest capacity is determined by a single limiting edge. The shortest path formulation requires a route measure obtained by adding edge values."
+  },
+  {
+   "id": "orm-spanning-tree-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/spanning-tree.html"
+   ],
+   "week": 4,
+   "q": "What is a spanning tree of a connected undirected network?",
+   "a": "It contains every original vertex and a subset of the original edges that connects all vertices without forming a cycle."
+  },
+  {
+   "id": "orm-spanning-tree-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/spanning-tree.html"
+   ],
+   "week": 4,
+   "q": "Under what condition does an undirected network have a spanning tree?",
+   "a": "A spanning tree exists if and only if the network is connected."
+  },
+  {
+   "id": "orm-tree-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/tree.html",
+    "Year-1/1a-OR-Modelling/undirected-network.html"
+   ],
+   "week": 4,
+   "q": "What is a tree in network theory?",
+   "a": "A connected undirected network containing no cycles."
+  },
+  {
+   "id": "orm-tree-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/tree.html"
+   ],
+   "week": 4,
+   "q": "How many edges does a finite tree with $n$ vertices have?",
+   "a": "$n-1$ edges."
+  },
+  {
+   "id": "orm-tree-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/tree.html"
+   ],
+   "week": 4,
+   "q": "Why does adding an edge between two distinct vertices of a tree create a cycle?",
+   "a": "There is already exactly one path between the two vertices. The new edge closes a cycle with that path."
+  },
+  {
+   "id": "orm-undirected-network-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/undirected-network.html"
+   ],
+   "week": 4,
+   "q": "What is an undirected network?",
+   "a": "A network in which edges have no prescribed orientation. Each edge can be traversed in either direction."
+  },
+  {
+   "id": "orm-undirected-network-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/undirected-network.html"
+   ],
+   "week": 4,
+   "q": "Why does a two-way road between vertices $i$ and $j$ count as only one undirected edge?",
+   "a": "An undirected edge is an unordered pair, so $\\{i,j\\}=\\{j,i\\}$."
+  },
+  {
+   "id": "orm-vertex-degree-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/vertex-degree.html"
+   ],
+   "week": 4,
+   "q": "How is the degree of a vertex in an undirected network defined?",
+   "a": "It is the number of edges incident to the vertex. Parallel edges count separately."
+  },
+  {
+   "id": "orm-vertex-degree-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/vertex-degree.html"
+   ],
+   "week": 4,
+   "q": "Why must an undirected network have an even number of odd-degree vertices?",
+   "a": "The degrees sum to twice the number of edges because each edge has two ends. An even sum requires an even number of odd terms."
+  },
+  {
+   "id": "orm-vertex-degree-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/vertex-degree.html"
+   ],
+   "week": 4,
+   "q": "How does duplicating a path between distinct vertices affect degree parity along the path?",
+   "a": "Parity reverses at each endpoint and stays unchanged at every other vertex. The path uses two edges each time it passes through a vertex, and one more where it starts and where it ends."
+  },
+  {
+   "id": "orm-assignment-cost-transformation-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/assignment-cost-transformation.html",
+    "Year-1/1a-OR-Modelling/assignment-problem.html"
+   ],
+   "week": 5,
+   "q": "Which additive changes to a square one-to-one assignment cost table preserve the set of optimal assignments?",
+   "a": "Add a constant to every entry of a row or column. Different rows and columns may have different constants."
+  },
+  {
+   "id": "orm-assignment-cost-transformation-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/assignment-cost-transformation.html",
+    "Year-1/1a-OR-Modelling/assignment-problem.html"
+   ],
+   "week": 5,
+   "q": "In a square one-to-one assignment problem, how does adding $a_i$ to row $i$ and $b_j$ to column $j$ change each complete assignment's cost?",
+   "a": "The cost changes by $\\sum_i a_i+\\sum_j b_j$ because each complete assignment uses every row and column exactly once."
+  },
+  {
+   "id": "orm-assignment-cost-transformation-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/assignment-cost-transformation.html"
+   ],
+   "week": 5,
+   "q": "Why can adding a constant to an agent's row change the optimum when there are more agents than tasks and no dummy entries?",
+   "a": "Some assignments leave that agent unused. Only assignments using the agent receive the cost change, so the ranking can change."
+  },
+  {
+   "id": "orm-assignment-problem-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/assignment-problem.html",
+    "Year-1/1a-OR-Modelling/bipartite-matching.html"
+   ],
+   "week": 5,
+   "q": "What pairing does the assignment problem seek for $n$ agents and $n$ tasks?",
+   "a": "A minimum-cost perfect matching in which each agent receives exactly one task and each task receives exactly one agent."
+  },
+  {
+   "id": "orm-assignment-problem-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/assignment-problem.html"
+   ],
+   "week": 5,
+   "q": "If binary $x_{ij}$ indicates whether agent $i$ performs task $j$, which constraints enforce a one-to-one assignment?",
+   "a": "$\\sum_j x_{ij}=1$ for every agent $i$ and $\\sum_i x_{ij}=1$ for every task $j$."
+  },
+  {
+   "id": "orm-assignment-problem-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/assignment-problem.html"
+   ],
+   "week": 5,
+   "q": "For $n$ agents and $n$ tasks, let $c_{ij}$ be the cost of pair $(i,j)$ and $x_{ij}$ indicate its selection. What is the assignment objective?",
+   "a": "$\\displaystyle \\min\\sum_{i=1}^{n}\\sum_{j=1}^{n}c_{ij}x_{ij}$."
+  },
+  {
+   "id": "orm-bipartite-matching-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/bipartite-matching.html"
+   ],
+   "week": 5,
+   "q": "What conditions must selected pairs satisfy to form a bipartite matching?",
+   "a": "Each pair contains one member of each of two distinct groups, and no member appears in more than one pair."
+  },
+  {
+   "id": "orm-bipartite-matching-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/bipartite-matching.html"
+   ],
+   "week": 5,
+   "q": "When is a bipartite matching perfect?",
+   "a": "When it covers every vertex in both groups. This requires the groups to have equal sizes."
+  },
+  {
+   "id": "orm-bipartite-matching-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/bipartite-matching.html"
+   ],
+   "week": 5,
+   "q": "Why can a bipartite matching to which no further edge can be added still be smaller than a largest matching?",
+   "a": "The selected edges may block every remaining edge, even though a different selection would allow more pairs."
+  },
+  {
+   "id": "orm-classical-eoq-model-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/classical-eoq-model.html"
+   ],
+   "week": 5,
+   "q": "What assumptions does the classical economic order quantity model make about demand, replenishment and shortages?",
+   "a": "Demand is deterministic with a constant positive rate, replenishment occurs instantaneously in batches, and shortages are prohibited."
+  },
+  {
+   "id": "orm-classical-eoq-model-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/classical-eoq-model.html"
+   ],
+   "week": 5,
+   "q": "What is the relevant cost per unit time for batch size $y>0$ in the classical economic order quantity model?",
+   "a": "$TCU(y)=\\frac{KD}{y}+\\frac{hy}{2}$, where $D>0$ is the demand rate, $K>0$ the setup cost per order and $h>0$ the holding cost per unit per unit time."
+  },
+  {
+   "id": "orm-classical-eoq-model-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/classical-eoq-model.html"
+   ],
+   "week": 5,
+   "q": "Why can a constant unit purchasing price be excluded when optimizing the classical economic order quantity?",
+   "a": "It gives the same purchasing cost per unit time for every batch size, so it cannot affect which batch size minimizes cost."
+  },
+  {
+   "id": "orm-dummy-assignment-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/dummy-assignment.html",
+    "Year-1/1a-OR-Modelling/assignment-problem.html"
+   ],
+   "week": 5,
+   "q": "How do you make a rectangular assignment table square using dummy entries?",
+   "a": "Add dummy agents if there are fewer agents than tasks, or dummy tasks if there are fewer tasks than agents, until the group sizes are equal."
+  },
+  {
+   "id": "orm-dummy-assignment-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/dummy-assignment.html"
+   ],
+   "week": 5,
+   "q": "When is it appropriate to give dummy assignments zero cost?",
+   "a": "When leaving a real agent idle or a real task undone incurs no additional penalty."
+  },
+  {
+   "id": "orm-dummy-assignment-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/dummy-assignment.html"
+   ],
+   "week": 5,
+   "q": "How do you interpret a pair containing a dummy entry in a completed assignment?",
+   "a": "A real agent paired with a dummy task stays idle. A real task paired with a dummy agent remains undone."
+  },
+  {
+   "id": "orm-dynamic-lot-size-model-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/dynamic-lot-size-model.html"
+   ],
+   "week": 5,
+   "q": "In the dynamic lot-size model, what stock balance enforces no shortages given starting stock $x_i$, order $y_i$ and demand $D_i$ in period $i$?",
+   "a": "$x_{i+1}=x_i+y_i-D_i\\geq 0$, where $x_{i+1}$ is the stock carried into the next period."
+  },
+  {
+   "id": "orm-dynamic-lot-size-model-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/dynamic-lot-size-model.html"
+   ],
+   "week": 5,
+   "q": "With setup cost $K_i$ and variable ordering cost $c_i(y_i)$, what is the ordering cost of a period-$i$ order of size $y_i$?",
+   "a": "$C_i(y_i)=0$ if $y_i=0$, and $C_i(y_i)=K_i+c_i(y_i)$ if $y_i>0$."
+  },
+  {
+   "id": "orm-dynamic-lot-size-model-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/dynamic-lot-size-model.html",
+    "Year-1/1a-OR-Modelling/holding-cost.html"
+   ],
+   "week": 5,
+   "q": "Why can ordering for several periods at once reduce costs in the dynamic lot-size model?",
+   "a": "The setup costs saved by placing fewer orders can outweigh the holding cost of carrying surplus stock into later periods."
+  },
+  {
+   "id": "orm-economic-order-quantity-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/economic-order-quantity.html"
+   ],
+   "week": 5,
+   "q": "Under classical economic order quantity assumptions, what batch size minimizes cost for demand rate $D>0$, setup cost $K>0$ and holding rate $h>0$?",
+   "a": "The unique optimal batch size is $y^*=\\sqrt{\\frac{2KD}{h}}$."
+  },
+  {
+   "id": "orm-economic-order-quantity-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/economic-order-quantity.html",
+    "Year-1/1a-OR-Modelling/holding-cost.html"
+   ],
+   "week": 5,
+   "q": "What relationship holds between the setup and holding cost rates at the classical economic order quantity?",
+   "a": "The two cost rates are equal. Their product is constant across positive batch sizes, so equality minimizes their sum."
+  },
+  {
+   "id": "orm-economic-order-quantity-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/economic-order-quantity.html"
+   ],
+   "week": 5,
+   "q": "What is the minimum relevant cost per unit time in the classical economic order quantity model with demand rate $D>0$, setup cost $K>0$ and holding rate $h>0$?",
+   "a": "$\\sqrt{2KDh}$."
+  },
+  {
+   "id": "orm-effective-lead-time-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/effective-lead-time.html"
+   ],
+   "week": 5,
+   "q": "For a repeating ordering cycle of length $t_0^*>0$ and fixed lead time $L\\geq 0$, how is the effective lead time defined?",
+   "a": "$L_e=L-nt_0^*$, where $n=\\left\\lfloor\\frac{L}{t_0^*}\\right\\rfloor$ counts the complete cycles in the delay. Thus $0\\leq L_e<t_0^*$."
+  },
+  {
+   "id": "orm-effective-lead-time-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/effective-lead-time.html"
+   ],
+   "week": 5,
+   "q": "Why can complete ordering cycles be removed when determining the effective lead time?",
+   "a": "Each complete cycle returns stock to the same position in its repeating pattern. Only the remainder determines the ordering moment, while the physical delivery delay stays unchanged."
+  },
+  {
+   "id": "orm-effective-lead-time-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/effective-lead-time.html",
+    "Year-1/1a-OR-Modelling/eoq-with-lead-times.html"
+   ],
+   "week": 5,
+   "q": "Why is $DL$ an invalid on-hand reorder level when fixed lead time $L$ exceeds one ordering cycle and demand rate $D$ is constant and positive?",
+   "a": "$DL$ exceeds the maximum on-hand stock, so stock never reaches that level. Use $DL_e$, where $L_e$ is the effective lead time."
+  },
+  {
+   "id": "orm-eoq-with-lead-times-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/eoq-with-lead-times.html",
+    "Year-1/1a-OR-Modelling/effective-lead-time.html"
+   ],
+   "week": 5,
+   "q": "In steady-state economic order quantity cycles with constant known demand rate $D$ and fixed delivery delay, at what on-hand stock level should an order be placed?",
+   "a": "Order when stock falls to $DL_e$, where $L_e$ is the effective lead time. The batch arrives just as stock runs out."
+  },
+  {
+   "id": "orm-eoq-with-lead-times-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/eoq-with-lead-times.html",
+    "Year-1/1a-OR-Modelling/economic-order-quantity.html"
+   ],
+   "week": 5,
+   "q": "Why does a fixed lead time leave the classical economic order quantity unchanged when demand is constant and known?",
+   "a": "Ordering earlier preserves the same stock pattern and replenishment frequency. The holding and setup cost rates therefore remain unchanged for each batch size."
+  },
+  {
+   "id": "orm-eoq-with-lead-times-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/eoq-with-lead-times.html"
+   ],
+   "week": 5,
+   "q": "What can go wrong with the economic order quantity reorder rule if demand or delivery delay is uncertain?",
+   "a": "Stock may run out before the order arrives, causing a shortage."
+  },
+  {
+   "id": "orm-eoq-with-planned-shortages-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/eoq-with-planned-shortages.html"
+   ],
+   "week": 5,
+   "q": "How does the economic order quantity model with planned shortages treat demand that arrives when stock is exhausted?",
+   "a": "All unmet demand is backordered. Waiting customers are served when the next batch arrives, with a penalty charged per backlogged unit per unit time."
+  },
+  {
+   "id": "orm-eoq-with-planned-shortages-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/eoq-with-planned-shortages.html"
+   ],
+   "week": 5,
+   "q": "With planned shortages, when should the optimal batch $y^*$ be ordered if stock immediately after replenishment is $s^*$?",
+   "a": "Order when the backlog reaches $y^*-s^*$. The arriving batch clears that backlog and leaves $s^*$ units on hand."
+  },
+  {
+   "id": "orm-eoq-with-planned-shortages-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/eoq-with-planned-shortages.html",
+    "Year-1/1a-OR-Modelling/economic-order-quantity.html"
+   ],
+   "week": 5,
+   "q": "How do planned shortages change the classical economic order quantity when the holding rate is $h>0$ and the backlog penalty rate is $p>0$?",
+   "a": "Multiply the classical economic order quantity by $\\sqrt{\\frac{p+h}{p}}$. The optimal batch is larger for every finite positive $p$."
+  },
+  {
+   "id": "orm-eoq-with-planned-shortages-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/eoq-with-planned-shortages.html"
+   ],
+   "week": 5,
+   "q": "With planned shortages, what fraction of the optimal cycle has stock on hand if the holding rate is $h>0$ and backlog penalty rate is $p>0$?",
+   "a": "$\\frac{s^*}{y^*}=\\frac{p}{p+h}$, where $s^*$ is optimal stock just after replenishment and $y^*$ is the optimal batch size."
+  },
+  {
+   "id": "orm-eoq-with-price-breaks-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/eoq-with-price-breaks.html"
+   ],
+   "week": 5,
+   "q": "Why must purchasing cost be included when comparing order quantities across a price break?",
+   "a": "The unit price changes with the batch size, so purchasing cost per unit time also changes. Purchasing savings can outweigh the extra holding cost of a larger batch."
+  },
+  {
+   "id": "orm-eoq-with-price-breaks-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/eoq-with-price-breaks.html",
+    "Year-1/1a-OR-Modelling/economic-order-quantity.html"
+   ],
+   "week": 5,
+   "q": "With an all-unit discount and fixed holding rate, what should you order if the classical economic order quantity $y_m$ meets the discount threshold $q$?",
+   "a": "Order $y_m$ at the discounted price. It already minimizes the discounted cost curve and qualifies for that price."
+  },
+  {
+   "id": "orm-eoq-with-price-breaks-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/eoq-with-price-breaks.html"
+   ],
+   "week": 5,
+   "q": "With a fixed holding rate, how do you choose the optimal batch if the classical economic order quantity $y_m$ falls below the all-unit discount threshold $q$?",
+   "a": "Compare the full cost rates at $y_m$ with the higher price and at $q$ with the lower price. Choose the cheaper quantity. Both are optimal if the costs are equal."
+  },
+  {
+   "id": "orm-forbidden-assignment-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/forbidden-assignment.html"
+   ],
+   "week": 5,
+   "q": "How should a forbidden agent-task pair be represented throughout the Hungarian algorithm?",
+   "a": "Set its cost to $\\infty$ and keep it infinite throughout all transformations. Finite reductions cannot turn it into a selectable zero."
+  },
+  {
+   "id": "orm-forbidden-assignment-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/forbidden-assignment.html"
+   ],
+   "week": 5,
+   "q": "How do you forbid agent $i$ from performing task $j$ in a binary assignment formulation?",
+   "a": "Impose $x_{ij}=0$, where $x_{ij}$ is the binary variable indicating whether agent $i$ is assigned to task $j$."
+  },
+  {
+   "id": "orm-forbidden-assignment-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/forbidden-assignment.html"
+   ],
+   "week": 5,
+   "q": "When can a large finite penalty replace an infinite cost for a forbidden assignment?",
+   "a": "An allowed complete assignment must exist, and the penalty must make every assignment using the forbidden pair more expensive than the cheapest allowed complete assignment."
+  },
+  {
+   "id": "orm-holding-cost-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/holding-cost.html"
+   ],
+   "week": 5,
+   "q": "How is the average holding cost rate calculated in a continuous-time inventory model?",
+   "a": "It is $h\\bar I$, where $h$ is the cost per unit held per unit of time and $\\bar I$ is average inventory."
+  },
+  {
+   "id": "orm-holding-cost-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/holding-cost.html",
+    "Year-1/1a-OR-Modelling/economic-order-quantity.html"
+   ],
+   "week": 5,
+   "q": "Why is the classical economic order quantity holding cost rate $hy/2$ for batch size $y$ and holding rate $h$?",
+   "a": "Stock falls linearly from $y$ to zero during each cycle, so average inventory is $y/2$. Holding cost is charged on that average."
+  },
+  {
+   "id": "orm-holding-cost-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/holding-cost.html",
+    "Year-1/1a-OR-Modelling/dynamic-lot-size-model.html"
+   ],
+   "week": 5,
+   "q": "Which units incur the holding cost $h_i$ in a discrete-time inventory model?",
+   "a": "Each unit remaining at the end of period $i$ and carried into period $i+1$ incurs the charge $h_i$."
+  },
+  {
+   "id": "orm-hungarian-algorithm-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/hungarian-algorithm.html"
+   ],
+   "week": 5,
+   "q": "How does the Hungarian algorithm initially reduce the cost matrix of a square minimum-cost assignment problem?",
+   "a": "Subtract each row minimum from every entry in its row, then subtract each column minimum from every entry in its column."
+  },
+  {
+   "id": "orm-hungarian-algorithm-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/hungarian-algorithm.html",
+    "Year-1/1a-OR-Modelling/minimum-zero-cover.html"
+   ],
+   "week": 5,
+   "q": "When can the Hungarian algorithm stop adjusting an $n\\times n$ cost matrix?",
+   "a": "When the minimum number of rows and columns needed to cover all zeros is $n$. A complete assignment of independent zeros then exists."
+  },
+  {
+   "id": "orm-hungarian-algorithm-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/hungarian-algorithm.html",
+    "Year-1/1a-OR-Modelling/minimum-zero-cover.html"
+   ],
+   "week": 5,
+   "q": "How does the Hungarian algorithm adjust the matrix when a minimum zero cover has fewer lines than there are rows?",
+   "a": "Let $k$ be the smallest uncovered entry. Subtract $k$ from uncovered entries, add $k$ to doubly covered entries and leave singly covered entries unchanged."
+  },
+  {
+   "id": "orm-hungarian-algorithm-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/hungarian-algorithm.html"
+   ],
+   "week": 5,
+   "q": "Why is a complete zero assignment in the reduced matrix of the Hungarian algorithm optimal for the original problem?",
+   "a": "All reduced costs are nonnegative, so a zero-cost assignment minimizes the reduced cost. The cost transformations preserve which assignments are optimal."
+  },
+  {
+   "id": "orm-inventory-policy-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/inventory-policy.html"
+   ],
+   "week": 5,
+   "q": "What two decisions must a complete inventory policy specify?",
+   "a": "When to replenish stock and how much to order."
+  },
+  {
+   "id": "orm-inventory-policy-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/inventory-policy.html"
+   ],
+   "week": 5,
+   "q": "What cost trade-off arises when an inventory policy uses larger, less frequent orders?",
+   "a": "Fewer orders save setup costs, but larger batches keep more stock on hand and increase holding costs."
+  },
+  {
+   "id": "orm-maximum-flow-linear-program-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/maximum-flow-linear-program.html"
+   ],
+   "week": 5,
+   "q": "What flow-conservation constraint applies at an intermediate vertex $i$ in the maximum flow linear program?",
+   "a": "Total inflow equals total outflow, $\\sum_j x_{ji}=\\sum_j x_{ij}$, where $x_{ij}$ is the flow from $i$ to $j$ and sums run over existing edges."
+  },
+  {
+   "id": "orm-maximum-flow-linear-program-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/maximum-flow-linear-program.html"
+   ],
+   "week": 5,
+   "q": "What is the objective of the maximum flow linear program when source $s$ has only outgoing edges?",
+   "a": "Maximize $\\sum_j x_{sj}$, where $x_{sj}$ is the flow along each existing edge from $s$ to $j$."
+  },
+  {
+   "id": "orm-maximum-flow-linear-program-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/maximum-flow-linear-program.html"
+   ],
+   "week": 5,
+   "q": "Why must the usual flow-conservation equation be omitted at a source with only outgoing edges?",
+   "a": "Its inflow is zero, so conservation would force its total outflow to be zero. Nonnegativity would then force every outgoing edge to carry zero flow."
+  },
+  {
+   "id": "orm-minimum-zero-cover-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/minimum-zero-cover.html"
+   ],
+   "week": 5,
+   "q": "What is a minimum zero cover of a matrix?",
+   "a": "A smallest set of rows and columns that together cover every zero entry."
+  },
+  {
+   "id": "orm-minimum-zero-cover-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/minimum-zero-cover.html",
+    "Year-1/1a-OR-Modelling/hungarian-algorithm.html"
+   ],
+   "week": 5,
+   "q": "How does the size of a minimum zero cover relate to the largest set of independent zeros?",
+   "a": "The sizes are equal. Independent zeros are zeros of which no two share a row or column."
+  },
+  {
+   "id": "orm-minimum-zero-cover-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/minimum-zero-cover.html"
+   ],
+   "week": 5,
+   "q": "Why is an independent zero assignment that cannot be extended insufficient for the minimum-zero-cover marking procedure?",
+   "a": "It may contain fewer zeros than a maximum assignment. Starting from it can produce too many covering lines and falsely indicate that a complete zero assignment exists."
+  },
+  {
+   "id": "orm-minimum-zero-cover-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/minimum-zero-cover.html"
+   ],
+   "week": 5,
+   "q": "How do you construct a minimum zero cover by marking from a maximum independent zero assignment?",
+   "a": "Mark all unassigned rows. Repeatedly mark columns containing zeros in marked rows and rows whose assigned zeros lie in marked columns until nothing changes. Cover all marked columns and unmarked rows."
+  },
+  {
+   "id": "orm-newsvendor-model-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/newsvendor-model.html",
+    "Year-1/1a-OR-Modelling/inventory-policy.html"
+   ],
+   "week": 5,
+   "q": "A canteen prepares meals for one evening before knowing demand. What is the decision in the newsvendor model?",
+   "a": "Choose a single nonnegative stock quantity $y$ before observing random demand. Unmet demand is lost."
+  },
+  {
+   "id": "orm-newsvendor-model-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/newsvendor-model.html"
+   ],
+   "week": 5,
+   "q": "What expected loss does the newsvendor minimize for stock $y\\geq0$, random demand $D$, unit overage cost $h$ and unit underage cost $b$?",
+   "a": "$G(y)=h\\,\\mathbb{E}[(y-D)^+]+b\\,\\mathbb{E}[(D-y)^+]$, where $u^+=\\max\\{u,0\\}$ and the expectations are finite."
+  },
+  {
+   "id": "orm-newsvendor-model-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/newsvendor-model.html"
+   ],
+   "week": 5,
+   "q": "Which demand quantile gives an optimal newsvendor stock level when unit underage cost is $b>0$ and unit overage cost is $h>0$?",
+   "a": "The $\\beta$-quantile of demand, where $\\beta=\\frac{b}{b+h}$ is the critical ratio."
+  },
+  {
+   "id": "orm-ordering-cycle-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/ordering-cycle.html"
+   ],
+   "week": 5,
+   "q": "What is the ordering cycle length $t_0$ when each order contains $y$ units and demand occurs at a constant rate $D>0$?",
+   "a": "$t_0=\\frac{y}{D}$. This is the time between consecutive orders."
+  },
+  {
+   "id": "orm-ordering-cycle-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/ordering-cycle.html"
+   ],
+   "week": 5,
+   "q": "How does ordering cycle length differ from lead time?",
+   "a": "Cycle length measures the time between consecutive orders. Lead time measures the delay between placing an order and receiving it."
+  },
+  {
+   "id": "orm-price-break-indifference-quantity-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/price-break-indifference-quantity.html"
+   ],
+   "week": 5,
+   "q": "Which equation defines the price-break indifference quantity $Q$ given economic order quantity $y_m$ and total cost rates $TCU_1$ without discount and $TCU_2$ with discount?",
+   "a": "$TCU_2(Q)=TCU_1(y_m)$, with $Q>y_m$. The discounted batch at $Q$ costs as much per unit time as the best undiscounted batch."
+  },
+  {
+   "id": "orm-price-break-indifference-quantity-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/price-break-indifference-quantity.html"
+   ],
+   "week": 5,
+   "q": "An all-unit discount starts at quantity $q$ above the economic order quantity $y_m$. How does the indifference quantity $Q$ determine the order size?",
+   "a": "Order $q$ if $q<Q$ and retain $y_m$ if $q>Q$. At $q=Q$, the two quantities tie."
+  },
+  {
+   "id": "orm-price-break-indifference-quantity-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/price-break-indifference-quantity.html"
+   ],
+   "week": 5,
+   "q": "Why is the smaller root of the price-break indifference equation irrelevant when it lies below the economic order quantity $y_m$?",
+   "a": "For a discount threshold below $y_m$, ordering $y_m$ already qualifies for the discount. There is no need to increase the batch size."
+  },
+  {
+   "id": "orm-project-longest-path-model-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/project-longest-path-model.html"
+   ],
+   "week": 5,
+   "q": "In a directed acyclic activity network with precedence constraints and no additional resource restrictions, what determines project duration?",
+   "a": "The greatest total activity duration along any path from project start to finish."
+  },
+  {
+   "id": "orm-project-longest-path-model-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/project-longest-path-model.html"
+   ],
+   "week": 5,
+   "q": "How is a longest path represented in the binary flow model of an acyclic project network?",
+   "a": "Select edges carrying one unit of flow from start to finish, with flow balanced at intermediate vertices. Maximize the sum of the selected activity durations."
+  },
+  {
+   "id": "orm-project-longest-path-model-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/project-longest-path-model.html"
+   ],
+   "week": 5,
+   "q": "What can go wrong if the binary project longest path formulation is applied to a network containing directed cycles?",
+   "a": "The model can select an extra cycle that satisfies flow balance and increases the objective without belonging to the start-to-finish path."
+  },
+  {
+   "id": "orm-purchasing-cost-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/purchasing-cost.html"
+   ],
+   "week": 5,
+   "q": "How is the purchasing cost of an inventory order calculated?",
+   "a": "Multiply the price per inventory unit by the quantity purchased."
+  },
+  {
+   "id": "orm-purchasing-cost-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/purchasing-cost.html"
+   ],
+   "week": 5,
+   "q": "Why can purchasing cost be omitted when choosing the classical economic order quantity at a constant unit price $c$?",
+   "a": "If all demand is met at constant rate $D$, the long-run purchasing cost rate is $cD$ for every batch size."
+  },
+  {
+   "id": "orm-purchasing-cost-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/purchasing-cost.html"
+   ],
+   "week": 5,
+   "q": "Why must purchasing cost be included when comparing order quantities under all-unit price breaks?",
+   "a": "The unit price $c(y)$ depends on the batch size $y$, so the purchasing cost rate $c(y)D$ can vary with $y$, where $D$ is the demand rate."
+  },
+  {
+   "id": "orm-setup-cost-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/setup-cost.html",
+    "Year-1/1a-OR-Modelling/purchasing-cost.html"
+   ],
+   "week": 5,
+   "q": "How does a setup cost differ from a purchasing cost in inventory modelling?",
+   "a": "A setup cost is a fixed charge incurred once per order, regardless of its size. Purchasing cost is the amount paid for the units purchased."
+  },
+  {
+   "id": "orm-setup-cost-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/setup-cost.html"
+   ],
+   "week": 5,
+   "q": "With setup cost $K$ per order, demand rate $D$ and batch size $y$, what is the average setup cost per unit time?",
+   "a": "$\\frac{KD}{y}$, because $D/y$ orders are placed per unit time."
+  },
+  {
+   "id": "orm-setup-cost-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/setup-cost.html"
+   ],
+   "week": 5,
+   "q": "How does a higher setup cost per order affect the classical economic order quantity?",
+   "a": "It increases the optimal order size because larger batches reduce the frequency of setups."
+  },
+  {
+   "id": "orm-shortage-cost-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/shortage-cost.html"
+   ],
+   "week": 5,
+   "q": "What does the shortage cost parameter $p$ measure in the economic order quantity model with planned shortages?",
+   "a": "It is the charge per outstanding unit per unit of waiting time. Customers wait for replenishment and their demand is filled later."
+  },
+  {
+   "id": "orm-shortage-cost-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/shortage-cost.html"
+   ],
+   "week": 5,
+   "q": "With planned shortages, batch size $y$, stock $s$ just after delivery and shortage charge $p$ per unit per unit time, what is the average shortage cost rate?",
+   "a": "$p\\frac{(y-s)^2}{2y}$, where $y-s$ is the maximum backlog."
+  },
+  {
+   "id": "orm-shortage-cost-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/shortage-cost.html"
+   ],
+   "week": 5,
+   "q": "Why does the area under the backlog curve over an ordering cycle determine the shortage cost for that cycle?",
+   "a": "The area adds up backlogged units times their waiting time. Multiplying it by the charge per unit per unit time gives the cycle's shortage cost."
+  },
+  {
+   "id": "orm-shortest-path-binary-formulation-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/shortest-path-binary-formulation.html"
+   ],
+   "week": 5,
+   "q": "How is an undirected edge between vertices $i$ and $j$ represented in the shortest path binary formulation?",
+   "a": "Create both directed orientations, with binary variables $x_{ij}$ and $x_{ji}$. Each variable equals $1$ if its orientation is selected and $0$ otherwise."
+  },
+  {
+   "id": "orm-shortest-path-binary-formulation-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/shortest-path-binary-formulation.html"
+   ],
+   "week": 5,
+   "q": "What must the number of selected outgoing edges minus selected incoming edges equal at each vertex in the shortest path binary formulation?",
+   "a": "It must equal $1$ at the origin, $-1$ at the destination and $0$ at every intermediate vertex."
+  },
+  {
+   "id": "orm-shortest-path-binary-formulation-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/shortest-path-binary-formulation.html"
+   ],
+   "week": 5,
+   "q": "Why can an optimal shortest path binary solution contain a zero-cost cycle?",
+   "a": "A cycle adds one incoming and one outgoing edge at each of its vertices, preserving the balances. A zero-cost cycle also leaves the objective unchanged."
+  },
+  {
+   "id": "orm-zero-cost-matching-via-maximum-flow-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/zero-cost-matching-via-maximum-flow.html"
+   ],
+   "week": 5,
+   "q": "How do you construct a flow network to find a maximum zero-cost matching in a cost matrix?",
+   "a": "Connect a source to every row, each row to the columns where its entries are zero, and every column to a sink. Give every edge capacity $1$."
+  },
+  {
+   "id": "orm-zero-cost-matching-via-maximum-flow-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/zero-cost-matching-via-maximum-flow.html"
+   ],
+   "week": 5,
+   "q": "Why can an integral flow in the zero-cost matching network select at most one zero in each row and column?",
+   "a": "Each source-to-row edge admits at most one unit of flow, and each column-to-sink edge admits at most one unit."
+  },
+  {
+   "id": "orm-zero-cost-matching-via-maximum-flow-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/zero-cost-matching-via-maximum-flow.html"
+   ],
+   "week": 5,
+   "q": "What does a maximum flow value smaller than the number of rows imply for a zero-cost assignment?",
+   "a": "The maximum number of independent zeros is too small to assign every row. The Hungarian algorithm needs a minimum zero cover for further adjustment."
+  },
+  {
+   "id": "orm-continuous-newsvendor-rule-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/continuous-newsvendor-rule.html"
+   ],
+   "week": 6,
+   "q": "For continuous demand with finite mean and cumulative distribution function $F$, what is the derivative of newsvendor expected cost $G(y)$ at order quantity $y$?",
+   "a": "$G'(y)=(b+h)F(y)-b$, where $b$ is the underage cost and $h$ is the overage cost."
+  },
+  {
+   "id": "orm-continuous-newsvendor-rule-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/continuous-newsvendor-rule.html",
+    "Year-1/1a-OR-Modelling/critical-ratio.html"
+   ],
+   "week": 6,
+   "q": "For continuous demand with finite mean and cumulative distribution function $F$, state the continuous newsvendor rule for a unique optimum.",
+   "a": "The unique optimum is $y^*=F^{-1}(\\beta)$ if $F$ is continuous and strictly increasing through $\\beta$ and the quantile is feasible. Here $\\beta=b/(b+h)$ for underage cost $b$ and overage cost $h$."
+  },
+  {
+   "id": "orm-continuous-newsvendor-rule-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/continuous-newsvendor-rule.html"
+   ],
+   "week": 6,
+   "q": "Why does a zero of the expected cost derivative give a global minimum in the continuous newsvendor model?",
+   "a": "The demand cumulative distribution function never decreases, so the expected cost derivative never decreases either. A zero therefore separates nonpositive from nonnegative derivatives."
+  },
+  {
+   "id": "orm-continuous-newsvendor-rule-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/continuous-newsvendor-rule.html"
+   ],
+   "week": 6,
+   "q": "What happens if the continuous demand cumulative distribution function equals the newsvendor critical ratio throughout an interval of feasible order quantities?",
+   "a": "Every quantity in that interval is optimal because the expected cost derivative is zero throughout it. The optimum is not unique."
+  },
+  {
+   "id": "orm-critical-ratio-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/critical-ratio.html"
+   ],
+   "week": 6,
+   "q": "What is the newsvendor critical ratio for underage cost $b>0$ and overage cost $h>0$?",
+   "a": "$\\beta=\\frac{b}{b+h}$, with $0<\\beta<1$. It is the target cumulative-demand probability used to select the optimal stock quantile."
+  },
+  {
+   "id": "orm-critical-ratio-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/critical-ratio.html"
+   ],
+   "week": 6,
+   "q": "How is the newsvendor critical ratio expressed using selling price $p$, unit cost $c$ and salvage value $s$, with $p>c>s$?",
+   "a": "$\\beta=\\frac{p-c}{p-s}$, since the underage cost is $p-c$ and the overage cost is $c-s$."
+  },
+  {
+   "id": "orm-critical-ratio-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/critical-ratio.html",
+    "Year-1/1a-OR-Modelling/discrete-newsvendor-rule.html"
+   ],
+   "week": 6,
+   "q": "Why can the probability of meeting all demand at the optimal integer stock exceed the newsvendor critical ratio?",
+   "a": "The discrete demand cumulative distribution function can jump past the target probability. The smallest optimal stock is the first nonnegative integer where it reaches or exceeds that target."
+  },
+  {
+   "id": "orm-discrete-newsvendor-rule-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/discrete-newsvendor-rule.html",
+    "Year-1/1a-OR-Modelling/critical-ratio.html"
+   ],
+   "week": 6,
+   "q": "For nonnegative integer demand with finite mean and cumulative distribution function $F$, what is the smallest optimal nonnegative integer newsvendor order?",
+   "a": "$y^*=\\min\\{y\\in\\mathbb{Z}_{\\geq 0}\\colon F(y)\\geq\\beta\\}$, where $\\beta=\\frac{b}{b+h}$ for underage cost $b>0$ and overage cost $h>0$."
+  },
+  {
+   "id": "orm-discrete-newsvendor-rule-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/discrete-newsvendor-rule.html"
+   ],
+   "week": 6,
+   "q": "For integer demand with finite mean and cumulative distribution function $F$, how does newsvendor expected cost $G$ change when the order increases from $y$ to $y+1$?",
+   "a": "$G(y+1)-G(y)=(b+h)F(y)-b$, where $b$ is the underage cost and $h$ is the overage cost."
+  },
+  {
+   "id": "orm-discrete-newsvendor-rule-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/discrete-newsvendor-rule.html"
+   ],
+   "week": 6,
+   "q": "In the discrete newsvendor model, what happens when the demand cumulative distribution function $F$ at integer order quantity $y$ equals the critical ratio $\\beta$?",
+   "a": "Ordering one more unit leaves expected cost unchanged. Both $y$ and $y+1$ are optimal."
+  },
+  {
+   "id": "orm-discrete-newsvendor-rule-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/discrete-newsvendor-rule.html"
+   ],
+   "week": 6,
+   "q": "Why does the first nonnegative marginal expected cost identify a global optimum in the discrete newsvendor model?",
+   "a": "The demand cumulative distribution function never decreases, so the marginal expected costs never decrease. Once an extra unit stops reducing expected cost, no later increase can reduce it."
+  },
+  {
+   "id": "orm-dynamic-programming-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/dynamic-programming.html"
+   ],
+   "week": 6,
+   "q": "How does dynamic programming solve a sequential optimization problem?",
+   "a": "It divides the problem into related subproblems and computes their optimal values recursively, storing each state’s best value for reuse."
+  },
+  {
+   "id": "orm-dynamic-programming-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/dynamic-programming.html"
+   ],
+   "week": 6,
+   "q": "What information must a state contain in dynamic programming?",
+   "a": "Everything the remaining decisions depend on. The cost of the remaining decisions must depend only on the current state, regardless of how it was reached."
+  },
+  {
+   "id": "orm-dynamic-programming-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/dynamic-programming.html"
+   ],
+   "week": 6,
+   "q": "In a forward dynamic programming calculation, how is the minimum cost of reaching a state obtained from its incoming arrows?",
+   "a": "For each incoming arrow, add its transition cost to the minimum cost of reaching its preceding state. Take the smallest of these sums."
+  },
+  {
+   "id": "orm-lot-size-bellman-recursion-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/lot-size-bellman-recursion.html",
+    "Year-1/1a-OR-Modelling/dynamic-programming.html"
+   ],
+   "week": 6,
+   "q": "What does $f_i(x_{i+1})$ represent in the forward lot-size recursion?",
+   "a": "The minimum cost of meeting demand through period $i$ and ending that period with stock $x_{i+1}$, including the holding cost on that ending stock."
+  },
+  {
+   "id": "orm-lot-size-bellman-recursion-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/lot-size-bellman-recursion.html",
+    "Year-1/1a-OR-Modelling/dynamic-programming.html"
+   ],
+   "week": 6,
+   "q": "State the forward lot-size recursion for minimum cost $f_i(x_{i+1})$ through period $i\\geq2$, given ending stock $x_{i+1}$.",
+   "a": "For integer order $y_i$, demand $D_i$, ordering cost function $C_i$ and unit holding cost $h_i$,\n\n$$\nf_i(x_{i+1})=\\min_{0\\leq y_i\\leq D_i+x_{i+1}}\\left\\{C_i(y_i)+h_ix_{i+1}+f_{i-1}(x_{i+1}+D_i-y_i)\\right\\}.\n$$\n\nUnreachable predecessor states have value $+\\infty$."
+  },
+  {
+   "id": "orm-lot-size-bellman-recursion-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/lot-size-bellman-recursion.html"
+   ],
+   "week": 6,
+   "q": "How do you reconstruct an optimal lot-size plan from stored minimizing orders over $n$ periods with zero final stock?",
+   "a": "Start at final stock $x_{n+1}=0$. In each period $i$, read the minimizing order $y_i$ for ending stock $x_{i+1}$ and recover starting stock $x_i=x_{i+1}+D_i-y_i$, where $D_i$ is demand. Work backwards to period 1."
+  },
+  {
+   "id": "orm-newsvendor-price-sensitivity-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/newsvendor-price-sensitivity.html"
+   ],
+   "week": 6,
+   "q": "With fixed demand cumulative distribution function $F$, unit cost $c$ and salvage value $s<c$, which selling prices $p>c$ keep integer order $y$ optimal?",
+   "a": "The prices satisfying\n\n$$\nF(y-1)\\leq\\frac{p-c}{p-s}\\leq F(y).\n$$"
+  },
+  {
+   "id": "orm-newsvendor-price-sensitivity-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/newsvendor-price-sensitivity.html"
+   ],
+   "week": 6,
+   "q": "What happens at the finite endpoints of the selling-price interval over which an integer newsvendor order $y$ remains optimal?",
+   "a": "At the lower endpoint, $y-1$ ties with $y$. At the upper endpoint, $y+1$ ties with $y$."
+  },
+  {
+   "id": "orm-newsvendor-price-sensitivity-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/newsvendor-price-sensitivity.html"
+   ],
+   "week": 6,
+   "q": "For unit cost $c$ and salvage value $s<c$, what selling price gives a newsvendor critical ratio equal to a cumulative demand probability $F<1$?",
+   "a": "The candidate boundary is $p=\\frac{c-Fs}{1-F}$, where $p$ must still satisfy $p>c$."
+  },
+  {
+   "id": "orm-normal-demand-distribution-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/normal-demand-distribution.html"
+   ],
+   "week": 6,
+   "q": "For demand $D\\sim\\mathcal{N}(\\mu,\\sigma^2)$ with mean $\\mu$ and standard deviation $\\sigma>0$, how do you express $\\mathbb{P}(D\\leq y)$ for a stock level $y$?",
+   "a": "$\\mathbb{P}(D\\leq y)=\\Phi\\!\\left(\\frac{y-\\mu}{\\sigma}\\right)$, where $\\Phi$ is the standard normal cumulative distribution function."
+  },
+  {
+   "id": "orm-normal-demand-distribution-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/normal-demand-distribution.html"
+   ],
+   "week": 6,
+   "q": "What is the optimal nonnegative newsvendor order for normal demand with mean $\\mu$, standard deviation $\\sigma>0$ and critical ratio $\\beta$?",
+   "a": "$y^*=\\max\\!\\left\\{0,\\mu+\\sigma\\Phi^{-1}(\\beta)\\right\\}$, where $\\Phi^{-1}$ is the standard normal quantile function."
+  },
+  {
+   "id": "orm-normal-demand-distribution-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/normal-demand-distribution.html"
+   ],
+   "week": 6,
+   "q": "For normal demand with a positive mean, how does the critical ratio $\\beta$ determine whether the optimal newsvendor order lies above or below the mean?",
+   "a": "The order lies above the mean when $\\beta>\\tfrac{1}{2}$, equals it when $\\beta=\\tfrac{1}{2}$ and lies below it when $\\beta<\\tfrac{1}{2}$."
+  },
+  {
+   "id": "orm-overage-cost-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/overage-cost.html"
+   ],
+   "week": 6,
+   "q": "What is the unit overage cost in the newsvendor model?",
+   "a": "It is the net loss on one leftover unit, $h=c-s>0$, where $c$ is the unit purchase cost and $s$ is the salvage value."
+  },
+  {
+   "id": "orm-overage-cost-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/overage-cost.html",
+    "Year-1/1a-OR-Modelling/positive-part.html"
+   ],
+   "week": 6,
+   "q": "For order quantity $y$, random demand $D$ and unit overage cost $h$, what is the expected total newsvendor overage cost?",
+   "a": "$h\\mathbb{E}[(y-D)^+]$, where $(y-D)^+=\\max\\{y-D,0\\}$ counts leftover units."
+  },
+  {
+   "id": "orm-overage-cost-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/overage-cost.html"
+   ],
+   "week": 6,
+   "q": "How does the charging basis of newsvendor overage cost differ from that of economic order quantity holding cost?",
+   "a": "Newsvendor overage cost is charged once per leftover unit. Economic order quantity holding cost is charged per unit per unit of time."
+  },
+  {
+   "id": "orm-positive-part-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/positive-part.html"
+   ],
+   "week": 6,
+   "q": "What is the positive part $u^+$ of a real number $u$?",
+   "a": "$u^+=\\max\\{u,0\\}$."
+  },
+  {
+   "id": "orm-positive-part-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/positive-part.html"
+   ],
+   "week": 6,
+   "q": "Why must at least one of leftover stock and unmet demand be zero for any realized newsvendor demand?",
+   "a": "For order quantity $y$ and demand $D$, the differences $y-D$ and $D-y$ cannot both be positive. Hence at least one of their positive parts is zero."
+  },
+  {
+   "id": "orm-silver-meal-heuristic-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/silver-meal-heuristic.html"
+   ],
+   "week": 6,
+   "q": "What average cost does the Silver-Meal heuristic compare for an order placed in period $i$ covering demand through period $t$?",
+   "a": "For setup cost $K_i$, period-$j$ demand $D_j$ and period-$k$ unit holding cost $h_k$, the cost per covered period is\n\n$$\nTCU(i,t)=\\frac{K_i+\\sum_{j=i+1}^{t}D_j\\sum_{k=i}^{j-1}h_k}{t-i+1}.\n$$"
+  },
+  {
+   "id": "orm-silver-meal-heuristic-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/silver-meal-heuristic.html"
+   ],
+   "week": 6,
+   "q": "How does the Silver-Meal heuristic choose the last period covered by an order starting in the first uncovered period?",
+   "a": "Extend coverage while the average cost per covered period decreases. Choose the first local minimum, taking the earliest period on a flat tie, and stop at the horizon if reached."
+  },
+  {
+   "id": "orm-silver-meal-heuristic-4",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/silver-meal-heuristic.html",
+    "Year-1/1a-OR-Modelling/dynamic-programming.html"
+   ],
+   "week": 6,
+   "q": "Why can the Silver-Meal heuristic produce a more expensive ordering plan than dynamic programming?",
+   "a": "It commits to each order at the first local minimum of average cost, potentially missing a cheaper overall pattern. Dynamic programming guarantees an optimal plan."
+  },
+  {
+   "id": "orm-underage-cost-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/underage-cost.html"
+   ],
+   "week": 6,
+   "q": "What is the unit underage cost in the newsvendor model without an additional stockout penalty?",
+   "a": "It is the foregone margin $b=p-c>0$, where $p$ is the selling price and $c$ is the unit purchase cost. The unpurchased unit saves its purchase cost."
+  },
+  {
+   "id": "orm-underage-cost-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/underage-cost.html",
+    "Year-1/1a-OR-Modelling/positive-part.html"
+   ],
+   "week": 6,
+   "q": "For order quantity $y$, random demand $D$ and unit underage cost $b$, what is the expected total newsvendor underage cost?",
+   "a": "$b\\mathbb{E}[(D-y)^+]$, where $(D-y)^+=\\max\\{D-y,0\\}$ counts units of unmet demand."
+  },
+  {
+   "id": "orm-uniform-demand-distribution-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/uniform-demand-distribution.html"
+   ],
+   "week": 6,
+   "q": "What is the cumulative distribution function of demand $D$ uniformly distributed on $[a,u]$, where $0\\leq a<u$?",
+   "a": "$$\nF(y)=\\mathbb{P}(D\\leq y)=\\begin{cases}0 & \\text{if } y<a,\\\\ \\frac{y-a}{u-a} & \\text{if } a\\leq y\\leq u,\\\\ 1 & \\text{if } y>u.\\end{cases}\n$$"
+  },
+  {
+   "id": "orm-uniform-demand-distribution-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/uniform-demand-distribution.html"
+   ],
+   "week": 6,
+   "q": "For uniform demand on $[a,u]$, where $0\\leq a<u$, what is the optimal newsvendor order quantity at critical ratio $0<\\beta<1$?",
+   "a": "$y^*=a+(u-a)\\beta$."
+  },
+  {
+   "id": "orm-uniform-demand-distribution-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/uniform-demand-distribution.html"
+   ],
+   "week": 6,
+   "q": "Why does ordering $u\\beta$ generally give the wrong newsvendor quantity for uniform demand on $[a,u]$ with $a>0$ and critical ratio $0<\\beta<1$?",
+   "a": "Demand of $a$ units is certain. The critical ratio applies only to the uncertain range $u-a$, so ordering $u\\beta$ can leave even the minimum demand uncovered."
+  },
+  {
+   "id": "orm-weibull-demand-distribution-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/weibull-demand-distribution.html"
+   ],
+   "week": 6,
+   "q": "What is the cumulative distribution function of Weibull demand with shape $k>0$ and scale $\\lambda>0$?",
+   "a": "$$\nF(x)=\\begin{cases}0 & \\text{if } x<0,\\\\ 1-\\mathrm{e}^{-(x/\\lambda)^k} & \\text{if } x\\geq 0.\\end{cases}\n$$"
+  },
+  {
+   "id": "orm-weibull-demand-distribution-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/weibull-demand-distribution.html"
+   ],
+   "week": 6,
+   "q": "What is the density of Weibull demand with shape $k>0$ and scale $\\lambda>0$ at $x>0$?",
+   "a": "$$\nf(x)=\\frac{k}{\\lambda}\\left(\\frac{x}{\\lambda}\\right)^{k-1}\\mathrm{e}^{-(x/\\lambda)^k}.\n$$"
+  },
+  {
+   "id": "orm-weibull-demand-distribution-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/weibull-demand-distribution.html"
+   ],
+   "week": 6,
+   "q": "For Weibull demand with shape $k>0$ and scale $\\lambda>0$, what is the optimal newsvendor order quantity at critical ratio $0<\\beta<1$?",
+   "a": "$y^*=\\lambda[-\\ln(1-\\beta)]^{1/k}$."
+  },
+  {
+   "id": "orm-zero-inventory-ordering-property-1",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/zero-inventory-ordering-property.html"
+   ],
+   "week": 6,
+   "q": "In uncapacitated dynamic lot sizing with zero initial inventory, no shortages or lead time, and nonincreasing marginal production and holding costs, what does zero-inventory ordering guarantee?",
+   "a": "There exists an optimal policy in which a positive order is placed only when starting inventory is zero. Other tied optimal policies may differ."
+  },
+  {
+   "id": "orm-zero-inventory-ordering-property-2",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/zero-inventory-ordering-property.html"
+   ],
+   "week": 6,
+   "q": "Under the zero-inventory ordering property, which positive order sizes must the lot-size recursion consider in period $i$?",
+   "a": "Only sums $D_i+\\dots+D_t$, where $D_j$ is demand in period $j$ and $t$ is the last consecutive period covered by the order."
+  },
+  {
+   "id": "orm-zero-inventory-ordering-property-3",
+   "concepts": [
+    "Year-1/1a-OR-Modelling/zero-inventory-ordering-property.html"
+   ],
+   "week": 6,
+   "q": "Why can increasing marginal ordering costs invalidate the zero-inventory ordering property?",
+   "a": "Splitting an order can be cheaper, even if stock remains when the next order is placed. With ordering cost $y^2$ for quantity $y$ and no setup cost, two orders of $2$ cost $8$, while one order of $4$ costs $16$."
+  }
+ ]
+}

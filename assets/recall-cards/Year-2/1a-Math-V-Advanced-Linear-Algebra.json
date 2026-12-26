@@ -1,0 +1,855 @@
+{
+ "schemaVersion": 1,
+ "course": "Year-2/1a-Math-V-Advanced-Linear-Algebra",
+ "cards": [
+  {
+   "id": "m5ala-complex-conjugate-eigenvalues-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/complex-conjugate-eigenvalues.html"
+   ],
+   "week": 1,
+   "q": "Let $A$ be a real $n\\times n$ matrix with eigenvalue $\\lambda=a+b\\mathrm{i}$, where $a,b\\in\\mathbb{R}$, $b\\neq0$, and eigenvector $\\boldsymbol{p}\\in\\mathbb{C}^n$. What can you say about the conjugate $\\bar\\lambda=a-b\\mathrm{i}$?",
+   "a": "$\\bar\\lambda$ is also an eigenvalue of $A$, with eigenvector $\\bar{\\boldsymbol{p}}$ (the entrywise conjugate of $\\boldsymbol{p}$), and $\\lambda$ and $\\bar\\lambda$ have the same algebraic multiplicity."
+  },
+  {
+   "id": "m5ala-complex-conjugate-eigenvalues-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/complex-conjugate-eigenvalues.html"
+   ],
+   "week": 1,
+   "q": "The conjugate-pair property of nonreal eigenvalues assumes that the matrix $A$ is real. Why is this hypothesis needed? Give a counterexample without it.",
+   "a": "Conjugating $A\\boldsymbol{p}=\\lambda\\boldsymbol{p}$ gives $\\bar{A}\\bar{\\boldsymbol{p}}=\\bar\\lambda\\bar{\\boldsymbol{p}}$, and this equals $A\\bar{\\boldsymbol{p}}=\\bar\\lambda\\bar{\\boldsymbol{p}}$ only because $\\bar{A}=A$. Counterexample: the $1\\times1$ complex matrix $(\\mathrm{i})$ has eigenvalue $\\mathrm{i}$ but not $-\\mathrm{i}$."
+  },
+  {
+   "id": "m5ala-complex-conjugate-eigenvalues-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/complex-conjugate-eigenvalues.html"
+   ],
+   "week": 1,
+   "q": "Why does every real $n\\times n$ matrix with $n$ odd have at least one real eigenvalue?",
+   "a": "Nonreal eigenvalues of a real matrix come in conjugate pairs with equal multiplicity, so their number counted with multiplicity is even. With $n$ eigenvalues in total and $n$ odd, at least one must be real."
+  },
+  {
+   "id": "m5ala-basis-of-solutions-difference-equation-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/basis-of-solutions-difference-equation.html"
+   ],
+   "week": 2,
+   "q": "What is a basis of solutions of the homogeneous linear difference equation $x_{t+k}+a_{k-1}x_{t+k-1}+\\cdots+a_0x_t=0$ (constant coefficients, $a_0\\neq0$)?",
+   "a": "A list of solutions $y^{(1)},\\ldots,y^{(k)}$ that is a basis of the solution space $S$: they are linearly independent, and every solution can be written uniquely as $x_t=c_1y^{(1)}_t+\\cdots+c_ky^{(k)}_t$."
+  },
+  {
+   "id": "m5ala-basis-of-solutions-difference-equation-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/basis-of-solutions-difference-equation.html"
+   ],
+   "week": 2,
+   "q": "Why does the solution space $S$ of a homogeneous linear difference equation of order $k$ (constant coefficients, $a_0\\neq0$) have dimension $k$?",
+   "a": "A solution is fixed by its $k$ initial values: the map $x\\mapsto(x_0,\\ldots,x_{k-1})$ is a linear bijection from $S$ onto $\\mathbb{R}^k$."
+  },
+  {
+   "id": "m5ala-basis-of-solutions-difference-equation-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/basis-of-solutions-difference-equation.html"
+   ],
+   "week": 2,
+   "q": "How do you check whether $k$ solutions $y^{(1)},\\ldots,y^{(k)}$ of a homogeneous linear difference equation of order $k$ form a basis of solutions?",
+   "a": "Check their vectors of initial values $\\big(y^{(j)}_0,\\ldots,y^{(j)}_{k-1}\\big)$: they form a basis if and only if these vectors are linearly independent, that is, the $k\\times k$ matrix with these vectors as columns has nonzero determinant."
+  },
+  {
+   "id": "m5ala-characteristic-polynomial-difference-equation-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/characteristic-polynomial-difference-equation.html"
+   ],
+   "week": 2,
+   "q": "What is the characteristic polynomial $p(r)$ of $x_{t+k}+a_{k-1}x_{t+k-1}+\\cdots+a_1x_{t+1}+a_0x_t=0$ (constant coefficients, $a_0\\neq0$)?",
+   "a": "$p(r)=r^k+a_{k-1}r^{k-1}+\\cdots+a_1r+a_0$: replace each $x_{t+j}$ by $r^j$, with every term written on the left. Its roots are the characteristic roots."
+  },
+  {
+   "id": "m5ala-characteristic-polynomial-difference-equation-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/characteristic-polynomial-difference-equation.html"
+   ],
+   "week": 2,
+   "q": "For a homogeneous linear difference equation with constant coefficients, $a_0\\neq0$ and characteristic polynomial $p$, when does $x_t=r^t$ with $r\\neq0$ solve it, and why?",
+   "a": "Exactly when $p(r)=0$. Substituting $x_t=r^t$ gives $r^t\\,p(r)=0$, and $r^t\\neq0$."
+  },
+  {
+   "id": "m5ala-characteristic-polynomial-difference-equation-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/characteristic-polynomial-difference-equation.html"
+   ],
+   "week": 2,
+   "q": "A characteristic root $r$ of a homogeneous linear difference equation with constant coefficients has multiplicity $m$. Which solutions does it contribute?",
+   "a": "The $m$ solutions $r^t,\\,t\\,r^t,\\,\\ldots,\\,t^{m-1}r^t$. For a double root, $r^t$ alone gives only a one-parameter family, so $t\\,r^t$ is needed."
+  },
+  {
+   "id": "m5ala-difference-equation-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/difference-equation.html"
+   ],
+   "week": 2,
+   "q": "What is the order of the difference equation $x_{t+3}=x_{t+1}$, and why?",
+   "a": "Order $2$. The order is the gap between the largest and the smallest time index, here $(t+3)-(t+1)=2$; with $s=t+1$ the equation reads $x_{s+2}=x_s$."
+  },
+  {
+   "id": "m5ala-difference-equation-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/difference-equation.html"
+   ],
+   "week": 2,
+   "q": "What does the solution set of an inhomogeneous linear difference equation look like?",
+   "a": "Every solution equals one particular solution plus a solution of the homogeneous equation. So the solution set is a shifted copy of the vector space of homogeneous solutions (an affine subspace), not a vector space itself."
+  },
+  {
+   "id": "m5ala-first-order-linear-difference-equation-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/first-order-linear-difference-equation.html"
+   ],
+   "week": 2,
+   "q": "State the solution of $x_{t+1}=a\\,x_t+g_t$, $t=0,1,2,\\ldots$, with real constant $a\\neq0$, given forcing sequence $(g_t)$ and initial value $x_0$.",
+   "a": "$$\nx_t=a^t x_0+\\sum_{s=0}^{t-1}a^{\\,t-1-s}\\,g_s.\n$$\n\nThe initial value is multiplied by $a$ once per period; the input $g_s$ is multiplied by $a$ for the remaining $t-1-s$ periods."
+  },
+  {
+   "id": "m5ala-first-order-linear-difference-equation-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/first-order-linear-difference-equation.html"
+   ],
+   "week": 2,
+   "q": "For $x_{t+1}=a\\,x_t+b$ with constant $b$ and $a\\neq1$, what is the equilibrium $x^*$, and how does $x_t$ relate to it?",
+   "a": "$x^*=\\frac{b}{1-a}$, the unique constant solution. The deviation solves the homogeneous equation, so\n\n$$\nx_t=x^*+a^t(x_0-x^*).\n$$"
+  },
+  {
+   "id": "m5ala-first-order-linear-difference-equation-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/first-order-linear-difference-equation.html"
+   ],
+   "week": 2,
+   "q": "What happens to $x_{t+1}=a\\,x_t+b$ when $a=1$ and $b\\neq0$?",
+   "a": "There is no equilibrium (the formula $b/(1-a)$ would divide by zero), and the solution $x_t=x_0+bt$ grows linearly."
+  },
+  {
+   "id": "m5ala-higher-order-linear-difference-equation-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/higher-order-linear-difference-equation.html"
+   ],
+   "week": 2,
+   "q": "How do you rewrite $x_{t+k}+a_{k-1}x_{t+k-1}+\\cdots+a_0x_t=g_t$ (constant coefficients, $a_0\\neq0$) as a first-order system?",
+   "a": "Take the state vector $\\boldsymbol{y}_t=(x_t,x_{t+1},\\ldots,x_{t+k-1})^{\\top}$. Then $\\boldsymbol{y}_{t+1}=C\\boldsymbol{y}_t+g_t\\boldsymbol{e}_k$, where $\\boldsymbol{e}_k$ is the last standard basis vector and the companion matrix $C$ has ones just above the diagonal (shifting the window) and last row $(-a_0,-a_1,\\ldots,-a_{k-1})$."
+  },
+  {
+   "id": "m5ala-higher-order-linear-difference-equation-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/higher-order-linear-difference-equation.html"
+   ],
+   "week": 2,
+   "q": "Why are the characteristic roots of a linear difference equation of order $k$ with constant coefficients the eigenvalues of its companion matrix $C$?",
+   "a": "Because $\\det(\\lambda I-C)=p(\\lambda)$, the characteristic polynomial of the equation. So the roots of $p$ are exactly the eigenvalues of $C$."
+  },
+  {
+   "id": "m5ala-second-order-linear-difference-equation-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/second-order-linear-difference-equation.html"
+   ],
+   "week": 2,
+   "q": "The characteristic roots of $x_{t+2}+a_1x_{t+1}+a_0x_t=0$ (real $a_1$, $a_0\\neq0$) are nonreal, $\\rho\\mathrm{e}^{\\pm\\mathrm{i}\\theta}$ with $\\rho>0$, $0<\\theta<\\pi$. What is the general real solution?",
+   "a": "$x_t=\\rho^t\\big(c_1\\cos(\\theta t)+c_2\\sin(\\theta t)\\big)$ with arbitrary constants $c_1,c_2$: $\\rho$ sets growth or decay and $\\theta$ the frequency."
+  },
+  {
+   "id": "m5ala-second-order-linear-difference-equation-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/second-order-linear-difference-equation.html"
+   ],
+   "week": 2,
+   "q": "For $x_{t+2}+a_1x_{t+1}+a_0x_t=b$ with constant $b$, which constant particular solution can you use, and when does it exist?",
+   "a": "The equilibrium $x^*=\\frac{b}{p(1)}=\\frac{b}{1+a_1+a_0}$, where $p(r)=r^2+a_1r+a_0$; it exists when $p(1)\\neq0$. The general solution is $x^*$ plus the general homogeneous solution."
+  },
+  {
+   "id": "m5ala-stability-linear-difference-system-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/stability-linear-difference-system.html"
+   ],
+   "week": 2,
+   "q": "For $\\boldsymbol{x}_{t+1}=A\\boldsymbol{x}_t+\\boldsymbol{b}$ with $A$ a real $n\\times n$ matrix and constant $\\boldsymbol{b}$, what eigenvalue condition gives global asymptotic stability?",
+   "a": "Every eigenvalue $\\lambda$ of $A$, real or complex, satisfies $\\lvert\\lambda\\rvert<1$. Then the equilibrium $\\boldsymbol{x}^*=(I-A)^{-1}\\boldsymbol{b}$ is unique and every solution converges to it."
+  },
+  {
+   "id": "m5ala-stability-linear-difference-system-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/stability-linear-difference-system.html"
+   ],
+   "week": 2,
+   "q": "For a real $2\\times2$ matrix $A$, state the trace-determinant test for both eigenvalues to lie strictly inside the unit circle.",
+   "a": "$\\lvert\\det A\\rvert<1$ and $\\lvert\\operatorname{tr}A\\rvert<1+\\det A$."
+  },
+  {
+   "id": "m5ala-stability-linear-difference-system-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/stability-linear-difference-system.html"
+   ],
+   "week": 2,
+   "q": "Why can you not judge the stability of $\\boldsymbol{x}_{t+1}=A\\boldsymbol{x}_t$ from small diagonal entries of $A$?",
+   "a": "Stability depends on the eigenvalues, not the entries; the diagonal entries are the eigenvalues only when $A$ is triangular. For example, $A=\\begin{pmatrix}0.5&1\\\\1&0.5\\end{pmatrix}$ has eigenvalues $1.5$ and $-0.5$, so it is unstable."
+  },
+  {
+   "id": "m5ala-stability-scalar-difference-equation-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/stability-scalar-difference-equation.html"
+   ],
+   "week": 2,
+   "q": "For $x_{t+k}+a_{k-1}x_{t+k-1}+\\cdots+a_0x_t=b$ with characteristic polynomial $p$ and $p(1)\\neq0$, when is the equilibrium $x^*=b/p(1)$ (globally) asymptotically stable?",
+   "a": "If and only if every characteristic root $r$, real or complex, satisfies $\\lvert r\\rvert<1$. Then every solution converges to $x^*$, whatever the initial values."
+  },
+  {
+   "id": "m5ala-stability-scalar-difference-equation-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/stability-scalar-difference-equation.html"
+   ],
+   "week": 2,
+   "q": "State the coefficient test for asymptotic stability of $x_{t+2}+a_1x_{t+1}+a_0x_t=b$ (with $1+a_1+a_0\\neq0$).",
+   "a": "Asymptotically stable if and only if $\\lvert a_0\\rvert<1$ and $\\lvert a_1\\rvert<1+a_0$."
+  },
+  {
+   "id": "m5ala-stability-scalar-difference-equation-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/stability-scalar-difference-equation.html"
+   ],
+   "week": 2,
+   "q": "A linear difference equation is not asymptotically stable. Why can some of its solutions still converge?",
+   "a": "Asymptotic stability requires convergence for all initial values. Solutions whose coefficients on the roots with $\\lvert r\\rvert\\geq1$ happen to be zero still converge. For example, $x_{t+2}-2.5x_{t+1}+x_t=0$ has roots $2$ and $0.5$, and $x_t=2(0.5)^t\\to0$ solves it."
+  },
+  {
+   "id": "m5ala-system-of-linear-difference-equations-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/system-of-linear-difference-equations.html"
+   ],
+   "week": 2,
+   "q": "State the solution of $\\boldsymbol{x}_{t+1}=A\\boldsymbol{x}_t+\\boldsymbol{b}_t$, $t=0,1,2,\\ldots$, with $A$ a fixed real $n\\times n$ matrix, given forcing vectors $\\boldsymbol{b}_t$ and initial vector $\\boldsymbol{x}_0$.",
+   "a": "$$\n\\boldsymbol{x}_t=A^t\\boldsymbol{x}_0+\\sum_{s=0}^{t-1}A^{t-1-s}\\boldsymbol{b}_s.\n$$\n\nThis is the matrix version of the scalar formula, with $a^t$ replaced by the matrix power $A^t$."
+  },
+  {
+   "id": "m5ala-system-of-linear-difference-equations-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/system-of-linear-difference-equations.html"
+   ],
+   "week": 2,
+   "q": "Let $A=PDP^{-1}$ with $D=\\operatorname{diag}(\\lambda_1,\\ldots,\\lambda_n)$ and $\\boldsymbol{p}_i$ the $i$-th column of $P$. Write the solution of $\\boldsymbol{x}_{t+1}=A\\boldsymbol{x}_t$ in terms of the eigenvalues.",
+   "a": "$A^t=PD^tP^{-1}$, so\n\n$$\n\\boldsymbol{x}_t=\\sum_{i=1}^n c_i\\lambda_i^t\\boldsymbol{p}_i,\\qquad \\boldsymbol{c}=P^{-1}\\boldsymbol{x}_0.\n$$\n\nEach eigenvector component is multiplied by its own eigenvalue every period."
+  },
+  {
+   "id": "m5ala-system-of-linear-difference-equations-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/system-of-linear-difference-equations.html"
+   ],
+   "week": 2,
+   "q": "For $\\boldsymbol{x}_{t+1}=A\\boldsymbol{x}_t+\\boldsymbol{b}$ with constant $\\boldsymbol{b}$, when is there a unique equilibrium, and how does the solution relate to it?",
+   "a": "An equilibrium solves $(I-A)\\boldsymbol{x}^*=\\boldsymbol{b}$; it is unique if and only if $1$ is not an eigenvalue of $A$. Then $\\boldsymbol{x}_t-\\boldsymbol{x}^*=A^t(\\boldsymbol{x}_0-\\boldsymbol{x}^*)$."
+  },
+  {
+   "id": "m5ala-differential-equation-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/differential-equation.html"
+   ],
+   "week": 3,
+   "q": "What is the order of an ordinary differential equation (ODE), and what is the order of $x''+(x')^3=0$?",
+   "a": "The order is the highest derivative that occurs. Here it is $2$, not $3$: the cube is a power of $x'$, not a third derivative."
+  },
+  {
+   "id": "m5ala-differential-equation-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/differential-equation.html"
+   ],
+   "week": 3,
+   "q": "A linear ordinary differential equation (ODE) of order $n$ has coefficients and right-hand side continuous on an interval $I$. How many solutions does an initial value problem at $t_0\\in I$ have, and where are they defined?",
+   "a": "Exactly one solution, defined on all of $I$. For nonlinear equations the order alone guarantees neither existence nor uniqueness."
+  },
+  {
+   "id": "m5ala-differential-equation-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/differential-equation.html"
+   ],
+   "week": 3,
+   "q": "Why is a solution of an ordinary differential equation (ODE) defined on an interval rather than as a formula for all $t$? Give an example.",
+   "a": "A solution of a nonlinear equation can cease to exist after finite time. For $x'=x^2$, $x(0)=1$, the solution $x(t)=\\frac{1}{1-t}$ exists only on $(-\\infty,1)$ and tends to $+\\infty$ as $t\\to1^-$."
+  },
+  {
+   "id": "m5ala-equilibrium-differential-equation-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/equilibrium-differential-equation.html"
+   ],
+   "week": 3,
+   "q": "When is a number $x^*$ an equilibrium of the autonomous ordinary differential equation (ODE) $x'(t)=f\\big(x(t)\\big)$?",
+   "a": "When $f(x^*)=0$. Equivalently, the constant function $x(t)\\equiv x^*$ is a solution. Finding equilibria is algebra: they are the zeros of $f$."
+  },
+  {
+   "id": "m5ala-equilibrium-differential-equation-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/equilibrium-differential-equation.html"
+   ],
+   "week": 3,
+   "q": "For $x'=f(x)$ with $f$ continuously differentiable, why does a solution that starts between two consecutive equilibria stay between them?",
+   "a": "By uniqueness of solutions, a solution cannot cross or touch the constant solution at an equilibrium. So it stays between the two equilibria, and it is monotone there."
+  },
+  {
+   "id": "m5ala-equilibrium-differential-equation-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/equilibrium-differential-equation.html"
+   ],
+   "week": 3,
+   "q": "What is the equilibrium of $\\boldsymbol{x}'=A\\boldsymbol{x}+\\boldsymbol{b}$ with $A$ invertible and $\\boldsymbol{b}$ constant?",
+   "a": "$\\boldsymbol{x}^*=-A^{-1}\\boldsymbol{b}$, the unique solution of $A\\boldsymbol{x}^*+\\boldsymbol{b}=\\boldsymbol{0}$."
+  },
+  {
+   "id": "m5ala-first-order-differential-equation-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/first-order-differential-equation.html"
+   ],
+   "week": 3,
+   "q": "Give the general solution of $x'(t)=ax(t)+b$ with constants $a\\neq0$ and $b$.",
+   "a": "$x(t)=-\\frac{b}{a}+C\\mathrm{e}^{at}$ with an arbitrary constant $C$; the constant $-b/a$ is the equilibrium."
+  },
+  {
+   "id": "m5ala-first-order-differential-equation-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/first-order-differential-equation.html"
+   ],
+   "week": 3,
+   "q": "When you solve the separable equation $x'(t)=g(t)\\,h\\big(x(t)\\big)$ by dividing by $h(x)$, which solutions can you lose?",
+   "a": "The constant solutions: division is allowed only where $h(x)\\neq0$, and each zero $c$ of $h$ gives the constant solution $x(t)\\equiv c$. For $x'=2t\\,x$, dividing by $x$ loses $x\\equiv0$."
+  },
+  {
+   "id": "m5ala-integrating-factor-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/integrating-factor.html"
+   ],
+   "week": 3,
+   "q": "For $x'(t)+p(t)x(t)=q(t)$ with $p,q$ continuous on an interval, which integrating factor do you use, and why does it work?",
+   "a": "$\\mu(t)=\\mathrm{e}^{P(t)}$, with $P$ an antiderivative of $p$. Since $\\mu'=p\\mu$, the product rule gives $\\mu x'+\\mu p x=(\\mu x)'$, so you integrate $(\\mu x)'=\\mu q$."
+  },
+  {
+   "id": "m5ala-integrating-factor-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/integrating-factor.html"
+   ],
+   "week": 3,
+   "q": "What must you do to a linear first-order equation before reading off $p(t)$ for the integrating factor?",
+   "a": "Write it in the form $x'(t)+p(t)x(t)=q(t)$, with coefficient $1$ in front of $x'$; divide by that coefficient first if necessary."
+  },
+  {
+   "id": "m5ala-integrating-factor-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/integrating-factor.html"
+   ],
+   "week": 3,
+   "q": "In the integrating-factor method, why must the constant $C$ be added before dividing by $\\mu(t)=\\mathrm{e}^{P(t)}$?",
+   "a": "Integration gives $\\mu x=\\int\\mu q\\,\\mathrm{d}t+C$, so $x(t)=\\mathrm{e}^{-P(t)}\\Big(\\int\\mathrm{e}^{P(t)}q(t)\\,\\mathrm{d}t+C\\Big)$. The term $C\\mathrm{e}^{-P(t)}$ is the homogeneous part; adding $C$ after dividing loses it."
+  },
+  {
+   "id": "m5ala-stability-equilibrium-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/stability-equilibrium.html"
+   ],
+   "week": 3,
+   "q": "When is an equilibrium $x^*$ of $x'(t)=f\\big(x(t)\\big)$ asymptotically stable?",
+   "a": "When it is stable (for every $\\varepsilon>0$ there is $\\delta>0$ such that $\\lvert x(0)-x^*\\rvert<\\delta$ implies $\\lvert x(t)-x^*\\rvert<\\varepsilon$ for all $t\\geq0$) and, in addition, $x(t)\\to x^*$ as $t\\to\\infty$ for every $x(0)$ close enough to $x^*$."
+  },
+  {
+   "id": "m5ala-stability-equilibrium-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/stability-equilibrium.html"
+   ],
+   "week": 3,
+   "q": "State the linearization test for an equilibrium $x^*$ of $x'=f(x)$, with $f$ continuously differentiable near $x^*$.",
+   "a": "- $f'(x^*)<0$: locally asymptotically stable;\n- $f'(x^*)>0$: unstable;\n- $f'(x^*)=0$: no conclusion (for example $x'=-x^3$ is asymptotically stable at $0$, $x'=x^3$ unstable)."
+  },
+  {
+   "id": "m5ala-stability-equilibrium-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/stability-equilibrium.html"
+   ],
+   "week": 3,
+   "q": "How does the stability criterion for an equilibrium of $x'=f(x)$ differ from the one for a fixed point of $x_{t+1}=g(x_t)$ (both functions continuously differentiable)?",
+   "a": "Continuous time uses a sign condition, $f'(x^*)<0$. Discrete time uses a size condition, $\\lvert g'(x^*)\\rvert<1$."
+  },
+  {
+   "id": "m5ala-characteristic-equation-differential-equation-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/characteristic-equation-differential-equation.html"
+   ],
+   "week": 4,
+   "q": "How do you obtain the characteristic equation of $x^{(n)}+a_{n-1}x^{(n-1)}+\\cdots+a_1x'+a_0x=0$ (constant real coefficients), and why does a root give a solution?",
+   "a": "Substitute $x(t)=\\mathrm{e}^{rt}$. Since $\\frac{\\mathrm{d}^k}{\\mathrm{d}t^k}\\mathrm{e}^{rt}=r^k\\mathrm{e}^{rt}$, the left-hand side becomes $p(r)\\mathrm{e}^{rt}$ with $p(r)=r^n+a_{n-1}r^{n-1}+\\cdots+a_0$, which vanishes for all $t$ if and only if $p(r)=0$."
+  },
+  {
+   "id": "m5ala-characteristic-equation-differential-equation-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/characteristic-equation-differential-equation.html"
+   ],
+   "week": 4,
+   "q": "The characteristic equation of a homogeneous linear ordinary differential equation (ODE) with constant real coefficients has a simple pair of roots $\\alpha\\pm\\mathrm{i}\\beta$, $\\beta\\neq0$. Which real solutions does the pair give?",
+   "a": "$\\mathrm{e}^{\\alpha t}\\cos\\beta t$ and $\\mathrm{e}^{\\alpha t}\\sin\\beta t$, by Euler's formula $\\mathrm{e}^{(\\alpha+\\mathrm{i}\\beta)t}=\\mathrm{e}^{\\alpha t}(\\cos\\beta t+\\mathrm{i}\\sin\\beta t)$."
+  },
+  {
+   "id": "m5ala-characteristic-equation-differential-equation-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/characteristic-equation-differential-equation.html"
+   ],
+   "week": 4,
+   "q": "A real root $r$ of the characteristic equation of a homogeneous linear ordinary differential equation (ODE) with constant coefficients has multiplicity $m$. Which solutions does it give?",
+   "a": "The $m$ solutions $\\mathrm{e}^{rt},\\,t\\mathrm{e}^{rt},\\,\\ldots,\\,t^{m-1}\\mathrm{e}^{rt}$."
+  },
+  {
+   "id": "m5ala-general-solution-linear-ode-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/general-solution-linear-ode.html"
+   ],
+   "week": 4,
+   "q": "Let $L[x]=x^{(n)}+a_{n-1}(t)x^{(n-1)}+\\cdots+a_0(t)x$ with coefficients continuous on an interval $I$. What is the dimension of the solution space $S_0$ of $L[x]=0$ on $I$, and why?",
+   "a": "Dimension $n$. For a fixed $t_0\\in I$, every choice of initial data has exactly one solution, so the map sending a solution to $\\big(x(t_0),x'(t_0),\\ldots,x^{(n-1)}(t_0)\\big)\\in\\mathbb{R}^n$ is a linear bijection from $S_0$ onto $\\mathbb{R}^n$."
+  },
+  {
+   "id": "m5ala-general-solution-linear-ode-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/general-solution-linear-ode.html"
+   ],
+   "week": 4,
+   "q": "With $L$ a linear differential operator of order $n$ (continuous coefficients) and $x_p$ one particular solution of $L[x]=g$, what is the set of all solutions of $L[x]=g$, and why?",
+   "a": "$\\{x_p\\}+S_0$, where $S_0$ is the solution space of $L[x]=0$: if $L[x]=g$, then $L[x-x_p]=g-g=0$, so $x-x_p\\in S_0$."
+  },
+  {
+   "id": "m5ala-general-solution-linear-ode-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/general-solution-linear-ode.html"
+   ],
+   "week": 4,
+   "q": "The general solution of a linear ordinary differential equation (ODE) is $x=x_p+c_1x_1+\\cdots+c_nx_n$, with $x_p$ a particular solution and $x_1,\\ldots,x_n$ a basis of the homogeneous solutions. Why is it wrong to fit the initial conditions using the homogeneous part alone?",
+   "a": "The initial conditions hold for the full solution $x$, and $x_p$ contributes its own values at the initial time. So $c_1,\\ldots,c_n$ must be fitted to the full sum, including $x_p$."
+  },
+  {
+   "id": "m5ala-linear-vector-ode-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/linear-vector-ode.html"
+   ],
+   "week": 4,
+   "q": "Let $A$ be a constant $n\\times n$ matrix with $A\\boldsymbol{v}=\\lambda\\boldsymbol{v}$. Which solution of $\\boldsymbol{x}'(t)=A\\boldsymbol{x}(t)$ does this give, and why?",
+   "a": "$\\boldsymbol{x}(t)=\\mathrm{e}^{\\lambda t}\\boldsymbol{v}$, because $\\boldsymbol{x}'=\\lambda\\mathrm{e}^{\\lambda t}\\boldsymbol{v}=\\mathrm{e}^{\\lambda t}A\\boldsymbol{v}=A\\boldsymbol{x}$."
+  },
+  {
+   "id": "m5ala-linear-vector-ode-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/linear-vector-ode.html"
+   ],
+   "week": 4,
+   "q": "Let $A$ be a real $n\\times n$ matrix with eigenvalue $\\lambda=\\alpha+\\mathrm{i}\\beta$, $\\beta\\neq0$, and eigenvector $\\boldsymbol{v}$. Which real solutions of $\\boldsymbol{x}'=A\\boldsymbol{x}$ does it give?",
+   "a": "The two real solutions $\\operatorname{Re}\\big(\\mathrm{e}^{\\lambda t}\\boldsymbol{v}\\big)$ and $\\operatorname{Im}\\big(\\mathrm{e}^{\\lambda t}\\boldsymbol{v}\\big)$, found with Euler's formula."
+  },
+  {
+   "id": "m5ala-linear-vector-ode-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/linear-vector-ode.html"
+   ],
+   "week": 4,
+   "q": "When is the origin asymptotically stable for $\\boldsymbol{x}'=A\\boldsymbol{x}$ with $A$ a real constant $n\\times n$ matrix?",
+   "a": "If and only if every eigenvalue of $A$ has negative real part. (For difference systems $\\boldsymbol{x}_{t+1}=A\\boldsymbol{x}_t$ the rule is $\\lvert\\lambda\\rvert<1$ instead.)"
+  },
+  {
+   "id": "m5ala-matrix-exponential-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/matrix-exponential.html"
+   ],
+   "week": 4,
+   "q": "Define the matrix exponential $\\mathrm{e}^{A}$ of a square matrix $A$.",
+   "a": "$$\n\\mathrm{e}^{A}=\\sum_{k=0}^{\\infty}\\frac{A^k}{k!}=I+A+\\frac{A^2}{2!}+\\cdots,\n$$\n\nwith $A^0=I$ and powers as matrix products. The series converges entrywise for every square matrix."
+  },
+  {
+   "id": "m5ala-matrix-exponential-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/matrix-exponential.html"
+   ],
+   "week": 4,
+   "q": "For a diagonal matrix $D$, how does $\\mathrm{e}^{D}$ differ from the matrix of entrywise exponentials?",
+   "a": "In $\\mathrm{e}^{D}$ the diagonal entries are exponentiated but the off-diagonal zeros stay $0$, rather than becoming $\\mathrm{e}^0=1$. For a non-diagonal matrix there is no entrywise formula at all."
+  },
+  {
+   "id": "m5ala-matrix-exponential-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/matrix-exponential.html"
+   ],
+   "week": 4,
+   "q": "If $A=PDP^{-1}$ with $D=\\operatorname{diag}(\\lambda_1,\\ldots,\\lambda_n)$, how do you compute $\\mathrm{e}^{At}$?",
+   "a": "$\\mathrm{e}^{At}=P\\operatorname{diag}(\\mathrm{e}^{\\lambda_1t},\\ldots,\\mathrm{e}^{\\lambda_nt})P^{-1}$, because $(PDP^{-1})^k=PD^kP^{-1}$."
+  },
+  {
+   "id": "m5ala-matrix-exponential-4",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/matrix-exponential.html"
+   ],
+   "week": 4,
+   "q": "For square matrices $A$ and $B$, when does $\\mathrm{e}^{A+B}=\\mathrm{e}^{A}\\mathrm{e}^{B}$ hold?",
+   "a": "It holds if $AB=BA$; it can fail when $AB\\neq BA$."
+  },
+  {
+   "id": "m5ala-particular-solution-linear-ode-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/particular-solution-linear-ode.html"
+   ],
+   "week": 4,
+   "q": "If $x_{p,1}$ and $x_{p,2}$ are two particular solutions of the linear differential equation $L[x]=g$, what equation does $x_{p,1}-x_{p,2}$ solve, and what does this say about uniqueness?",
+   "a": "It solves the homogeneous equation $L[x]=0$. So a particular solution is not unique: adding any homogeneous solution gives another one."
+  },
+  {
+   "id": "m5ala-particular-solution-linear-ode-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/particular-solution-linear-ode.html"
+   ],
+   "week": 4,
+   "q": "In the method of undetermined coefficients for a constant-coefficient linear differential equation $L[x]=g$, what must you do if the trial function already solves $L[x]=0$, and why?",
+   "a": "Multiply it by $t$ (by $t^m$ if the exponent is a root of multiplicity $m$ of the characteristic polynomial). Otherwise substituting it gives the impossible equation $0=g$."
+  },
+  {
+   "id": "m5ala-second-order-differential-equation-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/second-order-differential-equation.html"
+   ],
+   "week": 4,
+   "q": "What is the general form of a linear second-order ordinary differential equation for $x(t)$, and when is it homogeneous?",
+   "a": "$x''(t)+a_1(t)\\,x'(t)+a_0(t)\\,x(t)=g(t)$; it is homogeneous if $g\\equiv0$ (and has constant coefficients if $a_1,a_0$ are constants)."
+  },
+  {
+   "id": "m5ala-second-order-differential-equation-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/second-order-differential-equation.html"
+   ],
+   "week": 4,
+   "q": "Why does an initial value problem for a second-order differential equation prescribe two initial conditions, and which ones?",
+   "a": "The state at time $t$ is the pair $\\big(x(t),x'(t)\\big)$, position and velocity; the position $x(t_0)$ alone does not fix the solution. One prescribes $x(t_0)=x_0$ and $x'(t_0)=v_0$."
+  },
+  {
+   "id": "m5ala-second-order-differential-equation-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/second-order-differential-equation.html"
+   ],
+   "week": 4,
+   "q": "What do all solutions of the linear second-order equation $x''+a_1x'+a_0x=g$ look like?",
+   "a": "$x=x_p+c_1x_1+c_2x_2$ with constants $c_1,c_2$, where $x_p$ is a particular solution and $x_1,x_2$ are linearly independent solutions of the homogeneous equation, whose solutions form a two-dimensional vector space."
+  },
+  {
+   "id": "m5ala-stability-higher-order-ode-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/stability-higher-order-ode.html"
+   ],
+   "week": 4,
+   "q": "For a homogeneous linear ordinary differential equation with constant real coefficients and characteristic polynomial $p$, when does every solution tend to $0$ as $t\\to\\infty$?",
+   "a": "If and only if every root of $p$ has negative real part; the equation is then called asymptotically stable."
+  },
+  {
+   "id": "m5ala-stability-higher-order-ode-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/stability-higher-order-ode.html"
+   ],
+   "week": 4,
+   "q": "For a homogeneous linear ordinary differential equation with constant real coefficients, suppose every root of the characteristic polynomial has real part $\\leq0$. When are all solutions bounded on $[0,\\infty)$?",
+   "a": "If and only if every root with real part $0$ is simple; the equation is then stable. A repeated root on the imaginary axis gives unbounded terms such as $t$ or $t\\cos\\beta t$."
+  },
+  {
+   "id": "m5ala-stability-higher-order-ode-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/stability-higher-order-ode.html"
+   ],
+   "week": 4,
+   "q": "When is $x''+a_1x'+a_0x=0$, with constant real $a_1,a_0$, asymptotically stable?",
+   "a": "If and only if $a_1>0$ and $a_0>0$, because the two characteristic roots have sum $-a_1$ and product $a_0$."
+  },
+  {
+   "id": "m5ala-stability-higher-order-ode-4",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/stability-higher-order-ode.html"
+   ],
+   "week": 4,
+   "q": "For $n\\geq3$, why do positive coefficients $a_0,\\dots,a_{n-1}$ not guarantee asymptotic stability of $x^{(n)}+a_{n-1}x^{(n-1)}+\\dots+a_0x=0$? Give an example.",
+   "a": "Positive coefficients are necessary but not sufficient. For example, $r^3+r^2+r+1=(r+1)(r^2+1)$ has the simple roots $\\pm\\mathrm{i}$ on the imaginary axis, so $x'''+x''+x'+x=0$ is stable but not asymptotically stable."
+  },
+  {
+   "id": "m5ala-system-of-differential-equations-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/system-of-differential-equations.html"
+   ],
+   "week": 4,
+   "q": "When is a system of first-order differential equations $\\boldsymbol{x}'(t)=\\boldsymbol{f}\\big(t,\\boldsymbol{x}(t)\\big)$, with $\\boldsymbol{x}(t)\\in\\mathbb{R}^n$, called linear?",
+   "a": "When it can be written $\\boldsymbol{x}'(t)=A(t)\\,\\boldsymbol{x}(t)+\\boldsymbol{b}(t)$ for an $n\\times n$ matrix function $A(t)$ and a vector function $\\boldsymbol{b}(t)$."
+  },
+  {
+   "id": "m5ala-system-of-differential-equations-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/system-of-differential-equations.html"
+   ],
+   "week": 4,
+   "q": "How do you solve $\\boldsymbol{x}'=A\\boldsymbol{x}$ when $A$ is a constant diagonalizable matrix, $A=PDP^{-1}$ with $D=\\operatorname{diag}(\\lambda_1,\\ldots,\\lambda_n)$?",
+   "a": "Put $\\boldsymbol{y}=P^{-1}\\boldsymbol{x}$. Then $\\boldsymbol{y}'=D\\boldsymbol{y}$ decouples into $y_i'=\\lambda_iy_i$, so $y_i(t)=c_i\\mathrm{e}^{\\lambda_it}$ with constants $c_i=y_i(0)$, and $\\boldsymbol{x}(t)=\\sum_ic_i\\mathrm{e}^{\\lambda_it}\\boldsymbol{v}_i$, with $\\boldsymbol{v}_i$ the columns of $P$."
+  },
+  {
+   "id": "m5ala-system-of-differential-equations-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/system-of-differential-equations.html"
+   ],
+   "week": 4,
+   "q": "How do you rewrite the scalar equation $x^{(n)}=f\\big(t,x,x',\\dots,x^{(n-1)}\\big)$ as a first-order system?",
+   "a": "Set $y_1=x$, $y_2=x'$, ..., $y_n=x^{(n-1)}$. Then $y_1'=y_2,\\ \\dots,\\ y_{n-1}'=y_n$ and $y_n'=f(t,y_1,\\dots,y_n)$."
+  },
+  {
+   "id": "m5ala-fundamental-theorem-of-linear-algebra-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/fundamental-theorem-of-linear-algebra.html"
+   ],
+   "week": 5,
+   "q": "For a real $m\\times n$ matrix $A$ of rank $r$, give the dimensions of the row space $\\operatorname{Row}(A)$, the null space $\\operatorname{Null}(A)$, the column space $\\operatorname{Col}(A)$ and $\\operatorname{Null}(A^{\\top})$.",
+   "a": "$r$, $n-r$, $r$ and $m-r$ respectively."
+  },
+  {
+   "id": "m5ala-fundamental-theorem-of-linear-algebra-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/fundamental-theorem-of-linear-algebra.html"
+   ],
+   "week": 5,
+   "q": "For a real $m\\times n$ matrix $A$ and the dot product, what are the orthogonal complements of the row space $\\operatorname{Row}(A)$ and of the column space $\\operatorname{Col}(A)$?",
+   "a": "$\\operatorname{Row}(A)^\\perp=\\operatorname{Null}(A)$, the null space of $A$, in $\\mathbb{R}^n$, because $A\\boldsymbol{x}=\\boldsymbol{0}$ says $\\boldsymbol{x}$ is orthogonal to every row; likewise $\\operatorname{Col}(A)^\\perp=\\operatorname{Null}(A^{\\top})$ in $\\mathbb{R}^m$."
+  },
+  {
+   "id": "m5ala-fundamental-theorem-of-linear-algebra-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/fundamental-theorem-of-linear-algebra.html"
+   ],
+   "week": 5,
+   "q": "For a real $m\\times n$ matrix $A$, state a test for solvability of $A\\boldsymbol{x}=\\boldsymbol{b}$ in terms of the vectors $\\boldsymbol{y}$ with $A^{\\top}\\boldsymbol{y}=\\boldsymbol{0}$.",
+   "a": "$A\\boldsymbol{x}=\\boldsymbol{b}$ is solvable if and only if $\\boldsymbol{y}^{\\top}\\boldsymbol{b}=0$ for every such $\\boldsymbol{y}$, because the column space of $A$ is the orthogonal complement of the null space of $A^{\\top}$."
+  },
+  {
+   "id": "m5ala-orthogonal-complement-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/orthogonal-complement.html"
+   ],
+   "week": 5,
+   "q": "Define the orthogonal complement $W^\\perp$ of a subset $W$ of a real inner product space $V$, with inner product $\\boldsymbol{x}\\cdot\\boldsymbol{y}$.",
+   "a": "$W^\\perp=\\{\\boldsymbol{v}\\in V\\colon\\boldsymbol{v}\\cdot\\boldsymbol{w}=0\\text{ for all }\\boldsymbol{w}\\in W\\}$, the set of vectors orthogonal to every vector of $W$."
+  },
+  {
+   "id": "m5ala-orthogonal-complement-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/orthogonal-complement.html"
+   ],
+   "week": 5,
+   "q": "For a subspace $W$ of a finite-dimensional real inner product space $V$, how are $\\dim W$ and $\\dim W^\\perp$ related?",
+   "a": "$\\dim W+\\dim W^\\perp=\\dim V$; indeed $V=W\\oplus W^\\perp$ is a direct sum."
+  },
+  {
+   "id": "m5ala-orthogonal-complement-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/orthogonal-complement.html"
+   ],
+   "week": 5,
+   "q": "How do you compute $W^\\perp$ in $\\mathbb{R}^n$ (dot product) when $W=\\operatorname{span}\\{\\boldsymbol{w}_1,\\ldots,\\boldsymbol{w}_k\\}$?",
+   "a": "Test only the spanning vectors: $W^\\perp$ is the solution set of $\\boldsymbol{v}\\cdot\\boldsymbol{w}_i=0$ for $i=1,\\ldots,k$, that is, the null space of $M^{\\top}$ with $M=\\begin{pmatrix}\\boldsymbol{w}_1&\\cdots&\\boldsymbol{w}_k\\end{pmatrix}$."
+  },
+  {
+   "id": "m5ala-row-space-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/row-space.html"
+   ],
+   "week": 5,
+   "q": "Define the row space $\\operatorname{Row}(A)$ of a real $m\\times n$ matrix $A$.",
+   "a": "The span of the rows of $A$, viewed as vectors in $\\mathbb{R}^n$; equivalently $\\{A^{\\top}\\boldsymbol{y}\\colon\\boldsymbol{y}\\in\\mathbb{R}^m\\}=\\operatorname{Col}(A^{\\top})\\subseteq\\mathbb{R}^n$, the column space of $A^{\\top}$."
+  },
+  {
+   "id": "m5ala-row-space-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/row-space.html"
+   ],
+   "week": 5,
+   "q": "How do you find a basis of the row space of a matrix $A$ by row reduction, and why does it work?",
+   "a": "Take the nonzero rows of any row echelon form of $A$. Row operations replace rows by combinations of rows, so row-equivalent matrices have the same row space."
+  },
+  {
+   "id": "m5ala-row-space-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/row-space.html"
+   ],
+   "week": 5,
+   "q": "After reducing $A$ to an echelon form $R$, why do you take the pivot columns of $A$, not of $R$, as a basis of the column space $\\operatorname{Col}(A)$?",
+   "a": "Row operations keep the row space but usually change the column space. A basis of $\\operatorname{Col}(A)$ consists of the pivot columns of the original matrix $A$."
+  },
+  {
+   "id": "m5ala-kronecker-product-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/kronecker-product.html"
+   ],
+   "week": 6,
+   "q": "Define the Kronecker product $A\\otimes B$ of an $m\\times n$ matrix $A=(a_{ij})$ and a $p\\times q$ matrix $B$.",
+   "a": "The $mp\\times nq$ block matrix whose $(i,j)$ block is $a_{ij}B$. No compatibility of sizes is required."
+  },
+  {
+   "id": "m5ala-kronecker-product-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/kronecker-product.html"
+   ],
+   "week": 6,
+   "q": "State the mixed-product property of the Kronecker product $\\otimes$.",
+   "a": "$(A\\otimes B)(C\\otimes D)=(AC)\\otimes(BD)$ whenever $AC$ and $BD$ are defined."
+  },
+  {
+   "id": "m5ala-kronecker-product-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/kronecker-product.html"
+   ],
+   "week": 6,
+   "q": "Let $A$ ($n\\times n$) have eigenvalues $\\lambda_i$ and $B$ ($p\\times p$) eigenvalues $\\mu_k$. What are the eigenvalues of the Kronecker product $A\\otimes B$?",
+   "a": "The $np$ products $\\lambda_i\\mu_k$: if $A\\boldsymbol{x}=\\lambda\\boldsymbol{x}$ and $B\\boldsymbol{y}=\\mu\\boldsymbol{y}$, then $(A\\otimes B)(\\boldsymbol{x}\\otimes\\boldsymbol{y})=\\lambda\\mu\\,(\\boldsymbol{x}\\otimes\\boldsymbol{y})$."
+  },
+  {
+   "id": "m5ala-generalized-inverse-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/generalized-inverse.html"
+   ],
+   "week": 7,
+   "q": "Define a generalized inverse $A^{I}$ of a real $m\\times n$ matrix $A$.",
+   "a": "Any $n\\times m$ matrix $A^{I}$ with $AA^{I}A=A$. No condition on $m$, $n$ or the rank of $A$ is imposed."
+  },
+  {
+   "id": "m5ala-generalized-inverse-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/generalized-inverse.html"
+   ],
+   "week": 7,
+   "q": "Let $A^{I}$ be a generalized inverse of the real $m\\times n$ matrix $A$, that is, $AA^{I}A=A$. When does $A\\boldsymbol{x}=\\boldsymbol{b}$ have a solution?",
+   "a": "If and only if $AA^{I}\\boldsymbol{b}=\\boldsymbol{b}$."
+  },
+  {
+   "id": "m5ala-generalized-inverse-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/generalized-inverse.html"
+   ],
+   "week": 7,
+   "q": "Let $A^{I}$ be a generalized inverse of the real $m\\times n$ matrix $A$ ($AA^{I}A=A$), and let $A\\boldsymbol{x}=\\boldsymbol{b}$ be consistent. What are all its solutions?",
+   "a": "Exactly the vectors $\\boldsymbol{x}=A^{I}\\boldsymbol{b}+(I_n-A^{I}A)\\boldsymbol{z}$ with $\\boldsymbol{z}\\in\\mathbb{R}^n$, an affine subspace."
+  },
+  {
+   "id": "m5ala-generalized-inverse-4",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/generalized-inverse.html"
+   ],
+   "week": 7,
+   "q": "When is the generalized inverse of a real matrix $A$ (a matrix $A^{I}$ with $AA^{I}A=A$) unique?",
+   "a": "If and only if $A$ is square and invertible; then $A^{I}=A^{-1}$. In every other case there is more than one generalized inverse."
+  },
+  {
+   "id": "m5ala-least-squares-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/least-squares.html"
+   ],
+   "week": 7,
+   "q": "Which equations do you solve to find the least-squares solutions $\\hat{\\boldsymbol{x}}$ of $A\\boldsymbol{x}=\\boldsymbol{b}$, for a real $m\\times n$ matrix $A$ and $\\boldsymbol{b}\\in\\mathbb{R}^m$?",
+   "a": "The normal equations $A^{\\top}A\\hat{\\boldsymbol{x}}=A^{\\top}\\boldsymbol{b}$. They are always consistent, and their solutions are exactly the vectors minimizing $\\|\\boldsymbol{b}-A\\boldsymbol{x}\\|$."
+  },
+  {
+   "id": "m5ala-least-squares-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/least-squares.html"
+   ],
+   "week": 7,
+   "q": "Geometrically, what do the normal equations $A^{\\top}A\\hat{\\boldsymbol{x}}=A^{\\top}\\boldsymbol{b}$ say about the residual $\\boldsymbol{b}-A\\hat{\\boldsymbol{x}}$?",
+   "a": "$A^{\\top}(\\boldsymbol{b}-A\\hat{\\boldsymbol{x}})=\\boldsymbol{0}$: the residual is orthogonal to every column of $A$, so $A\\hat{\\boldsymbol{x}}$ is the orthogonal projection of $\\boldsymbol{b}$ onto the column space $\\operatorname{Col}(A)$."
+  },
+  {
+   "id": "m5ala-least-squares-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/least-squares.html"
+   ],
+   "week": 7,
+   "q": "When does $A\\boldsymbol{x}=\\boldsymbol{b}$, with $A$ a real $m\\times n$ matrix, have a unique least-squares solution, and what is it then?",
+   "a": "If and only if $A$ has full column rank $n$; then $\\hat{\\boldsymbol{x}}=(A^{\\top}A)^{-1}A^{\\top}\\boldsymbol{b}$. Otherwise $\\hat{\\boldsymbol{x}}$ is not unique, although the fitted vector $A\\hat{\\boldsymbol{x}}$ always is."
+  },
+  {
+   "id": "m5ala-moore-penrose-inverse-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/moore-penrose-inverse.html"
+   ],
+   "week": 7,
+   "q": "State the four Penrose conditions that define the Moore-Penrose inverse $A^+$ of a real $m\\times n$ matrix $A$.",
+   "a": "- $AA^+A=A$\n- $A^+AA^+=A^+$\n- $(AA^+)^{\\top}=AA^+$\n- $(A^+A)^{\\top}=A^+A$\n\nFor every $A$ exactly one $n\\times m$ matrix satisfies all four."
+  },
+  {
+   "id": "m5ala-moore-penrose-inverse-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/moore-penrose-inverse.html",
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/singular-value-decomposition.html"
+   ],
+   "week": 7,
+   "q": "How do you obtain the Moore-Penrose inverse $A^+$ from a singular value decomposition $A=U\\Sigma V^{\\top}$ of a real $m\\times n$ matrix $A$?",
+   "a": "$A^+=V\\Sigma^+U^{\\top}$, where the $n\\times m$ matrix $\\Sigma^+$ has $1/\\sigma_i$ in place of each positive singular value $\\sigma_i$ and zeros elsewhere."
+  },
+  {
+   "id": "m5ala-moore-penrose-inverse-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/moore-penrose-inverse.html",
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/least-squares.html"
+   ],
+   "week": 7,
+   "q": "For a real matrix $A$ with Moore-Penrose inverse $A^+$, what is $\\boldsymbol{x}=A^+\\boldsymbol{b}$ for the system $A\\boldsymbol{x}=\\boldsymbol{b}$?",
+   "a": "The least-squares solution of minimum norm. If the system is consistent, it is the solution of minimum norm."
+  },
+  {
+   "id": "m5ala-singular-value-decomposition-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/singular-value-decomposition.html"
+   ],
+   "week": 7,
+   "q": "State the singular value decomposition of a real $m\\times n$ matrix $A$ of rank $r$, with $p=\\min(m,n)$.",
+   "a": "$A=U\\Sigma V^{\\top}$, where $U$ ($m\\times m$) and $V$ ($n\\times n$) are orthogonal and $\\Sigma$ is $m\\times n$ with diagonal entries $\\sigma_1\\geq\\cdots\\geq\\sigma_r>0=\\sigma_{r+1}=\\cdots=\\sigma_p$ and zeros off the diagonal."
+  },
+  {
+   "id": "m5ala-singular-value-decomposition-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/singular-value-decomposition.html"
+   ],
+   "week": 7,
+   "q": "In the proof of the singular value decomposition $A=U\\Sigma V^{\\top}$ with singular values $\\sigma_i$, how are the right singular vectors $\\boldsymbol{v}_i$ and the left singular vectors $\\boldsymbol{u}_i$ obtained for $i\\leq r=\\operatorname{rank}A$?",
+   "a": "The $\\boldsymbol{v}_i$ are orthonormal eigenvectors of the symmetric positive semidefinite matrix $A^{\\top}A$, with eigenvalues $\\sigma_i^2$; then $\\boldsymbol{u}_i=A\\boldsymbol{v}_i/\\sigma_i$."
+  },
+  {
+   "id": "m5ala-singular-value-decomposition-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/singular-value-decomposition.html",
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/fundamental-theorem-of-linear-algebra.html"
+   ],
+   "week": 7,
+   "q": "In a singular value decomposition $A=U\\Sigma V^{\\top}$ of a real $m\\times n$ matrix of rank $r$, which columns $\\boldsymbol{u}_i$ of $U$ and $\\boldsymbol{v}_i$ of $V$ form orthonormal bases of the column space $\\operatorname{Col}(A)$, of $\\operatorname{Null}(A^{\\top})$, of the row space $\\operatorname{Row}(A)$ and of the null space $\\operatorname{Null}(A)$?",
+   "a": "Respectively $\\boldsymbol{u}_1,\\ldots,\\boldsymbol{u}_r$; $\\boldsymbol{u}_{r+1},\\ldots,\\boldsymbol{u}_m$; $\\boldsymbol{v}_1,\\ldots,\\boldsymbol{v}_r$; and $\\boldsymbol{v}_{r+1},\\ldots,\\boldsymbol{v}_n$."
+  },
+  {
+   "id": "m5ala-singular-value-1",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/singular-value.html"
+   ],
+   "week": 7,
+   "q": "Define the singular values of a real $m\\times n$ matrix $A$.",
+   "a": "Let $\\lambda_1\\geq\\cdots\\geq\\lambda_n\\geq0$ be the eigenvalues of the symmetric positive semidefinite matrix $A^{\\top}A$ and $p=\\min(m,n)$. The singular values are $\\sigma_i=\\sqrt{\\lambda_i}$ for $i=1,\\ldots,p$."
+  },
+  {
+   "id": "m5ala-singular-value-2",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/singular-value.html"
+   ],
+   "week": 7,
+   "q": "Give a $2\\times2$ matrix whose singular values are not the absolute values of its eigenvalues.",
+   "a": "The shear $A=\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}$ has both eigenvalues equal to $1$, but singular values $\\tfrac{1+\\sqrt{5}}{2}\\approx1.618$ and $\\tfrac{\\sqrt{5}-1}{2}\\approx0.618$. (For symmetric matrices the two do agree.)"
+  },
+  {
+   "id": "m5ala-singular-value-3",
+   "concepts": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra/singular-value.html"
+   ],
+   "week": 7,
+   "q": "What does the largest singular value $\\sigma_1$ of a real matrix $A$ measure?",
+   "a": "The largest factor by which $A$ stretches a unit vector: $\\sigma_1=\\max_{\\|\\boldsymbol{x}\\|=1}\\|A\\boldsymbol{x}\\|$, the spectral norm $\\|A\\|_2$."
+  }
+ ]
+}

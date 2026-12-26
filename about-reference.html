@@ -1,0 +1,2715 @@
+
+<!DOCTYPE html>
+
+<html class="no-js" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="Definitions and precise limits for BSc EOR Wiki learning records, privacy, rankings, activities and course codes." name="description"/>
+<link href="https://rock-rug.github.io/BSc-EOR-Wiki/about-reference.html" rel="canonical"/>
+<link href="index.html" rel="prev"/>
+<link href="bgm-credits.html" rel="next"/>
+<link href="assets/logo-navbar.svg" rel="icon"/>
+<meta content="mkdocs-1.6.1, mkdocs-material-9.7.6" name="generator"/>
+<title>Detailed feature reference - BSc EOR Wiki</title>
+<script data-files="22c3e1f9" data-root="." id="mk-early-files">
+(function(){
+  var top=document.currentScript.getAttribute("data-root")+"/",key=document.currentScript.getAttribute("data-files"),prefs={};
+  function ask(file,as,low){
+    var link=document.createElement("link");link.rel="preload";link.as=as;
+    if(as==="font"||as==="fetch")link.crossOrigin="anonymous";
+    if(low)link.fetchPriority="low";
+    link.href=top+file;document.head.appendChild(link);
+  }
+  
+  try{
+    var phoneUi=localStorage.getItem("mk_phone_earlier_test_v1")?"0":"1";
+    
+    if(phoneUi==="1"&&matchMedia("(max-width: 767px), (pointer: coarse) and (max-height: 500px)").matches){
+      document.documentElement.classList.add("mk-phone","mk-mobile-fixed-chrome");
+      var under=localStorage.getItem("mk_phone_under_v1");
+      if(Number(localStorage.getItem("mk_phone_bar_v1"))>=1)document.documentElement.classList.add("ph-bar-top");
+      if(under){document.documentElement.classList.add("ph-floats");document.documentElement.style.setProperty("--mk-floor-under",under);}
+      ask("stylesheets/phone-ui.css?h=9130bd044609","style");ask("javascripts/phone-ui.js?h=42343ebebecf","script");
+    }
+  }catch(_){}
+  
+  try{prefs=JSON.parse(localStorage.getItem("mk_startup_features_v1")||"{}")||{};}catch(_){}
+  try{
+    var kept=JSON.parse(localStorage.getItem("mk_theme_files_v1")||"{}")[key]||[];
+    for(var i=0;i<kept.length;i++)ask(kept[i],/\.css\b/.test(kept[i])?"style":/\.woff2$/.test(kept[i])?"font":"image");
+  }catch(_){}
+  
+  
+  var rail=prefs.sidebarSort!==false;
+  
+  try{if(rail&&!window.matchMedia("(max-width: 76.1875em)").matches)rail=false;}catch(_){}
+  
+  if(rail){
+    try{window.__mkSidebarMetaPromise=fetch(top+"assets/sidebar/sidebar-meta.json",{cache:"default",priority:"high"}).then(function(r){return r&&r.ok?r.json():null;}).catch(function(){return null;});}catch(_){}
+    ask("javascripts/sidebar-core.js?h=31dd1a76b235","script");ask("javascripts/sidebar.js?h=31dd1a76b235","script");
+
+  }
+  
+  
+})();
+</script>
+<script data-account="stylesheets/account-cosmetics.css?h=02fd9b4523a0" data-complete="stylesheets/theme-complete.css?h=7de1df431718" data-complete-rev="370e11a55b12" data-festivals="chinese-new-year-goat christmas day-of-the-dead dragon-boat earth-day easter europe-day halloween kings-day mid-autumn midsummer oktoberfest oud-en-nieuw pi-day sint-maarten sinterklaas st-patricks-day thanksgiving valentines-day womens-day" data-scenes="ancient-ruins aurora autumn bamboo-slips cherry-blossom coral-reef crystal-cave cyber-city deep-sea desert forest galaxy glacier illuminated-parchment magic-academy moonlight neon-glow pixel-kingdom rainy-day ruled-notebook starry-night sunset ui_theme_dark_aurora_grad:aurora-veil ui_theme_dark_evergreen:pine-shadow ui_theme_dark_midnight:midnight-ink ui_theme_dark_plum_grad:plum-twilight ui_theme_lantern_gold:lantern-gold ui_theme_light_lavender_grad:lavender-mist ui_theme_light_peach_grad:peach-horizon ui_theme_light_sage:sage-garden ui_theme_light_sky:morning-sky ui_theme_sunlit_gold:sunlit-gold volcano winter xuan-ink" data-style-url="stylesheets/theme-first-paint.css?h=cf271457c8e5" src="javascripts/theme-first-paint.js?h=247ad8b424d1" data-cuts="stylesheets/theme-surfaces.css?h=9e3603aa5d30||,stylesheets/wiki-home-image.css?h=382d8916e9f3|image|whole,stylesheets/wiki-home-nature.css?h=cea0de588287|forest glacier autumn cherry-blossom rainy-day sunset winter|,stylesheets/wiki-home-worlds.css?h=24bbd26342e8|desert volcano ancient-ruins coral-reef crystal-cave deep-sea magic-academy|,stylesheets/wiki-home-night.css?h=bb78687b8a90|galaxy aurora cyber-city moonlight neon-glow starry-night|,stylesheets/wiki-home-themes.css?h=919a3aaba50b||,stylesheets/theme-writing-materials.css?h=c684d20e85f3|ruled-notebook xuan-ink bamboo-slips illuminated-parchment pixel-kingdom|,stylesheets/theme-search-motion.css?h=f1aca18760d0|image|" data-files="22c3e1f9"></script>
+<link href="assets/stylesheets/main.484c7ddc.min.css" rel="stylesheet"/>
+<link href="assets/stylesheets/palette.ab4e12ef.min.css" rel="stylesheet"/>
+<link href="stylesheets/fonts-vendor.css?h=79d357fb3253" rel="stylesheet"/>
+<link href="stylesheets/katex-vendor.css?h=810f682352aa" rel="stylesheet"/>
+<link href="stylesheets/katex-fast.css?h=d33dde2419a3" rel="stylesheet"/>
+<link href="stylesheets/extra.css?h=d46501ce1611" rel="stylesheet"/>
+<link href="stylesheets/mastery-widget.css?h=a3be3a3257e4" rel="stylesheet"/>
+<link href="stylesheets/course-status.css?h=2dd39afcd8f2" rel="stylesheet"/>
+<link href="stylesheets/wiki-surfaces.css?h=405a5a512817" rel="stylesheet"/>
+<link href="stylesheets/theme-surfaces.css?h=9e3603aa5d30" rel="stylesheet" media="(forced-colors: active)" data-mk-css-gate="theme"/><script>MkThemeFirstPaint.cut()</script>
+<link href="stylesheets/wiki-community.css?h=5e1baec8a583" rel="stylesheet"/>
+<link href="stylesheets/concept-map.css?h=8c125cf3a0e1" rel="stylesheet" media="not all" data-mk-css-gate="maps"/>
+<link href="stylesheets/map-chests.css?h=2e4dc5cf9abb" rel="stylesheet" media="not all" data-mk-css-gate="maps"/>
+<link href="stylesheets/wiki-map-styles.css?h=3c00f5a94e96" rel="stylesheet" media="not all" data-mk-css-gate="maps account"/>
+<link href="stylesheets/wiki-home.css?h=0331a8900346" rel="stylesheet"/>
+<link href="stylesheets/wiki-home-image.css?h=382d8916e9f3" rel="stylesheet" media="not all" data-mk-css-gate="theme"/><script>MkThemeFirstPaint.cut()</script>
+<link href="stylesheets/wiki-home-nature.css?h=cea0de588287" rel="stylesheet" media="not all" data-mk-css-gate="theme"/><script>MkThemeFirstPaint.cut()</script>
+<link href="stylesheets/wiki-home-worlds.css?h=24bbd26342e8" rel="stylesheet" media="not all" data-mk-css-gate="theme"/><script>MkThemeFirstPaint.cut()</script>
+<link href="stylesheets/wiki-home-night.css?h=bb78687b8a90" rel="stylesheet" media="not all" data-mk-css-gate="theme"/><script>MkThemeFirstPaint.cut()</script>
+<link href="stylesheets/wiki-home-themes.css?h=919a3aaba50b" rel="stylesheet" media="not all" data-mk-css-gate="theme"/><script>MkThemeFirstPaint.cut()</script>
+<link href="stylesheets/wiki-about.css?h=795d918fa19a" rel="stylesheet"/>
+<link href="stylesheets/study-session.css?h=854af6409218" rel="stylesheet" media="not all" data-mk-css-gate="study"/>
+<link href="stylesheets/wiki-account.css?h=2bca5e6ab240" rel="stylesheet" media="not all" data-mk-css-gate="account"/>
+<link href="stylesheets/shop-platform.css?h=92b4db5b1e0a" rel="stylesheet" media="not all" data-mk-css-gate="account"/>
+<link href="stylesheets/wiki-profile.css?h=810f430e3b26" rel="stylesheet" media="not all" data-mk-css-gate="account"/>
+<link href="stylesheets/wiki-rewards.css?h=eefafd6838c4" rel="stylesheet" media="not all" data-mk-css-gate="account"/>
+<link href="stylesheets/wiki-arena.css?h=e73b091f9777" rel="stylesheet" media="not all" data-mk-css-gate="account"/>
+<link href="stylesheets/wiki-mastery-manager.css?h=09a78d103edd" rel="stylesheet" media="not all" data-mk-css-gate="manager"/>
+<link href="stylesheets/wiki-guides.css?h=cffbbbaf637c" rel="stylesheet"/>
+<link href="stylesheets/wiki-explain.css?h=b89159c3ce50" rel="stylesheet"/>
+<link href="stylesheets/theme-writing-materials.css?h=c684d20e85f3" rel="stylesheet" media="not all" data-mk-css-gate="theme"/><script>MkThemeFirstPaint.cut()</script>
+<link href="stylesheets/search-history.css?h=c6795a02b97d" rel="stylesheet"/>
+<link href="stylesheets/theme-search-motion.css?h=f1aca18760d0" rel="stylesheet" media="not all" data-mk-css-gate="theme"/><script>MkThemeFirstPaint.cut()</script>
+<link href="stylesheets/wiki-boxes.css?h=5c2237713ae0" rel="stylesheet"/>
+<link href="stylesheets/site-design.css?h=1b97a716da62" rel="stylesheet"/>
+<link href="stylesheets/site-motion.css?h=d998a297e6b7" rel="stylesheet"/>
+<link href="stylesheets/wiki-interactions.css?h=94162833ea31" rel="stylesheet"/>
+<script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+<script>window.MkThemeFirstPaint&&MkThemeFirstPaint.place()</script>
+<style id="mk-page-turn">
+@view-transition{navigation:auto}
+@keyframes mk-turn-out{to{opacity:1}}
+@keyframes mk-turn-in{from{opacity:0}}
+::view-transition{pointer-events:none}
+::view-transition-group(root){animation-duration:.13s}
+::view-transition-old(root){animation:mk-turn-out .13s linear both;mix-blend-mode:normal}
+::view-transition-new(root){animation:mk-turn-in .13s cubic-bezier(0,0,.2,1) both;mix-blend-mode:normal}
+html.mk-turn-still::view-transition-group(root),html.mk-turn-still::view-transition-old(root),html.mk-turn-still::view-transition-new(root){animation-duration:1ms}
+@media (prefers-reduced-motion:reduce){::view-transition-group(root),::view-transition-old(root),::view-transition-new(root){animation-duration:1ms}}
+html.mk-turn-hold::view-transition-old(root),html.mk-turn-hold::view-transition-new(root){animation-play-state:paused}
+</style>
+<script id="mk-page-turn-gate">
+(function(){
+  var root=document.documentElement,still=false;
+  try{still=localStorage.getItem("mk_site_motion_enabled_v1")==="0"}catch(_){}
+  if(still)root.classList.add("mk-turn-still");
+  
+  var motion=still||(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)?"off":"on";
+  root.classList.add("mk-motion-"+motion,"mk-site-motion-"+motion);
+  if(window.CSS&&CSS.supports("interpolate-size","allow-keywords"))root.classList.add("mk-fold-js");
+  window.addEventListener("pagereveal",function(e){
+    if(!e.viewTransition)return;
+    var cap=0,watch=null;
+    function release(){clearTimeout(cap);if(watch)watch.disconnect();root.classList.remove("mk-turn-hold")}
+    e.viewTransition.ready.catch(function(){});
+    e.viewTransition.finished.then(release,release);
+    if(!root.classList.contains("mk-app-booting"))return;
+    root.classList.add("mk-turn-hold");
+    cap=setTimeout(release,2500);
+    watch=new MutationObserver(function(){if(!root.classList.contains("mk-app-booting"))release()});
+    watch.observe(root,{attributes:true,attributeFilter:["class"]});
+  });
+})();
+</script>
+<style id="mk-mobile-fixed-chrome-early">
+@media (max-width: 900px), (pointer: coarse){
+  html.mk-mobile-fixed-chrome{--mk-mobile-header-h:54px;--mk-mobile-tabs-h:48px;--mk-mobile-chrome-h:102px;scroll-padding-top:calc(var(--mk-mobile-chrome-h) + 12px)}
+  html.mk-mobile-fixed-chrome .md-header{position:fixed!important;top:0!important;left:0!important;right:0!important;z-index:10040!important;transform:none!important;-webkit-transform:none!important;will-change:auto!important}
+  html.mk-mobile-fixed-chrome .md-tabs{position:fixed!important;top:var(--mk-mobile-header-h,54px)!important;left:0!important;right:0!important;z-index:10039!important}
+  html.mk-mobile-fixed-chrome .md-container{padding-top:var(--mk-mobile-chrome-h,102px)!important}
+  html.mk-mobile-fixed-chrome .md-main{margin-top:0!important}
+  
+  html.mk-mobile-fixed-chrome .md-top{top:calc(var(--mk-mobile-chrome-h,102px) + 12px)!important;z-index:10038!important}
+  
+  html.mk-mobile-fixed-chrome .md-top{left:auto!important;right:max(12px,env(safe-area-inset-right,0px))!important;transform:none!important;width:40px;height:40px;padding:0!important;font-size:0!important;border-radius:50%!important;display:flex;align-items:center;justify-content:center}
+  html.mk-mobile-fixed-chrome .md-top svg{width:20px;height:20px;margin:0!important;vertical-align:0}
+  
+  html.mk-mobile-fixed-chrome .md-header,html.mk-mobile-fixed-chrome .md-tabs{transition:transform .2s ease,visibility 0s linear 0s}
+  html.mk-mobile-fixed-chrome .md-header.mk-chrome-away{transform:translate3d(0,-100%,0)!important;visibility:hidden;transition:transform .2s ease,visibility 0s linear .2s}
+  html.mk-mobile-fixed-chrome .md-tabs.mk-chrome-away{transform:translate3d(0,calc(-1 * var(--mk-mobile-chrome-h,102px)),0)!important;visibility:hidden;transition:transform .2s ease,visibility 0s linear .2s}
+}
+@media (prefers-reduced-motion: reduce){
+  html.mk-mobile-fixed-chrome .md-tabs,html.mk-mobile-fixed-chrome .md-header{transition:none!important}
+}
+
+.md-top[hidden]{visibility:hidden}
+</style>
+<script>
+(function(){try{
+  var mm=window.matchMedia;if(!mm||!mm("(pointer: coarse)").matches)return;
+  if(mm("(min-width: 768px)").matches&&mm("(min-height: 700px)").matches)return;
+  document.documentElement.classList.add("mk-mobile-fixed-chrome");
+}catch(_){}})();
+
+(function(){try{
+  var root=document.documentElement,last=0,acc=0,raf=0,away=false;
+  if(!window.requestAnimationFrame)return;
+  function y(){return window.pageYOffset||root.scrollTop||0;}
+  function bars(){return document.querySelectorAll(".md-header,.md-tabs");}
+  function set(on){if(on===away)return;away=on;var b=bars();for(var i=0;i<b.length;i++)b[i].classList.toggle("mk-chrome-away",on);}
+  function held(){
+    if(!root.classList.contains("mk-mobile-fixed-chrome")||root.classList.contains("mk-app-booting"))return true;
+    var d=document.getElementById("__drawer"),s=document.getElementById("__search");
+    if((d&&d.checked)||(s&&s.checked))return true;
+    if(document.querySelector(".mk-rt-panel.mk-rt-open,.md-tab-dropdown-panel.open"))return true;
+    var a=document.activeElement;return !!(a&&a!==document.body&&a.closest&&a.closest(".md-header,.md-tabs"));
+  }
+  function tick(){raf=0;var cur=y(),dy=cur-last;last=cur;
+    if(cur<160||held()){acc=0;set(false);return;}
+    if(dy&&(dy>0)!==(acc>0))acc=0;acc+=dy;
+    if(acc>32)set(true);else if(acc<-8)set(false);}
+  window.addEventListener("scroll",function(){if(!raf)raf=requestAnimationFrame(tick);},{passive:true});
+  function show(){acc=0;set(false);}
+  document.addEventListener("focusin",function(e){var t=e.target;if(away&&t&&t.closest&&t.closest(".md-header,.md-tabs"))show();},true);
+  document.addEventListener("change",function(e){var t=e.target;if(t&&(t.id==="__drawer"||t.id==="__search")&&t.checked)show();},true);
+  window.addEventListener("pageshow",function(){last=y();show();});
+  document.addEventListener("DOMContentSwitch",show);
+  document.addEventListener("mk:chrome-keep",function(){last=y();show();});
+}catch(_){}})();
+
+(function(){try{
+  var saved=typeof __md_get==="function"?__md_get("__palette"):null;
+  if(saved&&saved.color&&saved.color.scheme==="slate"){document.documentElement.setAttribute("data-mk-boot-scheme","slate");document.documentElement.style.colorScheme="dark";}
+}catch(_){}})();
+</script>
+<script data-dir="stylesheets/" data-festivals="chinese-new-year-goat christmas day-of-the-dead dragon-boat earth-day easter europe-day halloween kings-day mid-autumn midsummer oktoberfest oud-en-nieuw pi-day sint-maarten sinterklaas st-patricks-day thanksgiving valentines-day womens-day" data-lives="ancient-ruins:11.3.4.5 aurora:14.6.0.6 autumn:16.1.4.9 bamboo-slips:14.3.4.10 cherry-blossom:13.1.4.7 chinese-new-year-goat:19.3.4.7 christmas:11.2.6.12 coral-reef:21.6.3.9 crystal-cave:16.4.4.9 cyber-city:19.5.4.7 day-of-the-dead:25.2.4.6 deep-sea:23.6.4.9 desert:17.3.4.7 dragon-boat:18.4.4.9 earth-day:24.2.4.5 easter:26.2.4.9 europe-day:20.3.4.9 forest:17.1.4.8 galaxy:17.5.4.7 glacier:18.4.4.10 halloween:24.5.4.4 illuminated-parchment:15.2.3.8 kings-day:18.1.4.9 magic-academy:20.3.4.9 mid-autumn:27.3.4.8 midsummer:25.3.4.9 moonlight:19.4.4.9 neon-glow:17.5.3.8 oktoberfest:21.1.4.4 oud-en-nieuw:20.3.4.12 pi-day:23.2.4.8 pixel-kingdom:13.1.0.8 rainy-day:21.3.4.12 ruled-notebook:6.1.0.7 sint-maarten:26.3.4.9 sinterklaas:21.3.4.10 st-patricks-day:29.2.4.3 starry-night:21.5.4.11 sunset:21.4.4.11 thanksgiving:21.2.4.10 ui_theme_dark_aurora_grad:16.6.5.8 ui_theme_dark_evergreen:22.2.4.11 ui_theme_dark_midnight:15.7.4.6 ui_theme_dark_plum_grad:22.5.4.11 ui_theme_lantern_gold:17.4.4.7 ui_theme_light_lavender_grad:19.6.4.9 ui_theme_light_peach_grad:16.3.3.8 ui_theme_light_sage:18.2.2.10 ui_theme_light_sky:18.5.0.8 ui_theme_sunlit_gold:20.4.3.10 valentines-day:29.2.4.6 volcano:20.5.4.13 winter:16.2.4.10 womens-day:28.2.4.8 xuan-ink:12.3.3.5" data-main="stylesheets/theme-complete.css?h=7de1df431718" data-profile="stylesheets/theme-complete-profile.css?h=862e4d7efd2a" data-rev="370e11a55b12" data-scenes="ancient-ruins aurora autumn bamboo-slips cherry-blossom coral-reef crystal-cave cyber-city deep-sea desert forest galaxy glacier illuminated-parchment magic-academy moonlight neon-glow pixel-kingdom rainy-day ruled-notebook starry-night sunset ui_theme_dark_aurora_grad:aurora-veil ui_theme_dark_evergreen:pine-shadow ui_theme_dark_midnight:midnight-ink ui_theme_dark_plum_grad:plum-twilight ui_theme_lantern_gold:lantern-gold ui_theme_light_lavender_grad:lavender-mist ui_theme_light_peach_grad:peach-horizon ui_theme_light_sage:sage-garden ui_theme_light_sky:morning-sky ui_theme_sunlit_gold:sunlit-gold volcano winter xuan-ink" id="mk-complete-css-gate">
+(function(){
+  var root=document.documentElement,me=document.currentScript,done=Object.create(null),waits=Object.create(null);
+  function attr(name){return me.getAttribute("data-"+name)||"";}
+  var festivals=" "+attr("festivals")+" ";
+  function festival(id){return id&&festivals.indexOf(" "+id+" ")>=0?String(id):"";}
+  function href(key){key=String(key||"");if(key==="main"||key==="profile")return attr(key);return /^[a-z0-9_-]+$/.test(key)?attr("dir")+"complete-"+key+".css?h="+attr("rev"):"";}
+  // Drawn scenes of the regular themes, either edition (tools/build_theme_scenes.cjs).
+  // data-scenes lists "key" or "key:id"; a profile sheet goes by the theme's id.
+  function sceneHref(key,profile){return /^[a-z0-9_-]+$/.test(key||"")&&new RegExp("(?:^|[ :])"+key+"(?=[ :]|$)").test(attr("scenes"))?attr("dir")+"scene-"+(profile?"profile-":"")+key+".css?h="+attr("rev"):"";}
+  function settle(key){done[key]=2;var list=waits[key]||[];delete waits[key];for(var i=0;i<list.length;i++)list[i]();}
+  function load(key,early,url){
+    url=url||href(key);if(!url||done[key])return;done[key]=1;
+    var link=document.createElement("link");link.rel="stylesheet";link.setAttribute("href",url);link.setAttribute("data-mk-complete-css",key);
+    if(early&&document.readyState==="loading"&&!document.body){document.write(link.outerHTML);done[key]=2;}
+    else{link.onload=link.onerror=function(){settle(key);};(document.head||root).appendChild(link);}
+  }
+  
+  function ready(id,ms){
+    if(!festival(id))return null;load(id);if(done[id]===2)return null;
+    return new Promise(function(ok){(waits[id]=waits[id]||[]).push(ok);setTimeout(function(){settle(id);},ms||1500);});
+  }
+  
+  function mark(node,id,early){
+    id=festival(id);if(id&&node.ownerDocument===document)load(id,early);
+    if((node.getAttribute("data-mk-festival")||"")===id)return;
+    if(id)node.setAttribute("data-mk-festival",id);else node.removeAttribute("data-mk-festival");
+  }
+  function profiles(){var list=document.querySelectorAll('.mk-public-profile-modal[data-public-profile-theme-edition="complete"][data-public-profile-theme]');for(var i=0;i<list.length;i++)load(list[i].getAttribute("data-public-profile-theme"));}
+  function scene(key,early){var url=key&&sceneHref(key);if(url)load("scene-"+key,early,url);}
+  
+  var parsed=false,liveOn="",hosts=[],seen=0,resting=false,watching=false;
+  function flag(name,on){for(var i=0;i<hosts.length;i++)hosts[i].toggleAttribute(name,on);}
+  function wake(){seen=Date.now();if(resting){resting=false;flag("data-rest",false);}}
+  function parts(id,complete){return complete&&id&&window.CSS&&CSS.supports("width","1cqh")&&new RegExp("(?:^| )"+id+":(\\d+)\\.(\\d+)\\.(\\d+)\\.(\\d+)(?= |$)").exec(attr("lives"));}
+  function liveHref(id){return attr("dir")+"live-"+id+".css?h="+attr("rev");}
+  
+  function boxes(doc,m,url){
+    var head=doc.querySelector(".md-header"),tabs=head&&head.querySelector(".md-tabs"),made=[];
+    function box(name,count){
+      var el=doc.createElement("div");el.className="mk-live mk-live-"+name;el.setAttribute("aria-hidden","true");
+      el.style.setProperty("--mk-live-t","-"+(Date.now()/1000%86400).toFixed(2)+"s");
+      el.toggleAttribute("data-phone",doc.documentElement.classList.contains("mk-mobile-fixed-chrome"));
+      el.attachShadow({mode:"open"}).innerHTML=new Array(+count+1).join("<i><b></b></i>")+'<link rel="stylesheet" href="'+url+'">';
+      made.push(el);return el;
+    }
+    if(!head)return made;
+    head.insertBefore(box("head",m[1]),head.firstChild);if(tabs)tabs.insertBefore(box("tabs",m[2]),tabs.firstChild);
+    head.after(box("page",m[4]),box("fringe",m[3]));
+    return made;
+  }
+  function live(id,complete){
+    var m=parts(id,complete),want=m?id:"",url=liveHref(id);
+    if((root.getAttribute("data-mk-live")||"")!==want){if(want)root.setAttribute("data-mk-live",want);else root.removeAttribute("data-mk-live");
+      if(want&&!parsed){var early=document.createElement("link");early.rel="preload";early.as="style";early.href=url;document.head.appendChild(early);}}
+    if(!parsed)return;
+    if(liveOn!==want){
+      liveOn=want;for(var i=0;i<hosts.length;i++)hosts[i].remove();hosts=[];
+      if(!want)return;
+      hosts=boxes(document,m,url);
+      if(!watching){watching=true;wake();
+        ["pointermove","pointerdown","scroll","keydown","focus"].forEach(function(type){window.addEventListener(type,wake,{capture:true,passive:true});});
+        setInterval(function(){if(!resting&&hosts.length&&Date.now()-seen>120000){resting=true;flag("data-rest",true);}},20000);}
+    }
+    flag("data-still",root.classList.contains("mk-motion-off"));
+  }
+  function preview(doc){
+    var r=doc.documentElement,id=r.getAttribute("data-mk-image-interface-theme")||r.getAttribute("data-mk-interface-theme"),m=parts(id,r.getAttribute("data-mk-theme-edition")==="complete");
+    if(!m||root.classList.contains("mk-motion-off"))return;
+    r.setAttribute("data-mk-live",id);boxes(doc,m,new URL(liveHref(id),location.href).href);
+  }
+  function sync(){
+    var id=root.getAttribute("data-mk-image-interface-theme"),complete=root.getAttribute("data-mk-theme-edition")==="complete";
+    scene(id||root.getAttribute("data-mk-interface-theme"),true);
+    if(complete)load("main",true);
+    mark(root,id,true);
+    if(complete)load(id||root.getAttribute("data-mk-interface-theme"),true);
+    live(id||root.getAttribute("data-mk-interface-theme"),complete);
+    if(root.getAttribute("data-mk-public-profile-theme-edition")==="complete"){load("main");load("profile");load(root.getAttribute("data-mk-public-profile-theme"));}
+  }
+  function forItem(id){
+    var m=/^(?:interface|public_profile)_theme_([a-z0-9_]+?)(_complete)?$/.exec(id=String(id||"")),key=m?m[1].replace(/_/g,"-"):"";
+    return m?(m[2]?key:festival(key)):(/^ui_theme_[a-z0-9_]+_complete$/.test(id)?id.slice(0,-9):"");
+  }
+  function sceneForItem(id){
+    var m=/^(interface|public_profile)_theme_([a-z0-9_]+)$/.exec(id=String(id||"").replace(/_complete$/,""));
+    return m?sceneHref(m[2].replace(/_/g,"-"),m[1]!=="interface"):sceneHref(id);
+  }
+  // The profile modal names its author's theme just after asking for the CSS.
+  window.MkCompleteThemeCss={activate:function(kind){load("main");if(kind==="profile"){load("profile");profiles();setTimeout(profiles,0);}},
+    
+    windows:function(){load("windows",false,attr("dir")+"window-scene.css?h="+attr("rev"));},
+    profileScene:function(id){var url=sceneHref(id,true);if(url)load("scene-profile-"+id,false,url);},sceneHref:sceneHref,
+    load:load,href:href,hrefForItem:function(id){return href(forItem(id));},sceneForItem:sceneForItem,festivalHref:function(id){return href(festival(id));},ready:ready,mark:mark,sync:sync,preview:preview,header:function(){parsed=true;sync();}};
+  sync();
+  try{new MutationObserver(sync).observe(root,{attributes:true,attributeFilter:["data-mk-site-motion","data-mk-theme-edition","data-mk-interface-theme","data-mk-image-interface-theme","data-mk-public-profile-theme-edition","data-mk-public-profile-theme"]});}catch(_){}
+})();
+</script>
+<script id="mk-deferred-css-gate">
+(function(){
+  var root=document.documentElement,on=Object.create(null);
+  function activate(group){
+    group=String(group||"");if(!group||on[group])return;on[group]=true;
+    var list=document.querySelectorAll('link[rel~="stylesheet"][data-mk-css-gate~="'+group+'"]');
+    for(var i=0;i<list.length;i++){if(list[i].media!=="all")list[i].media="all";}
+    if(group==="account"&&window.MkCompleteThemeCss)window.MkCompleteThemeCss.windows();
+  }
+  function sync(){
+    var first=window.MkThemeFirstPaint;
+    if(first&&first.follow)first.follow();
+    if(on.theme||!(root.hasAttribute("data-mk-interface-theme")||root.hasAttribute("data-mk-image-interface-theme")))return;
+    if(!(first&&first.fits()))activate("theme");
+  }
+  window.MkDeferredCss={activate:activate,active:function(group){return !!on[group];}};
+  sync();
+  try{new MutationObserver(sync).observe(root,{attributes:true,attributeFilter:["data-mk-interface-theme","data-mk-image-interface-theme"]});}catch(_){}
+})();
+</script>
+<style id="mk-theme-switching-css">html.mk-theme-switching *,html.mk-theme-switching *::before,html.mk-theme-switching *::after{transition:none!important}</style>
+<script id="mk-theme-switching-gate">
+(function(){
+  var root=document.documentElement,timer=0;
+  function done(){timer=0;root.classList.remove("mk-theme-switching");}
+  function hold(){
+    if(!root.classList.contains("mk-theme-switching"))root.classList.add("mk-theme-switching");
+    clearTimeout(timer);
+    try{requestAnimationFrame(function(){requestAnimationFrame(function(){clearTimeout(timer);timer=setTimeout(done,60);});});}catch(_){}
+    timer=setTimeout(done,600);
+  }
+  window.MkThemeSwitching={hold:hold};
+  /* Dark browser parts (scroll bars) in Dark mode. Material does this with a
+     meta tag that makes the browser restyle the whole page on every page
+     opening; hooks/minify_assets.py takes that out. */
+  document.addEventListener("change",function(e){var t=e&&e.target;if(t&&t.name==="__palette"){hold();root.style.colorScheme=t.getAttribute("data-md-color-scheme")==="slate"?"dark":"";}},true);
+  /* Choosing Light or Dark fades the whole page to its new colours: the same
+     click is replayed inside a view transition (timings: mk-page-turn). */
+  var fading=false;
+  window.addEventListener("click",function(e){
+    var hit=e.target&&e.target.closest&&e.target.closest('label[for^="__palette"],[data-mk-quick-focus^="palette:"]');
+    if(!hit||fading||!e.isTrusted||!document.startViewTransition||!root.classList.contains("mk-motion-on"))return;
+    e.preventDefault();e.stopImmediatePropagation();fading=true;
+    function end(){fading=false;}
+    var fade=document.startViewTransition(function(){hit.click();return new Promise(function(r){setTimeout(r);});});
+    fade.ready.catch(function(){});
+    fade.finished.then(end,end);
+  },true);
+})();
+</script>
+<meta content="website" property="og:type"/>
+<meta content="BSc EOR Wiki" property="og:site_name"/>
+<meta content="Detailed feature reference - BSc EOR Wiki" property="og:title"/>
+<meta content="Definitions and precise limits for BSc EOR Wiki learning records, privacy, rankings, activities and course codes." property="og:description"/>
+<meta content="https://rock-rug.github.io/BSc-EOR-Wiki/about-reference.html" property="og:url"/>
+<meta content="https://rock-rug.github.io/BSc-EOR-Wiki/assets/share-card.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="627" property="og:image:height"/>
+<meta content="BSc EOR Wiki: every concept linked to the ideas it builds on" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Detailed feature reference - BSc EOR Wiki" name="twitter:title"/>
+<meta content="Definitions and precise limits for BSc EOR Wiki learning records, privacy, rankings, activities and course codes." name="twitter:description"/>
+<meta content="https://rock-rug.github.io/BSc-EOR-Wiki/assets/share-card.jpg" name="twitter:image"/>
+<meta content="BSc EOR Wiki: every concept linked to the ideas it builds on" name="twitter:image:alt"/>
+<script data-index="search/search_index.json" id="mk-search-index-network-cache">
+// The search index (6 MB of JSON) is downloaded and parsed once, here: when a
+// reader turns to the search (hover, focus or tap, the / s f keys, a ?q= address)
+// or when a page script asks for it through __mkFetchJsonShared (Finder, course
+// search, random...). Material's own search engine never gets it and its worker
+// never starts: nobody sees its results (search-suggestions.js ranks the pages,
+// draws the rows and the grey completion), but sorting 9,000 sections for them
+// kept a processor busy for 3 s on a desktop and 11 s on a slow phone, just while
+// the reader was typing.
+(function () {
+  if (!window.XMLHttpRequest || window.__mkMaterialSearchIndexPromises) return;
+  var pending = window.__mkMaterialSearchIndexPromises = Object.create(null);
+  var tag = document.currentScript, released = false;
+  var INDEX = new URL((tag && tag.getAttribute('data-index')) || 'search/search_index.json', document.baseURI).href;
+  function load(priority) {
+    if (pending[INDEX] || (window.__mkSharedJsonPromiseMap || {})[INDEX]) return;
+    var task = pending[INDEX] = fetch(INDEX, { credentials: 'same-origin', priority: priority || 'auto' }).then(function (response) {
+      if (!response.ok) throw new Error('Search index unavailable');
+      return response.json();
+    });
+    // A failed download is forgotten: the next one who asks starts another.
+    task.catch(function () { if (pending[INDEX] === task) delete pending[INDEX]; });
+  }
+  // __mkSearchIndexRelease tells learning-path.js and random.js that the whole
+  // index is on its way; before that they read the small page lists (QA-102).
+  function release(reason, priority) {
+    if (!released) { released = true; window.__mkSearchIndexRelease = String(reason || 'demand'); unbind(); }
+    load(priority);
+  }
+  window.__mkSearchIndexDemand = release;
+  var SEARCH = '.md-search, label[for="__search"], #__search, [data-md-component="search"], [data-md-toggle="search"]';
+  function near(event) { var t = event && event.target; try { return !!(t && t.closest && t.closest(SEARCH)); } catch (_) { return false; } }
+  function onPointer(event) { if (near(event)) release('intent'); }
+  function onKey(event) {
+    if (near(event)) { release('intent'); return; }
+    var t = event && event.target, key = String(event && event.key || '');
+    if (event.ctrlKey || event.metaKey || event.altKey) return;
+    if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName || ''))) return;
+    if (key === '/' || key === 's' || key === 'f' || key === 'S' || key === 'F') release('shortcut');
+  }
+  function onChange(event) { var t = event && event.target; if (t && t.id === '__search' && t.checked) release('intent'); }
+  var EVENTS = [['pointerover', onPointer], ['pointerdown', onPointer], ['touchstart', onPointer], ['focusin', onPointer], ['keydown', onKey], ['change', onChange]];
+  function unbind() { try { EVENTS.forEach(function (pair) { document.removeEventListener(pair[0], pair[1], true); }); } catch (_) {} }
+  // The page's own styles and scripts go first: results cannot be drawn without them.
+  try { var params = new URLSearchParams(location.search); if (params.get('q') || params.get('fq')) release('query', 'low'); } catch (_) {}
+  try { if (!released) EVENTS.forEach(function (pair) { document.addEventListener(pair[0], pair[1], { capture: true, passive: true }); }); } catch (_) {}
+  // Material opens its request for the index and its worker as soon as it boots.
+  // The request is left unsent and the worker is an element that does nothing.
+  var open = XMLHttpRequest.prototype.open, send = XMLHttpRequest.prototype.send;
+  XMLHttpRequest.prototype.open = function (method, input) {
+    try { this.__mkMaterialIndex = new URL(input, document.baseURI).href === INDEX; } catch (_) {}
+    return open.apply(this, arguments);
+  };
+  XMLHttpRequest.prototype.send = function () { if (!this.__mkMaterialIndex) return send.apply(this, arguments); };
+  var NativeWorker = window.Worker;
+  if (!NativeWorker) return;
+  window.Worker = function (url, options) {
+    if (!/\/javascripts\/workers\/search\.[^/]*$/.test(String(url).split(/[?#]/)[0])) return new NativeWorker(url, options);
+    window.Worker = NativeWorker;
+    var idle = document.createElement('i');
+    idle.postMessage = idle.terminate = function () {};
+    return idle;
+  };
+  window.Worker.prototype = NativeWorker.prototype;
+})();
+</script>
+<script>document.documentElement.classList.add("mk-standalone-page");</script>
+<link as="font" crossorigin="anonymous" href="stylesheets/webfonts/inter-latin-wght-normal.woff2" rel="preload" type="font/woff2"/>
+<!-- Default opaque status-bar tint so iOS always has a colour to use before the
+     theme-color sync (ui-guard.js) runs; updated live per active interface theme. -->
+<meta content="#3f51b5" name="theme-color"/>
+<script id="mk-startup-prefs-early-v1">
+(function(){
+  // Material removes q when its header search closes. Preserve the explicit
+  // Learning Path handoff before the deferred Finder scripts read the URL.
+  function preserveLpFindToken(){
+    try{
+      var url=new URL(location.href),params=url.searchParams;
+      if(!/\/find(?:\.html|\/(?:index\.html)?)?$/i.test(url.pathname)||params.get("lp_token"))return;
+      var direct=String(params.get("lp_direct")||params.get("fb_direct")||"").trim().toLowerCase();
+      var src=String(params.get("src")||"").trim().toLowerCase();
+      var q=String(params.get("fq")||params.get("q")||"").trim();
+      if(!q||(direct!=="1"&&direct!=="true"&&src!=="lp_direct"&&src!=="learning_path"))return;
+      params.set("lp_token",q);
+      history.replaceState(history.state,"",url.toString());
+    }catch(_){}
+  }
+  // Material's search.share reads ?q= on load and OPENS the header search with
+  // that text (toggle checked + input focused). On the Finder the query is a
+  // Finder handoff, not a header search: Material opened the overlay (and the
+  // mobile keyboard), the Finder closed it again, and on a slow phone network
+  // the two fought until the header was left half-open and the page blurred.
+  // Move the Finder query to fq before Material's bundle runs; the Finder
+  // scripts read fq (and still accept q from older links).
+  function moveFinderQueryOffMaterialParam(){
+    try{
+      var url=new URL(location.href),params=url.searchParams;
+      if(!/\/find(?:\.html|\/(?:index\.html)?)?$/i.test(url.pathname)||!params.has("q"))return;
+      var q=String(params.get("q")||"").trim();
+      if(q&&!params.get("fq"))params.set("fq",q);
+      params.delete("q");
+      history.replaceState(history.state,"",url.toString());
+    }catch(_){}
+  }
+  preserveLpFindToken();
+  moveFinderQueryOffMaterialParam();
+  document.addEventListener("DOMContentSwitch",function(){preserveLpFindToken();moveFinderQueryOffMaterialParam();},true);
+  var KEY="mk_startup_features_v1";
+  var DEFAULTS={account:true,learningPath:true,mastery:true,aiQuiz:true,sidebarSort:true};
+  function kebab(k){return String(k||"").replace(/[A-Z]/g,function(m){return "-"+m.toLowerCase();});}
+  function prefs(){try{var o=JSON.parse(localStorage.getItem(KEY)||"{}")||{};return Object.assign({},DEFAULTS,o&&typeof o==="object"&&!Array.isArray(o)?o:{});}catch(_){return Object.assign({},DEFAULTS);}}
+  function enabled(k,p){p=p||prefs();if(k==="aiQuiz"&&p.mastery===false)return false;return p[k]!==false;}
+  function clearTheme(r){try{["data-mk-theme-mode","data-mk-interface-theme","data-mk-image-interface-theme","data-mk-img-hdr-clip","data-mk-public-profile-theme","data-mk-public-profile-theme-item","data-mk-header-skin","data-mk-search-box-effect","data-mk-page-effect","data-mk-dropdown-skin","data-mk-page-pattern","data-mk-profile-frame","data-mk-profile-background","data-mk-header-font","data-mk-body-font","data-mk-comment-effect","data-mk-finder-effect","data-mk-finder-builder-panel","data-mk-finder-builder-buttons","data-mk-finder-builder-tokens","data-mk-sidepanel-surface","data-mk-sidepanel-cards","data-mk-sidepanel-links","data-mk-ranking-effect","data-mk-map-effect","data-mk-map-animation", "data-mk-map-style","data-mk-mastery-effect-mastered","data-mk-mastery-effect-clear","data-mk-mastery-button-style","data-mk-mastery-background","data-mk-mastery-border","data-mk-connections-panel","data-mk-connections-sections","data-mk-connections-links","data-mk-nameplate-style","data-mk-reaction-effect","data-mk-reading-progress","data-mk-bookmark-effect","data-mk-quiz-celebration","data-mk-quiz-opener","data-mk-concept-card-skin","data-mk-sidebar-skin","data-mk-notification-skin","data-mk-sound-pack","data-mk-bgm-track"].forEach(function(a){r.removeAttribute(a);});["--mk-image-theme-header-image","--mk-image-theme-bg-image","--mk-image-theme-header-position","--mk-image-theme-bg-position","--mk-image-theme-header-blur","--mk-image-theme-bg-blur","--mk-image-theme-header-overlay","--mk-image-theme-bg-opacity","--mk-image-theme-seam-height","--mk-image-theme-seam-opacity","--mk-image-theme-seam-blur","--mk-image-theme-seam-saturate","--mk-image-theme-menu-bg","--mk-image-theme-menu-hover","--mk-image-theme-menu-border","--mk-image-theme-menu-accent","--mk-image-theme-header-stack-height","--mk-image-theme-header-self-height","--mk-image-theme-tabs-offset","--mk-active-page-bg","--mk-theme-sidebar-bg","--mk-theme-sticky-floor","--mk-theme-sidebar-card-bg","--mk-theme-sidebar-card-bg-hover","--mk-theme-sidebar-border","--mk-image-card-bg","--mk-image-card-bg-hover","--mk-image-card-border","--msb-sidebar-page-bg","--msb-sidebar-page-background","--msb-card-bg","--msb-card-bg-hover","--msb-card-border","--msb-card-border-strong","--md-primary-fg-color","--md-accent-fg-color"].forEach(function(n){r.style.removeProperty(n);});}catch(_){}}
+  function apply(){var p=prefs(),r=document.documentElement;["account","learningPath","mastery","aiQuiz","sidebarSort"].forEach(function(k){var on=enabled(k,p),slug=kebab(k);r.classList.toggle("mk-startup-"+slug+"-off",!on);r.classList.toggle("mk-startup-"+slug+"-on",on);try{r.setAttribute("data-mk-startup-"+slug,on?"on":"off");}catch(_){}});if(!enabled("account",p))clearTheme(r);window.__mkStartupFeatureEnabled=function(k){return enabled(k,prefs());};}
+  apply();
+})();
+</script>
+<script id="mk-unified-first-paint-gate-v12-fast-release">
+(function(){
+  var root=document.documentElement;
+  // The not-found page answers at any address, also at a concept page's: nothing
+  // of a concept page ever arrives there, and it stayed hidden for ten seconds.
+  var lost=!!document.querySelector('meta[name="mk-page-status"]');
+  var id=0,timer=0,hard=0,start=0,lastReason="",forceTopThisBoot=false,userInteracted=false,topTimers=[];
+  var revealFrame=0,revealFallback=0,revealCleanup=0;
+  // Keep native restoration enabled for the history entry when it is first
+  // created, not only after returning to it. BFCache retains this script state.
+  function nativeScrollRestoration(){try{if('scrollRestoration' in history)history.scrollRestoration='auto';}catch(_){}}
+  function freshDocumentNavigation(){try{var p=window.performance,e=p&&p.getEntriesByType&&p.getEntriesByType('navigation')[0];if(e&&e.type)return e.type==='navigate';if(p&&p.navigation)return p.navigation.type===0;}catch(_){}return false;}
+  var scrollResetPath=String(location.pathname||""),preserveScroll=!!location.hash||!freshDocumentNavigation(),scrollPageAway=false;
+  nativeScrollRestoration();
+  function ensureCover(){try{var d=document.getElementById("mk-first-paint-cover");if(!d){d=document.createElement("div");d.id="mk-first-paint-cover";d.setAttribute("aria-hidden","true");(document.body||document.documentElement).appendChild(d);}return d;}catch(_){return null;}}
+  /* The cover is never taken out again: the rules below hide it once the gate
+     is open, and removing a child of <html> or <body> restyles the whole page. */
+  function cancelRevealWork(){clearTimeout(revealFallback);clearTimeout(revealCleanup);revealFallback=revealCleanup=0;try{if(revealFrame&&window.cancelAnimationFrame)window.cancelAnimationFrame(revealFrame);}catch(_){}revealFrame=0;}
+  function now(){return (window.performance&&performance.now)?performance.now():Date.now();}
+  function cancelTopTimers(){try{topTimers.forEach(function(t){clearTimeout(t);});topTimers=[];}catch(_){}}
+  function preserveReadingPosition(){scrollResetPath=String(location.pathname||"");preserveScroll=true;forceTopThisBoot=false;cancelTopTimers();nativeScrollRestoration();}
+  function shouldForceTop(reason){try{var p=String(location.pathname||"");if(p!==scrollResetPath){scrollResetPath=p;preserveScroll=false;userInteracted=false;}if(scrollPageAway||preserveScroll||location.hash)return false;var r=String(reason||"");return r!=="popstate"&&r!=="pageshow";}catch(_){return false;}}
+  function scrollTopValue(){try{var se=document.scrollingElement||document.documentElement;return Math.max(window.pageYOffset||0,document.documentElement.scrollTop||0,document.body?document.body.scrollTop||0:0,se?se.scrollTop||0:0);}catch(_){return window.pageYOffset||0;}}
+  // Writing a scroll offset forces a synchronous style + layout even when the
+  // page is already at the top. Each navigation resets once; later timers
+  // re-assert the top only after a scroll event (restoration, anchor, clamping)
+  // has actually moved the page.
+  var topDirty=true,movedAt=0;function viewMoved(){movedAt=now();}
+  try{window.addEventListener("scroll",function(){topDirty=true;viewMoved();},{passive:true});window.addEventListener("resize",viewMoved,{passive:true});if(window.visualViewport)["resize","scroll"].forEach(function(e){window.visualViewport.addEventListener(e,viewMoved,{passive:true});});}catch(_){}
+  function forceTopNow(){if(!forceTopThisBoot||userInteracted||scrollPageAway||preserveScroll||location.hash||scrollResetPath!==String(location.pathname||""))return;if(!topDirty)return;try{var se=document.scrollingElement||document.documentElement;if(se)se.scrollTop=0;document.documentElement.scrollTop=0;if(document.body)document.body.scrollTop=0;window.scrollTo(0,0);topDirty=false;}catch(_){}}
+  function armTopFix(){cancelTopTimers();if(!forceTopThisBoot)return;var n=id;[0,8,16,32,64,120,220].forEach(function(ms){topTimers.push(setTimeout(function(){if(n===id)forceTopNow();},ms));});}
+  // The page opens at rest: at the top, and 30 ms after the last time a browser
+  // restored a position or moved its bars. It says so itself, in an event. Three
+  // equal looks 16 ms apart, as before, held back every page by two of them.
+  function viewportStable(ms){try{if(!forceTopThisBoot)return true;forceTopNow();if(scrollTopValue()>1&&ms<360)return false;return !movedAt||ms>180||now()-movedAt>30;}catch(_){return true;}}
+  function cleanPath(){try{return location.pathname.replace(/^\/+/,"").replace(/\/index\.html$/i,"/").replace(/\/+$/,"");}catch(_){return "";}}
+  function isFind(){try{var p=cleanPath().toLowerCase();return p==="find"||p==="find.html"||p.endsWith("/find")||p.endsWith("/find.html")||p.endsWith("/find/index.html");}catch(_){return false;}}
+  function isRankingsRoute(){try{var p=cleanPath().toLowerCase();return p==="trending"||p==="trending.html"||p.endsWith("/trending")||p.endsWith("/trending.html");}catch(_){return false;}}
+  // Route classes let route CSS apply from the first paint; the route scripts
+  // add their body classes about a second later.
+  function markKind(){try{root.classList.toggle("mk-find-page",isFind());root.classList.toggle("mk-rankings-page",isRankingsRoute());}catch(_){} }
+  function concept(){try{return !lost&&/(?:^|\/)Year-\d+\/[^/]+\/(?!index\.html$)[^/]+\.html$/i.test(String(location.pathname||""));}catch(_){return false;}}
+  // Read the mounted shell as well as listening for its event: navigation may
+  // finish before this gate starts, or remain mounted across history restores.
+  function tabsReady(){try{if(!document.querySelector(".md-tabs__list"))return true;var nav=document.getElementById("mk-random-tabs-shadow");return !!(nav&&nav.getAttribute("data-mk-nav-ready")==="1");}catch(_){return false;}}
+  // The hard reveal can fire before random-tabs.js has built the site tabs; the
+  // native Material tabs (with internal pages) then flashed for up to a few
+  // seconds (QA-011). Keep them invisible, height intact, until the custom
+  // tabs are ready or 3 s pass.
+  function holdNativeTabs(){try{if(tabsReady())return;root.classList.add("mk-native-tabs-wait");var done=function(){root.classList.remove("mk-native-tabs-wait");window.removeEventListener("mk:random-tabs-ready",done);};window.addEventListener("mk:random-tabs-ready",done);setTimeout(done,3000);}catch(_){}}
+  function shellReady(){try{return !!document.querySelector(".md-container,.md-main,.md-content");}catch(_){return false;}}
+  function isDesktopSidebar(){try{return !!(window.matchMedia&&window.matchMedia("(min-width: 960px)").matches);}catch(_){return false;}}
+  function shouldGateDesktopSidebar(ms){try{if(!concept())return false;if(!window.matchMedia||!window.matchMedia("(min-width: 76.1876em)").matches)return false;var s=document.querySelector(".md-sidebar--primary");if(s)return true;return ms<720;}catch(_){return false;}}
+  function motionReady(ms){try{var h=document.querySelector(".md-header");if(!h)return true;var w=document.getElementById("mk-site-motion-toggle");return !!(w&&w.classList.contains("is-ready"))||ms>220;}catch(_){return true;}}
+  function startupOn(k){try{return !window.__mkStartupFeatureEnabled||window.__mkStartupFeatureEnabled(k)!==false;}catch(_){return true;}}
+  function sidebarReady(ms){try{if(!shouldGateDesktopSidebar(ms)||!startupOn("sidebarSort"))return true;return root.classList.contains("mk-sidebar-sort-ready")&&root.classList.contains("mk-sidebar-sort-centered");}catch(_){return false;}}
+  function masteryReady(c,ms){if(!c||!startupOn("mastery"))return true;try{var a=document.querySelector("article.md-content__inner"),p=a&&a.getAttribute("data-mw-first-paint-rel"),w=document.getElementById("mw-mastery"),t=document.getElementById("mw-practice-tools"),q=t&&t.getAttribute("data-mw-practice-rel");return !!((t&&t.getAttribute("data-mw-practice-shell")==="1"&&q&&cleanPath().endsWith(q)&&t.querySelector("summary")&&t.querySelector('[data-mw-practice-action="settings"]'))||(w&&(w.dataset.mwShell!=="1"||w.dataset.mwReadinessReady==="1"))||(p&&a.getAttribute("data-mw-first-paint-state")==="collapsed"&&cleanPath().endsWith(p.replace(/\/+$/, "")))||window.__mkMasteryWidgetReadyRel===location.pathname);}catch(_){return false;}}
+  // Phones: the Concept connections dock is a fixed bar that slides in when
+  // its (deferred) bundle is ready; the page no longer stays blank for it
+  // (Rock 2026-11-29). The desktop rail sits beside the text, so it still gates.
+  function lpReady(c,ms){if(!c||!startupOn("learningPath")||!isDesktopSidebar())return true;try{var p=document.getElementById("lp-side-panel");return !!(p&&(p.dataset.lpFirstPaintContent==="1"||p.dataset.lpEarlyShell!=="1"))||window.__mkLearningPathReadyRel===location.pathname;}catch(_){return false;}}
+  function visibleToolsReady(){try{var explain=document.getElementById("wiki-explain-root");return !!(explain&&(!concept()||window.__mkTitleFitReadyRel===location.pathname));}catch(_){return false;}}
+  // The Finder as written is complete: search box and course list. A saved query
+  // of several parts opens the advanced form (class from find.md) and waits for
+  // it. A search that came with the reader (address, header search, course link)
+  // waits a moment for its results, and longer for search-results.js, which puts
+  // the waiting result card in the place of the form.
+  var findSearch=false;
+  function findArrives(){return isFind()&&/[?&](?:fq|q|query|lp_token)=[^&]/.test(String(location.search||""));}
+  function findReady(ms){if(ms>1200||!isFind())return true;try{if(!findSearch)return ms>430||!root.classList.contains("mk-find-draft")||!!window.__fbReadyV1;if(ms>430)return !!window.__findSearchV2;var r=document.getElementById("search-results"),c=r&&!r.hidden&&r.firstElementChild;return !!(c&&!c.classList.contains("sr-loading")&&!c.classList.contains("sr-waiting"));}catch(_){return ms>430;}}
+  function isHeaderSearchActive(){try{var ae=document.activeElement,t=document.querySelector('input.md-toggle[data-md-toggle="search"], input#__search, #__search'),s=document.querySelector('.md-header .md-search'),b=document.body;return !!((t&&t.checked)||(ae&&ae.closest&&ae.closest('.md-header .md-search'))||(s&&s.classList&&s.classList.contains('md-search--active'))||(s&&s.getAttribute&&s.getAttribute('data-mk-search-force-active')==='1')||root.classList.contains('md-search--active')||root.classList.contains('mk-hsf-open')||(b&&b.classList&&b.classList.contains('md-search--active')));}catch(_){return false;}}
+  function clearFindFx(){try{var r=document.getElementById("search-results");if(r)r.classList.remove("fb-preblur");var fb=document.getElementById("find-builder");if(fb)fb.classList.remove("fb-dream-active","fb-undo-bump","fb-redo-bump");document.querySelectorAll("#search-results .csr-cols,#search-results .csr-list,#search-results .csr-foot,#find-builder .fb-board,#find-builder .fb-hint").forEach(function(el){el.style.filter="";el.style.opacity="";el.style.transform="";el.classList.remove("fb-hint--pending","fb-hint--reveal");});}catch(_){} }
+  function clearFindSearchResidue(){if(!isFind())return;clearFindFx();var active=isHeaderSearchActive();root.classList.toggle("mk-header-search-open",!!active);if(active)return;try{var toggle=document.querySelector('input.md-toggle[data-md-toggle="search"], input#__search, #__search');if(toggle)toggle.checked=false;document.querySelectorAll('.md-header .md-search.md-search--active').forEach(function(el){el.classList.remove('md-search--active');});root.classList.remove('md-search--active');if(document.body)document.body.classList.remove('md-search--active');document.querySelectorAll('.md-header .md-search__output,.md-header .md-search__overlay,.md-header .mk-search-history,.md-header .mk-search-suggest').forEach(function(el){try{el.style.display='none';el.style.pointerEvents='none';el.style.opacity='0';el.setAttribute('aria-hidden','true');}catch(_){}});var bd=document.getElementById('mk-mobile-search-backdrop');if(bd){bd.dataset.mkFindHidden='1';bd.style.display='none';bd.style.opacity='0';bd.style.backdropFilter='none';bd.style.webkitBackdropFilter='none';}}catch(_){} }
+  // rk-ready: this gate hides the page, so preload-guard.js has nothing to do.
+  // Its own classes would restyle the whole page three more times.
+  function blank(reason){markKind();ensureCover();lastReason=reason||"";forceTopThisBoot=shouldForceTop(lastReason);movedAt=0;clearFindSearchResidue();topDirty=true;forceTopNow();armTopFix();root.classList.remove("mk-app-ready","mk-tabs-ready","mk-sidebar-sort-centered");root.classList.add("rk-ready","mk-app-booting","mk-nav-pending","mk-startup-no-motion","mk-tabs-boot","mk-sidebar-sort-boot","mk-scroll-stabilizing");if(reason==="find"||isFind())root.classList.add("mk-find-booting","mk-find-entering");}
+  // html.mk-startup-no-motion (site-motion.css): nothing moves while a page
+  // starts and in its first moments; the class goes in a quiet moment later.
+  // Taken off together with the boot classes it styled a thousand elements in
+  // the very frame the reader waits for. At the reveal, transitions that it
+  // started itself (hidden -> visible) are finished before the frame is drawn,
+  // and CSS animations that ran unseen until now begin again.
+  function settleMotion(){if(!document.getAnimations)return;document.getAnimations().forEach(function(a){try{var e=a.effect;if("transitionProperty" in a)a.finish();else if("animationName" in a&&e.target!==root&&e.getComputedTiming().iterations!==Infinity)a.currentTime=0;}catch(_){}});}
+  function allowMotion(n){var go=function(){if(n===id)root.classList.remove("mk-startup-no-motion");};if(window.requestIdleCallback)window.requestIdleCallback(go,{timeout:500});else setTimeout(go,60);}
+  // Whatever still changes sizes (title fit, marks on wide formulas) does it now,
+  // unseen: mk:first-paint-settle. Nothing should move once the page is shown.
+  function revealCommit(n){if(n!==id||reveal.completed===n)return;reveal.completed=n;reveal.queued=0;cancelRevealWork();clearTimeout(timer);clearTimeout(hard);clearFindSearchResidue();forceTopNow();markKind();try{window.dispatchEvent(new Event("mk:first-paint-settle"));}catch(_){}root.classList.add("mk-app-ready","mk-tabs-ready");holdNativeTabs();root.classList.remove("mk-app-booting","mk-nav-pending","mk-tabs-boot","mk-sidebar-sort-boot","mk-find-booting","mk-find-entering","mk-scroll-stabilizing");settleMotion();forceTopNow();[0,60].forEach(function(ms){topTimers.push(setTimeout(function(){if(n===id)forceTopNow();},ms));});revealCleanup=setTimeout(function(){if(n===id){revealCleanup=0;cancelTopTimers();allowMotion(n);}},90);}
+  /* Each navigation commits once. Late component readiness signals and the
+     competing timer must not restart document-wide animation suppression after
+     cleanup. A HIDDEN tab never paints, so requestAnimationFrame
+     never fires in it and the reveal never ran: #mk-first-paint-cover is an
+     opaque full-screen layer at z-index 2147483647, so a page opened in a
+     background tab stayed blank until it was focused - and then had to reveal
+     AND run the whole deferred script burst at once. Commit straight away when
+     there is no paint to wait for, and keep a timer fallback for tabs that are
+     visible but rAF-throttled. The sidebar, last to be ready on a desktop, says
+     so from inside a frame: then the page is shown in that same frame. */
+  function reveal(n,inFrame){if(n!==id||reveal.completed===n)return;clearTimeout(timer);clearTimeout(hard);if(document.hidden||inFrame===true){revealCommit(n);return;}if(reveal.queued===n)return;reveal.queued=n;clearFindSearchResidue();forceTopNow();revealFrame=requestAnimationFrame(function(){if(n!==id||reveal.completed===n)return;revealFrame=0;revealCommit(n);});revealFallback=setTimeout(function(){if(n!==id)return;revealFallback=0;revealCommit(n);},400);}
+  // Everything the page waits for except the sidebar, which asks this to know
+  // that nothing else is still being built (scheduleFinalCentering in sidebar.js).
+  // The phone interface: its two bars stand before the page is shown.
+  function phoneReady(ms){return ms>1200||!root.classList.contains("mk-phone")||!!document.getElementById("ph-bar");}
+  function restReady(c,ms){return shellReady()&&phoneReady(ms)&&tabsReady()&&masteryReady(c,ms)&&lpReady(c,ms)&&motionReady(ms)&&findReady(ms)&&visibleToolsReady();}
+  function probe(n,inFrame){if(n!==id||reveal.completed===n||reveal.queued===n)return;markKind();clearFindSearchResidue();var ms=now()-start,c=concept();if(ms>=18&&sidebarReady(ms)&&restReady(c,ms)&&viewportStable(ms))return reveal(n,inFrame);clearTimeout(timer);timer=setTimeout(function(){probe(n);},16);}
+  function currentDocKey(){try{return location.pathname+location.search;}catch(_){return "";}}var docKey=currentDocKey();
+  // Results that arrive on a Finder the reader already sees, or an address that
+  // is tidied up there, must not blank it again; and a Finder that still waits
+  // for the results it was opened with goes on waiting, not from the start.
+  function findAgain(reason,moved){if(moved||(!findSearch&&reveal.completed!==id))boot(reason);else probe(id);}
+  function boot(reason){markKind();if(reason==="initial"||reason==="switch")findSearch=findArrives();else if(reveal.completed===id)findSearch=false;id++;start=now();clearTimeout(timer);clearTimeout(hard);cancelRevealWork();reveal.queued=reveal.completed=0;blank(reason);var n=id;timer=setTimeout(function(){probe(n);},0);hard=setTimeout(function(){hardRevealWhenSafe(n);},10000);}
+  function hardRevealWhenSafe(n){if(n!==id||reveal.completed===n||reveal.queued===n)return;var ms=now()-start;if(shouldGateDesktopSidebar(ms)&&!sidebarReady(ms)&&ms<1200){clearTimeout(hard);hard=setTimeout(function(){hardRevealWhenSafe(n);},50);return;}reveal(n);}
+  function releaseForInteraction(e){try{if(e&&e.isTrusted===false)return;userInteracted=true;preserveReadingPosition();if(root.classList.contains("mk-app-booting")&&(!visibleToolsReady()||!lpReady(concept(),0)||!masteryReady(concept(),0)))return;if(root.classList.contains("mk-app-booting"))reveal(id);}catch(_){}}
+  // Only header-search navigation needs a new page-paint gate. In-page forms
+  // (Finder tokens, course filters, preparation notes, account settings) keep
+  // their own loading states and must remain visible while handling submit.
+  function searchTarget(t){try{if(t&&t.closest&&t.closest(".mk-page-comments, .mk-comment-form, .mk-comment-composer"))return false;return !!(t&&t.closest&&t.closest(".md-header .md-search, .md-search, label[for='__search'], input#__search, input[data-md-component='search-query']"));}catch(_){return false;}}
+  document.addEventListener("submit",function(e){if(searchTarget(e&&e.target))boot("find");},true);
+  document.addEventListener("keydown",function(e){var t=e&&e.target;if(e&&e.key==="Enter"&&!e.isComposing&&e.keyCode!==229&&searchTarget(t)&&t.matches&&t.matches('input.md-search__input, input[data-md-component="search-query"]'))boot("find");},true);
+  window.addEventListener("find:autofill",function(){findAgain("find");},true);
+  try{["pushState","replaceState"].forEach(function(k){var orig=history[k];if(!orig||orig.__mkGateWrappedV8)return;var wrapped=function(){var was=location.pathname,ret=orig.apply(this,arguments),moved=location.pathname!==was;docKey=currentDocKey();setTimeout(function(){markKind();if(isFind())findAgain("history-find",moved);else probe(id);},0);return ret;};wrapped.__mkGateWrappedV8=true;history[k]=wrapped;});}catch(_){}
+  window.__mkUnifiedFirstPaintStart=boot;window.__mkUnifiedFirstPaintBlank=function(reason){boot(reason||"manual")};window.__mkUnifiedFirstPaintProbe=function(){probe(id)};window.__mkFirstPaintWaitsForSidebar=function(){return root.classList.contains("mk-app-booting")&&restReady(concept(),now()-start);};window.__mkClearFindSearchResidue=clearFindSearchResidue;
+  ["wheel","touchstart","pointerdown"].forEach(function(e){window.addEventListener(e,releaseForInteraction,{passive:true,capture:true});});window.addEventListener("keydown",function(e){if(e&&/^(ArrowDown|ArrowUp|PageDown|PageUp|Home|End| )$/.test(String(e.key||"")))releaseForInteraction(e);},true);
+  ["mk:random-tabs-ready","mk:sidebar-sort-done","mk:sidebar-sort-rendered","mk:sidebar-sort-centered","mk:mastery-widget-ready","mk:learning-path-ready","mk:site-motion-change","mk:motionchange","fb:ready"].forEach(function(e){window.addEventListener(e,function(ev){probe(id,!!(ev&&ev.detail&&ev.detail.inFrame===true));},true);});
+  window.addEventListener("pagehide",function(){scrollPageAway=true;preserveReadingPosition();},{passive:true});
+  window.addEventListener("hashchange",preserveReadingPosition,{passive:true});
+  boot("initial");document.addEventListener("DOMContentLoaded",function(){probe(id);},{once:true});document.addEventListener("DOMContentSwitch",function(){boot("switch");});window.addEventListener("pageshow",function(e){scrollPageAway=false;if(e&&e.persisted){preserveReadingPosition();boot("pageshow");}else probe(id);},{passive:true});window.addEventListener("popstate",function(){preserveReadingPosition();var k=currentDocKey();if(k===docKey)return;docKey=k;boot("popstate");},{passive:true});document.addEventListener("click",function(e){try{var a=e&&e.target&&e.target.closest&&e.target.closest("a.md-skip[href^='#']");if(!a||e.defaultPrevented)return;var id=decodeURIComponent(String(a.getAttribute("href")||"").slice(1));var t=(id&&document.getElementById(id))||document.querySelector("article.md-content__inner, .md-content, main");if(!t)return;e.preventDefault();if(!t.hasAttribute("tabindex"))t.setAttribute("tabindex","-1");try{t.focus({preventScroll:true});}catch(_){t.focus();}try{t.scrollIntoView({block:"start"});}catch(_){}}catch(_){}},true);[0,60,160,340,700,1200,1800].forEach(function(ms){setTimeout(clearFindSearchResidue,ms);});
+})();
+</script>
+<style id="mk-unified-first-paint-css-v12-fast-release">
+html.mk-app-booting,html.mk-app-booting body{background:var(--md-default-bg-color,#fff)!important;overflow-anchor:none!important;scroll-behavior:auto!important;overscroll-behavior:none!important}
+html.mk-app-booting::before,html.mk-app-booting body::before,#mk-first-paint-cover{content:"";position:fixed!important;top:calc(-1 * env(safe-area-inset-top,0px) - 120px)!important;left:calc(-1 * env(safe-area-inset-left,0px) - 120px)!important;right:calc(-1 * env(safe-area-inset-right,0px) - 120px)!important;bottom:calc(-1 * env(safe-area-inset-bottom,0px) - 80vh)!important;min-height:calc(100dvh + 80vh + env(safe-area-inset-bottom,0px) + 240px)!important;z-index:2147483647!important;background:var(--md-default-bg-color,#fff)!important;pointer-events:none!important;display:block!important;visibility:visible!important;opacity:1!important;transform:translateZ(0)!important;contain:paint!important}
+html.mk-app-booting:is([data-mk-boot-scheme="slate"],[data-mk-color-scheme="slate"]),html.mk-app-booting:is([data-mk-boot-scheme="slate"],[data-mk-color-scheme="slate"])::before{background:#1e2129!important}
+html.mk-app-booting :is(#wiki-explain-root,#wiki-guide-root){visibility:hidden!important}
+html.mk-app-booting .md-header,html.mk-app-booting .md-tabs{visibility:hidden!important;opacity:0!important}
+html.mk-native-tabs-wait .md-tabs__list{visibility:hidden!important}
+html.mk-app-booting .md-container,html.mk-app-booting .md-main,html.mk-app-booting .md-content,html.mk-app-booting .md-sidebar,html.mk-app-booting .md-footer,html.mk-app-booting .md-dialog,html.mk-app-booting .md-search{visibility:hidden!important;opacity:0!important;transition:none!important;animation:none!important;overflow-anchor:none!important}
+html.mk-app-ready #mk-first-paint-cover,html:not(.mk-app-booting) #mk-first-paint-cover{display:none!important;opacity:0!important;visibility:hidden!important}
+#find-builder.fb-dream-active .fb-board,#search-results.fb-preblur,#search-results.fb-preblur .csr-cols,#search-results.fb-preblur .csr-list,#search-results.fb-preblur .csr-foot,html.mk-find-page #find-builder .fb-board,html.mk-find-page #search-results .csr-cols,html.mk-find-page #search-results .csr-list,html.mk-find-page #search-results .csr-foot,html.mk-find-page .fb-hint--pending{filter:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+/* QA-030: the Finder drops both sidebars (body.trending-page, extra.css) once find-builder.js runs; apply it from the first frame so content does not jump from the nav column to the left edge. */
+html.mk-find-page .md-sidebar--primary,html.mk-find-page .md-sidebar--secondary{display:none!important}html.mk-find-page .md-content{grid-column:1/-1!important}
+html.mk-find-page:not(.mk-header-search-open) #mk-mobile-search-backdrop{display:none!important;opacity:0!important;visibility:hidden!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:transparent!important;pointer-events:none!important}
+html.mk-find-page:not(.mk-header-search-open):not(.md-search--active):not(.mk-hsf-open) .md-header .md-search__overlay,html.mk-find-page:not(.mk-header-search-open):not(.md-search--active):not(.mk-hsf-open) .md-header .md-search__output,html.mk-find-page:not(.mk-header-search-open):not(.md-search--active):not(.mk-hsf-open) .md-header .mk-search-history,html.mk-find-page:not(.mk-header-search-open):not(.md-search--active):not(.mk-hsf-open) .md-header .mk-search-suggest{display:none!important;opacity:0!important;visibility:hidden!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;pointer-events:none!important}
+html.rk-preload .md-header,html.rk-loading .md-header,html:not(.rk-ready) .md-header,html.rk-preload .md-tabs,html.rk-loading .md-tabs,html:not(.rk-ready) .md-tabs,html.rk-preload .md-container,html.rk-loading .md-container,html:not(.rk-ready) .md-container,html.rk-preload .md-main,html.rk-loading .md-main,html.rk-preload .md-content,html.rk-loading .md-content{opacity:1!important;visibility:visible!important;pointer-events:auto!important;animation:none!important;transition:none!important}
+.md-tabs__list{justify-content:flex-start}.md-tabs__list>.md-tabs__item.random-right-start{margin-left:auto}.md-tab-dropdown-panel{position:fixed;z-index:9999;display:none}.md-tab-dropdown-panel.open{display:block}.md-tabs__link.md-tab-dropdown,.md-tabs__link-btn.md-tab-dropdown-btn{display:inline-flex;align-items:center}.md-tabs__link-btn.md-tab-dropdown-btn{border:0;background:transparent;color:inherit;font:inherit;cursor:pointer;padding:0}.md-tab-dropdown-btn .rd-icon{display:inline-flex;align-items:center;justify-content:center;color:currentColor}
+html body article.md-content__inner h1 .arithmatex-inline,html body article.md-content__inner h1 .arithmatex-prerendered,html body article.md-content__inner h1 mjx-container,html body article.md-content__inner h1 .MathJax,html body article.md-content__inner h1 .katex{margin-left:0!important;margin-right:0!important}
+html body article.md-content__inner h1 .katex:not(:first-child),html body article.md-content__inner h1 mjx-container:not(:first-child),html body article.md-content__inner h1 .MathJax:not(:first-child){margin-left:0!important}
+</style>
+<script id="mk-ios-drawer-vv-gap-v1">
+(function(){
+  var frame=0;
+  var drawer=null;
+  var overlay=null;
+  var lastGap=-1;
+
+  function findDrawer(){
+    try{
+      if(drawer&&drawer.isConnected)return drawer;
+      var next=document.querySelector('input.md-toggle[data-md-toggle="drawer"], input#__drawer, #__drawer');
+      if(next===drawer)return drawer;
+      if(drawer)drawer.removeEventListener('change',onDrawerChange);
+      drawer=next||null;
+      if(drawer)drawer.addEventListener('change',onDrawerChange,{passive:true});
+      return drawer;
+    }catch(_){return null;}
+  }
+
+  function drawerOpen(){
+    var input=findDrawer();
+    return !!(input&&input.checked);
+  }
+
+  function findOverlay(){
+    try{
+      if(overlay&&overlay.isConnected)return overlay;
+      var next=document.querySelector('.md-overlay');
+      if(next!==overlay){overlay=next||null;lastGap=-1;}
+      return overlay;
+    }catch(_){return null;}
+  }
+
+  function syncNow(){
+    frame=0;
+    if(!drawerOpen())return;
+    try{
+      var vv = window.visualViewport;
+      var gap = 0;
+      if (vv) {
+        gap = Math.max(0, Math.round((window.innerHeight || 0) - (vv.height || 0) - (vv.offsetTop || 0)));
+      }
+      var target=findOverlay();
+      if(!target||gap===lastGap)return;
+      lastGap=gap;
+      target.style.setProperty('--mk-ios-vv-bottom-gap',gap+'px');
+    }catch(_){}
+  }
+
+  function schedule(){
+    if(!drawerOpen()||frame)return;
+    frame=window.requestAnimationFrame(syncNow);
+  }
+
+  // In a frame, before anything is painted: read at once, this laid the page out in the middle of the tap.
+  function onDrawerChange(){
+    schedule();
+  }
+
+  function refresh(){
+    findDrawer();
+    findOverlay();
+    schedule();
+  }
+
+  refresh();
+  window.addEventListener('resize', schedule, {passive:true});
+  window.addEventListener('orientationchange', schedule, {passive:true});
+  window.addEventListener('pageshow', refresh, {passive:true});
+  document.addEventListener('DOMContentLoaded', refresh, {once:true});
+  document.addEventListener('DOMContentSwitch', refresh);
+  try{
+    if (window.visualViewport) {
+      window.visualViewport.addEventListener('resize', schedule, {passive:true});
+      window.visualViewport.addEventListener('scroll', schedule, {passive:true});
+    }
+  }catch(_){}
+})();
+</script>
+<style id="mk-ios-drawer-overlay-clip-v1">
+@media (max-width: 76.1875em), (pointer: coarse) {
+  /* iOS Safari drawer fix, conservative version.
+     Do not change the drawer itself. Keep the overlay as the outside-tap
+     closer, but stop it before Safari's dynamic bottom toolbar area.
+     The overlay stands behind its checkbox in the same parent. Asking <html>
+     for the checkbox (`:has()`) made the browser look through the whole page
+     again after every element added to it. */
+  input#__drawer:checked ~ .md-overlay {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: var(--mk-ios-vv-bottom-gap, 0px) !important;
+    height: auto !important;
+    min-height: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    box-shadow: none !important;
+    filter: none !important;
+  }
+
+  input#__drawer:checked ~ .md-overlay::before,
+  input#__drawer:checked ~ .md-overlay::after {
+    content: none !important;
+    display: none !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    box-shadow: none !important;
+    filter: none !important;
+  }
+}
+</style>
+<script>window.MkThemeFirstPaint&&MkThemeFirstPaint.account&&MkThemeFirstPaint.account()</script>
+<script data-css="stylesheets/phone-ui.css?h=9130bd044609" data-js="javascripts/phone-ui.js?h=42343ebebecf" id="mk-phone-gate">
+if(document.documentElement.classList.contains("mk-phone"))document.write('<link rel="stylesheet" href="'+document.currentScript.getAttribute("data-css")+'"><script defer onerror="document.documentElement.classList.remove(&quot;mk-phone&quot;)" src="'+document.currentScript.getAttribute("data-js")+'"><\/script>');
+</script>
+</head>
+<body data-md-color-accent="teal" data-md-color-primary="indigo" data-md-color-scheme="default" dir="ltr">
+<input autocomplete="off" class="md-toggle" data-md-toggle="drawer" id="__drawer" type="checkbox"/>
+<input autocomplete="off" class="md-toggle" data-md-toggle="search" id="__search" type="checkbox"/>
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a class="md-skip" href="#about-this-wiki">
+          Skip to content
+        </a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+<nav aria-label="Header" class="md-header__inner md-grid">
+<a aria-label="BSc EOR Wiki" class="md-header__button md-logo" data-md-component="logo" href="index.html" title="BSc EOR Wiki">
+<img alt="logo" src="assets/logo-navbar.svg"/>
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+            BSc EOR Wiki
+          </span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+            
+              Detailed feature reference
+            
+          </span>
+</div>
+</div>
+</div>
+<form class="md-header__option" data-md-component="palette">
+<input aria-label="Switch to dark mode" class="md-option" data-md-color-accent="teal" data-md-color-media="" data-md-color-primary="indigo" data-md-color-scheme="default" id="__palette_0" name="__palette" type="radio"/>
+<label class="md-header__button md-icon" for="__palette_1" hidden="" title="Switch to dark mode">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"></path></svg>
+</label>
+<input aria-label="Switch to custom theme" class="md-option" data-md-color-accent="teal" data-md-color-media="" data-md-color-primary="indigo" data-md-color-scheme="slate" id="__palette_1" name="__palette" type="radio"/>
+<label class="md-header__button md-icon" for="__palette_2" hidden="" title="Switch to custom theme">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.5 12a1.5 1.5 0 0 1-1.5-1.5A1.5 1.5 0 0 1 17.5 9a1.5 1.5 0 0 1 1.5 1.5 1.5 1.5 0 0 1-1.5 1.5m-3-4A1.5 1.5 0 0 1 13 6.5 1.5 1.5 0 0 1 14.5 5 1.5 1.5 0 0 1 16 6.5 1.5 1.5 0 0 1 14.5 8m-5 0A1.5 1.5 0 0 1 8 6.5 1.5 1.5 0 0 1 9.5 5 1.5 1.5 0 0 1 11 6.5 1.5 1.5 0 0 1 9.5 8m-3 4A1.5 1.5 0 0 1 5 10.5 1.5 1.5 0 0 1 6.5 9 1.5 1.5 0 0 1 8 10.5 1.5 1.5 0 0 1 6.5 12M12 3a9 9 0 0 0-9 9 9 9 0 0 0 9 9 1.5 1.5 0 0 0 1.5-1.5c0-.39-.15-.74-.39-1-.23-.27-.38-.62-.38-1a1.5 1.5 0 0 1 1.5-1.5H16a5 5 0 0 0 5-5c0-4.42-4.03-8-9-8"></path></svg>
+</label>
+<input aria-label="Switch to light mode" class="md-option" data-md-color-accent="teal" data-md-color-media="" data-md-color-primary="indigo" data-md-color-scheme="custom" id="__palette_2" name="__palette" type="radio"/>
+<label class="md-header__button md-icon" for="__palette_0" hidden="" title="Switch to light mode">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"></path></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog" aria-label="Search the wiki">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input aria-label="Search" autocapitalize="off" autocomplete="off" autocorrect="off" class="md-search__input" data-md-component="search-query" name="query" placeholder="Search" required="" spellcheck="false" type="text"/>
+<label class="md-search__icon md-icon" for="__search">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+</label>
+<nav aria-label="Search" class="md-search__options">
+<a aria-label="Share" class="md-search__icon md-icon" data-clipboard="" data-clipboard-text="" data-md-component="search-share" href="javascript:void(0)" tabindex="-1" title="Share">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"></path></svg>
+</a>
+<button aria-label="Clear" class="md-search__icon md-icon" tabindex="-1" title="Clear" type="reset">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" data-md-scrollfix="" tabindex="0">
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+            Initializing search
+          </div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+<nav aria-label="Site sections" class="md-tabs" data-md-component="tabs">
+<div class="md-grid">
+<ul class="md-tabs__list">
+<li class="md-tabs__item">
+<a class="md-tabs__link" href="index.html">
+        
+  
+  
+    
+  
+  BSc EOR Wiki
+
+      </a>
+</li>
+<li class="md-tabs__item md-tabs__item--active">
+<a class="md-tabs__link" href="about-reference.html">
+        
+  
+  
+    
+  
+  Detailed feature reference
+
+      </a>
+</li>
+<li class="md-tabs__item">
+<a class="md-tabs__link" href="bgm-credits.html">
+        
+  
+  
+    
+  
+  Background music credits
+
+      </a>
+</li>
+<li class="md-tabs__item">
+<a class="md-tabs__link" href="find.html">
+        
+  
+  
+    
+  
+  Concept Finder
+
+      </a>
+</li>
+<li class="md-tabs__item">
+<a class="md-tabs__link" href="trending.html">
+        
+  
+  
+    
+  
+  Rankings
+
+      </a>
+</li>
+<li class="md-tabs__item">
+<a class="md-tabs__link" href="Year-1/index.html">
+          
+  
+  
+    
+  
+  Year 1
+
+        </a>
+</li>
+<li class="md-tabs__item">
+<a class="md-tabs__link" href="Year-2/index.html">
+          
+  
+  
+    
+  
+  Year 2
+
+        </a>
+</li>
+<li class="md-tabs__item">
+<a class="md-tabs__link" href="Year-3/index.html">
+          
+  
+  
+    
+  
+  Year 3
+
+        </a>
+</li>
+<li class="md-tabs__item">
+<a class="md-tabs__link" href="practice/math-i-calculus/index.html">
+          
+  
+  
+    
+  
+  Exam practice
+
+        </a>
+</li>
+<li class="md-tabs__item">
+<a class="md-tabs__link" href="random.html">
+        
+  
+  
+    
+  
+  Random
+
+      </a>
+</li>
+</ul>
+</div>
+</nav>
+</header>
+<script>window.MkCompleteThemeCss&&MkCompleteThemeCss.header()</script>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden="">
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav aria-label="Courses and concepts" class="md-nav md-nav--primary md-nav--lifted" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a aria-label="BSc EOR Wiki" class="md-nav__button md-logo" data-md-component="logo" href="index.html" title="BSc EOR Wiki">
+<img alt="logo" src="assets/logo-navbar.svg"/>
+</a>
+    BSc EOR Wiki
+  </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="index.html">
+<span class="md-ellipsis">
+    
+  
+    BSc EOR Wiki
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" id="__toc" type="checkbox"/>
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+    
+  
+    Detailed feature reference
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a class="md-nav__link md-nav__link--active" href="about-reference.html">
+<span class="md-ellipsis">
+    
+  
+    Detailed feature reference
+  
+
+    
+  </span>
+</a>
+<nav aria-label="Table of contents" class="md-nav md-nav--secondary">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#what-is-here">
+<span class="md-ellipsis">
+      
+        Start with the task in front of you.
+      
+    </span>
+</a>
+<nav aria-label="Start with the task in front of you." class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#find-your-place-in-the-course">
+<span class="md-ellipsis">
+      
+        Find your place in the course.
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#turn-a-gap-into-a-next-step">
+<span class="md-ellipsis">
+      
+        Turn a gap into a next step.
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#prepare-the-foundations">
+<span class="md-ellipsis">
+      
+        Prepare the foundations.
+      
+    </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#on-your-phone">
+<span class="md-ellipsis">
+      
+        On your phone
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#search-and-concepts">
+<span class="md-ellipsis">
+      
+        Search broadly. Then narrow the question.
+      
+    </span>
+</a>
+<nav aria-label="Search broadly. Then narrow the question." class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#top-search">
+<span class="md-ellipsis">
+      
+        A title, a course or a teaching unit
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#search-in-course">
+<span class="md-ellipsis">
+      
+        Keep the search inside your course
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#concept-finder">
+<span class="md-ellipsis">
+      
+        Build a focused pool in Finder
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#study-sets">
+<span class="md-ellipsis">
+      
+        Keep a set for the next tutorial.
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#worked-exam-problems">
+<span class="md-ellipsis">
+      
+        Practise with worked exam problems
+      
+    </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#course-diagnostics">
+<span class="md-ellipsis">
+      
+        Notice what needs another attempt.
+      
+    </span>
+</a>
+<nav aria-label="Notice what needs another attempt." class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#mastery">
+<span class="md-ellipsis">
+      
+        Your mastery rating
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#revision-modes">
+<span class="md-ellipsis">
+      
+        Practise before you reveal
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#ai-mastery-checks">
+<span class="md-ellipsis">
+      
+        A check is a prompt to think
+      
+    </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#concept-connections-and-maps">
+<span class="md-ellipsis">
+      
+        Follow the connection back.
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#map-treasures">
+<span class="md-ellipsis">
+      
+        Discover treasure as you explore.
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#teaching-workbench">
+<span class="md-ellipsis">
+      
+        Review the assumptions behind an explanation.
+      
+    </span>
+</a>
+<nav aria-label="Review the assumptions behind an explanation." class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#take-one-question-into-preparation">
+<span class="md-ellipsis">
+      
+        Take one question into preparation.
+      
+    </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#account">
+<span class="md-ellipsis">
+      
+        Make it your workspace.
+      
+    </span>
+</a>
+<nav aria-label="Make it your workspace." class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#learning-data-backups">
+<span class="md-ellipsis">
+      
+        What is kept where
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#privacy">
+<span class="md-ellipsis">
+      
+        Choose what others can see
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#store">
+<span class="md-ellipsis">
+      
+        Personalise the experience
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#rankings">
+<span class="md-ellipsis">
+      
+        Activity is not academic performance
+      
+    </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#achievements-and-honours">
+<span class="md-ellipsis">
+      
+        Keep your milestones. Share a little competition.
+      
+    </span>
+</a>
+<nav aria-label="Keep your milestones. Share a little competition." class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#personal-achievements">
+<span class="md-ellipsis">
+      
+        Grow at your own pace
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#eor-rating">
+<span class="md-ellipsis">
+      
+        Measure yourself with the EOR Rating
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#monthly-honours">
+<span class="md-ellipsis">
+      
+        Revisit a month's best
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#friendly-duels">
+<span class="md-ellipsis">
+      
+        Invite someone to a friendly duel
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#weekend-events">
+<span class="md-ellipsis">
+      
+        Quiz the courses you are learning
+      
+    </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#course-codes">
+<span class="md-ellipsis">
+      
+        Course codes for search
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#what-comes-next">
+<span class="md-ellipsis">
+      
+        Available now. Still growing.
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#quick-fixes">
+<span class="md-ellipsis">
+      
+        When something gets in the way
+      
+    </span>
+</a>
+<nav aria-label="When something gets in the way" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#improve-a-page">
+<span class="md-ellipsis">
+      
+        Help improve a page
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#questions-or-suggestions">
+<span class="md-ellipsis">
+      
+        Questions or suggestions?
+      
+    </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="bgm-credits.html">
+<span class="md-ellipsis">
+    
+  
+    Background music credits
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="find.html">
+<span class="md-ellipsis">
+    
+  
+    Concept Finder
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="trending.html">
+<span class="md-ellipsis">
+    
+  
+    Rankings
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+<a class="md-nav__link" href="Year-1/index.html">
+<span class="md-ellipsis">
+    
+  
+    Year 1
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+<a class="md-nav__link" href="Year-2/index.html">
+<span class="md-ellipsis">
+    
+  
+    Year 2
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+<a class="md-nav__link" href="Year-3/index.html">
+<span class="md-ellipsis">
+    
+  
+    Year 3
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+<a class="md-nav__link" href="practice/math-i-calculus/index.html">
+<span class="md-ellipsis">
+    
+  
+    Exam practice
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="random.html">
+<span class="md-ellipsis">
+    
+  
+    Random
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden="">
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav aria-label="Table of contents" class="md-nav md-nav--secondary">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#what-is-here">
+<span class="md-ellipsis">
+      
+        Start with the task in front of you.
+      
+    </span>
+</a>
+<nav aria-label="Start with the task in front of you." class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#find-your-place-in-the-course">
+<span class="md-ellipsis">
+      
+        Find your place in the course.
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#turn-a-gap-into-a-next-step">
+<span class="md-ellipsis">
+      
+        Turn a gap into a next step.
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#prepare-the-foundations">
+<span class="md-ellipsis">
+      
+        Prepare the foundations.
+      
+    </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#on-your-phone">
+<span class="md-ellipsis">
+      
+        On your phone
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#search-and-concepts">
+<span class="md-ellipsis">
+      
+        Search broadly. Then narrow the question.
+      
+    </span>
+</a>
+<nav aria-label="Search broadly. Then narrow the question." class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#top-search">
+<span class="md-ellipsis">
+      
+        A title, a course or a teaching unit
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#search-in-course">
+<span class="md-ellipsis">
+      
+        Keep the search inside your course
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#concept-finder">
+<span class="md-ellipsis">
+      
+        Build a focused pool in Finder
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#study-sets">
+<span class="md-ellipsis">
+      
+        Keep a set for the next tutorial.
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#worked-exam-problems">
+<span class="md-ellipsis">
+      
+        Practise with worked exam problems
+      
+    </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#course-diagnostics">
+<span class="md-ellipsis">
+      
+        Notice what needs another attempt.
+      
+    </span>
+</a>
+<nav aria-label="Notice what needs another attempt." class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#mastery">
+<span class="md-ellipsis">
+      
+        Your mastery rating
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#revision-modes">
+<span class="md-ellipsis">
+      
+        Practise before you reveal
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#ai-mastery-checks">
+<span class="md-ellipsis">
+      
+        A check is a prompt to think
+      
+    </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#concept-connections-and-maps">
+<span class="md-ellipsis">
+      
+        Follow the connection back.
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#map-treasures">
+<span class="md-ellipsis">
+      
+        Discover treasure as you explore.
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#teaching-workbench">
+<span class="md-ellipsis">
+      
+        Review the assumptions behind an explanation.
+      
+    </span>
+</a>
+<nav aria-label="Review the assumptions behind an explanation." class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#take-one-question-into-preparation">
+<span class="md-ellipsis">
+      
+        Take one question into preparation.
+      
+    </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#account">
+<span class="md-ellipsis">
+      
+        Make it your workspace.
+      
+    </span>
+</a>
+<nav aria-label="Make it your workspace." class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#learning-data-backups">
+<span class="md-ellipsis">
+      
+        What is kept where
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#privacy">
+<span class="md-ellipsis">
+      
+        Choose what others can see
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#store">
+<span class="md-ellipsis">
+      
+        Personalise the experience
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#rankings">
+<span class="md-ellipsis">
+      
+        Activity is not academic performance
+      
+    </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#achievements-and-honours">
+<span class="md-ellipsis">
+      
+        Keep your milestones. Share a little competition.
+      
+    </span>
+</a>
+<nav aria-label="Keep your milestones. Share a little competition." class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#personal-achievements">
+<span class="md-ellipsis">
+      
+        Grow at your own pace
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#eor-rating">
+<span class="md-ellipsis">
+      
+        Measure yourself with the EOR Rating
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#monthly-honours">
+<span class="md-ellipsis">
+      
+        Revisit a month's best
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#friendly-duels">
+<span class="md-ellipsis">
+      
+        Invite someone to a friendly duel
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#weekend-events">
+<span class="md-ellipsis">
+      
+        Quiz the courses you are learning
+      
+    </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#course-codes">
+<span class="md-ellipsis">
+      
+        Course codes for search
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#what-comes-next">
+<span class="md-ellipsis">
+      
+        Available now. Still growing.
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#quick-fixes">
+<span class="md-ellipsis">
+      
+        When something gets in the way
+      
+    </span>
+</a>
+<nav aria-label="When something gets in the way" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#improve-a-page">
+<span class="md-ellipsis">
+      
+        Help improve a page
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#questions-or-suggestions">
+<span class="md-ellipsis">
+      
+        Questions or suggestions?
+      
+    </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<nav class="md-tags" aria-label="Concept tags">
+<span class="md-tag">curriculum-current</span>
+</nav>
+<div class="wiki-home wiki-info-page wiki-about">
+<p><a href="about.html">← Back to the short site guide</a></p>
+<header aria-labelledby="about-this-wiki" class="wh-hero wa-hero">
+<div class="wh-hero-copy">
+<p class="wh-eyebrow">About BSc EOR Wiki</p>
+<h1 id="about-this-wiki">An idea at a time.<br/><span>A connected way to study.</span><a class="headerlink" href="#about-this-wiki" title="Permanent link">¶</a></h1>
+<p class="wh-intro">This guide explains how to use the Econometrics and Operations Research Wiki at the University of Groningen, from finding your first definition to reviewing a whole course.</p>
+<div class="wh-actions">
+<p><a class="wh-button wh-button-primary" href="Year-1/index.html">Explore the courses</a>
+<a class="wh-button wh-button-secondary" href="find.html">Find a concept →</a></p>
+</div>
+<p class="wh-hero-note">Read these notes alongside your course materials. Your lecturer's syllabus and assessment guidance remain the reference for your course.</p>
+</div>
+<aside aria-label="A simple learning loop" class="wa-hero-visual">
+<div class="wa-loop">
+<p class="wa-loop-kicker">A question becomes understanding</p>
+<ol>
+<li><span aria-hidden="true">01</span><p><strong>Locate</strong><small>Find the idea you need.</small></p> </li>
+<li><span aria-hidden="true">02</span><p><strong>Connect</strong><small>Work back to its foundations.</small></p> </li>
+<li><span aria-hidden="true">03</span><p><strong>Try</strong><small>Explain it or use it yourself.</small></p> </li>
+</ol>
+</div>
+</aside>
+</header>
+<nav aria-label="About page sections" class="wa-jump">
+<a href="#what-is-here">Start here</a><a href="#on-your-phone">On your phone</a><a href="#search-and-concepts">Find &amp; study</a><a href="#teaching-workbench">Prepare to teach</a><a href="#account">Your workspace</a><a href="#achievements-and-honours">Collect &amp; compete</a><a href="#course-codes">Course codes</a><a href="#quick-fixes">Get help</a>
+</nav>
+<section aria-labelledby="what-is-here" class="wh-section">
+<div class="wa-section-heading">
+<p class="wh-eyebrow">Choose a useful first step</p>
+<h2 id="what-is-here">Start with the task in front of you.<a class="headerlink" href="#what-is-here" title="Permanent link">¶</a></h2>
+</div>
+<div class="wa-task-grid">
+<article class="wa-task">
+<p class="wa-index">01 / Getting started</p>
+<h3 id="find-your-place-in-the-course">Find your place in the course.<a class="headerlink" href="#find-your-place-in-the-course" title="Permanent link">¶</a></h3>
+<p>Open the course hub, choose your lecture or week (or the By topic view, which groups the same concepts by subject), and start with one concept. Read its definition and example before exploring further. Where a course has worked exam problems, its Practise section links to them.</p>
+<p><a href="Year-1/index.html">Browse Year 1 →</a></p>
+</article>
+<article class="wa-task">
+<p class="wa-index">02 / Studying &amp; revising</p>
+<h3 id="turn-a-gap-into-a-next-step">Turn a gap into a next step.<a class="headerlink" href="#turn-a-gap-into-a-next-step" title="Permanent link">¶</a></h3>
+<p>Find the topic, try recalling it, and follow a prerequisite when an explanation stops making sense. Use your study record to choose what to revisit.</p>
+<p><a href="find.html">Open Concept Finder →</a></p>
+</article>
+<article class="wa-task">
+<p class="wa-index">03 / Teaching &amp; tutoring</p>
+<h3 id="prepare-the-foundations">Prepare the foundations.<a class="headerlink" href="#prepare-the-foundations" title="Permanent link">¶</a></h3>
+<p>Inspect what a concept assumes and where it is used next. Check its sources against your learning outcome before choosing an example or activity.</p>
+<p><a href="teaching.html">Open Teaching workbench →</a></p>
+</article>
+</div>
+<div class="wa-note">
+<p><span aria-hidden="true" class="wa-anchor" id="content"></span><span aria-hidden="true" class="wa-anchor" id="structure"></span>
+<strong>Where the notes are strongest.</strong> Year 1 has the most developed concept coverage. Pages connect definitions, intuition, examples, prerequisites, related ideas and sources where available. <a href="Year-2/index.html">Year 2</a> has concept notes for Math V, Math VI, Stochastic Operations Research, Life Insurance, Game Theory and Risk Insurance, each with figures and AI checks; the other hubs say where notes have not yet been written. Year 3 has four Stochastic Models foundation notes. A course link is not a claim of complete coverage.</p>
+</div>
+</section>
+<section aria-labelledby="on-your-phone" class="wh-section">
+<div class="wa-section-heading">
+<p class="wh-eyebrow">The same Wiki, laid out for one hand</p>
+<h2 id="on-your-phone">On your phone<a class="headerlink" href="#on-your-phone" title="Permanent link">¶</a></h2>
+</div>
+<p>A phone has its own layout. The row at the top holds the way back, the magnifier for search and the menu of the page (<strong>⋯</strong>), at the same place on every page. The bar at the bottom has <strong>Home</strong>, <strong>Explore</strong>, <strong>Study</strong> and <strong>Me</strong>; on a concept page it has <strong>Contents</strong>, <strong>Connections</strong> and <strong>Practise</strong> instead. Both leave while you read down and return when you scroll up a little.</p>
+<p>The small lock on the corner of the bar keeps it in its place. Tap the lock to open it, drag the bar up or down, and tap the lock again: the bar stays where you left it, on every page. Near the top it joins the top row and locks by itself; near the bottom it settles at the bottom.</p>
+<table>
+<thead>
+<tr>
+<th>You are looking for</th>
+<th>Open</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Your courses, the page you read last, the story of this day</td>
+<td><strong>Home</strong></td>
+</tr>
+<tr>
+<td>Recall cards, the daily quiz, a random quiz, study sets, saved pages, progress, Arena</td>
+<td><strong>Study</strong></td>
+</tr>
+<tr>
+<td>A concept, a course or a part of the site by name</td>
+<td>the magnifier at the top</td>
+</tr>
+<tr>
+<td>A random concept or route, the Concept Galaxy, Rankings</td>
+<td><strong>Explore</strong></td>
+</tr>
+<tr>
+<td>A query with AND, OR and brackets</td>
+<td>the magnifier, then <strong>Advanced query</strong></td>
+</tr>
+<tr>
+<td>How a ranking counts, or only your rivals</td>
+<td><strong>⋯</strong> on the Rankings page</td>
+</tr>
+<tr>
+<td>Account, Store, Collection, Level, Passport, alerts, people, music, What’s new</td>
+<td><strong>Me</strong></td>
+</tr>
+<tr>
+<td>Themes, fonts and effects</td>
+<td><strong>Me → Appearance</strong></td>
+</tr>
+<tr>
+<td>Save, Study later, Review later, Recommend, Edit page, comments</td>
+<td><strong>⋯</strong> on the concept page</td>
+</tr>
+<tr>
+<td>The concept map</td>
+<td><strong>Connections → Map</strong> on the concept page</td>
+</tr>
+<tr>
+<td>Self-test, the AI check and your understanding</td>
+<td><strong>Practise</strong> on the concept page</td>
+</tr>
+<tr>
+<td>Help: a short tour, or tap something to read what it does</td>
+<td><strong>⋯ → Page tour</strong> or <strong>Explain buttons</strong>; in a window, the <strong>?</strong> beside the ×</td>
+</tr>
+</tbody>
+</table>
+<p>Where this guide says <strong>My → Account</strong> or <strong>My → Rewards</strong>, open <strong>Me</strong> on a phone; for <strong>My → Study</strong> and the Arena, open <strong>Study</strong>.</p>
+<p><strong>Gestures.</strong> Every gesture has a button that does the same.</p>
+<ul>
+<li>Swipe a concept page left or right for the next or previous concept of the lecture or week. </li>
+<li>Hold a link to read the definition without leaving the page. </li>
+<li>Swipe up on the locked bar of a concept page to open Connections. While the lock is open, that drag moves the bar instead. </li>
+<li>Pull a panel down to close it. The phone's own back gesture also closes the open panel first. </li>
+<li>After an answer in a quiz, swipe left for the next question. On a recall card, tap to see the answer, then swipe right for <strong>Knew it</strong>, left for <strong>Forgot</strong> or up for <strong>Hard</strong>. </li>
+</ul>
+</section>
+<section aria-labelledby="search-and-concepts" class="wh-section">
+<div class="wa-section-heading">
+<p class="wh-eyebrow">Find the right part of the material</p>
+<h2 id="search-and-concepts">Search broadly. Then narrow the question.<a class="headerlink" href="#search-and-concepts" title="Permanent link">¶</a></h2>
+</div>
+<div class="wa-two-column">
+<div>
+<h3 id="top-search">A title, a course or a teaching unit<a class="headerlink" href="#top-search" title="Permanent link">¶</a></h3>
+<p>The header search accepts concept names, aliases, course codes and lecture tags. It also recognises concept names in Chinese, Dutch, German, French, Spanish, Italian, Polish and Romanian; when a search finds nothing, the results page can offer <strong>Did you mean …?</strong> with the English term. <code>m1c</code> (or M1) identifies Math I: Calculus; <code>m1c-lecture02</code> narrows to Lecture 2.</p>
+<p>It also finds the other parts of the Wiki by name: type <strong>leaderboard</strong> for Rankings, or <strong>store</strong>, <strong>galaxy</strong>, <strong>achievements</strong>, <strong>dark mode</strong> or <strong>what's new</strong>. These come first in the list, also in Chinese (<strong>排行榜</strong>, <strong>商店</strong>), and Enter opens them.</p>
+<h3 id="search-in-course">Keep the search inside your course<a class="headerlink" href="#search-in-course" title="Permanent link">¶</a></h3>
+<p>Course search limits matches to that course. The Math I–IV hubs organise <strong>37 lecture or week entries</strong>.</p>
+</div>
+<aside class="wa-tool-card">
+<h3 id="concept-finder">Build a focused pool in Finder<a class="headerlink" href="#concept-finder" title="Permanent link">¶</a></h3>
+<p>Finder combines keywords, codes and teaching-unit tags with <code>AND</code>, <code>OR</code> and parentheses. Selected results form a revision pool. After Reload or Back, Finder returns to the place in the results where you were. To see every concept of one course, pick the course under <strong>Browse by course</strong>.</p>
+<p class="wa-query-label">An example to try</p>
+<p class="wa-query"><code>m1c AND (derivative OR integral)</code></p>
+<p><a class="wh-text-link" href="find.html">Open Concept Finder →</a></p>
+</aside>
+</div>
+<div class="wa-note">
+<h3 id="study-sets">Keep a set for the next tutorial.<a class="headerlink" href="#study-sets" title="Permanent link">¶</a></h3>
+<p>Save selected Finder concepts as a <strong>named study set</strong> for tutorial preparation, revision or teaching. Reopen it, add a note, reorder the concepts or remove items. Each set keeps the selection and order you saved.</p>
+<p>Study sets stay <strong>in this browser</strong>, in the current local account workspace. Account cloud sync does not include them. Use <strong>Backup and import</strong> for all saved sets, or <strong>More</strong>, <strong>Download backup (.json)</strong> for the current set or unsaved draft. Preview a backup before importing it as new sets. <strong>Download notes (.md)</strong> provides a readable list, not an importable backup.</p>
+<p>If local account storage is unavailable, you can still preview and download a draft. Named study sets are unavailable in Exam Mode.</p>
+<p>With Account connected, <strong>Share with a connection</strong> sends a saved set to one of your study connections. It reaches them as a notification; <strong>Copy to my study sets</strong> opens it in their Finder as an unsaved draft, leaving out any concept that is no longer published, and they choose whether to save it.</p>
+<p>Review sessions use <strong>5 or 10 concepts</strong> from a set, in its saved order or up to its available count. Done and Skip describe that session, separate from mastery ratings.</p>
+<p>Review sessions are saved <strong>in this browser</strong> and are unavailable in <strong>Exam Mode</strong>. Resume restores the concept queue and your position; it does not restore an unfinished AI question set. Session completion does not change mastery or award extra XP. AI checks and mastery ratings keep their existing records.</p>
+<p><a class="wh-text-link" href="find.html#study-sets">Organise a study set in Finder →</a></p>
+</div>
+<div class="wa-note">
+<h3 id="worked-exam-problems">Practise with worked exam problems<a class="headerlink" href="#worked-exam-problems" title="Permanent link">¶</a></h3>
+<p>Math I has worked problems from the mock exam and weekly tests. Each gives a short plan and folded steps with marks; every step links to the concept page it uses. The <strong>Problem connections</strong> panel on the right lists <strong>What you need</strong> (the concepts the problem uses) and <strong>Try next</strong> (the next problems to try); on phones and narrow windows these two lists sit below the problem. Open the problems from the course's <strong>Practise</strong> section or the sidebar's <strong>Worked exam problems</strong> link; on a problem page the left sidebar shows each course as a card listing its problems. They are practice, not a preview of the live exam, and are not in Exam Mode.</p>
+<p><a class="wh-text-link" href="practice/math-i-calculus/index.html">Open Math I worked problems →</a></p>
+<p>On a concept page, open <strong>Practise this concept</strong> to find the existing self-test and AI check. Where a worked problem explicitly lists this concept under <strong>What you need</strong>, a <strong>Worked problem</strong> action appears in the same practice panel. <strong>Past AI checks</strong> opens the Mastery manager filtered to this concept; choose its <strong>AI checks</strong> control to revisit saved answers. These practice resources are available on the normal Wiki.</p>
+</div>
+<nav aria-label="Mathematics course hubs" class="wa-course-hubs">
+<a href="Year-1/1a-Math-I-Calculus/index.html#course-units"><code>m1c</code><span>Calculus</span><small>Lecture index ↗</small></a>
+<a href="Year-1/1b-Math-II-Linear-Algebra/index.html#course-units"><code>m2la</code><span>Linear algebra</span><small>Week index ↗</small></a>
+<a href="Year-1/2a-Math-III-Analysis/index.html#course-units"><code>m3a</code><span>Analysis</span><small>Lecture index ↗</small></a>
+<a href="Year-1/2b-Math-IV-Multivariate-Calculus/index.html#course-units"><code>m4mc</code><span>Multivariate calculus</span><small>Week index ↗</small></a>
+</nav>
+</section>
+<section aria-labelledby="course-diagnostics" class="wh-section">
+<div class="wa-section-heading">
+<p class="wh-eyebrow">Personal evidence, practical next steps</p>
+<h2 id="course-diagnostics">Notice what needs another attempt.<a class="headerlink" href="#course-diagnostics" title="Permanent link">¶</a></h2>
+<p><strong>Course diagnostics</strong> starts with a drawing of the course as mountains, one for each lecture or week and taller with more concepts. Their colour climbs as you collect evidence, and a flag marks the one to climb next. Four short lists follow: <strong>Weak by evidence</strong> (mastery below 50), <strong>Prerequisite gaps</strong> (concepts you have started whose foundations are shaky), <strong>Due for review</strong> (concepts you knew whose next review date has come: the first success brings a concept back after about a day, each later success triples the gap and a miss halves it) and <strong>No evidence yet</strong>. Below them, every concept is listed by teaching unit. Opening a page is not evidence. Open it from a course page and choose a manageable review target. <strong>My → Study → Progress</strong> shows the same numbers for all your courses side by side, each with a link to its diagnostics.</p>
+<p><strong>AI mastery checks need an internet connection to check your answers; an account is optional for practice.</strong> Questions and options load first; the correct answer and explanation arrive after you submit. If checking fails, your selected answer stays in the open quiz for <strong>Retry check answer</strong>. A question updated since you loaded it requires a fresh page before starting another check. These repeatable learning questions support practice and friendly rankings; they are not a confidential examination bank.</p>
+</div>
+<p><span aria-hidden="true" class="wa-anchor" id="study-layer"></span></p>
+<div class="wa-two-column">
+<article class="wa-tool-card">
+<h3 id="mastery">Your mastery rating<a class="headerlink" href="#mastery" title="Permanent link">¶</a></h3>
+<p>Rate a concept after trying to explain or use it. Your ratings and your AI-check answers together form the concept's <strong>mastery score (0–100)</strong>; recent and more reliable evidence counts more, and older evidence fades with a 60-day half-life. One rating alone moves the score only part of the way: a single Mastered reads about 68. With too little evidence the page shows <strong>Mastery: no evidence yet</strong>. The same score appears in diagnostics, maps, Learning Path and the Concept Galaxy.</p>
+<dl class="wa-rating-key">
+<div>
+<dt>Mastered (M)</dt>
+<dd>I can use this concept independently, solve a new problem with it and explain why my approach works.</dd>
+</div>
+<div>
+<dt>Clear (C)</dt>
+<dd>I can explain the main idea in my own words and follow standard examples, but may still need guidance to apply it independently.</dd>
+</div>
+<div>
+<dt>Partial (P)</dt>
+<dd>I recognise some of the idea, but gaps or confusing steps still prevent me from explaining or using it reliably.</dd>
+</div>
+<div>
+<dt>Unknown (U)</dt>
+<dd>I have not learned this concept yet, or cannot explain its central idea. I need to start with the definition and a basic example.</dd>
+</div>
+</dl>
+<p>Open the information button beside <strong>My understanding</strong> for this guide while studying. In Course diagnostics, each concept is a square coloured by its mastery score; point at a square to see its name and your rating. An unrated concept is separate from <strong>Unknown</strong>: visiting a page alone does not choose a rating. <strong>Not assessed</strong> in prerequisite readiness means that none of its prerequisites has evidence yet: no rating and no AI-check answer. A prerequisite without evidence counts as 0 in the readiness percentage. Click <strong>Prereq</strong> on the bar to see the prerequisites, weakest first, each with a link to its page; a short note at the end explains how the number is calculated.</p>
+</article>
+<article class="wa-tool-card">
+<h3 id="revision-modes">Practise before you reveal<a class="headerlink" href="#revision-modes" title="Permanent link">¶</a></h3>
+<p><span aria-hidden="true" class="wa-anchor" id="random-revision"></span>
+<strong>Random revision</strong> moves through a chosen pool of concepts. Concepts you rated as weaker come up more often, and a concept that is due for review comes up three times as often.</p>
+<p><span aria-hidden="true" class="wa-anchor" id="recall-cards"></span>
+<strong>Recall cards</strong> are short questions per concept, so far for Math I to Math VI, OR Modelling, Probability Theory, Programming, Probability Distributions, Stochastic Operations Research, Game Theory, Life Insurance, Risk Insurance and the first Stochastic Models pages. Recall the answer, show it, then press <strong>Forgot</strong>, <strong>Hard</strong> or <strong>Knew it</strong>. Knew it sends a card about three times further into the future, Hard keeps the gap and Forgot halves it, so hard cards come back often and easy ones rarely; due days are spread so that no day piles up. Start from <strong>My → Study → Review</strong>, where the day's cards wait (at most 30, of which 10 new). Under Settings, choose the courses you take and, for each, the last week that should give new cards; cards you have already seen keep coming back. You can also start from <strong>Cards</strong> on the <strong>My understanding</strong> bar of a concept page (or <strong>Practise this concept</strong>), from <strong>Recall cards</strong> on a course homepage (in the right column on a computer, a title button on a phone), or in the Concept Finder: tick concepts, then <strong>Recall cards</strong> under Practise. Cards you practise there join your daily reviews. The stats show cards done today, new cards this week, the next 14 days and your hardest cards. Card grades count towards the mastery score, a little less than an AI-check answer. A connected account keeps your card history on every device; cards earn no XP.</p>
+<p><span aria-hidden="true" class="wa-anchor" id="self-test"></span>
+<strong>Self-test</strong> opens content folded so that you can attempt recall before reading the explanation.</p>
+<p><span aria-hidden="true" class="wa-anchor" id="ai-test"></span>
+<strong>AI-test</strong> uses an available AI mastery check as the next step. Availability depends on the concept.</p>
+<p><a href="find.html">Choose your revision pool →</a></p>
+</article>
+</div>
+<div class="wa-evidence-note">
+<h3 id="ai-mastery-checks">A check is a prompt to think<a class="headerlink" href="#ai-mastery-checks" title="Permanent link">¶</a></h3>
+<p>Some concept pages offer a short AI-generated multiple-choice check. Your answers count toward the concept's mastery score as soon as the result is saved, and the result shows the change, for example <strong>Mastery 41 → 58</strong>. Harder questions count more, a timed-out answer counts as wrong, and a repeat check within seven days counts half. The result also suggests a self-rating; choose <strong>Use as self-rating</strong> only if it matches your own judgement, and compare explanations with the course sources. The optional timer choice is remembered in this browser. With a connected account, each server-confirmed check ends with a capsule of XP and EORbits, described below. EORbits come from one check per concept each UTC week (Monday to Sunday). Checks also count once per concept per UTC day towards practice medals. Guests can practise and get feedback online, but imported guest results do not later earn cloud rewards. Checking needs internet even if questions have loaded. Once you have shown you know a concept, its answers move your <a href="#eor-rating">EOR Rating</a> only a little.</p>
+<p><strong>The capsule.</strong> With an account, every finished quiz ends with a capsule. Your answers drop into the machine as coins, you turn the handle, and the capsule holds <strong>XP</strong>, <strong>EORbits</strong> and sometimes a <strong>Store item</strong>. There are four kinds, and better answers give better chances. A mistake on a harder question costs less: missing only the last, hardest question is better than missing the first, basic one.</p>
+<table>
+<thead>
+<tr>
+<th>Your three answers</th>
+<th>Common</th>
+<th>Fine</th>
+<th>Rare</th>
+<th>Superb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>✓ ✓ ✓</td>
+<td>40%</td>
+<td>36%</td>
+<td>20%</td>
+<td>4%</td>
+</tr>
+<tr>
+<td>✓ ✓ ✗</td>
+<td>54%</td>
+<td>32%</td>
+<td>12%</td>
+<td>2%</td>
+</tr>
+<tr>
+<td>✗ ✓ ✓</td>
+<td>62%</td>
+<td>28%</td>
+<td>9%</td>
+<td>1%</td>
+</tr>
+<tr>
+<td>✓ ✗ ✓</td>
+<td>68%</td>
+<td>25%</td>
+<td>6.5%</td>
+<td>0.5%</td>
+</tr>
+<tr>
+<td>✓ ✗ ✗ or ✗ ✓ ✗</td>
+<td>80%</td>
+<td>17%</td>
+<td>3%</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>✗ ✗ ✓</td>
+<td>86%</td>
+<td>12%</td>
+<td>2%</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>✗ ✗ ✗</td>
+<td>93%</td>
+<td>7%</td>
+<td>0%</td>
+<td>0%</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Capsule</th>
+<th>XP</th>
+<th>EORbits</th>
+<th>Store item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Common</td>
+<td>3–6</td>
+<td>3–6</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Fine</td>
+<td>7–10</td>
+<td>8–14</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Rare</td>
+<td>10–14</td>
+<td>18–28</td>
+<td>1 in 4, worth 100 to 150 EORbits</td>
+</tr>
+<tr>
+<td>Superb</td>
+<td>16–24</td>
+<td>30–50</td>
+<td>always, worth 160 to 450 EORbits</td>
+</tr>
+</tbody>
+</table>
+<p>You never win an item you already own. After nine capsules without a Rare one, the tenth is Rare or better. Each day quizzes give up to <strong>40 XP</strong> (more with an XP boost), <strong>80 EORbits</strong> and <strong>2 Store items</strong>. Another check of the same concept in the same week holds XP only. The <strong>daily quiz</strong> gives one capsule for its eight questions, Fine or better.</p>
+<p>A finished <strong>Weekend quiz</strong> gives one more capsule, outside the daily limits. The Store has other ways to open it under <strong>Reward openers</strong>: a prize wheel, a magic hat and an owl egg. They change the show, not the chances. A <strong>Quiz celebration</strong> you wear plays when the capsule opens.</p>
+<p><strong>No evidence on the prerequisites yet?</strong> Readiness says <strong>Not assessed</strong>, rather than implying a failed 0% result. Rate a prerequisite or take its AI check to begin your own assessment.</p>
+<p>You can repeat a concept check whenever you like; the weekly EORbits limit is a reward limit, not a practice limit. At the end, <strong>Review answers</strong> shows your choices, the correct answers and the feedback saved with that attempt. Accepting a suggested self-rating keeps the saved check available in <strong>Past AI checks</strong>. Older records may have incomplete feedback; missing details are labelled rather than reconstructed from a different question version.</p>
+<p><strong>Readiness is a personal study indicator.</strong> It is not a course grade, a predicted exam mark, or a report about a class. A visit is never evidence; a short AI check adds limited evidence, not proof of understanding.</p>
+<p><strong>Self-ratings earn no XP or EORbits from 17 October 2026.</strong> They count only as study evidence; AI checks keep their usual rewards and limits.</p>
+</div>
+</section>
+<section aria-labelledby="concept-connections-and-maps" class="wh-section wa-connections">
+<div>
+<p class="wh-eyebrow">When the missing step is elsewhere</p>
+<h2 id="concept-connections-and-maps">Follow the connection back.<a class="headerlink" href="#concept-connections-and-maps" title="Permanent link">¶</a></h2>
+<p><strong>Concept connections</strong>, <strong>Concept maps</strong> and <strong>Learning Path</strong> expose recorded prerequisites, later uses and possible routes towards a target.</p>
+<p>The map opens around the current concept, with its direct prerequisites, up to ten direct dependents and related concepts. Every concept keeps its place, and each course is a land of its own with its lectures or weeks as regions.</p>
+<p><strong>See what comes before and after.</strong> <strong>Prerequisites</strong> marks what the concept builds on with green arrows, <strong>Dependents</strong> what builds on it with blue arrows; on a phone the two buttons are called <strong>Learn first</strong> and <strong>Leads to</strong>. The map stays where it is: a button only adds or removes marks, and both can be on together. The nearest concepts are marked first, up to 24 on a computer and 14 on a phone; the plus button marks the next ones. Arrows at the edge of the screen count the marked concepts that lie further away and lead there, and <strong>Overview</strong> brings all marks into view as far as they fit. A <strong>question mark</strong> is a marked concept whose land is not lit: something to discover. Its card says how many steps it is from the concept you started at. Dotted lines join related concepts.</p>
+<p><strong>Read a concept without leaving the map.</strong> Select a marker to open its card: the definition, your mastery, what to learn first and what it leads to. <strong>Open page</strong> follows it, <strong>Centre</strong> puts the map around it, and <strong>Route</strong> (on this page's own chain) draws the learning path with numbered steps, from which <strong>Start guided study</strong> leads you page by page. The ring around a marker fills with your mastery; a star marks a concept you rated mastered.</p>
+<p><strong>Find your way.</strong> The magnifier searches every concept in the wiki and flies to it. The small map in the corner shows all courses; select a spot to go there. Drag to move, and scroll or pinch to zoom; names keep their size and more of them appear as you come closer. <strong>Centre</strong> (the round button at the bottom right on a computer) brings you back to this page's concept. On a phone, <strong>More</strong> holds the layers, map styles, overview and help. With a keyboard, use the arrow keys, plus, minus and <code>/</code> for search.</p>
+<p><strong>Layers</strong> shows or hides links, background drawings and course, week and lecture names, and holds the switch that hides the names of concepts you have not visited. The choice is remembered on this device. The drawings are only decoration and keep clear of the names. <strong>Map styles</strong> dresses the whole map in another material, from ink wash to stitched felt or a coast of city lights; each has a short free preview, and they are also in <strong>My → Rewards → Store</strong>.</p>
+<p><strong>Hidden names.</strong> With <strong>Hide names I have not visited</strong> on, a concept shows its name exactly while its land is lit, and is a question mark without a name otherwise. It changes neither the concepts on the map nor the links between them.</p>
+<p><strong>Light up the map by working on it.</strong> Land is coloured around every concept you have worked on; the rest is a pencil sketch. Opening a concept's page lights the land around it for <strong>7 days</strong> from your last visit. Its AI check lights it for 7 days, for <strong>30 days</strong> with 2 of 3 right, and <strong>for good</strong> with all 3 right; your best check counts, so a worse one later never shortens it. Lit land fades before it closes (over the last 2 days, or the last 7 of a 30-day stretch): its colour pales, and with names hidden the letters of its name turn into question marks. Open the page again or take its check to keep it. Lit land comes from your visits and AI checks, so with a connected account every device shows the same. A concept's card says why its land is lit and for how long. Land you brushed open before 14 November 2026 stays lit for 7 days after you first open the map again, then follows the same rule.</p>
+<p><strong>Brush to look further.</strong> On a computer, hold the <strong>right mouse button</strong> and drag over the edge of the land to uncover more of it; the left button still moves the map. On a phone or tablet, turn on <strong>Brush</strong> and drag with one finger. New land only opens next to land you can already see (otherwise the map says <em>You don't know the way there yet.</em>). Brushed land lasts only until you close the map; open a page you found to keep its land lit.</p>
+<p><strong>Explored</strong>, under the small map, shows how much of the land is lit now; select it for concepts kept for good, lit for now and brushed this time, <strong>Explored ever</strong>, concepts found, courses reached, chests found and the next exploration souvenirs. They count the most you have ever had lit, so fading never takes one away.</p>
+<p><strong>Opened so far.</strong> Under each course, week or lecture name the map counts the concepts you have opened out of the total (enrichment pages are on the map but not in the count, as on the course home page), with a gold ★ once every one has been opened. This counts what you have opened, not what you know, and earns no XP. The course map on each course's home page shows the same counts.</p>
+<p><strong>Course map.</strong> Every course home has a map of its own course: each lecture or week is a land, each concept a house, and one road leads through them in teaching order. A coloured roof is a page you have opened; a flag means a mastery score of 80 or more. The itinerary beside the map (a sheet below it on a phone) lists every lecture or week, names your <strong>Next stop</strong> and shows a chosen concept with its definition, what to learn first and what it leads to. <strong>Mastery</strong> colours each land by its average score once at least 30% of its concepts have evidence.</p>
+<p><strong>BSc EOR Passport.</strong> <strong>My → Account → BSc EOR Passport</strong> (connected account) gathers the same record into one page: a pixel map of every course, where the fog lifts around each concept you have opened, in that course's colour. Each course is labelled with its code, and a key under the map lists every course with its colour and name, including those you have not opened yet. Tap a course to see its weeks or lectures and each concept. <strong>Explored</strong> counts opened concept pages (enrichment pages are on the map but not in the count); <strong>Mastery</strong> colours the map by your mastery scores; <strong>Level</strong> is your activity XP. None of these is a course grade. <strong>Share</strong> draws a passport card in your browser for the Moment share panel; your name is optional and mastery is left off the card unless you add it. The card ends with the same course key, with each course's opened / total; untick <strong>Course key</strong> for a shorter 4:5 picture. On a phone, <strong>WeChat</strong> and <strong>Instagram</strong> copy the picture and open the app, where you paste it into a chat or post. The QR code and link point to the wiki home page and carry no account information.</p>
+<p>With a connected account, a concept you brush free while its land is not lit can also reveal treasure, whether names are hidden or not. The <strong>?</strong> button on the map has a reminder; the <a href="#map-treasures">treasure rules are below</a>.</p>
+<p><strong>Concept Galaxy.</strong> The <a href="galaxy.html">Concept Galaxy</a> shows the whole programme on one map. Each course is a cluster of dots, one for each concept, and the courses stand in the order you take them. The bigger a dot, the more concepts in other courses build on it; a course marked <strong>Foundation</strong> carries at least 50 of them. Choose a course to see <strong>What needs it</strong>: the later courses that suffer most when it is shaky, and the concepts to get right first. <strong>What it needs</strong> lists what to review before you start it. Choose the course again to open the concept under your pointer, or search for one. <strong>My progress</strong> colours the dots by your own mastery scores. The lines come from the prerequisite links between concept pages; dotted lines come from the course catalogue, for courses without pages yet. It is a study map, not the official entry requirements, and it earns nothing.</p>
+</div>
+<ol class="wa-route">
+<li><span>01</span><p><strong>Locate a gap</strong><br/>Which step can you not explain?</p> </li>
+<li><span>02</span><p><strong>Revisit a foundation</strong><br/>Read its definition and try an example.</p> </li>
+<li><span>03</span><p><strong>Return to the problem</strong><br/>Test whether that connection helps.</p> </li>
+</ol>
+</section>
+<section aria-labelledby="map-treasures" class="wh-section">
+<div class="wa-note">
+<h2 id="map-treasures">Discover treasure as you explore.<a class="headerlink" href="#map-treasures" title="Permanent link">¶</a></h2>
+<p>With a connected account, each concept you find by brushing the edge of the land on the concept map gives you a chance to discover a chest, which digs itself out of the ground beside that concept. It does not matter whether you have opened or rated the concept; hiding names makes no difference. A concept gives <strong>one chance</strong>, shared across devices; brushing it free again gives another only once 42 days have passed (see below). A concept whose land is lit by your visits or AI checks is already found, so it gives no chance until its land has faded. There is <strong>no daily limit</strong> on how many chests you find or open. Opening the map, clicking a concept, brushing land that is already open, refreshing or moving the map, switching <strong>Prerequisites</strong> or <strong>Dependents</strong> on and following a learning path do not give extra chances. Guest browsing and the Exam site have no treasure rewards.</p>
+<p><strong>The treasure trail.</strong> Eight marks under the small map count the concepts you found without a chest. The <strong>eighth always brings one</strong>, and then the count starts again. When chests are waiting, the same button says how many and takes you to the next.</p>
+<table>
+<thead>
+<tr>
+<th>Chest</th>
+<th>Chance per concept found</th>
+<th>Guardian</th>
+<th>XP + EORbits</th>
+<th>Wheel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Crown</td>
+<td>3 in 1,000</td>
+<td>Always: three challenge questions</td>
+<td>34–46 XP + 50–70 EORbits</td>
+<td>3 spins</td>
+</tr>
+<tr>
+<td>Gold</td>
+<td>2 in 100</td>
+<td>75%: one challenge question</td>
+<td>12–18 XP + 20–30 EORbits</td>
+<td>1 spin</td>
+</tr>
+<tr>
+<td>Silver</td>
+<td>51 in 1,000 (about 1 in 20)</td>
+<td>40%: one standard question</td>
+<td>4–6 XP + 6–10 EORbits</td>
+<td>1 spin</td>
+</tr>
+<tr>
+<td>Bronze</td>
+<td>126 in 1,000 (about 1 in 8)</td>
+<td>15%: one basic question</td>
+<td>3–5 XP + 4–8 EORbits</td>
+<td>1 spin</td>
+</tr>
+</tbody>
+</table>
+<p>In all, about one concept found in five brings a chest, or one in four with the treasure trail.</p>
+<p><strong>The wheel.</strong> Opening a found chest first gives its XP and EORbits, then a question mark: the mystery prize. Tap it and it turns into a wheel with eight slices. Tap <strong>Spin</strong>, or turn the wheel by hand: drag it to where you want it to start, or give it a flick and it spins that way. It stops at your prize, which then takes the place of the question mark. The prize is drawn before the wheel turns, so where it starts and how hard you push do not change it. A slice is as wide as its chance, so dear items have narrow slices; tap a slice to see what it is and how likely. A crown has three question marks, and what you win leaves its wheel. <strong>Collect without the wheel</strong> shows the prizes at once. These are the chances of one spin (the first, for a crown):</p>
+<table>
+<thead>
+<tr>
+<th>Prize</th>
+<th>Bronze</th>
+<th>Silver</th>
+<th>Gold</th>
+<th>Crown</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5–20 EORbits</td>
+<td>77%</td>
+<td>50%</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Shop item priced 1–30</td>
+<td>10%</td>
+<td>14%</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Shop item priced 100–150</td>
+<td>10%</td>
+<td>27%</td>
+<td>58%</td>
+<td>34%</td>
+</tr>
+<tr>
+<td>Shop item priced 160–250</td>
+<td>3%</td>
+<td>6%</td>
+<td>26%</td>
+<td>30%</td>
+</tr>
+<tr>
+<td>Shop item priced 255–450</td>
+<td>–</td>
+<td>3%</td>
+<td>13%</td>
+<td>24%</td>
+</tr>
+<tr>
+<td>Shop item priced 455–850</td>
+<td>–</td>
+<td>–</td>
+<td>3%</td>
+<td>12%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Lecture and week chests.</strong> Almost every lecture and week has its own chest on its land, ringed with one light for each of its concepts. A light comes on when you open that concept's page (enrichment pages do not count). When all are lit, answer three questions from the unit's AI quizzes, one basic, one standard and one challenge, to open it. It pays 10 XP and 20 EORbits, plus 1 XP for each correct answer, and holds a <strong>relic</strong> of that lecture or week that stays on your map and in <strong>Your exploration</strong> (select <strong>Explored</strong> under the small map). Each of these chests opens once and never expires; relics cannot be bought.</p>
+<p><strong>Chests come back.</strong> When you brush a concept free again while its land is not lit, it draws again if its last draw was at least 42 days ago, at half the chances above (about one in ten in all). A chest that comes back like this is always guarded by a mimic when the concept has AI quiz questions. A chest you have not opened stays on the map, even after you leave it, for up to 30 days. A concept found while you are offline gets its draw the next time the map can reach the server.</p>
+<p><strong>Chest guardians.</strong> Some chests are a <strong>mimic</strong>: two eyes open on the lid, then its mouth opens and a question jumps out. This happens only on a concept that has AI quiz questions. Its questions come from that concept's own AI quiz and are timed like the quiz (20, 30 or 40 seconds). Answer correctly to open the chest. <strong>A wrong or late answer never takes the chest away</strong>: it digs itself half into the ground, and from the next day (00:00 UTC) it asks a new question. A crown asks three challenge questions; the ones you already got right stay won, and the three answers of your first try also count as a completed AI check on that concept. If the quiz is updated while a chest waits, its guardian asks a current question instead. When a question cannot be shown, choose <strong>Try again</strong> or <strong>Later</strong>: the chest stays on the map and nothing counts against you.</p>
+<p>You can leave a guardian at any time. Before a question is shown, leaving costs nothing and the chest stays as it was. With a question on screen, leaving counts as a wrong answer: the chest rests until the next day and your EOR Rating drops.</p>
+<p>Every guardian answer is a rated AI quiz answer: it can raise or lower your <strong>EOR Rating</strong> against the question's difficulty, with one and a half times the quiz's usual step, and it shares the quiz's 40 rated answers a day. A question you have already answered, in the AI quiz or another battle, is not rated again. Each correct answer also earns <strong>1 XP</strong>. Guardians never change your self-rated mastery and pay no extra EORbits.</p>
+<p>The server draws every prize when the chest opens and adds it to your account at once, so it is yours even if you skip the wheel or close the page. Reduced-motion preferences skip the animation. XP and EORbits are drawn evenly from the ranges above. An item can be <strong>any single permanent shop item in the slice's price band</strong> (the base shop price, before discounts): fonts, cursors, sound packs, music, quiz celebrations, effects, themes, map styles and more, so the choice grows whenever the shop does. Complete theme editions, festival themes and bundles are not chest prizes. A wheel <strong>prefers items you do not own yet</strong>, and shows different kinds of item; only when you own the whole band can it hold one you have. Items are unlocked for later use; your appearance is not changed automatically.</p>
+<p>If you win an item you already own, you get <strong>EORbits at its current shop price</strong> instead, including any current discount. If opening fails, use <strong>Retry</strong> to open the same chest; retrying does not draw again or pay twice. Chest XP is a bonus: it does not increase Most Active totals, learning achievements or study-day counts, and does not generate additional XP-to-EORbits income.</p>
+</div>
+</section>
+<section aria-labelledby="teaching-workbench" class="wh-section wa-teaching">
+<div>
+<p class="wh-eyebrow">For teachers &amp; tutors</p>
+<h2 id="teaching-workbench">Review the assumptions behind an explanation.<a class="headerlink" href="#teaching-workbench" title="Permanent link">¶</a></h2>
+<p>The <strong>Teaching workbench</strong> reviews one concept or a whole lecture or week, using published page tags. See the selected concepts, their direct and earlier foundations, connections within the lecture, and downstream uses. Add a learning outcome and preparation notes, then download or print the review. The list follows concept titles; use the recorded dependencies to check your teaching order.</p>
+<p>It reads the Wiki's published prerequisite links. It does not edit the curriculum, evaluate students or produce class analytics. Check the linked definitions and sources against your own course materials; a missing link does not prove that no prerequisite exists.</p>
+<p><a class="wh-button wh-button-secondary" href="teaching.html">Open Teaching workbench →</a></p>
+</div>
+<aside class="wh-teaching-note wa-teaching-note">
+<h3 id="take-one-question-into-preparation">Take one question into preparation.<a class="headerlink" href="#take-one-question-into-preparation" title="Permanent link">¶</a></h3>
+<p>“What must students already understand for this example to make sense?”</p>
+<p>Notes stay on the workbench page. Download the review to keep them; they are not saved to an account.</p>
+</aside>
+</section>
+<section aria-labelledby="account" class="wh-section">
+<div class="wa-section-heading">
+<p class="wh-eyebrow">Your tools, your learning record</p>
+<h2 id="account">Make it your workspace.<a class="headerlink" href="#account" title="Permanent link">¶</a></h2>
+<p>You can read the notes and use basic search without an account. <strong>My</strong> is the personal area, in three panels: <strong>Account</strong> (profile, alerts, people, activity and settings), <strong>Study</strong> (progress in each course, review, study sets, saved pages and Arena) and <strong>Rewards</strong> (collection, level and Store). A connected account can sync supported learning records across devices; inspect its sync status to see whether the transfer succeeded.</p>
+<p><strong>Settings</strong> in <strong>My → Account</strong> has three parts. On a phone, the last tab opens them.</p>
+<ul>
+<li><strong>Privacy:</strong> who sees each part of your profile. </li>
+<li><strong>Devices and sync:</strong> whether everything is saved, and your devices. <strong>Show code</strong> signs in another device: scan the picture with its camera, or type the short code there. It works once, for 10 minutes. </li>
+<li><strong>Sign-in and data:</strong> your <strong>access code</strong>, switching to another account, <strong>Download my data</strong>, signing out and deleting the account. If you are signed out everywhere, only the access code brings your account back, so make one and write it down. </li>
+</ul>
+<p><strong>Edit</strong> in <strong>My → Account</strong> changes your username, intro, avatar and frame in one window. <strong>Preview</strong> shows what you share with everyone, including achievements and competition honours. <strong>Activity</strong> lists the concepts you opened, the pages you saved and your comments by day, and you can search it.</p>
+<p><strong>People</strong> is where you find learners, answer requests and take back a request that has no answer yet. Nobody is told when you decline a request or remove a connection.</p>
+<p><strong>Study together.</strong> Accepted study connections can reach each other in a few small ways, each arriving as a notification. On a connection's public profile, <strong>Applaud</strong> a recent level, achievement, honour or rating milestone. On a concept page, the page menu's <strong>Recommend to a connection</strong> sends that page with an optional note. In a comment, type <code>@</code> and the first letters of a name to mention a learner. On any other learner's profile, <strong>Pin as rival</strong> keeps up to five learners beside you on the user rankings; <strong>Rivals</strong> then shows just you and them, with the gap. Rival pins stay in this browser and are never sent to anyone.</p>
+</div>
+<div class="wa-records">
+<div><strong>In this browser</strong><p>Local ratings, study history and named study sets depend on this browser's storage. Clearing site data can remove local records.</p></div>
+<div><strong>With a connected account</strong><p>Supported learning events, quiz history and personal settings can travel between connected devices.</p></div>
+<div><strong>Keep a downloaded copy</strong><p>Use the dedicated JSON backup for study sets. Teaching workbench notes stay on that page; download the review to keep them.</p></div>
+</div>
+<div class="wa-data-scope">
+<h3 id="learning-data-backups">What is kept where<a class="headerlink" href="#learning-data-backups" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>Learning material</th>
+<th>Where it is kept</th>
+<th>Keep or restore a copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Supported account learning events, quiz history and settings</td>
+<td>This browser; cloud sync when connected and successfully synced</td>
+<td><strong>My → Account → Devices and sync</strong> shows whether everything is saved. <strong>Sign-in and data</strong> → <strong>Download my data</strong> saves a readable copy in one file; it cannot be imported.</td>
+</tr>
+<tr>
+<td>Named study sets</td>
+<td>This browser's current account workspace; not in account cloud sync</td>
+<td><a href="find.html#study-sets">Open Study sets</a>, use <strong>Backup and import</strong>, then import the file as new sets in the other browser.</td>
+</tr>
+<tr>
+<td>Current review queue and Done/Skip position</td>
+<td>This browser's current account workspace</td>
+<td><a href="find.html">Resume review</a>. Download its summary to keep a readable record; this does not restore the queue on another device.</td>
+</tr>
+<tr>
+<td>Teaching review and preparation notes</td>
+<td>This page until you leave or reload it</td>
+<td>Download Markdown or print the review before leaving.</td>
+</tr>
+</tbody>
+</table>
+<p>A download is a separate file, not a cloud sync. Keep the study-set JSON if you want an importable library; Markdown is a readable study list. A failed sync is not a confirmed backup.</p>
+</div>
+<div class="wa-two-column">
+<article>
+<h3 id="privacy">Choose what others can see<a class="headerlink" href="#privacy" title="Permanent link">¶</a></h3>
+<p>In <strong>My → Account → Privacy</strong>, choose <strong>Only me</strong>, <strong>Connections</strong> or <strong>Everyone</strong> for each part of your profile. A choice is saved as soon as you make it, and <strong>What others see</strong> shows the result. Connections are people whose request you accepted, or who accepted yours. <strong>Hide all</strong> sets it all to Only me. These settings control visibility; they do not turn off cloud sync.</p>
+<p>For a new account, <strong>Rankings are public by default</strong>; every other part starts at Only me. Public rankings can include your username, level, XP, quiz results, Store spending and EOR Rating; your public profile card shows your EOR Rating beside your level and XP; showing an avatar and intro also requires a public profile. Anyone who finds you in public rankings can open a basic profile card with that username, level and XP.</p>
+<p>Arena has separate switches for <strong>receiving challenges</strong> and <strong>sharing your competition record</strong>, in <strong>Privacy</strong> and inside <strong>My → Study → Arena → Your record</strong>. Both Arena switches start on. While invitations are on, learners who find you in public rankings or on your public profile can challenge you. Your competition record is shared only when your profile and rankings are both public, so making a private profile public can also reveal an existing record. Review these switches before changing profile visibility. You can participate without publishing your record. Hiding a record removes it from public display without promoting someone else into a previously awarded title.</p>
+<p>Profile comment summaries follow their visibility setting. Comments posted on concept pages remain visible there. A comment can include formulas: choose <strong>∑</strong> beside the comment box to type LaTeX with a live preview, or write <code>$…$</code> inline and <code>$$…$$</code> on its own line. Removing an account from this browser signs out here; it does not delete cloud data or public comments.</p>
+</article>
+<div class="wa-account-side">
+<article>
+<h3 id="store">Personalise the experience<a class="headerlink" href="#store" title="Permanent link">¶</a></h3>
+<p><strong>My → Rewards → Store</strong> uses <strong>EORbits</strong> earned through study activity. Its departments are Themes, Reading, Study tools, Profile and comments, Music and sound, and XP boosts, and every shelf says where on the wiki you will see the effect. Collections put items that go together in one place. Search by name, or filter to what you own, what is on sale or what you can afford. Open a product to see it on a real wiki page, on desktop or phone, before you unlock it. A profile theme also dresses your row in Rankings, as every visitor sees it. A theme with a Complete edition has one card: <strong>Unlock</strong> lets you choose Standard or Complete, and if you already own Standard, Complete costs only the difference. A Complete theme also has moving pictures in the header and beside the page; turn off <strong>Site animations</strong> in the startup items menu to keep them still. A Complete theme for the whole site also brings its own music: press the ♪ button in the corner to play it. It follows your theme until you pick another track in the ☰ list, where the music of every Complete theme you own and your Store tracks stand together; pick your theme's track there to follow the theme again. Nothing plays until you press play. Twenty festivals have a theme of their own, from Chinese New Year and Valentine's Day to Sinterklaas and Christmas. Festival themes are limited editions, and each comes on by itself only in the days around its festival. In that time (for example Halloween, 25 October to 1 November, Christmas, 18 to 27 December, or Oud en Nieuw, 30 December to 2 January, Dutch time) the wiki shows that festival's Complete theme to everyone, with or without an account. The Chinese New Year theme follows the animal of the year: 2027 is the year of the goat, from 5 to 20 February. Pick another theme, or Light or Dark, in <strong>Appearance</strong> (the T-shirt button) or the Store and your choice holds for the rest of the festival, on every device signed in to your account; afterwards your earlier theme returns. All four festival editions are free to use in that time. Unlocking one to keep it costs half price, and they can be bought, upgraded or gifted only then; themes you own stay yours. Many items offer previews or trials; check the item's description and access label before unlocking it.</p>
+<p><strong>Wishlist:</strong> use the heart button in the Store or a quick customisation menu for items you do not own. Purchasing or receiving a permanent unlock automatically removes the item from your wishlist; owned items can still be gifted to friends. Your wishlist follows your connected account, and <strong>My → Account → Alerts</strong> tells you when a wishlist item goes on sale. Each distinct account contributes a 0.5% independent chance for that item to enter the next day's bonus-offer draw. Daily offers change at midnight Dutch time (Europe/Amsterdam). At most three bonus offers are selected, in addition to the usual daily offers; adding and removing an item repeatedly does not stack chances or change today's offers. Wishlist interest improves the chance, not a guarantee of a discount.</p>
+<p><strong>Try:</strong> a preview lasts two minutes. Each item can be tried once every seven days, across your connected devices. Pausing or switching a preview does not restart its timer or cooldown.</p>
+<p><strong>Gift to a friend:</strong> permanently unlock a catalogue item for an accepted study connection, even if you already own it yourself. You pay <strong>70% of its current price</strong>, including that day's discount, rounded to the nearest whole EOrbit (minimum one). The recipient receives a notification and has <strong>7 × 24 hours</strong> to choose <strong>Receive gift</strong>; receipt adds the item to their Collection Value at its current undiscounted market value. Sending does not require advance approval and does not transfer your own copy. Consumables, random bundles and personalised uploads are excluded.</p>
+<p>If the recipient already owns the item, including buying it after the gift was sent, the actual payment is returned to the sender. Declining, expiry, removal of the connection or withdrawal of the product also closes the gift with a refund. There can be only one pending gift per recipient and item. Gifts follow account identity through renames; a replacement account with the same name cannot claim them. Deleting an account closes its pending gifts; refunds go only to a surviving original sender account. Expired gifts cannot be claimed; automatic processing runs every 15 minutes and also checks when the gift list is opened. Store → <strong>Gifts</strong> shows sent and received gifts.</p>
+<p><strong>XP</strong> tracks your activity progression; <strong>EORbits</strong> are the spendable balance shown in the Store. Open <strong>My → Rewards → Collection</strong> for your course medals, learning medals, monthly honours and Arena honours. Put up to three medals on show; once you hold a course medal, the first one also appears beside your name in comments and rankings.</p>
+</article>
+<article>
+<h3 id="rankings">Activity is not academic performance<a class="headerlink" href="#rankings" title="Permanent link">¶</a></h3>
+<p><a href="trending.html">Rankings</a> show activity and engagement across the Wiki. XP, EORbits, visits and public quiz signals are not course grades or an academic ranking. Choose a study target from your understanding and course needs.</p>
+<p>Every dated board uses the same windows: <strong>Today</strong> (from 00:00 UTC), <strong>Last 7 days</strong> and <strong>Last 30 days</strong> (each including today), plus <strong>All time</strong> where it makes sense. <strong>Most tested</strong> counts answers to a concept's multiple-choice questions anywhere on the Wiki: concept checks, the daily check, map chests, duels and weekend sprints. <strong>Hardest concepts</strong> shows only first-try accuracy and lists a concept once it has at least 10 graded first tries. A line above each board's first row gives the window's total: everything the board counts in that window added up (learner boards count public learners only), or an average where adding up means nothing, namely first-try accuracy and the Current EOR Rating. The chart button beside each board's title opens charts for the chosen window: the change against the previous window and a day-by-day (or month-by-month) trend; concept boards add a breakdown by course and year, and learner boards add how many learners took part, how the site has grown, how learners are spread and, once signed in, where you stand. Charts count every learner with an account, private rankings included, but never show who.</p>
+</article>
+</div>
+</div>
+</section>
+<section aria-labelledby="achievements-and-honours" class="wh-section">
+<div class="wa-section-heading">
+<p class="wh-eyebrow">A collection with a story</p>
+<h2 id="achievements-and-honours">Keep your milestones. Share a little competition.<a class="headerlink" href="#achievements-and-honours" title="Permanent link">¶</a></h2>
+<p>There is one collection. <strong>Personal achievements</strong> (course achievements, course medals and learning medals) recognise your own progress, while <strong>competitive honours</strong> recognise monthly results, friendly duels and weekend events. Your <strong>EOR Rating</strong> follows how you perform across AI quizzes, duels and weekend quizzes.</p>
+</div>
+<div class="wa-two-column">
+<article class="wa-tool-card">
+<h3 id="personal-achievements">Grow at your own pace<a class="headerlink" href="#personal-achievements" title="Permanent link">¶</a></h3>
+<p><strong>Course achievements.</strong> Each course with AI checks, except Programming for EOR, has its own set in three groups. <strong>Topics</strong> belong to that course alone: clean AI checks on linked concepts, a whole topic Solid on the course map at once, a theorem together with its prerequisites (sometimes back in an earlier course), concepts made Solid in order, a mistake repaired within a week, or a topic still Solid two weeks later. <strong>Study habits</strong> work the same in every course: a first AI check, a first clean check and a first concept rated fully mastered, a retake that beats your last try, five concepts checked in one day, every concept of a week or lecture checked, at least one check in every week or lecture, half or all of the course checked, seven study days in a row, 20 study days within 30, concepts still clean three weeks later, three quarters of the course map Solid, and streaks of fresh answers. <strong>Community</strong> covers exploring a unit, comments, the map, duels and contributions. Some stay hidden until earned. For achievements, Solid counts your AI checks only, not self-ratings, so the map may turn Solid a little sooner. They appear on the course page under <em>More about this course</em> and beside its concepts. Each shows how many of that course's learners hold it; one held by 10% or fewer shines with gold rays. A clean check is one AI check with every answer right, on questions that are new to you or that you last answered at least 14 days ago.</p>
+<p><strong>How to read a medal.</strong> The shape is the kind: a hexagon for Topics, a round medal for Study habits, a shield for Community. The rim is how demanding it is: bronze, silver, gold, then star. The colour is the course's colour on the concept map. An empty outline is one you have not earned yet.</p>
+<p><strong>Course medals.</strong> Every course with achievements has one medal that grows: 5 achievements make it bronze, 12 silver and 20 gold. <strong>Complete</strong> asks for every Topics and Study habits achievement of the course; Community ones count towards the other steps but are never required. A silver course medal stamps your EOR Passport. A gold one put first on show gives your name that course's plate, unless you wear a name style from the Store.</p>
+<p><strong>Learning medals</strong> follow your study across all courses, each in up to five steps: XP, study days, study weeks, quizzes, and five that look at what stayed with you. <strong>Solid ground</strong> counts concepts that are Solid from your AI checks alone. <strong>Long memory</strong> counts concepts you still answer without a mistake at least 21 days after the first clean check. <strong>Second wind</strong> counts concepts where you missed a question and then had a clean check within seven days. <strong>Rating</strong> marks the highest EOR Rating you have reached, from 1250 to 1600, after at least 10 rated results. <strong>Recall</strong> counts days on which you reviewed every recall card that was due; you judge those cards yourself, so this one pays no EORbits.</p>
+<p><strong>Souvenirs</strong> remember pages opened, concepts saved or rated, and land and chests found on the concept map. They pay no EORbits; what earlier ones paid stays yours. Map souvenirs count the most land you have ever had lit.</p>
+<p>In <strong>My → Rewards → Collection</strong>, start with <strong>Within reach</strong>, the three medals closest to you, with a link to the concept that brings you nearer. Pick a course to see all its achievements, or search by concept, course or name. Open a medal for its requirement, progress and date, turn it over, share it or put it on show. New medals are announced on your quiz result; at the bottom of the window you can also ask for a pop-up, or for no announcement at all. You do not need to beat another learner to complete a personal achievement.</p>
+<p><strong>Level rewards.</strong> Every level brings a new avatar frame, and most bring something more. Open <strong>My → Rewards → Level</strong> to see all ten levels, their frames and the gifts that still wait for you. Levels 2, 4, 6, 8 and 9 let you keep one of three Store items you do not own yet: a small item first, then larger ones, an interface theme at level 8 and a Complete theme at level 9. At level 10 you choose any one item in the Store; a festival item counts only while its festival is on sale. Level 3 lets your frames move where you are shown large, level 5 adds a second colouring to every frame, and level 7 adds an inner ring in the colour of a course whose medal you hold. Levels you reached earlier count too, and a gift waits until you choose it. A gift cannot be refunded or passed on, and it counts toward your Collection Value.</p>
+<p><strong>Share a moment.</strong> Level-ups, medals and monthly honours have a <strong>Share</strong> button on the quiz result, the Level up window and the medal's detail. It draws a moment card with the Wiki logo, the date and, if you choose, your name. <strong>Share picture</strong> sends the card through your device's share sheet, the app buttons open the app with a short invitation and a link, and you can also copy the link or download the card. Your first share each day earns 5 EORbits.</p>
+</article>
+<article class="wa-tool-card">
+<h3 id="eor-rating">Measure yourself with the EOR Rating<a class="headerlink" href="#eor-rating" title="Permanent link">¶</a></h3>
+<p>Your <strong>EOR Rating</strong> is one Elo-style score that starts at <strong>1200</strong>. Every rated result counts as a game against an opponent rating, so a harder success earns more and an easier miss costs more.</p>
+<ul>
+<li><strong>AI quizzes:</strong> a basic, standard or challenge question counts as a 1000, 1200 or 1400-rated opponent. Only your first server-reserved attempt at each question counts, up to 40 reserved questions per UTC day. Leaving a question uses its reserved slot; later practice neither adds nor subtracts Rating. Connect your account before starting to receive rated questions. At 1200, a correct challenge answer adds about 6 points and a wrong basic answer removes about 6. Answers on a concept you have recently shown you know count for less: if your best AI check on that concept in the last 30 days was 3 of 3, a correct basic, standard or challenge answer adds only about 1, 2 or 3, and a best of 2 of 3 counts three-quarters as much. Only your best check counts, so a deliberately poor check never makes a concept worth more again. Older score-only sessions already held by the server keep their one-time standard-tier history; newly imported summaries do not earn Rating. </li>
+<li><strong>Duels and ghost races:</strong> the other player's rating is the opponent. Beating an equal player adds 20. The same two players are rated at most three times in a rolling seven-day window, counting both kinds together. </li>
+<li><strong>Weekend events:</strong> after an event closes, a ten-question Quiz Sprint weighs the same as five games against a 1500-rated opponent. Each question gives credit for its share of the ten points it can earn. Historical puzzle events keep their original rating rules and results. </li>
+</ul>
+<p><strong>Current</strong> ranks by the standing rating; <strong>Today</strong>, <strong>Last 7 days</strong> and <strong>Last 30 days</strong> rank by how far the rating moved inside that window, and a losing window is listed rather than hidden. One rated result puts you on <strong>Rankings → EOR Rating</strong>, following your ranking privacy setting, so practising alone is enough to be ranked; under ten results the rating is marked provisional. Rated answers are checked against the server's question bank. The study questions and answers are public, so Rating is a friendly learning signal, not a grade.</p>
+<p><a href="trending.html">Open Rankings →</a></p>
+</article>
+<article class="wa-tool-card">
+<h3 id="monthly-honours">Revisit a month's best<a class="headerlink" href="#monthly-honours" title="Permanent link">¶</a></h3>
+<p>On the <strong>Most active users</strong>, <strong>EOR Rating</strong> and <strong>Collection Value</strong> boards, <strong>Monthly honours</strong> sits between <strong>Last 30 days</strong> and <strong>All time</strong>. Browse past champions for XP earned, Rating gained or net Collection value gained; each row shows the month's trophy, learner and winning score. Honours use completed <strong>UTC calendar months</strong> and settle about 6 hours after the month ends. Collection Value honours count September 2026 from 21 September, when value records began; June to August 2026 are estimated from purchase dates at base prices and labelled as estimates. Winning scores are frozen and every tied winner shares the title. A month with no eligible positive score has no champion for that metric, with the reason shown on the board.</p>
+<p>The live <strong>Last 30 days</strong> tab currently covers the most recent 30 days. It can therefore differ from a completed calendar month's frozen honour score.</p>
+<p>Monthly trophies appear in your collection and public profile when shared. Choose up to <strong>three personal achievements or monthly honours</strong> for your showcase. Repeated wins of the same monthly title share one slot and appear as stacked medals with <strong>×2, ×3, …</strong>; open a medal to see every month you won.</p>
+<p><a href="trending.html">Open rankings and monthly honours →</a></p>
+</article>
+</div>
+<div class="wa-note">
+<h3 id="friendly-duels">Invite someone to a friendly duel<a class="headerlink" href="#friendly-duels" title="Permanent link">¶</a></h3>
+<p>Open another learner's <strong>public profile → Challenge</strong>. Choose an available course, <strong>10–50 questions</strong>, and <strong>now</strong> or an agreed time within the next four weeks. Times show their time zone. The recipient can accept, decline or counter with a different course, question count or time. Invitations appear as a small notice when the reader is free. Choose Review invitation to open one on this device; Later keeps it in Arena. Signing in elsewhere does not open a table automatically.</p>
+<p>Both players press Ready and receive the <strong>same question and option order</strong> from the existing AI quiz bank. Each question has no answer timer. The first correct answer received by the server wins <strong>one point</strong>; a wrong option is visibly ruled out for both players.</p>
+<p><strong>Agree an optional EORbits stake.</strong> Live duels and Ghost races support a whole-number stake of <strong>0–10,000 EORbits per player</strong>; choose <strong>0</strong> to play without one. Either player can propose a different amount before acceptance, and the other player must accept the latest proposal. If an invitation asks for more than your available balance, suggest a smaller amount or 0, or decline. Acceptance checks both current balances and holds the same stake from each account together.</p>
+<p>The winner receives <strong>both stakes</strong>. A draw, cancellation, expiry or other no-result ending returns each player's stake. Leaving a started match follows the score rules below: it can still produce a winner, so leaving does not guarantee a refund. Stakes and their returns give no additional XP or EOR Rating and do not count as shop spending or monthly shopping honours.</p>
+<p><strong>Mistakes reset on every question.</strong> For each player, the first wrong answer on that question gives a <strong>5-second cooldown</strong>, the second gives <strong>10 seconds</strong>, and the third awards <strong>that question's point</strong> to the opponent. Both review the explanation and press Next to continue. The match uses total question points, with equal totals recorded as a draw.</p>
+<p>If a player does not arrive within ten minutes of the agreed time, the match never started: nobody wins or loses. Rejoin a disconnected live match within <strong>90 seconds</strong>. Leaving a started match — choosing <strong>Leave match</strong>, not reconnecting in time, or not pressing Next within <strong>two minutes</strong> after your opponent — is judged on the score at that moment. Leave while behind and your opponent wins. Leave with a lead your opponent could not even tie by answering every remaining question and you keep the win. Leave at level scores, or with a lead that could still be caught, and the match ends with <strong>no result</strong>: no win, loss or rating change. Ten minutes without any answer or Next also ends a match with no result. Answers are ordered by their arrival at the server, so connection quality can affect a close race.</p>
+<p><strong>My → Study → Arena → Your record</strong> shows your EOR Rating, wins, draws, losses, opponents and earned honours. Complete a full duel, win your first one, beat three different opponents or complete duels with ten different opponents to earn the four duel keepsakes. Results decided by someone leaving do not advance these full-duel honours. These are friendly learning games, with public study material, rather than course assessments.</p>
+<p><strong>Race a ghost instead.</strong> When you challenge someone, choose <strong>Ghost race</strong> to play at different times. Nothing is played until they accept, within <strong>three days</strong>. Then each of you has <strong>a week</strong> to play the same <strong>10, 15 or 20 questions</strong>, in either order and whenever suits you; the server times each question from the moment it appears, and wrong answers pause you for 5 and then 10 seconds, as in a live duel. Each question's point goes where a shared table would have sent it: the earlier correct answer wins it, and using up three attempts first hands it to the other player. Whoever plays second races the first player's recorded run, their ghost, and sees its time for a question after finishing that question. <strong>Nobody wins because the other player did not turn up:</strong> an invitation that is not accepted, a week that runs out before both runs are played, or backing out before starting your run all end with no result. A run that was started and then left, with <strong>Leave race</strong> or by not answering for a day, is judged like leaving a live duel. A finished ghost race counts like a duel for your record, honours, EOR Rating and completion rewards.</p>
+<p><strong>Watch a connection's match.</strong> During a live duel, each player can choose <strong>Let study connections watch</strong>. Watching opens only while both players allow it, and only to accepted study connections of either player, who find it under <strong>Connections playing now</strong> in Duels. Watchers see the score, and each question only after its point is decided, so nobody can be helped from outside. Players see how many are watching, and either can close watching at any time.</p>
+</div>
+<div class="wa-note">
+<h3 id="weekend-events">Quiz the courses you are learning<a class="headerlink" href="#weekend-events" title="Permanent link">¶</a></h3>
+<p>Open <strong>My → Study → Arena → Weekend events</strong> and choose <strong>Year 1</strong> or <strong>Year 2</strong> under Course year; your choice is remembered and existing runs stay saved. Activities run from <strong>Saturday 00:00 to Monday 00:00, Europe/Amsterdam</strong>, with the following two weekends previewed.</p>
+<p>From <strong>26 September 2026</strong>, scheduled competitions use a <strong>ten-question Quiz Sprint</strong> linked to the current block of your course year. Year 1 and Year 2 each cover <strong>2026–2027 semester 1 (blocks 1a and 1b)</strong>; semester 2 will be added after its course timetable is published.</p>
+<ul>
+<li>During teaching, questions come only from that week's taught topics, using the Wiki's lecture or week labels and the course timetable. A course with no scheduled lecture that week contributes no new topics. Topics spanning several lecture weeks enter the pool in their final labelled week. </li>
+<li>After the block finishes teaching, weekends draw ten random questions from the <strong>full available quiz pool of that block</strong> until the next block starts. </li>
+<li>Once a new block begins, its courses become the scope. Courses without quizzes are listed but contribute no questions. If weekly topics or enough questions are unavailable, no competition opens for that weekend. </li>
+</ul>
+<p>The event shows the included courses and lecture or week scope. Everyone receives the same ten selected questions that weekend, worth <strong>100 points in total</strong>. “Full block revision” means ten questions sampled from the block's available pool, not answering every question in that pool.</p>
+<p><strong>Which courses contribute questions?</strong> Only courses with AI quizzes contribute, and the event card always lists the current scope. In Year 1, block 1a draws on <strong>Math I: Calculus</strong> and <strong>OR Modelling</strong>, and block 1b on <strong>Math II: Linear Algebra</strong> and <strong>Probability Theory for EOR</strong>. Probability numbers its weeks like the course: Week 4 is the midterm, with no new topics, and Week 7 is included. <strong>Programming for EOR</strong> has a quiz but no week-by-week topic mapping, so its questions join only the revision weekends after teaching ends. In Year 2, block 1a draws on <strong>Math V: Advanced Linear Algebra</strong>. <strong>Math VI: Convexity and Optimization</strong> and <strong>Stochastic Operations Research</strong> have quizzes and join the block 1b revision weekends; their weekly topics still need a timetable mapping, so the event card lists them as pending. The other Year 2 semester-1 courses do not have quizzes yet.</p>
+<p>For example, <strong>26–27 September</strong> has no competition because the available quiz course has no new lecture topics that week. <strong>3–4 October</strong> covers Calculus Lectures 7–8. From <strong>17 October</strong>, weekends revise the available block 1a pool; <strong>7–8 November</strong> switches to the first week's topics in block 1b. Year 2 competitions start on <strong>17–18 October</strong> with Math V questions. A <strong>No competition scheduled</strong> card explains a gap: it does not substitute unrelated questions or offer an official run.</p>
+<p><strong>All growth from earlier weekends is kept:</strong> scores, XP, EORbits, EOR Rating and honours. Events that have already started keep their original format, including the weekend of 19–20 September 2026. Historical Prerequisite Relay, Route Builder and Concept Match events keep their original rules and remain available for practice; they do not rotate into future weekends. Historical puzzle runs have five puzzles worth 20, 12 or 6 points for a first, second or third correct attempt, with hints after misses and zero for a skip or third miss. Their cards and controls still work with keyboard and touch.</p>
+<p>A <strong>Quiz Sprint</strong> run has ten questions, opened one at a time; only one can be open, and its clock starts when it appears. A correct answer earns <strong>6, 3 or 1 points</strong> on the first, second or third attempt, plus <strong>4, 3, 2 or 1</strong> more for answering within 10, 20, 30 or 45 seconds, so a quick first answer is worth 10. A wrong answer is crossed out and pauses you for 5 seconds, then 10; a third miss or a skip earns zero. After the run, or once the weekend closes, every question can be reviewed and practised.</p>
+<p>A finished run in which you answered at least five questions opens a <strong>weekend capsule</strong> with XP, EORbits and sometimes a Store item. It is Rare or better from six correct answers, and nine or ten correct answers double the chance of a Superb one. There is one for each weekend.</p>
+<p>The board shows provisional leaders during play. <strong>Confirmed weekend champions</strong> appear only after closure and settlement, when at least two publicly eligible entrants have answered all ten questions with at least six correct. Historical puzzle events require all five puzzles completed and at least three solved. Highest scores share the title when tied. Weekend honours join your collection and shared competition record.</p>
+<p>Choose <strong>Mute this weekend</strong> to silence that event's wiki reminder, or use <strong>Add to my calendar (.ics)</strong> to download a file for your own calendar. Muting the wiki reminder does not remove a calendar event you already imported. A completed official puzzle or sprint question with a submitted answer also earns up to <strong>8 XP and 8 EORbits</strong>, once each, up to five per UTC day. A normally completed duel or ghost race in which you submitted answers earns the same, up to five per UTC day. Correctness or winning is not required for participation credit. Skipping, practice, matches ended by leaving and matches with no result do not earn these completion rewards. The existing daily XP limits apply; these activities also count towards the existing once-per-day active-day credit. Rewards are confirmed and synced by the server.</p>
+</div>
+</section>
+<section aria-labelledby="course-codes" class="wh-section">
+<div class="wa-section-heading">
+<p class="wh-eyebrow">A reference to keep handy</p>
+<h2 id="course-codes">Course codes for search<a class="headerlink" href="#course-codes" title="Permanent link">¶</a></h2>
+<p>These 24 codes are recognised by Concept Finder and the header search. Use a code as a search token; follow its link to the course hub. Progress, the Passport and course medals show the same codes in capitals, with the Math courses shortened to M1–M6 (search finds them either way). This is a search reference, not a list of fully written courses or an official programme specification.</p>
+</div>
+<div class="wa-reference-grid">
+<table class="wa-code-table">
+<caption>Year 1</caption>
+<thead>
+<tr>
+<th scope="col">Code</th>
+<th scope="col">Course</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row"><a href="Year-1/1a-Introduction-to-Data-Analytics/index.html"><code>i2da</code></a></th>
+<td>Introduction to Data Analytics</td>
+</tr>
+<tr>
+<th scope="row"><a href="Year-1/1a-Math-I-Calculus/index.html"><code>m1c</code></a> · M1</th>
+<td>Math I: Calculus</td>
+</tr>
+<tr>
+<th scope="row"><a href="Year-1/1a-OR-Modelling/index.html"><code>orm</code></a></th>
+<td>OR Modelling</td>
+</tr>
+<tr>
+<th scope="row"><a href="Year-1/1b-Math-II-Linear-Algebra/index.html"><code>m2la</code></a> · M2</th>
+<td>Math II: Linear Algebra</td>
+</tr>
+<tr>
+<th scope="row"><a href="Year-1/1b-Probability-Theory-for-EOR/index.html"><code>pt</code></a></th>
+<td>Probability Theory for EOR</td>
+</tr>
+<tr>
+<th scope="row"><a href="Year-1/1b-Programming-for-EOR/index.html"><code>prog</code></a></th>
+<td>Programming for EOR</td>
+</tr>
+<tr>
+<th scope="row"><a href="Year-1/2a-Finance-for-EOR/index.html"><code>fin</code></a></th>
+<td>Finance for EOR</td>
+</tr>
+<tr>
+<th scope="row"><a href="Year-1/2a-Math-III-Analysis/index.html"><code>m3a</code></a> · M3</th>
+<td>Math III: Analysis</td>
+</tr>
+<tr>
+<th scope="row"><a href="Year-1/2a-Microeconomics-for-EOR/index.html"><code>micro</code></a></th>
+<td>Microeconomics for EOR</td>
+</tr>
+<tr>
+<th scope="row"><a href="Year-1/2b-Math-IV-Multivariate-Calculus/index.html"><code>m4mc</code></a> · M4</th>
+<td>Math IV: Multivariate Calculus</td>
+</tr>
+<tr>
+<th scope="row"><a href="Year-1/2b-Probability-Distributions/index.html"><code>pd</code></a></th>
+<td>Probability Distributions</td>
+</tr>
+<tr>
+<th scope="row"><a href="Year-1/2b-Statistical-Modelling-for-EOR/index.html"><code>sm1</code></a></th>
+<td>Statistical Modelling for EOR</td>
+</tr>
+</tbody>
+</table>
+<table class="wa-code-table">
+<caption>Year 2</caption>
+<thead>
+<tr>
+<th scope="col">Code</th>
+<th scope="col">Course</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row"><a href="Year-2/1a-Macroeconomics-for-EOR/index.html"><code>macro</code></a></th>
+<td>Macroeconomics for EOR</td>
+</tr>
+<tr>
+<th scope="row"><a href="Year-2/1a-Math-V-Advanced-Linear-Algebra/index.html"><code>m5ala</code></a> · M5</th>
+<td>Math V: Advanced Linear Algebra</td>
+</tr>
+<tr>
+<th scope="row"><a href="Year-2/1a-Statistical-Inference/index.html"><code>si</code></a></th>
+<td>Statistical Inference</td>
+</tr>
+<tr>
+<th scope="row"><a href="Year-2/1b-Linear-Models-in-Statistics/index.html"><code>lms</code></a></th>
+<td>Linear Models in Statistics</td>
+</tr>
+<tr>
+<th scope="row"><a href="Year-2/1b-Math-VI-Convexity-and-Optimization/index.html"><code>m6co</code></a> · M6</th>
+<td>Math VI: Convexity and Optimization</td>
+</tr>
+<tr>
+<th scope="row"><a href="Year-2/1b-Stochastic-Operations-Research/index.html"><code>sor</code></a></th>
+<td>Stochastic Operations Research</td>
+</tr>
+<tr>
+<th scope="row"><a href="Year-2/2a-Discrete-Operations-Research/index.html"><code>dor</code></a></th>
+<td>Discrete Operations Research</td>
+</tr>
+<tr>
+<th scope="row"><a href="Year-2/2a-Introduction-to-Econometrics/index.html"><code>i2e</code></a></th>
+<td>Introduction to Econometrics</td>
+</tr>
+<tr>
+<th scope="row"><a href="Year-2/2a-Life-Insurance/index.html"><code>li</code></a></th>
+<td>Life Insurance</td>
+</tr>
+<tr>
+<th scope="row"><a href="Year-2/2b-Game-Theory/index.html"><code>gt</code></a></th>
+<td>Game Theory</td>
+</tr>
+<tr>
+<th scope="row"><a href="Year-2/2b-Risk-Insurance/index.html"><code>ri</code></a></th>
+<td>Risk Insurance</td>
+</tr>
+</tbody>
+</table>
+<table class="wa-code-table">
+<caption>Year 3</caption>
+<thead>
+<tr>
+<th scope="col">Code</th>
+<th scope="col">Course</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row"><a href="Year-3/2a-Stochastic-Models/index.html"><code>sm</code></a></th>
+<td>Stochastic Models</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section aria-labelledby="what-comes-next" class="wh-section wa-next">
+<div>
+<p class="wh-eyebrow">An evolving learning workspace</p>
+<h2 id="what-comes-next">Available now. Still growing.<a class="headerlink" href="#what-comes-next" title="Permanent link">¶</a></h2>
+<p>The course hubs, named study sets, finite review sessions and read-only Teaching workbench are joined by the 0–100 mastery score, course diagnostics lists, worked exam problems for Math I, search in eight more languages, the Concept Galaxy, the BSc EOR Passport, course achievements and medals, level rewards, shareable moment cards, monthly honours, the EOR Rating, live friendly duels and ghost races, study-connection applause and sharing, and Year 1 and Year 2 weekend quizzes following the current block's weekly teaching or revision period. Use the guide above to find each entry point and its sharing settings.</p>
+</div>
+<div class="wa-next-list">
+<p><strong>Next steps under development</strong></p>
+<ul>
+<li>Further teaching preparation and course review tools. </li>
+<li>Further refinement of the remaining interface components. </li>
+</ul>
+<p>Saving a study set does not automatically start a review session. These next steps are development directions, not release dates.</p>
+</div>
+</section>
+<section aria-labelledby="quick-fixes" class="wh-section">
+<div class="wa-section-heading">
+<p class="wh-eyebrow">Keep a useful route forward</p>
+<h2 id="quick-fixes">When something gets in the way<a class="headerlink" href="#quick-fixes" title="Permanent link">¶</a></h2>
+</div>
+<dl class="wa-help-list">
+<div>
+<dt>Too many search results?</dt>
+<dd>Search inside the course, or add its code and a specific term in Finder.</dd>
+</div>
+<div>
+<dt>A formula is showing raw LaTeX?</dt>
+<dd>Refresh once. If it persists, report the page and formula that failed to render.</dd>
+</div>
+<div>
+<dt>Animations feel slow or distracting?</dt>
+<dd>Pages fade into each other in browsers that support it, and menus, panels, dialogs and folding sections open with a short motion. To turn every site animation off, open the sliders button left of the search box and untick <strong>Site animations</strong>; it applies at once and is remembered on this device. <strong>Lite</strong> turns animations off too, and <strong>Defaults</strong> turns them back on. If your device is set to reduce motion, the site never animates.</dd>
+</div>
+<div>
+<dt>Two devices show different progress?</dt>
+<dd>Check that both use the intended account, open <strong>My → Account → Devices and sync</strong>, and choose Sync now. If history needs recovery, follow the steps shown there.</dd>
+</div>
+<div>
+<dt>Not sure what to study next?</dt>
+<dd>Choose one concept from Course diagnostics' Weak by evidence or Prerequisite gaps list, revisit its prerequisites and try an example. Rankings are not a study plan.</dd>
+</div>
+<div>
+<dt>Where is my public profile?</dt>
+<dd>Open <strong>My → Account</strong> and choose <strong>Preview</strong>. <strong>Edit</strong> beside it changes your details; <strong>Privacy</strong> controls what you share.</dd>
+</div>
+<div>
+<dt>Cannot find an invitation or weekend activity?</dt>
+<dd>Open <strong>My → Study → Progress</strong> and choose <strong>Arena</strong> below your courses. Pending invitations stay in Duels. You can preview the weekend calendar before connecting an account; connect to join an official run. Scheduled competitions open at their displayed time. If My is unavailable, enable Account in the startup settings and follow the offered Reload action.</dd>
+</div>
+<div>
+<dt>Why is there no competition, or only one course this weekend?</dt>
+<dd>Teaching-week quizzes use only that week's taught topics in courses with available quizzes. A course without new lectures contributes no new topics. If the combined pool has fewer than ten eligible questions, no competition opens. Check the course scope on the weekend card, and that Course year shows your year. Only semester 1 of 2026–2027 is scheduled so far.</dd>
+</div>
+<div>
+<dt>Will the new weekend format reset my progress?</dt>
+<dd>No. Earlier scores, XP, EORbits, EOR Rating and honours stay with you. Events that have already started keep their rules, and historical events remain available for practice. The new format changes future competitions.</dd>
+</div>
+</dl>
+<h3 id="improve-a-page">Help improve a page<a class="headerlink" href="#improve-a-page" title="Permanent link">¶</a></h3>
+<p>Use an edit request for an error, unclear step, missing prerequisite, broken link or mismatched AI check. Include the page, the problem and a suggested correction or source.</p>
+<div class="wa-contact">
+<h3 id="questions-or-suggestions">Questions or suggestions?<a class="headerlink" href="#questions-or-suggestions" title="Permanent link">¶</a></h3>
+<p>Contact <strong><a href="mailto:w.zhu@rug.nl">W. Zhu, aka Rock</a></strong> at <strong><a href="mailto:w.zhu@rug.nl">w.zhu@rug.nl</a></strong>. For a technical issue, include the page and steps that led to it; keep login links and private learning records out of public reports.</p>
+<p><a class="wh-text-link" href="contributors.html">Meet the contributors →</a></p>
+</div>
+</section>
+</div>
+<div class="search-aliases" data-nosnippet="">
+Symbols: sum
+</div>
+</article>
+</div>
+<script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button class="md-top md-icon" data-md-component="top" hidden="" type="button">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  Back to top
+</button>
+</main>
+<footer class="md-footer">
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">Copyright © 2026 BSc EOR Wiki / BSc EOR teaching team. All rights reserved.</div>
+<details class="mk-copyright-details">
+<summary>Full terms of use and licences</summary>
+<div> Materials may be viewed for personal study and internal teaching purposes only.<br/> Original teaching materials, examples, diagrams, website structure, custom code, configuration and deployment workflow may not be copied, redistributed, scraped, adapted or reused without prior written permission.<br/> Third-party software remains governed by its own licences.
+</div>
+</details>
+<div class="mk-copyright-generator">
+      Made with
+      <a href="https://squidfunk.github.io/mkdocs-material/" rel="noopener" target="_blank">Material for MkDocs</a>
+</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.indexes", "navigation.path", "navigation.prune", "navigation.top", "navigation.tracking", "navigation.tabs", "navigation.tabs.sticky", "toc.follow", "search.suggest", "search.share", "content.code.copy", "content.code.annotate", "content.tabs.link", "content.footnote.tooltips"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script fetchpriority="high" src="assets/javascripts/bundle.79ae519e.min.js"></script>
+<script fetchpriority="high" src="javascripts/perf-probe.js?h=ea289ef426e5"></script>
+<script fetchpriority="high" src="javascripts/wiki-explain.js?h=a31b7893897f"></script>
+<script fetchpriority="high" src="javascripts/startup-preferences.js?h=31dd1a76b235"></script>
+<script fetchpriority="high" src="javascripts/style-shortcuts.js?h=dddface4dc0b"></script>
+<script fetchpriority="high" src="javascripts/ui-guard.js?h=00d59b040605"></script>
+<script fetchpriority="high" src="javascripts/concept-title-fit.js?h=5ff412b36e21"></script>
+<script fetchpriority="high" src="javascripts/rail-scroll.js?h=c1f823fb6625"></script>
+<script fetchpriority="high" src="javascripts/a11y-landmarks.js?h=f9b5b9aefde5"></script>
+<script fetchpriority="high" src="javascripts/fuzzy-core.js?h=a5c9df593d43"></script>
+<script fetchpriority="high" src="javascripts/nl-query-core.js?h=b4905c21f643"></script>
+<script fetchpriority="high" src="javascripts/multilingual-search-core.js?h=0c5003b4a5be"></script>
+<script fetchpriority="high" src="javascripts/search-suggestions.js?h=5612f2809ee2"></script>
+<script fetchpriority="high" src="javascripts/search-history.js?h=5f1449d8775f"></script>
+<script fetchpriority="high" src="javascripts/header-search-stabilizer.js?h=6f7595430450"></script>
+<script fetchpriority="high" src="javascripts/concept-hover-preview.js?h=5e17b9974530"></script>
+<script fetchpriority="high" src="javascripts/mathjax.js?h=02851f96048f"></script>
+<script fetchpriority="high" src="javascripts/preload-guard.js?h=2bb0572fe851"></script>
+<script fetchpriority="high" src="javascripts/random.js?h=10f974c5fe5c"></script>
+<script fetchpriority="high" src="javascripts/random-tabs.js?h=1f84f48dd6fe"></script>
+<script fetchpriority="high" src="javascripts/search-enter.js?h=4bfab07e2f7b"></script>
+<script fetchpriority="high" src="javascripts/concept-fold.js?h=7aaa09979b21"></script>
+<script fetchpriority="high" src="javascripts/tag-search-links.js?h=84cb5c2dd87f"></script>
+<script fetchpriority="high" src="javascripts/logo-lightbox.js?h=d3da5cd41eeb"></script>
+<script fetchpriority="high" src="javascripts/figure-source.js?h=39d6923538e1"></script>
+<script fetchpriority="high" src="javascripts/daily-concept.js?h=7cb0fedd55cd"></script>
+<script fetchpriority="high" src="javascripts/wiki-guide-pages.js?h=78ab8f5030a4"></script>
+<script fetchpriority="high" src="javascripts/wiki-guide-account.js?h=9acb52e69389"></script>
+<script fetchpriority="high" src="javascripts/wiki-guides.js?h=e4c00e796a0c"></script>
+<script fetchpriority="high" src="javascripts/wiki-explain-content.js?h=46c469915cf2"></script>
+</body>
+</html>

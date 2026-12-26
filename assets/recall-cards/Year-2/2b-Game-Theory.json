@@ -1,0 +1,1654 @@
+{
+ "schemaVersion": 1,
+ "course": "Year-2/2b-Game-Theory",
+ "cards": [
+  {
+   "id": "gt-battle-of-the-sexes-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/battle-of-the-sexes.html"
+   ],
+   "week": 1,
+   "q": "In Battle of the Sexes (each player chooses $O$ or $F$; $(O,O)$ pays $(2,1)$, $(F,F)$ pays $(1,2)$ and a mismatch pays $(0,0)$), what are the pure Nash equilibria, and why?",
+   "a": "$(O,O)$ and $(F,F)$. Each player's best response is to match the other, so in a matched cell neither gains by switching alone; at a mismatch either player gains by switching."
+  },
+  {
+   "id": "gt-battle-of-the-sexes-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/battle-of-the-sexes.html"
+   ],
+   "week": 1,
+   "q": "What does Battle of the Sexes (each player chooses $O$ or $F$; $(O,O)$ pays $(2,1)$, $(F,F)$ pays $(1,2)$ and a mismatch pays $(0,0)$) show about Nash equilibrium as a prediction?",
+   "a": "A game can have several equilibria and the theory alone does not say which is played. The two pure equilibria cannot be ranked (each player prefers a different one), and no strategy is strictly dominated, so dominance reasoning selects nothing either."
+  },
+  {
+   "id": "gt-bertrand-duopoly-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/bertrand-duopoly.html"
+   ],
+   "week": 1,
+   "q": "In a Bertrand duopoly (two firms sell an identical product, simultaneously choose prices, have the same constant marginal cost $c>0$, and consumers buy from the cheaper firm, splitting equally at equal prices; demand is positive at $c$), what is the Nash equilibrium?",
+   "a": "The unique Nash equilibrium is $p_1^*=p_2^*=c$: both firms price at marginal cost and earn zero profit (the Bertrand paradox)."
+  },
+  {
+   "id": "gt-bertrand-duopoly-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/bertrand-duopoly.html"
+   ],
+   "week": 1,
+   "q": "In a Bertrand duopoly (two firms sell an identical product, simultaneously choose prices, have the same constant marginal cost $c>0$, and consumers buy from the cheaper firm, splitting equally at equal prices), why is a common price $p>c$ with demand $D(p)>0$ not a Nash equilibrium?",
+   "a": "At equal prices each firm serves half the market. Undercutting slightly captures the whole market at almost the same margin, raising profit from $\\tfrac{1}{2}(p-c)D(p)$ to almost $(p-c)D(p)$."
+  },
+  {
+   "id": "gt-bertrand-duopoly-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/bertrand-duopoly.html",
+    "Year-2/2b-Game-Theory/cournot-duopoly.html"
+   ],
+   "week": 1,
+   "q": "With the same homogeneous good, demand and marginal cost, how does the Bertrand (price) prediction differ from the Cournot (quantity) prediction, and what does this show?",
+   "a": "Cournot gives a price above marginal cost and positive profits; Bertrand gives price equal to marginal cost and zero profit. The choice of strategic variable, price or quantity, changes the prediction."
+  },
+  {
+   "id": "gt-best-response-correspondence-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/best-response-correspondence.html"
+   ],
+   "week": 1,
+   "q": "Define player $i$'s best-response correspondence $BR_i(s_{-i})$, where $s_{-i}\\in S_{-i}$ are the other players' strategies, $S_i$ is player $i$'s strategy set and $v_i$ her payoff.",
+   "a": "$$\nBR_i(s_{-i})=\\{s_i\\in S_i\\colon v_i(s_i,s_{-i})\\geq v_i(s_i',s_{-i})\\text{ for every }s_i'\\in S_i\\},\n$$\n\nthe set of all best responses to $s_{-i}$; it is a set because several strategies can tie."
+  },
+  {
+   "id": "gt-best-response-correspondence-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/best-response-correspondence.html",
+    "Year-2/2b-Game-Theory/nash-equilibrium.html"
+   ],
+   "week": 1,
+   "q": "In a two-player game with interval strategy sets, how do you find the Nash equilibria from the best-response correspondences $BR_1$ and $BR_2$?",
+   "a": "Draw the graphs of $BR_1$ and $BR_2$ in the same $(s_1,s_2)$ plane. The Nash equilibria are their intersection points, the profiles with $s_1\\in BR_1(s_2)$ and $s_2\\in BR_2(s_1)$."
+  },
+  {
+   "id": "gt-best-response-correspondence-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/best-response-correspondence.html",
+    "Year-2/2b-Game-Theory/bertrand-duopoly.html"
+   ],
+   "week": 1,
+   "q": "Give an example where a best-response set $BR_1(p_2)$ is empty.",
+   "a": "A Bertrand duopoly with identical products and unit cost $c$: if the rival's price satisfies $c<p_2\\leq p^m$, where $p^m$ is the monopoly price, firm 1 wants to price just below $p_2$, but no largest price below $p_2$ exists, so $BR_1(p_2)=\\varnothing$."
+  },
+  {
+   "id": "gt-best-response-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/best-response.html"
+   ],
+   "week": 1,
+   "q": "In a normal-form game $\\langle N,\\{S_i\\},\\{v_i\\}\\rangle$, when is $s_i\\in S_i$ a best response of player $i$ to the other players' strategies $s_{-i}$?",
+   "a": "When $v_i(s_i,s_{-i})\\geq v_i(s_i',s_{-i})$ for every $s_i'\\in S_i$: no other strategy does better against the fixed $s_{-i}$."
+  },
+  {
+   "id": "gt-best-response-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/best-response.html"
+   ],
+   "week": 1,
+   "q": "Player $i$ holds a belief $\\pi_i$, a probability distribution over the finite set $S_{-i}$ of the others' strategy profiles. When is $s_i$ a best response to $\\pi_i$?",
+   "a": "When $s_i$ maximizes the expected payoff $\\sum_{s_{-i}\\in S_{-i}}\\pi_i(s_{-i})\\,v_i(s_i,s_{-i})$ over $S_i$."
+  },
+  {
+   "id": "gt-best-response-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/best-response.html"
+   ],
+   "week": 1,
+   "q": "Under which conditions on the strategy set $S_i$ and the payoff $v_i(\\cdot,s_{-i})$ is a best response to $s_{-i}$ guaranteed to exist?",
+   "a": "If $S_i$ is finite, or if $S_i$ is compact and $v_i(\\cdot,s_{-i})$ is continuous (extreme value theorem). Otherwise it can fail: the payoff $v_i(s_i)=s_i$ on $(0,1)$ has no maximizer."
+  },
+  {
+   "id": "gt-common-knowledge-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/common-knowledge.html"
+   ],
+   "week": 1,
+   "q": "When is a fact $E$ common knowledge among the players of a game?",
+   "a": "When $K^m(E)$ holds for every $m\\geq1$, where $K^1(E)$ means every player knows $E$ and $K^{m+1}(E)$ means every player knows that $K^m(E)$ holds: everyone knows $E$, everyone knows that everyone knows $E$, and so on at every finite level."
+  },
+  {
+   "id": "gt-common-knowledge-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/common-knowledge.html"
+   ],
+   "week": 1,
+   "q": "Why is mutual knowledge (every player knows $E$) weaker than common knowledge? Give an example.",
+   "a": "Each player may know $E$ without knowing that the others know it. Two players each told privately that a meeting is at 9:00 both know the time, but neither knows the other knows; announcing it to both together makes it common knowledge."
+  },
+  {
+   "id": "gt-common-knowledge-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/common-knowledge.html",
+    "Year-2/2b-Game-Theory/iterated-elimination-of-strictly-dominated-strategies.html"
+   ],
+   "week": 1,
+   "q": "In iterated elimination of strictly dominated strategies, what knowledge about rationality does a deletion in round $k$ require?",
+   "a": "Rationality together with $k-1$ levels of \"everyone knows that ...\" about rationality; round $1$ needs only rationality of the strategy's owner. Common knowledge of rationality therefore supports the procedure for as many rounds as needed."
+  },
+  {
+   "id": "gt-cournot-duopoly-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/cournot-duopoly.html"
+   ],
+   "week": 1,
+   "q": "In a Cournot duopoly two firms simultaneously choose quantities $q_1,q_2\\geq0$ of a homogeneous good, and the price depends on total output. How do you find the Nash equilibrium?",
+   "a": "Maximize each firm's profit over its own quantity, holding the rival's quantity fixed, to get its best response; then solve the two best-response equations together."
+  },
+  {
+   "id": "gt-cournot-duopoly-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/cournot-duopoly.html"
+   ],
+   "week": 1,
+   "q": "In a Cournot duopoly with inverse demand $P=a-b(q_1+q_2)$ ($a,b>0$) and constant marginal cost $c$ with $0<c<a$, state the equilibrium quantities and price.",
+   "a": "$q_1^*=q_2^*=\\frac{a-c}{3b}$ and $P^*=\\frac{a+2c}{3}$, a price above marginal cost."
+  },
+  {
+   "id": "gt-cournot-duopoly-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/cournot-duopoly.html"
+   ],
+   "week": 1,
+   "q": "In a Cournot duopoly, why is the equilibrium not Pareto efficient for the two firms?",
+   "a": "If each firm produced half the monopoly output, both would earn more than in equilibrium. That profile is not an equilibrium, because each firm's best response to it is to expand its own output."
+  },
+  {
+   "id": "gt-expected-payoff-maximization-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/expected-payoff-maximization.html"
+   ],
+   "week": 1,
+   "q": "Action $a$ gives outcome $x_k$ ($k=1,\\ldots,m$) with probability $p(x_k\\mid a)$, and outcome $x$ has payoff $v(x)$. State the expected payoff of $a$ and the expected-payoff-maximization rule.",
+   "a": "$\\mathbb{E}[v(x)\\mid a]=\\sum_{k=1}^{m}p(x_k\\mid a)\\,v(x_k)$, and the rule chooses $a^*\\in\\arg\\max_{a\\in A}\\mathbb{E}[v(x)\\mid a]$."
+  },
+  {
+   "id": "gt-expected-payoff-maximization-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/expected-payoff-maximization.html"
+   ],
+   "week": 1,
+   "q": "Under expected payoff maximization, which transformations of the payoff $v$ always leave the ranking of actions unchanged?",
+   "a": "Positive affine ones, $\\alpha v+\\beta$ with $\\alpha>0$. A nonlinear strictly increasing transformation can reverse the ranking: $10$ for sure loses to $30$ with probability $0.4$ under $v(x)=x$ but wins under $v(x)=\\sqrt{x}$."
+  },
+  {
+   "id": "gt-expected-payoff-maximization-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/expected-payoff-maximization.html"
+   ],
+   "week": 1,
+   "q": "Why is expected payoff maximization not the same as maximizing expected money?",
+   "a": "It maximizes the expectation of the payoff $v(x)$, which equals expected money only when $v(x)=x$. With a strictly concave utility of money $v$ it is expected utility maximization and describes a risk-averse decision maker."
+  },
+  {
+   "id": "gt-game-theory-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/game-theory.html"
+   ],
+   "week": 1,
+   "q": "What makes a situation a strategic environment (a game) rather than a single decision problem?",
+   "a": "There are several decision makers (players), and each player's outcome depends not only on her own choice but also on the choices of the others."
+  },
+  {
+   "id": "gt-game-theory-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/game-theory.html"
+   ],
+   "week": 1,
+   "q": "Along which two dimensions are games classified into four classes?",
+   "a": "Timing: static (no player observes another's choice before choosing) or dynamic (some moves are observed). Information: complete (the game, including all payoffs, is common knowledge) or incomplete (some players hold private information)."
+  },
+  {
+   "id": "gt-iterated-elimination-of-strictly-dominated-strategies-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/iterated-elimination-of-strictly-dominated-strategies.html"
+   ],
+   "week": 1,
+   "q": "In iterated elimination of strictly dominated strategies (IESDS), what is deleted in each round, and against which opponent strategies is dominance checked?",
+   "a": "Every strictly dominated strategy of every player in the current reduced game, comparing only against the opponents' remaining strategies; repeat until nothing is strictly dominated. Checking against the original game misses later deletions."
+  },
+  {
+   "id": "gt-iterated-elimination-of-strictly-dominated-strategies-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/iterated-elimination-of-strictly-dominated-strategies.html",
+    "Year-2/2b-Game-Theory/nash-equilibrium.html"
+   ],
+   "week": 1,
+   "q": "In a finite game, how does the outcome of iterated elimination of strictly dominated strategies (IESDS) relate to Nash equilibrium?",
+   "a": "Every Nash equilibrium survives IESDS, and if IESDS leaves a single profile, that profile is the unique Nash equilibrium."
+  },
+  {
+   "id": "gt-iterated-elimination-of-strictly-dominated-strategies-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/iterated-elimination-of-strictly-dominated-strategies.html"
+   ],
+   "week": 1,
+   "q": "Why is iterated elimination stated with strict rather than weak dominance?",
+   "a": "With strict dominance, in a finite game, the surviving profiles do not depend on the order of deletion or on how many strategies are removed per round. With weak dominance the result can depend on the order."
+  },
+  {
+   "id": "gt-nash-equilibrium-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/nash-equilibrium.html"
+   ],
+   "week": 1,
+   "q": "In a normal-form game $\\langle N,\\{S_i\\},\\{v_i\\}\\rangle$, when is a pure-strategy profile $s^*=(s_1^*,\\ldots,s_n^*)$ a Nash equilibrium?",
+   "a": "When $v_i(s_i^*,s_{-i}^*)\\geq v_i(s_i,s_{-i}^*)$ for every player $i\\in N$ and every $s_i\\in S_i$: no player can gain by changing strategy alone."
+  },
+  {
+   "id": "gt-nash-equilibrium-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/nash-equilibrium.html"
+   ],
+   "week": 1,
+   "q": "How does the best-response marking method find the pure Nash equilibria of a finite two-player bimatrix game?",
+   "a": "In each column mark player 1's highest payoff, in each row mark player 2's highest payoff (all of them if tied). A cell is a pure Nash equilibrium if and only if both of its payoffs are marked."
+  },
+  {
+   "id": "gt-nash-equilibrium-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/nash-equilibrium.html"
+   ],
+   "week": 1,
+   "q": "Name a finite game with no pure-strategy Nash equilibrium and one with more than one.",
+   "a": "Matching Pennies has no pure equilibrium; Battle of the Sexes has two. Every finite game does have at least one Nash equilibrium in mixed strategies."
+  },
+  {
+   "id": "gt-normal-form-game-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/normal-form-game.html"
+   ],
+   "week": 1,
+   "q": "A normal-form game is a triple $G=\\big\\langle N,\\{S_i\\}_{i\\in N},\\{v_i\\}_{i\\in N}\\big\\rangle$. What is each component?",
+   "a": "$N=\\{1,\\ldots,n\\}$ is a finite set of players, $S_i$ is the nonempty set of pure strategies of player $i$, and $v_i\\colon S\\to\\mathbb{R}$ is player $i$'s payoff function on the set of profiles $S=S_1\\times\\cdots\\times S_n$."
+  },
+  {
+   "id": "gt-normal-form-game-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/normal-form-game.html"
+   ],
+   "week": 1,
+   "q": "In a bimatrix (player 1 chooses rows, player 2 columns, each cell lists $v_1,v_2$), which entries does each player compare when looking for a best response?",
+   "a": "Player 1 compares first entries down a column, since the column fixes $s_2$; player 2 compares second entries along a row, since the row fixes $s_1$."
+  },
+  {
+   "id": "gt-pareto-efficiency-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/pareto-efficiency.html"
+   ],
+   "week": 1,
+   "q": "For profiles $s,s'$ of a normal-form game with payoffs $v_i$, when does $s$ Pareto dominate $s'$, and when is a profile Pareto efficient?",
+   "a": "$s$ Pareto dominates $s'$ if $v_i(s)\\geq v_i(s')$ for every player $i\\in N$ and $v_j(s)>v_j(s')$ for at least one $j\\in N$. A profile is Pareto efficient if no profile Pareto dominates it."
+  },
+  {
+   "id": "gt-pareto-efficiency-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/pareto-efficiency.html"
+   ],
+   "week": 1,
+   "q": "Why does every finite game have at least one Pareto-efficient profile?",
+   "a": "A profile that maximizes the total payoff $\\sum_{i\\in N}v_i(s)$ exists, and it is Pareto efficient, because a Pareto improvement on it would raise the sum."
+  },
+  {
+   "id": "gt-pareto-efficiency-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/pareto-efficiency.html"
+   ],
+   "week": 1,
+   "q": "Why is Pareto efficiency not a fairness criterion?",
+   "a": "It only asks whether someone could gain without anyone losing. Giving one player everything can be efficient, and an efficient profile need not be better for everybody than an inefficient one; it only needs to be undominated."
+  },
+  {
+   "id": "gt-prisoners-dilemma-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/prisoners-dilemma.html"
+   ],
+   "week": 1,
+   "q": "In the Prisoner's Dilemma each player chooses $M$ (stay mum) or $F$ (fink). Which two properties of the payoffs define the game?",
+   "a": "For each player $F$ gives a strictly higher payoff than $M$ whatever the other does ($F$ is strictly dominant), and both players get strictly more at $(M,M)$ than at $(F,F)$."
+  },
+  {
+   "id": "gt-prisoners-dilemma-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/prisoners-dilemma.html"
+   ],
+   "week": 1,
+   "q": "In the Prisoner's Dilemma ($M$ = stay mum, $F$ = fink), what is the equilibrium, and what conflict does it illustrate?",
+   "a": "The unique Nash equilibrium is $(F,F)$, a strictly dominant strategy equilibrium, yet $(M,M)$ gives both players more. Individually rational choices lead to an outcome that is not Pareto efficient."
+  },
+  {
+   "id": "gt-prisoners-dilemma-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/prisoners-dilemma.html"
+   ],
+   "week": 1,
+   "q": "In the Prisoner's Dilemma ($M$ = stay mum, $F$ = fink), why does a promise before the game to stay mum not help, and what can change the outcome?",
+   "a": "A promise does not change the payoffs, so $F$ is still strictly better afterwards. The outcome changes only if the game changes, for example through an enforceable penalty on finking or through repeated interaction."
+  },
+  {
+   "id": "gt-pure-strategy-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/pure-strategy.html"
+   ],
+   "week": 1,
+   "q": "What is a pure strategy of player $i$?",
+   "a": "A deterministic plan of action: it specifies, without any randomization, which action the player takes in every situation in which he or she may have to move. $S_i$ denotes the set of all of them."
+  },
+  {
+   "id": "gt-pure-strategy-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/pure-strategy.html"
+   ],
+   "week": 1,
+   "q": "For a pure-strategy profile $s=(s_1,\\ldots,s_n)$, what do $s_{-i}$ and $(s_i',s_{-i})$ denote?",
+   "a": "$s_{-i}=(s_1,\\ldots,s_{i-1},s_{i+1},\\ldots,s_n)$ collects the strategies of all players other than $i$; $(s_i',s_{-i})$ is the profile in which player $i$ switches to $s_i'$ while everyone else keeps their strategy."
+  },
+  {
+   "id": "gt-pure-strategy-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/pure-strategy.html"
+   ],
+   "week": 1,
+   "q": "Player 1 chooses $L$ or $R$; player 2 observes this and then chooses $l$ or $r$. How many pure strategies does player 2 have, and why?",
+   "a": "Four ($ll$, $lr$, $rl$, $rr$): a pure strategy is a complete contingent plan with one action at each of her two decision points, so $2\\cdot2=4$."
+  },
+  {
+   "id": "gt-rational-agent-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/rational-agent.html"
+   ],
+   "week": 1,
+   "q": "A decision maker has a set of actions $A$, and $v(a)$ is the payoff of the outcome that action $a$ produces. When is she a rational agent?",
+   "a": "She knows the actions, the outcomes, how actions lead to outcomes and her own preferences, and chooses $a^*\\in A$ with $v(a^*)\\geq v(a)$ for every $a\\in A$."
+  },
+  {
+   "id": "gt-rational-agent-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/rational-agent.html"
+   ],
+   "week": 1,
+   "q": "Why does the rational-agent model assume that the preference relation $\\succsim$ is transitive?",
+   "a": "Transitivity rules out preference cycles. With strict preferences $x\\succ y$, $y\\succ z$ and $z\\succ x$, whichever outcome is chosen another is strictly preferred, so no choice is optimal."
+  },
+  {
+   "id": "gt-rational-agent-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/rational-agent.html"
+   ],
+   "week": 1,
+   "q": "Why is a player who gives up money to help others not necessarily irrational in the game-theoretic sense?",
+   "a": "Rationality is an assumption about consistency, not selfishness or money: the payoff may include altruism, fairness or effort costs, and rationality only says that choices maximize whatever the payoff measures."
+  },
+  {
+   "id": "gt-static-game-of-complete-information-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/static-game-of-complete-information.html"
+   ],
+   "week": 1,
+   "q": "Which three conditions define a static game of complete information with players $N=\\{1,\\ldots,n\\}$?",
+   "a": "Each player $i$ chooses an action $s_i\\in S_i$ simultaneously and independently (no one observes another's choice first); each receives the payoff $v_i(s)$ of the chosen profile $s$; and the players, the action sets $S_i$ and the payoff functions $v_i$ are common knowledge."
+  },
+  {
+   "id": "gt-static-game-of-complete-information-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/static-game-of-complete-information.html"
+   ],
+   "week": 1,
+   "q": "In a static game, what does \"simultaneous\" refer to?",
+   "a": "Information, not clock time: choices made at different times still count as simultaneous if nobody sees the earlier choices, as with sealed envelopes."
+  },
+  {
+   "id": "gt-static-game-of-complete-information-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/static-game-of-complete-information.html"
+   ],
+   "week": 1,
+   "q": "What does \"complete information\" mean, and how does it differ from perfect information?",
+   "a": "Complete information: the structure of the game, including every player's payoffs, is common knowledge (players still need not know what the others will choose). Perfect information is a property of dynamic games in which every player observes all earlier moves."
+  },
+  {
+   "id": "gt-strictly-dominant-strategy-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/strictly-dominant-strategy.html"
+   ],
+   "week": 1,
+   "q": "In a normal-form game, when is $s_i\\in S_i$ a strictly dominant strategy for player $i$?",
+   "a": "When $v_i(s_i,s_{-i})>v_i(s_i',s_{-i})$ for every $s_i'\\in S_i\\setminus\\{s_i\\}$ and every $s_{-i}\\in S_{-i}$: it is strictly best against every profile of the other players."
+  },
+  {
+   "id": "gt-strictly-dominant-strategy-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/strictly-dominant-strategy.html"
+   ],
+   "week": 1,
+   "q": "What must a prediction based on strictly dominant strategies assume about the players' knowledge and beliefs?",
+   "a": "Only that each player is rational. A strictly dominant strategy is best whatever the others do, so no belief about the opponents and no common knowledge of rationality is needed."
+  },
+  {
+   "id": "gt-strictly-dominant-strategy-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/strictly-dominant-strategy.html"
+   ],
+   "week": 1,
+   "q": "Why can a player have at most one strictly dominant strategy?",
+   "a": "If $s_i$ and $t_i\\neq s_i$ were both strictly dominant, each would give a strictly higher payoff than the other against the same $s_{-i}$, which is impossible."
+  },
+  {
+   "id": "gt-strictly-dominated-strategy-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/strictly-dominated-strategy.html"
+   ],
+   "week": 1,
+   "q": "In a normal-form game $\\langle N,\\{S_i\\},\\{v_i\\}\\rangle$, when does a strategy $s_i'\\in S_i$ strictly dominate another strategy $s_i\\in S_i$ of player $i$?",
+   "a": "When $s_i'$ does strictly better against every combination of the other players' strategies:\n\n$$\nv_i(s_i',s_{-i})>v_i(s_i,s_{-i})\\quad\\text{for every }s_{-i}\\in S_{-i}.\n$$\n\nOne fixed alternative must win in every case; a single tie breaks strict dominance."
+  },
+  {
+   "id": "gt-strictly-dominated-strategy-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/strictly-dominated-strategy.html"
+   ],
+   "week": 1,
+   "q": "Why does a rational player never play a strictly dominated strategy, whatever she believes about the other players?",
+   "a": "The dominating strategy gives a strictly higher payoff against every $s_{-i}$, so it also gives a strictly higher expected payoff under any belief about $s_{-i}$. A strictly dominated strategy is therefore never a best response."
+  },
+  {
+   "id": "gt-strictly-dominated-strategy-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/strictly-dominated-strategy.html",
+    "Year-2/2b-Game-Theory/mixed-strategy.html"
+   ],
+   "week": 1,
+   "q": "Player 1's payoffs against player 2's $L$ and $R$ are $U\\colon(3,0)$, $M\\colon(0,3)$ and $D\\colon(1,1)$. What strictly dominates $D$?",
+   "a": "No pure strategy does: $D$ beats $U$ against $R$ and beats $M$ against $L$. The mixed strategy that plays $U$ and $M$ with probability $\\tfrac{1}{2}$ each earns $1.5>1$ against both columns, so it strictly dominates $D$."
+  },
+  {
+   "id": "gt-indifference-principle-for-mixed-strategies-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/indifference-principle-for-mixed-strategies.html"
+   ],
+   "week": 2,
+   "q": "In a finite normal-form game, let $S_i^+$ be the support of player $i$'s mixed strategy $\\sigma_i^*$. Which two conditions on payoffs against $\\sigma_{-i}^*$ characterize a mixed-strategy Nash equilibrium $\\sigma^*$?",
+   "a": "For every player $i$ there is a number $\\bar v_i$ such that\n\n$$\n\\begin{aligned}\nv_i(s_i,\\sigma_{-i}^*)&=\\bar v_i &&\\text{for all } s_i\\in S_i^+,\\\\\nv_i(s_i',\\sigma_{-i}^*)&\\leq \\bar v_i &&\\text{for all } s_i'\\notin S_i^+.\n\\end{aligned}\n$$\n\nThen $\\bar v_i=v_i(\\sigma^*)$ is player $i$'s equilibrium payoff."
+  },
+  {
+   "id": "gt-indifference-principle-for-mixed-strategies-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/indifference-principle-for-mixed-strategies.html"
+   ],
+   "week": 2,
+   "q": "Why must every pure strategy in the support of an equilibrium mixed strategy $\\sigma_i^*$ earn the same payoff against $\\sigma_{-i}^*$?",
+   "a": "Player $i$'s payoff $v_i(\\sigma_i^*,\\sigma_{-i}^*)=\\sum_{s_i}\\sigma_i^*(s_i)\\,v_i(s_i,\\sigma_{-i}^*)$ is a weighted average. If one strategy in the support earned less than another, moving its probability to the better one would raise her payoff."
+  },
+  {
+   "id": "gt-indifference-principle-for-mixed-strategies-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/indifference-principle-for-mixed-strategies.html"
+   ],
+   "week": 2,
+   "q": "In a two-player game with a fully mixed equilibrium, whose mixing probabilities does player 1's indifference equation determine?",
+   "a": "Player 2's. Player 1's payoffs from her pure strategies depend on player 2's mixture, so making player 1 indifferent pins down player 2's probabilities, and vice versa. Solving a player's own indifference for her own probabilities is the usual error."
+  },
+  {
+   "id": "gt-matching-pennies-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/matching-pennies.html"
+   ],
+   "week": 2,
+   "q": "In Matching Pennies each player shows $H$ or $T$; player 1 wins $1$ from player 2 if the coins match and loses $1$ if they differ. Why is there no pure-strategy Nash equilibrium?",
+   "a": "In every cell the loser gains $2$ by switching: player 2 at $(H,H)$ and $(T,T)$, player 1 at $(H,T)$ and $(T,H)$. These profitable switches form a cycle, so no cell survives."
+  },
+  {
+   "id": "gt-matching-pennies-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/matching-pennies.html"
+   ],
+   "week": 2,
+   "q": "In Matching Pennies (player 1 wins $1$ from player 2 when the coins match and loses $1$ when they differ), what is the Nash equilibrium and each player's expected payoff?",
+   "a": "The unique equilibrium is mixed: both players play $H$ with probability $\\tfrac{1}{2}$, and each player's expected payoff is $0$. Any other mixture would give the opponent a unique pure best response."
+  },
+  {
+   "id": "gt-matching-pennies-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/matching-pennies.html"
+   ],
+   "week": 2,
+   "q": "In Matching Pennies, raise player 1's prize at $(H,H)$ from $1$ to $2$ (player 2 then loses $2$ there). Player 1's equilibrium probability of $H$ falls from $\\tfrac{1}{2}$ to $\\tfrac{2}{5}$. Why does she play $H$ less although it now pays her more?",
+   "a": "Her equilibrium probability is fixed by player 2's indifference, so it depends on player 2's payoffs, not her own. Player 2 now loses more at $(H,H)$, so player 1 must play $H$ less often to keep player 2 indifferent."
+  },
+  {
+   "id": "gt-median-voter-theorem-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/median-voter-theorem.html"
+   ],
+   "week": 2,
+   "q": "Two candidates who care only about winning choose platforms in $[\\underline a,\\bar a]$. Voters, whose ideal points have a continuous, strictly increasing cumulative distribution function $F$, vote for the nearest platform. What is the unique Nash equilibrium?",
+   "a": "Both candidates choose the median $m$ of the ideal points, where $F(m)=\\tfrac{1}{2}$: $a_1^*=a_2^*=m$. It is the median, not the mean; the two differ for a skewed distribution."
+  },
+  {
+   "id": "gt-median-voter-theorem-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/median-voter-theorem.html"
+   ],
+   "week": 2,
+   "q": "In the median voter model with the rival at the median $m$, why does candidate 1 lose by moving to a platform $a_1<m$?",
+   "a": "Voters split at the midpoint $\\tfrac{a_1+m}{2}$, so her vote share becomes $F\\big(\\tfrac{a_1+m}{2}\\big)<\\tfrac{1}{2}$, where $F$ is the cumulative distribution function of ideal points. She turns a tie into a sure loss (symmetrically for $a_1>m$)."
+  },
+  {
+   "id": "gt-median-voter-theorem-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/median-voter-theorem.html"
+   ],
+   "week": 2,
+   "q": "Which assumptions does the median voter theorem need for both candidates to converge to the median?",
+   "a": "One policy dimension, single-peaked (here distance-based) preferences, exactly two candidates who care only about winning, no abstention and no entry. With three or more candidates, or candidates who care about the policy itself, convergence generally fails."
+  },
+  {
+   "id": "gt-mixed-strategy-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/mixed-strategy.html"
+   ],
+   "week": 2,
+   "q": "Player $i$ has a finite set of pure strategies $S_i$. What is a mixed strategy for player $i$?",
+   "a": "A probability distribution $\\sigma_i$ on $S_i$: a function $\\sigma_i\\colon S_i\\to[0,1]$ with $\\sum_{s_i\\in S_i}\\sigma_i(s_i)=1$. The set of all mixed strategies is $\\Delta S_i$; a pure strategy is the mixture that puts probability $1$ on it."
+  },
+  {
+   "id": "gt-mixed-strategy-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/mixed-strategy.html"
+   ],
+   "week": 2,
+   "q": "State player $i$'s expected payoff $v_i(\\sigma)$ under a mixed-strategy profile $\\sigma=(\\sigma_1,\\ldots,\\sigma_n)$, where $N$ is the set of players and $S=S_1\\times\\cdots\\times S_n$.",
+   "a": "$$\nv_i(\\sigma)=\\sum_{s\\in S}\\Big(\\prod_{j\\in N}\\sigma_j(s_j)\\Big)\\,v_i(s).\n$$\n\nThe product of probabilities reflects the assumption that players randomize independently."
+  },
+  {
+   "id": "gt-mixed-strategy-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/mixed-strategy.html"
+   ],
+   "week": 2,
+   "q": "Against fixed opponents' strategies $\\sigma_{-i}$, why can no mixed strategy give player $i$ more than her best pure strategy?",
+   "a": "Her expected payoff $v_i(\\sigma_i,\\sigma_{-i})=\\sum_{s_i\\in S_i}\\sigma_i(s_i)\\,v_i(s_i,\\sigma_{-i})$ is linear in $\\sigma_i$: a weighted average of pure-strategy payoffs, hence at most the largest of them. Mixing matters because it changes what the opponents face."
+  },
+  {
+   "id": "gt-nash-equilibrium-in-mixed-strategies-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/nash-equilibrium-in-mixed-strategies.html"
+   ],
+   "week": 2,
+   "q": "In a finite normal-form game, when is a profile of mixed strategies $\\sigma^*=(\\sigma_1^*,\\ldots,\\sigma_n^*)$ a Nash equilibrium?",
+   "a": "When, for every player $i$ and every $\\sigma_i\\in\\Delta S_i$,\n\n$$\nv_i(\\sigma_i^*,\\sigma_{-i}^*)\\geq v_i(\\sigma_i,\\sigma_{-i}^*).\n$$\n\nEquivalently, $\\sigma_i^*\\in BR_i(\\sigma_{-i}^*)$ for every $i$, where $BR_i$ is player $i$'s best-response correspondence."
+  },
+  {
+   "id": "gt-nash-equilibrium-in-mixed-strategies-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/nash-equilibrium-in-mixed-strategies.html"
+   ],
+   "week": 2,
+   "q": "To verify that a mixed-strategy profile $\\sigma^*$ is a Nash equilibrium, which deviations must you check?",
+   "a": "Only pure ones: $\\sigma^*$ is a Nash equilibrium if and only if $v_i(\\sigma^*)\\geq v_i(s_i,\\sigma_{-i}^*)$ for every player $i$ and every pure strategy $s_i\\in S_i$."
+  },
+  {
+   "id": "gt-nash-equilibrium-in-mixed-strategies-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/nash-equilibrium-in-mixed-strategies.html",
+    "Year-2/2b-Game-Theory/battle-of-the-sexes.html"
+   ],
+   "week": 2,
+   "q": "In Battle of the Sexes, with payoffs $(2,1)$ at $(O,O)$, $(1,2)$ at $(F,F)$ and $(0,0)$ otherwise, the mixed equilibrium has $\\sigma_1(O)=\\tfrac{2}{3}$ and $\\sigma_2(O)=\\tfrac{1}{3}$. Why is it not Pareto efficient?",
+   "a": "Each player's expected payoff is only $\\tfrac{2}{3}$, lower than her payoff in either pure equilibrium $(O,O)$ or $(F,F)$, because the players miscoordinate with probability $\\tfrac{5}{9}$."
+  },
+  {
+   "id": "gt-nash-existence-theorem-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/nash-existence-theorem.html"
+   ],
+   "week": 2,
+   "q": "State the Nash existence theorem, including its conditions.",
+   "a": "Every normal-form game with a finite set of players and a finite pure-strategy set $S_i$ for every player has at least one Nash equilibrium in mixed strategies."
+  },
+  {
+   "id": "gt-nash-existence-theorem-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/nash-existence-theorem.html"
+   ],
+   "week": 2,
+   "q": "What does the Nash existence theorem not guarantee for a finite game?",
+   "a": "Neither uniqueness (coordination games have several equilibria) nor an equilibrium in pure strategies (Matching Pennies has none). It also says nothing about which equilibrium is played."
+  },
+  {
+   "id": "gt-nash-existence-theorem-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/nash-existence-theorem.html"
+   ],
+   "week": 2,
+   "q": "Give a game with an infinite strategy set that has no Nash equilibrium.",
+   "a": "One player chooses $s\\in[0,1)$ and receives $v(s)=s$. Any $s$ is beaten by $\\tfrac{1+s}{2}$, so no best response exists. The strategy set is infinite and not compact, so the theorem does not apply."
+  },
+  {
+   "id": "gt-backward-induction-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/backward-induction.html"
+   ],
+   "week": 3,
+   "q": "Describe the basic step of backward induction in a finite extensive-form game of perfect information.",
+   "a": "Take a decision node whose immediate successors are all terminal. At a player's node choose an action that maximizes that player's payoff (at a Nature node, take expected payoffs), and replace the node by a terminal node with those payoffs. Repeat until the root has been processed."
+  },
+  {
+   "id": "gt-backward-induction-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/backward-induction.html"
+   ],
+   "week": 3,
+   "q": "What must a backward-induction solution specify?",
+   "a": "The chosen action at every player decision node, including nodes that the solution itself never reaches. It is a full strategy profile, not just the outcome path."
+  },
+  {
+   "id": "gt-backward-induction-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/backward-induction.html"
+   ],
+   "week": 3,
+   "q": "In a long game of perfect information, what must players know about each other for the backward-induction prediction to be justified?",
+   "a": "Rationality must be common knowledge: the last mover needs only her own rationality, the second-to-last mover must know that the last mover is rational, and so on back to the root."
+  },
+  {
+   "id": "gt-equilibrium-path-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/equilibrium-path.html"
+   ],
+   "week": 3,
+   "q": "When is an information set $h$ on the equilibrium path of an equilibrium $\\sigma^*$?",
+   "a": "When it is reached with positive probability:\n\n$$\n\\mathbb{P}_{\\sigma^*}(h)=\\sum_{x\\in h}\\mathbb{P}_{\\sigma^*}(x)>0,\n$$\n\nwhere $\\mathbb{P}_{\\sigma^*}(x)$ is the probability that play passes through node $x$. If $\\mathbb{P}_{\\sigma^*}(h)=0$, the information set is off the path."
+  },
+  {
+   "id": "gt-equilibrium-path-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/equilibrium-path.html"
+   ],
+   "week": 3,
+   "q": "Why does the Nash equilibrium condition never restrict a player's own actions at information sets off the equilibrium path?",
+   "a": "Changing her strategy only at off-path information sets leaves the path, and therefore every payoff, unchanged. This is how a Nash equilibrium can rest on threats that the player would never carry out."
+  },
+  {
+   "id": "gt-equilibrium-path-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/equilibrium-path.html"
+   ],
+   "week": 3,
+   "q": "Why can you not decide from its path of play alone whether a Nash equilibrium is subgame perfect?",
+   "a": "Subgame perfection also restricts behaviour off the path, and two profiles can have the same path while differing only there: one may be subgame perfect while the other rests on a non-credible threat."
+  },
+  {
+   "id": "gt-extensive-form-game-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/extensive-form-game.html"
+   ],
+   "week": 3,
+   "q": "What does the extensive form of a game describe that the normal form does not?",
+   "a": "The order of moves and what each player knows when she moves (her information sets). This timing is what lets one ask whether threats are credible; the normal form keeps the same Nash equilibria but loses it."
+  },
+  {
+   "id": "gt-extensive-form-game-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/extensive-form-game.html"
+   ],
+   "week": 3,
+   "q": "When does an extensive-form game have perfect information?",
+   "a": "When every information set is a single node, so each mover knows exactly where she is in the tree. Otherwise the game has imperfect information."
+  },
+  {
+   "id": "gt-extensive-form-game-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/extensive-form-game.html"
+   ],
+   "week": 3,
+   "q": "How is a move that is made without observing an earlier move drawn in a game tree?",
+   "a": "The later mover's nodes that follow the earlier move are put into one information set, joined by a dashed line or enclosed in an oval. Such a move counts as simultaneous with the earlier one, whatever the clock time."
+  },
+  {
+   "id": "gt-forward-induction-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/forward-induction.html"
+   ],
+   "week": 3,
+   "q": "What is the idea of forward induction for selecting among equilibria of an extensive-form game?",
+   "a": "An observer reads an earlier move as the deliberate choice of a rational opponent: if it could only pay off under some continuations, she expects those. In particular, play after a move should not give the mover less than she could have secured by choosing differently earlier."
+  },
+  {
+   "id": "gt-forward-induction-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/forward-induction.html"
+   ],
+   "week": 3,
+   "q": "Player 1 can take Out for $(2,2)$ or play In, followed by a simultaneous game with $(A,a)\\mapsto(3,1)$, $(B,b)\\mapsto(1,3)$ and $(0,0)$ otherwise. What does forward induction predict after In?",
+   "a": "Player 1 gave up a sure $2$, and $B$ gives her at most $1<2$, so she must intend $A$; player 2 then plays $a$. Only the subgame-perfect equilibrium (In $A$, $a$) with outcome $(3,1)$ survives."
+  },
+  {
+   "id": "gt-information-set-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/information-set.html"
+   ],
+   "week": 3,
+   "q": "Which conditions make a nonempty set $h_i$ of decision nodes an information set of player $i$?",
+   "a": "- player $i$ moves at every node of $h_i$;\n- when play reaches $h_i$, she knows only that some node of $h_i$ has been reached, not which one;\n- the same set of actions $A_i(h_i)$ is available at every node of $h_i$."
+  },
+  {
+   "id": "gt-information-set-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/information-set.html"
+   ],
+   "week": 3,
+   "q": "Why must the same actions be available at every node of an information set?",
+   "a": "If the available actions differed, the player could tell the nodes apart from her options, although she is not supposed to know which node she is at. She chooses one action for the whole set."
+  },
+  {
+   "id": "gt-information-set-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/information-set.html"
+   ],
+   "week": 3,
+   "q": "What does perfect recall require of a player's information sets?",
+   "a": "The player never forgets her own earlier actions or what she observed before, so an information set never merges nodes that she could already distinguish."
+  },
+  {
+   "id": "gt-sequential-rationality-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/sequential-rationality.html"
+   ],
+   "week": 3,
+   "q": "Given the other players' strategies $\\sigma_{-i}$, when is player $i$'s strategy $\\sigma_i$ in an extensive-form game sequentially rational?",
+   "a": "When, at every information set $h$ where $i$ moves, the continuation of $\\sigma_i$ from $h$ onwards maximizes her expected payoff against $\\sigma_{-i}$, whether or not $h$ is reached. At a non-singleton $h$ the expected payoff uses a belief over the nodes of $h$."
+  },
+  {
+   "id": "gt-sequential-rationality-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/sequential-rationality.html"
+   ],
+   "week": 3,
+   "q": "In the entry game, Out gives $(0,2)$ to (entrant, incumbent); after In, Accommodate gives $(1,1)$ and Fight gives $(-1,-1)$. Why is the threat to fight in the Nash equilibrium (Out, Fight) not credible?",
+   "a": "If the incumbent's node were reached, Accommodate would give her $1>-1$, so fighting is not sequentially rational. The threat costs her nothing only because entry never happens; only (In, Accommodate) is sequentially rational for both."
+  },
+  {
+   "id": "gt-sequential-rationality-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/sequential-rationality.html"
+   ],
+   "week": 3,
+   "q": "An incumbent sees entry but not whether the entrant is ready. Fight pays her $-1$ against a ready and $2$ against an unready entrant; Accommodate pays $1$ against both. For which beliefs $\\mu$ that the entrant is ready is Fight sequentially rational?",
+   "a": "Fight gives $-\\mu+2(1-\\mu)=2-3\\mu$ and Accommodate gives $1$, so Fight is sequentially rational if and only if $\\mu\\leq\\tfrac{1}{3}$. The optimal action depends on the belief."
+  },
+  {
+   "id": "gt-stackelberg-competition-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/stackelberg-competition.html"
+   ],
+   "week": 3,
+   "q": "In Stackelberg quantity competition, the follower observes the leader's quantity $q_1\\geq0$ before choosing $q_2\\geq0$. What is the follower's strategy?",
+   "a": "A function $s_2\\colon[0,\\infty)\\to[0,\\infty)$ giving her quantity after every possible $q_1$, not a single number. In the subgame-perfect equilibrium it is her best-response function $BR_2$; the equilibrium quantity is only its value on the path."
+  },
+  {
+   "id": "gt-stackelberg-competition-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/stackelberg-competition.html"
+   ],
+   "week": 3,
+   "q": "With inverse demand $p=a-b(q_1+q_2)$, constant marginal cost $c$, $a>c\\geq0$ and $b>0$, what are the subgame-perfect Stackelberg quantities of the leader and the follower?",
+   "a": "Leader $q_1^*=\\frac{a-c}{2b}$ and, on the path, follower $q_2^*=\\frac{a-c}{4b}$, from the follower's best response $BR_2(q_1)=\\max\\big\\{0,\\frac{a-c-bq_1}{2b}\\big\\}$."
+  },
+  {
+   "id": "gt-stackelberg-competition-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/stackelberg-competition.html"
+   ],
+   "week": 3,
+   "q": "Why does the Stackelberg leader earn more than in the simultaneous Cournot duopoly?",
+   "a": "Her quantity is a commitment: it is observed and cannot be revised, so by producing more she pushes the follower to produce less. If the follower could not observe $q_1$, the game would be strategically simultaneous and give the Cournot outcome."
+  },
+  {
+   "id": "gt-strategy-in-an-extensive-form-game-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/strategy-in-an-extensive-form-game.html"
+   ],
+   "week": 3,
+   "q": "Let $H_i$ be player $i$'s information sets and $A_i(h)$ the actions available at $h\\in H_i$. What is a pure strategy of player $i$ in an extensive-form game?",
+   "a": "A function $s_i$ assigning an action $s_i(h)\\in A_i(h)$ to every $h\\in H_i$: a complete contingent plan, including information sets that are not reached when the profile is played."
+  },
+  {
+   "id": "gt-strategy-in-an-extensive-form-game-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/strategy-in-an-extensive-form-game.html"
+   ],
+   "week": 3,
+   "q": "With $H_i$ player $i$'s information sets and $A_i(h)$ the actions at $h$, how many pure strategies does player $i$ have in an extensive-form game?",
+   "a": "$\\prod_{h\\in H_i}|A_i(h)|$. For example, three information sets with $2$, $2$ and $3$ actions give $2\\cdot2\\cdot3=12$ pure strategies."
+  },
+  {
+   "id": "gt-strategy-in-an-extensive-form-game-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/strategy-in-an-extensive-form-game.html"
+   ],
+   "week": 3,
+   "q": "Player 1 chooses Stop or Continue; after Continue, player 2 chooses $l$ or $r$; after $r$, player 1 chooses $a$ or $b$. Why are (Stop, $a$) and (Stop, $b$) different strategies?",
+   "a": "They produce the same play but differ at an information set that Stop excludes. A strategy must name an action there too, because equilibrium analysis asks what would happen after a deviation."
+  },
+  {
+   "id": "gt-subgame-perfect-nash-equilibrium-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/subgame-perfect-nash-equilibrium.html"
+   ],
+   "week": 3,
+   "q": "When is a strategy profile $\\sigma^*$ of an extensive-form game $\\Gamma$ a subgame-perfect Nash equilibrium (SPNE)?",
+   "a": "When, for every subgame $\\Gamma'$ of $\\Gamma$, the restriction of $\\sigma^*$ to $\\Gamma'$ is a Nash equilibrium of $\\Gamma'$. Since $\\Gamma$ is a subgame of itself, every SPNE is a Nash equilibrium."
+  },
+  {
+   "id": "gt-subgame-perfect-nash-equilibrium-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/subgame-perfect-nash-equilibrium.html"
+   ],
+   "week": 3,
+   "q": "Player 1 chooses Out, giving $(2,2)$, or In, followed by a simultaneous game with $(A,a)\\mapsto(3,1)$, $(B,b)\\mapsto(1,3)$ and $(0,0)$ otherwise. Why is (Out $B$, $b$) subgame perfect, where player 1 plays Out but would play $B$ after In?",
+   "a": "In the subgame after In, $(B,b)$ is a Nash equilibrium, and it gives player 1 only $1<2$, so Out is her best choice in the whole game. The restriction to every subgame is therefore a Nash equilibrium."
+  },
+  {
+   "id": "gt-subgame-perfect-nash-equilibrium-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/subgame-perfect-nash-equilibrium.html"
+   ],
+   "week": 3,
+   "q": "If an extensive-form game has no proper subgame, how are its subgame-perfect equilibria related to its Nash equilibria?",
+   "a": "They coincide. The only subgame is the whole game, so subgame perfection adds no requirement beyond Nash equilibrium, whatever the profile prescribes off the path."
+  },
+  {
+   "id": "gt-subgame-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/subgame.html"
+   ],
+   "week": 3,
+   "q": "In an extensive-form game, what is a subgame?",
+   "a": "A single decision node $x$ whose information set is the singleton $\\{x\\}$, together with all its successors, such that it cuts through no information set: if it contains a node, it contains every node in that node's information set."
+  },
+  {
+   "id": "gt-subgame-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/subgame.html"
+   ],
+   "week": 3,
+   "q": "Why can a node in a non-singleton information set not start a subgame?",
+   "a": "The mover there does not know that she is at that node, and a part starting there would separate the nodes of one information set."
+  },
+  {
+   "id": "gt-subgame-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/subgame.html"
+   ],
+   "week": 3,
+   "q": "In a finite game of perfect information, how many subgames are there?",
+   "a": "As many as there are decision nodes: every decision node starts a subgame. The one starting at the root is the whole game, which is a subgame but not a proper subgame."
+  },
+  {
+   "id": "gt-folk-theorem-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/folk-theorem.html"
+   ],
+   "week": 4,
+   "q": "In the infinite repetition of a finite stage game $G=\\langle N,\\{A_i\\},\\{v_i\\}\\rangle$ with $n$ players, which set $V$ of payoff vectors counts as feasible in the folk theorem?",
+   "a": "The convex hull of the stage payoff vectors,\n\n$$\nV=\\operatorname{conv}\\{v(a)\\colon a\\in A\\}\\subseteq\\mathbb{R}^n,\n$$\n\nwhere $A$ is the set of action profiles: the payoffs that are averages of stage payoffs."
+  },
+  {
+   "id": "gt-folk-theorem-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/folk-theorem.html"
+   ],
+   "week": 4,
+   "q": "State the folk theorem for the infinite repetition of a finite stage game with observed actions, discount factor $\\delta\\in(0,1)$ and average discounted payoffs.",
+   "a": "Let $v^*$ be the payoff vector of a stage-game Nash equilibrium, pure or mixed. For every feasible $v$ (a convex combination of stage payoff vectors) with $v_i>v_i^*$ for all players $i$ there is $\\underline{\\delta}<1$ such that, for every $\\delta\\in(\\underline{\\delta},1)$, the repeated game has a subgame-perfect Nash equilibrium with average payoff $v$."
+  },
+  {
+   "id": "gt-folk-theorem-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/folk-theorem.html"
+   ],
+   "week": 4,
+   "q": "Why does the folk theorem give little help in predicting how patient players will play a repeated game?",
+   "a": "It says which equilibria exist, not which one is played. For $\\delta$ close to 1 almost every feasible payoff above the stage Nash payoffs is sustained, efficient outcomes such as cooperation and inefficient ones alike, so repetition widens the set of predictions rather than narrowing it."
+  },
+  {
+   "id": "gt-grim-trigger-strategy-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/grim-trigger-strategy.html"
+   ],
+   "week": 4,
+   "q": "In an infinitely repeated game with target action profile $a^c$ and a stage-game Nash equilibrium $a^*$, what does player $i$'s grim trigger strategy prescribe?",
+   "a": "Play $a_i^c$ at $t=0$ and after every history consisting only of $a^c$; after every other history, that is, forever once anyone has deviated from $a^c$, play $a_i^*$. It is the trigger strategy whose punishment never ends."
+  },
+  {
+   "id": "gt-grim-trigger-strategy-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/grim-trigger-strategy.html"
+   ],
+   "week": 4,
+   "q": "In the infinitely repeated Prisoner's Dilemma with discount factor $\\delta\\in(0,1)$, let $T$ be the payoff from defecting against a cooperator, $R$ from mutual cooperation and $P$ from mutual defection, $T>R>P$. When does grim trigger sustain $(C,C)$ in every period as a subgame-perfect Nash equilibrium?",
+   "a": "If and only if\n\n$$\n\\delta\\geq\\frac{T-R}{T-P},\n$$\n\nthe one-period gain from defecting divided by the gap between the defection payoff and the mutual-defection payoff. With $T=5$, $R=3$, $P=1$ this is $\\delta\\geq\\tfrac{1}{2}$."
+  },
+  {
+   "id": "gt-grim-trigger-strategy-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/grim-trigger-strategy.html"
+   ],
+   "week": 4,
+   "q": "Why is the punishment of a grim trigger strategy that punishes with a stage-game Nash equilibrium $a^*$ credible after a deviation?",
+   "a": "After any deviation, play is $a^*$ forever, whatever happens next. That is a Nash equilibrium of every such subgame, so nobody gains by departing from the punishment; only the incentive condition on the cooperative path can fail."
+  },
+  {
+   "id": "gt-history-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/history.html"
+   ],
+   "week": 4,
+   "q": "In a multistage game with observed actions and stages $t=0,1,2,\\dots$, what is the history $h^t$ up to stage $t$?",
+   "a": "The sequence of action profiles played in the earlier stages,\n\n$$\nh^t=(a^0,a^1,\\dots,a^{t-1}),\n$$\n\nso it has $t$ entries and $h^0=\\varnothing$. In a repeated game with action-profile set $A$, the set of possible histories at stage $t$ is $H^t=A^{t}$."
+  },
+  {
+   "id": "gt-history-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/history.html"
+   ],
+   "week": 4,
+   "q": "Why must a pure strategy in a multistage game prescribe actions even after histories that the strategy itself rules out, such as after one's own past deviation?",
+   "a": "A pure strategy is a sequence of maps $s_i^t\\colon H^t\\to A_i$, where $H^t$ is the set of histories at stage $t$: the histories are the information sets, and a strategy acts at every information set. These prescriptions make punishment threats part of the strategy, and subgame perfection tests them."
+  },
+  {
+   "id": "gt-multistage-game-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/multistage-game.html"
+   ],
+   "week": 4,
+   "q": "What is a multistage game with observed actions?",
+   "a": "An extensive-form game played in stages $t=0,1,\\dots,T-1$ ($T$ finite or infinite). In each stage the players move simultaneously in a stage game $G_t$, and every player observes the realized action profile $a^t$ before stage $t+1$. Payoffs are discounted sums of the stage payoffs."
+  },
+  {
+   "id": "gt-multistage-game-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/multistage-game.html"
+   ],
+   "week": 4,
+   "q": "In a multistage game with finitely many stages, how can a profile that is not a stage-game Nash equilibrium be played in an early stage of a subgame-perfect Nash equilibrium?",
+   "a": "By conditioning later play on the history: if a later stage game has two Nash equilibria with different payoffs, play the good one after conformity and the bad one after a deviation. Each player's loss from the switch must outweigh her one-stage gain from deviating."
+  },
+  {
+   "id": "gt-one-stage-deviation-principle-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/one-stage-deviation-principle.html"
+   ],
+   "week": 4,
+   "q": "State the one-stage deviation principle for a multistage game with observed actions that is finite, or infinite with discount factor $\\delta\\in(0,1)$ and bounded stage payoffs.",
+   "a": "A strategy profile $s$ is a subgame-perfect Nash equilibrium if and only if no player $i$ can strictly gain at any history $h^t$, on or off the equilibrium path, by changing only her action at $h^t$ and following $s_i$ at every later history, while the others play $s_{-i}$."
+  },
+  {
+   "id": "gt-one-stage-deviation-principle-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/one-stage-deviation-principle.html",
+    "Year-2/2b-Game-Theory/grim-trigger-strategy.html"
+   ],
+   "week": 4,
+   "q": "In a one-stage deviation test the deviator changes only one action. Why does the test still take future punishment into account?",
+   "a": "She changes only today's action but evaluates the whole continuation, in which all strategies, including the punishment, are followed again. Under grim trigger, for example, she compares cooperating forever with defecting once and being punished ever after, not today's payoffs alone."
+  },
+  {
+   "id": "gt-one-stage-deviation-principle-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/one-stage-deviation-principle.html"
+   ],
+   "week": 4,
+   "q": "What can go wrong with the one-stage deviation principle in an infinite game without discounting?",
+   "a": "Continuity at infinity, which discounting with bounded payoffs provides, can fail: a deviation's gain may appear only at infinity. A strategy can then pass every one-stage test and still not be optimal."
+  },
+  {
+   "id": "gt-repeated-game-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/repeated-game.html"
+   ],
+   "week": 4,
+   "q": "In an infinitely repeated game with discount factor $\\delta\\in(0,1)$, stage payoff $v_i$ and action profile $a^t$ in period $t$, what is player $i$'s average discounted payoff?",
+   "a": "$$\n\\bar v_i=(1-\\delta)\\sum_{t=0}^{\\infty}\\delta^{t}v_i(a^t).\n$$\n\nThe factor $1-\\delta$ only rescales, leaving preferences over streams unchanged; it puts payoffs on the stage scale, so a constant stream $v$ has average $v$."
+  },
+  {
+   "id": "gt-repeated-game-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/repeated-game.html"
+   ],
+   "week": 4,
+   "q": "A stage game with a unique Nash equilibrium $a^*$ is repeated $T<\\infty$ times. What are the subgame-perfect Nash equilibria, and why?",
+   "a": "There is only one: play $a^*$ in every period after every history. In the last period nothing later can react, so play must be $a^*$; then play in the period before cannot affect the future either, and the argument unravels back to the first period."
+  },
+  {
+   "id": "gt-repeated-game-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/repeated-game.html"
+   ],
+   "week": 4,
+   "q": "How can the discount factor $\\delta$ of an infinitely repeated game be interpreted?",
+   "a": "As patience: a large $\\delta$ makes future losses weigh heavily against a one-period gain. It can also be read as the probability that the relationship continues for another period, so infinite repetition means no known end date, not literally forever."
+  },
+  {
+   "id": "gt-stage-game-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/stage-game.html"
+   ],
+   "week": 4,
+   "q": "What is the stage game $G=\\langle N,\\{A_i\\},\\{v_i\\}\\rangle$ of a repeated game?",
+   "a": "The simultaneous-move normal-form game played once in every period: players $N$, stage action sets $A_i$ and stage payoffs $v_i\\colon A\\to\\mathbb{R}$ on the action profiles $A=A_1\\times\\cdots\\times A_n$. Its Nash equilibria, pure or mixed, are called stage-game Nash equilibria."
+  },
+  {
+   "id": "gt-stage-game-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/stage-game.html"
+   ],
+   "week": 4,
+   "q": "Why can an action profile that is not a stage-game Nash equilibrium be played on the equilibrium path of a repeated game?",
+   "a": "A repeated-game strategy is a whole plan that can condition on past play, not a single action. In the infinitely repeated Prisoner's Dilemma, $(C,C)$ is played on the path of a subgame-perfect Nash equilibrium under grim trigger when the discount factor is large enough, although $(D,D)$ is the unique stage-game Nash equilibrium."
+  },
+  {
+   "id": "gt-trigger-strategy-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/trigger-strategy.html"
+   ],
+   "week": 4,
+   "q": "In a repeated game with target action profile $a^c$, what does a trigger strategy for player $i$ prescribe?",
+   "a": "Play $a_i^c$ (the cooperative phase) as long as the history shows no deviation from $a^c$; after a deviation, switch to a punishment phase, typically a stage-game Nash equilibrium $a^*$ played either forever (grim trigger) or for $k$ periods, after which play returns to $a^c$."
+  },
+  {
+   "id": "gt-trigger-strategy-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/trigger-strategy.html"
+   ],
+   "week": 4,
+   "q": "In the infinitely repeated Prisoner's Dilemma with discount factor $\\delta<1$, $v(C,C)=(3,3)$, $v(D,C)=(5,0)$ and $v(D,D)=(1,1)$, why does a one-period punishment by $(D,D)$ never deter a deviation from $(C,C)$?",
+   "a": "Deviating gains $5-3=2$ now; the single punishment period costs $3-1=2$ one period later, worth only $2\\delta<2$. With $k$ punishment periods the condition is $\\delta+\\dots+\\delta^k\\geq1$, which for $k=1$ would need $\\delta\\geq1$."
+  },
+  {
+   "id": "gt-trigger-strategy-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/trigger-strategy.html"
+   ],
+   "week": 4,
+   "q": "Which two conditions must hold for trigger strategies to form a subgame-perfect Nash equilibrium?",
+   "a": "On the cooperative path, no player gains by deviating. In the punishment phase, carrying out the punishment must itself be optimal, otherwise the threat is not credible. Punishing with a stage-game Nash equilibrium played forever takes care of the second condition."
+  },
+  {
+   "id": "gt-adverse-selection-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/adverse-selection.html"
+   ],
+   "week": 5,
+   "q": "When does adverse selection arise?",
+   "a": "When one side of a transaction has private information about her type (such as quality or risk) that affects the other side's value of trading, and the terms of trade cannot depend on that type. An offer is then accepted disproportionately by the types that are worse for the uninformed side."
+  },
+  {
+   "id": "gt-adverse-selection-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/adverse-selection.html"
+   ],
+   "week": 5,
+   "q": "How does adverse selection differ from moral hazard?",
+   "a": "Adverse selection concerns hidden information that exists before the contract (who you are). Moral hazard concerns hidden actions taken after the contract (what you do)."
+  },
+  {
+   "id": "gt-adverse-selection-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/adverse-selection.html"
+   ],
+   "week": 5,
+   "q": "An insurer cannot tell apart equal numbers of low-risk customers (expected loss 10, willing to pay 15) and high-risk customers (expected loss 50, willing to pay 55). Why are only high risks insured?",
+   "a": "A pooled premium breaks even only at $0.5\\cdot10+0.5\\cdot50=30>15$, so low risks drop out. Those who remain are all high risk, so the premium must rise to at least 50."
+  },
+  {
+   "id": "gt-bayesian-game-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/bayesian-game.html"
+   ],
+   "week": 5,
+   "q": "Describe the timing of a static Bayesian game $\\langle N,\\{A_i\\},\\{\\Theta_i\\},\\{v_i\\},p\\rangle$.",
+   "a": "Nature draws the type profile $\\theta$ from the common prior $p$; each player $i$ learns only her own type $\\theta_i\\in\\Theta_i$; the players choose actions simultaneously; player $i$ receives $v_i(a;\\theta)$, which may depend on all types. The whole tuple is common knowledge."
+  },
+  {
+   "id": "gt-bayesian-game-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/bayesian-game.html"
+   ],
+   "week": 5,
+   "q": "What is a pure strategy of player $i$ in a Bayesian game with type set $\\Theta_i$ and action set $A_i$, and why is the action of the realized type not enough?",
+   "a": "A map $s_i\\colon\\Theta_i\\to A_i$, giving an action for every type. The other players do not see $\\theta_i$, so their optimal choices depend on what every type of $i$ would do."
+  },
+  {
+   "id": "gt-bayesian-nash-equilibrium-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/bayesian-nash-equilibrium.html"
+   ],
+   "week": 5,
+   "q": "In a Bayesian game with common prior $p$, when is a profile $s^*$ of pure strategies $s_i^*\\colon\\Theta_i\\to A_i$ a Bayesian Nash equilibrium (BNE)?",
+   "a": "When for every player $i$, every type $\\theta_i$ with $p(\\theta_i)>0$ and every action $a_i\\in A_i$,\n\n$$\n\\sum_{\\theta_{-i}}p(\\theta_{-i}\\mid\\theta_i)\\,v_i\\big(s_i^*(\\theta_i),s_{-i}^*(\\theta_{-i});\\theta\\big)\\geq\\sum_{\\theta_{-i}}p(\\theta_{-i}\\mid\\theta_i)\\,v_i\\big(a_i,s_{-i}^*(\\theta_{-i});\\theta\\big),\n$$\n\nwhere $\\theta_{-i}$ are the others' types: each type best responds, given her beliefs, to the others' type-contingent strategies."
+  },
+  {
+   "id": "gt-bayesian-nash-equilibrium-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/bayesian-nash-equilibrium.html"
+   ],
+   "week": 5,
+   "q": "How is a Bayesian Nash equilibrium (BNE) related to the ex ante normal-form game whose strategies are the maps $s_i\\colon\\Theta_i\\to A_i$?",
+   "a": "If every type has positive probability, $s^*$ is a BNE if and only if it is a Nash equilibrium of the game with ex ante expected payoffs $\\sum_{\\theta}p(\\theta)v_i(s(\\theta);\\theta)$: maximizing an average with positive weights is the same as maximizing each term."
+  },
+  {
+   "id": "gt-bayesian-nash-equilibrium-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/bayesian-nash-equilibrium.html"
+   ],
+   "week": 5,
+   "q": "Two players choose $C$ (contribute) or $D$ (decline); a good worth 1 to each is provided if at least one contributes. Contributing costs $\\theta_i\\in\\{\\tfrac{1}{4},2\\}$, independently low with probability $q$. For which $q$ is the profile in which low-cost types contribute and high-cost types decline a Bayesian Nash equilibrium?",
+   "a": "For $q\\leq\\tfrac{3}{4}$. A high-cost type gets $1-2=-1$ from $C$, so she declines. A low-cost type gets $1-\\tfrac{1}{4}=\\tfrac{3}{4}$ from $C$ and $q$ from $D$, the probability that the other player is a low type who contributes."
+  },
+  {
+   "id": "gt-chicken-game-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/chicken-game.html"
+   ],
+   "week": 5,
+   "q": "In the chicken game each player chooses $S$ (swerve) or $T$ (go straight), with $v_i(T,S)>v_i(S,S)>v_i(S,T)>v_i(T,T)$, where $v_i(a_i,a_j)$ is player $i$'s payoff. What are the pure Nash equilibria, and why?",
+   "a": "$(S,T)$ and $(T,S)$. It is an anti-coordination game: standing firm is best if the other yields and yielding is best if the other stands firm, so each player's best response is the opposite of the other's action."
+  },
+  {
+   "id": "gt-chicken-game-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/chicken-game.html"
+   ],
+   "week": 5,
+   "q": "In the chicken game with $v(S,S)=(0,0)$, $v(S,T)=(-1,1)$, $v(T,S)=(1,-1)$, $v(T,T)=(-3,-3)$ (first entry: the player choosing the first action), what is the symmetric mixed Nash equilibrium?",
+   "a": "If the opponent plays $T$ with probability $q$, $S$ yields $-q$ and $T$ yields $(1-q)-3q=1-4q$. Indifference gives $q=\\tfrac{1}{3}$: each player goes straight with probability $\\tfrac{1}{3}$ and earns $-\\tfrac{1}{3}$."
+  },
+  {
+   "id": "gt-chicken-game-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/chicken-game.html",
+    "Year-2/2b-Game-Theory/prisoners-dilemma.html"
+   ],
+   "week": 5,
+   "q": "How does the equilibrium structure of the chicken game differ from that of the Prisoner's Dilemma?",
+   "a": "In the Prisoner's Dilemma defecting is dominant, so there is a single equilibrium. In chicken no action is dominant and there are three equilibria, two pure and one mixed, and theory alone does not say which is played."
+  },
+  {
+   "id": "gt-common-prior-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/common-prior.html"
+   ],
+   "week": 5,
+   "q": "In a game with finite type spaces and type profiles $\\theta\\in\\Theta=\\Theta_1\\times\\cdots\\times\\Theta_n$, what is a common prior, and what belief does type $\\theta_i$ derive from it?",
+   "a": "A common prior is a distribution $p$ on type profiles that is common knowledge among the players. Type $\\theta_i$ with $p(\\theta_i)>0$ believes\n\n$$\np(\\theta_{-i}\\mid\\theta_i)=\\frac{p(\\theta_i,\\theta_{-i})}{\\sum_{\\theta'_{-i}}p(\\theta_i,\\theta'_{-i})},\n$$\n\nwhere $\\theta_{-i}$ are the other players' types."
+  },
+  {
+   "id": "gt-common-prior-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/common-prior.html"
+   ],
+   "week": 5,
+   "q": "With finite type spaces and a common prior, when do all positive-probability types of one player have the same belief about the other players' types?",
+   "a": "Exactly when the player's type is independent of the other types jointly. With dependence, some beliefs differ, but two types can still share a belief."
+  },
+  {
+   "id": "gt-harsanyi-purification-theorem-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/harsanyi-purification-theorem.html"
+   ],
+   "week": 5,
+   "q": "State the Harsanyi purification theorem informally for a mixed Nash equilibrium $\\sigma^*$ of a generic finite normal-form game $G$ with payoffs $v_i(a)$.",
+   "a": "For $\\varepsilon>0$ let $G(\\varepsilon)$ be the Bayesian game with payoffs $v_i(a)+\\varepsilon\\,\\theta_i^{a}$, where the shocks $\\theta_i^{a}$ form player $i$'s private type, drawn from a continuous density independently across players. Then $G(\\varepsilon)$ has equilibria in which almost every type plays a pure action and each player's action probabilities converge to $\\sigma_i^*$ as $\\varepsilon\\to0$."
+  },
+  {
+   "id": "gt-harsanyi-purification-theorem-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/harsanyi-purification-theorem.html"
+   ],
+   "week": 5,
+   "q": "What puzzle about mixed equilibria does the purification theorem resolve, and how?",
+   "a": "A player who is indifferent between the actions she mixes over has no reason to randomize with exactly the equilibrium probabilities. She need not randomize: small private payoff differences break her indifference, and an opponent who cannot see them faces a random action with probabilities close to the mixed equilibrium."
+  },
+  {
+   "id": "gt-harsanyi-transformation-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/harsanyi-transformation.html"
+   ],
+   "week": 5,
+   "q": "How does the Harsanyi transformation turn a game of incomplete information into an extensive-form game?",
+   "a": "Add Nature, who moves first and draws the type profile $\\theta$ from the common prior $p$. Each player $i$ observes only her own type $\\theta_i$: nodes that differ only in the others' types lie in one information set. The players then move as in the original game, with unchanged payoffs."
+  },
+  {
+   "id": "gt-harsanyi-transformation-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/harsanyi-transformation.html",
+    "Year-2/2b-Game-Theory/common-prior.html"
+   ],
+   "week": 5,
+   "q": "Why does the Harsanyi transformation need a common prior?",
+   "a": "Nature's move must have probabilities that are the same for all players and common knowledge. Without a common prior the players would disagree about Nature's probabilities, and there would be no single commonly known game tree."
+  },
+  {
+   "id": "gt-harsanyi-transformation-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/harsanyi-transformation.html"
+   ],
+   "week": 5,
+   "q": "In the transformed tree of a static Bayesian game, suppose every player information set contains more than one node. Why does subgame perfection then add nothing to Bayesian Nash equilibrium?",
+   "a": "Then the whole game is the only subgame, so subgame perfection only asks for a Nash equilibrium of the whole game. With every type having positive probability, that is exactly a Bayesian Nash equilibrium."
+  },
+  {
+   "id": "gt-market-for-lemons-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/market-for-lemons.html"
+   ],
+   "week": 5,
+   "q": "In the market for lemons, a seller knows the quality $\\theta$ and values the good at $u(\\theta)$; buyers value it at $w(\\theta)>u(\\theta)$ but know only the distribution of $\\theta$. With competing buyers, what condition does an equilibrium price $p$ satisfy?",
+   "a": "$$\np=\\mathbb{E}\\big[w(\\theta)\\mid u(\\theta)\\leq p\\big].\n$$\n\nOnly sellers with $u(\\theta)\\leq p$ offer their goods, so buyers average over the goods actually on offer, not over all goods."
+  },
+  {
+   "id": "gt-market-for-lemons-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/market-for-lemons.html"
+   ],
+   "week": 5,
+   "q": "Half the used cars are good and half are lemons. Sellers value them at 2500 and 1000, buyers at 3000 and 1200. With competing buyers, what is traded, and why?",
+   "a": "Only lemons, at $p=1200$. If both types were offered, buyers would pay at most $\\tfrac{1}{2}\\cdot3000+\\tfrac{1}{2}\\cdot1200=2100<2500$, so good cars are withdrawn and their surplus of 500 each is lost."
+  },
+  {
+   "id": "gt-market-for-lemons-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/market-for-lemons.html"
+   ],
+   "week": 5,
+   "q": "Quality $\\theta$ is uniform on $[0,1]$; a seller values her car at $\\theta$ and buyers value it at $\\tfrac{3}{2}\\theta$. Why is there no trade at any positive price?",
+   "a": "At $p\\in(0,1]$ only cars with $\\theta\\leq p$ are offered, worth $\\tfrac{3}{2}\\cdot\\tfrac{p}{2}=\\tfrac{3}{4}p<p$ to buyers; for $p>1$ all cars are offered, worth $\\tfrac{3}{4}<p$. Each price drives out the best cars, so the market unravels completely."
+  },
+  {
+   "id": "gt-type-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/type.html"
+   ],
+   "week": 5,
+   "q": "What is player $i$'s type $\\theta_i$ in a Bayesian game?",
+   "a": "Everything payoff-relevant that $i$ knows privately and the others do not, such as her cost, valuation or quality. It lies in a type space $\\Theta_i$ and is observed only by $i$; to the others it is a random variable whose distribution is part of the description of the game."
+  },
+  {
+   "id": "gt-type-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/type.html"
+   ],
+   "week": 5,
+   "q": "With a finite type space $\\Theta_i$ and a finite action set $A_i$, how many pure strategies does player $i$ have in a Bayesian game?",
+   "a": "$|A_i|^{|\\Theta_i|}$: a pure strategy chooses an action for each type, although only one type is realized. For example, two cost types with actions $C$ and $D$ give $2^2=4$ pure strategies."
+  },
+  {
+   "id": "gt-common-value-auction-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/common-value-auction.html"
+   ],
+   "week": 6,
+   "q": "What is a common-value auction?",
+   "a": "The object has the same value $v$ for every bidder, but no bidder knows $v$. Each bidder $i$ privately observes a signal $\\theta_i$ about $v$ and gets $v-p$ from winning at price $p$, so her expected value depends on the other bidders' signals as well as on her own."
+  },
+  {
+   "id": "gt-common-value-auction-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/common-value-auction.html",
+    "Year-2/2b-Game-Theory/second-price-auction.html"
+   ],
+   "week": 6,
+   "q": "Let $v=\\theta_1+\\theta_2$ with $\\theta_1,\\theta_2$ independent $\\operatorname{Unif}(0,1)$, where bidder $i$ observes only $\\theta_i$. What is the symmetric Bayesian Nash equilibrium bid in a second-price auction, and how can it be read?",
+   "a": "$b(\\theta)=2\\theta=\\mathbb{E}[v\\mid\\theta_1=\\theta_2=\\theta]$: the bidder bids the expected common value given that the rival's signal just ties her own. Bidding \"one's value\" is impossible here, because that value is unknown."
+  },
+  {
+   "id": "gt-dutch-auction-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/dutch-auction.html"
+   ],
+   "week": 6,
+   "q": "How does a Dutch auction work?",
+   "a": "The price starts high and falls continuously, for example on a clock. The first bidder to stop the clock wins the object and pays the current price; the auction then ends."
+  },
+  {
+   "id": "gt-dutch-auction-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/dutch-auction.html",
+    "Year-2/2b-Game-Theory/first-price-auction.html"
+   ],
+   "week": 6,
+   "q": "Why is the Dutch auction strategically equivalent to the first-price sealed-bid auction, whatever the values and risk attitudes?",
+   "a": "Until the auction ends a bidder learns only that no one has stopped yet, so a complete plan is one stopping price, which acts as a sealed bid. The highest planned price wins and is paid: the first-price rule. The argument uses no assumption on values or risk attitudes."
+  },
+  {
+   "id": "gt-english-auction-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/english-auction.html"
+   ],
+   "week": 6,
+   "q": "How does an English auction work?",
+   "a": "The price starts low and rises continuously. Bidders drop out irreversibly; when only one bidder remains, she wins and pays the price at which the last rival dropped out."
+  },
+  {
+   "id": "gt-english-auction-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/english-auction.html",
+    "Year-2/2b-Game-Theory/second-price-auction.html"
+   ],
+   "week": 6,
+   "q": "With private values, what is a weakly dominant strategy in an English auction, and what outcome does it produce?",
+   "a": "Stay active until the price reaches one's own valuation $\\theta_i$, then quit. The highest-value bidder wins and pays the second-highest valuation, the same outcome as truthful bidding in a second-price sealed-bid auction."
+  },
+  {
+   "id": "gt-english-auction-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/english-auction.html",
+    "Year-2/2b-Game-Theory/common-value-auction.html"
+   ],
+   "week": 6,
+   "q": "Why can the English and second-price sealed-bid auctions differ with common or interdependent values and three or more bidders?",
+   "a": "In an English auction bidders observe when others drop out, and these drop-out prices reveal information about the object's worth. With private values this information is irrelevant, because it does not change one's own value."
+  },
+  {
+   "id": "gt-first-price-auction-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/first-price-auction.html"
+   ],
+   "week": 6,
+   "q": "In a first-price sealed-bid auction with $n$ bidders whose values $\\theta_i$ are independent and identically distributed $\\operatorname{Unif}(0,1)$, what is the symmetric increasing Bayesian Nash equilibrium bid?",
+   "a": "$$\nb(\\theta)=\\frac{n-1}{n}\\,\\theta,\n$$\n\nso each bidder shades her bid by $\\theta/n$ below her value."
+  },
+  {
+   "id": "gt-first-price-auction-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/first-price-auction.html"
+   ],
+   "week": 6,
+   "q": "Why does a bidder with value $\\theta_i$ bid below her value in a first-price auction?",
+   "a": "Raising the bid $b_i$ raises the probability of winning but lowers the surplus $\\theta_i-b_i$ obtained when winning. Bidding one's value guarantees a payoff of $0$, so the best trade-off lies below the value."
+  },
+  {
+   "id": "gt-first-price-auction-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/first-price-auction.html"
+   ],
+   "week": 6,
+   "q": "With $n$ bidders and independent $\\operatorname{Unif}(0,1)$ values, how can the symmetric first-price equilibrium bid of type $\\theta$ be read as a conditional expectation?",
+   "a": "It is the expected highest rival value, given that this value is below one's own $\\theta$. For the highest of $n-1$ uniform rival values this expectation is $\\frac{n-1}{n}\\theta$, which is exactly the equilibrium bid."
+  },
+  {
+   "id": "gt-private-value-auction-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/private-value-auction.html",
+    "Year-2/2b-Game-Theory/common-value-auction.html"
+   ],
+   "week": 6,
+   "q": "What does \"private\" mean in a private-value auction, as opposed to a common-value auction?",
+   "a": "Each bidder knows her own valuation $\\theta_i$, and learning the rivals' information would not change it. In a common-value auction the rivals' signals are informative about one's own value. Private values need not differ across bidders."
+  },
+  {
+   "id": "gt-private-value-auction-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/private-value-auction.html"
+   ],
+   "week": 6,
+   "q": "How is a private-value auction with value distribution $F$ modelled as a Bayesian game?",
+   "a": "Bidder $i$'s type is her valuation $\\theta_i$, the distribution $F$ plays the role of the common prior, and a strategy is a bidding function $b_i(\\theta_i)$ giving a bid for every possible valuation. The solution concept is Bayesian Nash equilibrium."
+  },
+  {
+   "id": "gt-revenue-equivalence-theorem-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/revenue-equivalence-theorem.html"
+   ],
+   "week": 6,
+   "q": "Under which four conditions do two auction formats give the same expected revenue in equilibrium (revenue equivalence theorem)?",
+   "a": "- the $n$ bidders are risk-neutral;\n- values are independent private values with a common continuous distribution with positive density on $[\\underline{\\theta},\\overline{\\theta}]$;\n- in both Bayesian Nash equilibria the object always goes to the highest-value bidder;\n- in both, the lowest type $\\underline{\\theta}$ has expected surplus $0$."
+  },
+  {
+   "id": "gt-revenue-equivalence-theorem-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/revenue-equivalence-theorem.html"
+   ],
+   "week": 6,
+   "q": "Under the revenue equivalence theorem, with $n$ bidders whose values have distribution function $F$ on $[\\underline{\\theta},\\overline{\\theta}]$, what is the expected payment $m(\\theta)$ of type $\\theta$?",
+   "a": "$$\nm(\\theta)=\\theta\\,G(\\theta)-\\int_{\\underline{\\theta}}^{\\theta}G(x)\\,\\mathrm{d}x,\\qquad G(\\theta)=F(\\theta)^{n-1},\n$$\n\nwhere $G(\\theta)$ is type $\\theta$'s probability of winning. It does not depend on the auction format."
+  },
+  {
+   "id": "gt-revenue-equivalence-theorem-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/revenue-equivalence-theorem.html",
+    "Year-2/2b-Game-Theory/first-price-auction.html"
+   ],
+   "week": 6,
+   "q": "How can the revenue equivalence theorem's expected payment $m(\\theta)$ be used to find the first-price equilibrium bid $b(\\theta)$?",
+   "a": "In a first-price auction type $\\theta$ pays $b(\\theta)$ only when she wins, which happens with probability $G(\\theta)=F(\\theta)^{n-1}$. So $m(\\theta)=b(\\theta)\\,G(\\theta)$, giving $b(\\theta)=m(\\theta)/G(\\theta)$."
+  },
+  {
+   "id": "gt-revenue-equivalence-theorem-4",
+   "concepts": [
+    "Year-2/2b-Game-Theory/revenue-equivalence-theorem.html"
+   ],
+   "week": 6,
+   "q": "With risk-averse bidders and independent private values, how do the first-price and second-price auctions compare in expected revenue?",
+   "a": "The first-price auction yields more revenue. Risk neutrality, a condition of the revenue equivalence theorem, fails, so the formats need not be revenue-equivalent."
+  },
+  {
+   "id": "gt-second-price-auction-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/second-price-auction.html"
+   ],
+   "week": 6,
+   "q": "In a second-price sealed-bid auction with bids $b_1,\\dots,b_n$, who wins and what does the winner pay?",
+   "a": "The highest bidder $i$ wins (ties broken at random) and pays the second-highest bid, that is, the highest bid among the others, $\\max_{j\\ne i}b_j$. Losers pay nothing."
+  },
+  {
+   "id": "gt-second-price-auction-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/second-price-auction.html",
+    "Year-2/2b-Game-Theory/weakly-dominant-strategy.html"
+   ],
+   "week": 6,
+   "q": "With private values, why is bidding one's valuation $\\theta_i$ weakly dominant in a second-price auction?",
+   "a": "One's bid decides only whether one wins, not the price. With $c=\\max_{j\\ne i}b_j$ the highest rival bid, winning is worth $\\theta_i-c$, which is positive exactly when $c<\\theta_i$, and the bid $b_i=\\theta_i$ wins in precisely those cases."
+  },
+  {
+   "id": "gt-second-price-auction-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/second-price-auction.html"
+   ],
+   "week": 6,
+   "q": "Besides truthful bidding, give another Bayesian Nash equilibrium of a two-bidder second-price auction with private values in $[0,1]$.",
+   "a": "Bidder 1 always bids $1$ and bidder 2 always bids $0$. It uses weakly dominated strategies and can give the object to the lower-value bidder."
+  },
+  {
+   "id": "gt-weakly-dominant-strategy-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/weakly-dominant-strategy.html"
+   ],
+   "week": 6,
+   "q": "In a normal-form game with payoffs $v_i$, when does $s_i\\in S_i$ weakly dominate $s_i'\\in S_i$?",
+   "a": "When, for all profiles $s_{-i}\\in S_{-i}$ of the other players,\n\n$$\nv_i(s_i,s_{-i})\\geq v_i(s_i',s_{-i}),\n$$\n\nwith strict inequality for at least one $s_{-i}$. The strategy $s_i$ is weakly dominant if it weakly dominates every other strategy of player $i$."
+  },
+  {
+   "id": "gt-weakly-dominant-strategy-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/weakly-dominant-strategy.html",
+    "Year-2/2b-Game-Theory/strictly-dominant-strategy.html"
+   ],
+   "week": 6,
+   "q": "How does a weakly dominant strategy differ from a strictly dominant one, and which implies which?",
+   "a": "Weak dominance allows ties: never worse against any $s_{-i}$ and strictly better against at least one; strict dominance needs a strictly higher payoff against every $s_{-i}$. Strictly dominant implies weakly dominant, but not conversely."
+  },
+  {
+   "id": "gt-weakly-dominant-strategy-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/weakly-dominant-strategy.html"
+   ],
+   "week": 6,
+   "q": "Why can a weakly dominated strategy still be part of a Nash equilibrium?",
+   "a": "Because of ties it can still be a best response to some opponent profile. For example, with payoffs $(1,1)$ at $(U,L)$ and $(0,0)$ elsewhere, $(D,R)$ is a Nash equilibrium although $D$ and $R$ are weakly dominated. A strictly dominated strategy can never be part of one."
+  },
+  {
+   "id": "gt-winner-s-curse-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/winner-s-curse.html"
+   ],
+   "week": 6,
+   "q": "What is the winner's curse?",
+   "a": "In a common-value auction, systematic overpayment by bidders who bid on their naive estimate $\\mathbb{E}[v\\mid\\theta_i]$ of the common value $v$. They ignore that winning suggests their signal $\\theta_i$ was among the most optimistic, so that $\\mathbb{E}[v\\mid\\theta_i,\\ i\\text{ wins}]<\\mathbb{E}[v\\mid\\theta_i]$ in the usual models."
+  },
+  {
+   "id": "gt-winner-s-curse-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/winner-s-curse.html"
+   ],
+   "week": 6,
+   "q": "A jar is worth $v=100$. Three bidders observe $\\theta_i=100+\\varepsilon_i$ with $\\varepsilon_i$ independent $\\operatorname{Unif}(-20,20)$, and each bids her estimate in a first-price auction. What does the winner pay on average, and why?",
+   "a": "$110$. Each estimate is unbiased, but the winner is the bidder with the largest estimate, and $\\mathbb{E}[\\max_i\\varepsilon_i]=-20+40\\cdot\\frac{3}{4}=10$: the largest of several noisy estimates overshoots the truth."
+  },
+  {
+   "id": "gt-winner-s-curse-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/winner-s-curse.html"
+   ],
+   "week": 6,
+   "q": "How does a rational bidder in a common-value auction avoid the winner's curse?",
+   "a": "She conditions on winning: her bid is based on the expected common value given her signal and the event that she wins, not on her signal alone, so she shades her bid. In a Bayesian Nash equilibrium winners therefore do not lose money on average."
+  },
+  {
+   "id": "gt-bayes-rule-for-beliefs-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/bayes-rule-for-beliefs.html"
+   ],
+   "week": 7,
+   "q": "An entrant is competitive ($C$) with prior probability $p$ and weak ($W$) otherwise; type $C$ enters with probability $q_C$, type $W$ with probability $q_W$. What belief $\\mu=\\mathbb{P}(C\\mid\\text{entry})$ does Bayes' rule give after entry?",
+   "a": "$$\n\\mu=\\frac{q_C\\,p}{q_C\\,p+q_W\\,(1-p)},\n$$\n\nprovided the denominator, the total probability of entry, is positive."
+  },
+  {
+   "id": "gt-bayes-rule-for-beliefs-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/bayes-rule-for-beliefs.html"
+   ],
+   "week": 7,
+   "q": "What does Bayes' rule imply for beliefs at an information set that the strategy profile reaches with probability $0$?",
+   "a": "Nothing: the ratio is undefined, so the belief is unrestricted by Bayes' rule. In particular it need not equal the prior."
+  },
+  {
+   "id": "gt-bayes-rule-for-beliefs-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/bayes-rule-for-beliefs.html"
+   ],
+   "week": 7,
+   "q": "When beliefs in a game are updated by Bayes' rule, why are beliefs and strategies determined jointly?",
+   "a": "The likelihoods, each type's probability of taking the observed action, are not given by nature but come from the players' equilibrium strategies. A change in one type's behaviour changes what the other side infers."
+  },
+  {
+   "id": "gt-perfect-bayesian-equilibrium-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/perfect-bayesian-equilibrium.html"
+   ],
+   "week": 7,
+   "q": "When is an assessment $(\\sigma,\\mu)$, with $\\sigma$ a strategy profile and $\\mu$ a system of beliefs, a (weak) perfect Bayesian equilibrium?",
+   "a": "- At every information set, on or off the path, the mover's strategy maximizes her expected payoff from there on, given $\\mu$ and the others' strategies.\n- On the path, $\\mu$ follows from $\\sigma$ and the prior by Bayes' rule.\n- Off the path, $\\mu$ may be any probability distribution over the nodes."
+  },
+  {
+   "id": "gt-perfect-bayesian-equilibrium-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/perfect-bayesian-equilibrium.html"
+   ],
+   "week": 7,
+   "q": "An entrant chooses Out, with (entrant, incumbent) payoffs $(0,2)$, or In; after In the incumbent chooses Accommodate $(1,1)$ or Fight $(-1,0)$. Why is (Out, Fight) a Nash equilibrium but not a perfect Bayesian equilibrium?",
+   "a": "Given Fight the entrant prefers Out ($0>-1$), and given Out the incumbent's action does not affect its payoff, so it is Nash. But at the incumbent's information set Fight gives $0<1$, so it is not sequentially rational."
+  },
+  {
+   "id": "gt-perfect-bayesian-equilibrium-3",
+   "concepts": [
+    "Year-2/2b-Game-Theory/perfect-bayesian-equilibrium.html",
+    "Year-2/2b-Game-Theory/subgame-perfect-nash-equilibrium.html"
+   ],
+   "week": 7,
+   "q": "In a game of perfect information, what do the strategy profiles of perfect Bayesian equilibria coincide with, and why?",
+   "a": "With the subgame-perfect equilibria found by backward induction: every information set is a singleton, so beliefs are trivial."
+  },
+  {
+   "id": "gt-pooling-equilibrium-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/pooling-equilibrium.html"
+   ],
+   "week": 7,
+   "q": "What is a pooling equilibrium of a signalling game?",
+   "a": "A perfect Bayesian equilibrium in which every sender type sends the same message $m^*$. After $m^*$ the receiver's belief equals the common prior and she best responds to it; beliefs after other messages are off the path and not restricted by Bayes' rule."
+  },
+  {
+   "id": "gt-pooling-equilibrium-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/pooling-equilibrium.html"
+   ],
+   "week": 7,
+   "q": "What kind of off-path beliefs typically sustain a pooling equilibrium, and why?",
+   "a": "Pessimistic ones: any deviation to an unused message is read as coming from the \"bad\" type, so the receiver's response makes deviating unattractive for every type."
+  },
+  {
+   "id": "gt-separating-equilibrium-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/separating-equilibrium.html"
+   ],
+   "week": 7,
+   "q": "What is a separating equilibrium of a signalling game?",
+   "a": "A perfect Bayesian equilibrium in which different sender types send different messages: $m(\\theta)\\ne m(\\theta')$ whenever $\\theta\\ne\\theta'$. Each on-path message reveals the type, so the receiver's beliefs there are $0$ or $1$ and she best responds to the known type."
+  },
+  {
+   "id": "gt-separating-equilibrium-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/separating-equilibrium.html"
+   ],
+   "week": 7,
+   "q": "A sender of type $H$ or $L$ sends $m=0$, which is free, or $m=1$, which costs $c_H$ for $H$ and $c_L$ for $L$. The receiver accepts after $m=1$ and rejects after $m=0$; the sender gets $2$ if accepted and $0$ if rejected, minus her cost. For which costs is \"$H$ sends $1$, $L$ sends $0$\" optimal for both types?",
+   "a": "For $c_H\\leq2\\leq c_L$. Type $H$ must be willing to pay for acceptance, $2-c_H\\geq0$, and type $L$ must not gain from mimicking $H$, $0\\geq2-c_L$."
+  },
+  {
+   "id": "gt-signaling-game-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/signaling-game.html"
+   ],
+   "week": 7,
+   "q": "What is the timing of a signalling game?",
+   "a": "- Nature draws the sender's type $\\theta$ from a common prior $p(\\theta)$.\n- The sender observes $\\theta$ and chooses a message $m$.\n- The receiver observes $m$ but not $\\theta$ and chooses an action $a$."
+  },
+  {
+   "id": "gt-signaling-game-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/signaling-game.html"
+   ],
+   "week": 7,
+   "q": "Why does subgame perfection alone have no bite in a signalling game with at least two types of positive probability?",
+   "a": "Each receiver information set has one node per type, so it spans several types and the game has no proper subgames. Perfect Bayesian equilibrium is used instead, with beliefs after every message, including unsent ones."
+  },
+  {
+   "id": "gt-system-of-beliefs-1",
+   "concepts": [
+    "Year-2/2b-Game-Theory/system-of-beliefs.html"
+   ],
+   "week": 7,
+   "q": "What is a system of beliefs $\\mu$ in an extensive-form game?",
+   "a": "An assignment to every information set $h$ of a probability distribution over the decision nodes in $h$: $\\mu(x)\\in[0,1]$ for $x\\in h$ and $\\sum_{x\\in h}\\mu(x)=1$. Here $\\mu(x)$ is the mover's probability of being at $x$, given that $h$ is reached."
+  },
+  {
+   "id": "gt-system-of-beliefs-2",
+   "concepts": [
+    "Year-2/2b-Game-Theory/system-of-beliefs.html"
+   ],
+   "week": 7,
+   "q": "What role do beliefs play when a player moves at an information set with several nodes?",
+   "a": "She does not know which node was reached, so her expected continuation payoff weights the payoffs at the different nodes by the beliefs. This lets sequential rationality be checked at every information set, including unreached ones; at a singleton the belief is trivially $1$."
+  }
+ ]
+}

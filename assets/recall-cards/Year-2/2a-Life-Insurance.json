@@ -1,0 +1,944 @@
+{
+ "schemaVersion": 1,
+ "course": "Year-2/2a-Life-Insurance",
+ "cards": [
+  {
+   "id": "li-actuarial-survival-probabilities-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/actuarial-survival-probabilities.html"
+   ],
+   "week": 1,
+   "q": "For a life aged $x$ with future lifetime $T_x$, how are the survival and death probabilities over $t\\geq0$ years defined?",
+   "a": "${}_tp_x=\\mathbb{P}(T_x>t)$ and ${}_tq_x=\\mathbb{P}(T_x\\leq t)$."
+  },
+  {
+   "id": "li-actuarial-survival-probabilities-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/actuarial-survival-probabilities.html"
+   ],
+   "week": 1,
+   "q": "For a life aged $x$ with future lifetime $T_x$, what event does the deferred death probability ${}_{u|t}q_x$ measure, where $u,t\\geq0$?",
+   "a": "It measures $u<T_x\\leq u+t$. The life must survive the deferment of $u$ years and die within the following $t$ years."
+  },
+  {
+   "id": "li-actuarial-survival-probabilities-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/actuarial-survival-probabilities.html",
+    "Year-2/2a-Life-Insurance/future-lifetime.html"
+   ],
+   "week": 1,
+   "q": "How do you express the probability ${}_{t+u}p_x$ of surviving $t+u$ years from age $x$ using successive survival probabilities, assuming ${}_tp_x>0$?",
+   "a": "${}_{t+u}p_x={}_tp_x\\,{}_up_{x+t}$. The second factor is the probability of surviving another $u$ years from attained age $x+t$."
+  },
+  {
+   "id": "li-actuarial-survival-probabilities-4",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/actuarial-survival-probabilities.html"
+   ],
+   "week": 1,
+   "q": "Why does the deferred death probability ${}_{u|t}q_x$ generally differ from the $t$-year death probability ${}_tq_{x+u}$ at attained age $x+u$?",
+   "a": "The deferred probability also accounts for surviving $u$ years from age $x$. If that survival probability ${}_up_x$ is positive, then ${}_{u|t}q_x={}_up_x\\,{}_tq_{x+u}$."
+  },
+  {
+   "id": "li-curtate-future-lifetime-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/curtate-future-lifetime.html"
+   ],
+   "week": 1,
+   "q": "How is the curtate future lifetime $K_x$ defined from the future lifetime $T_x$ of a life aged $x$?",
+   "a": "$K_x=\\lfloor T_x\\rfloor$. It counts complete future years lived and takes values $0,1,2,\\ldots$."
+  },
+  {
+   "id": "li-curtate-future-lifetime-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/curtate-future-lifetime.html",
+    "Year-2/2a-Life-Insurance/actuarial-survival-probabilities.html"
+   ],
+   "week": 1,
+   "q": "Under continuous lifetimes, what is the probability that a life aged $x$ completes exactly $k$ future years, where $k$ is a non-negative integer and ${}_tp_x$ denotes survival for $t$ years?",
+   "a": "For curtate future lifetime $K_x$, $\\mathbb{P}(K_x=k)={}_kp_x-{}_{k+1}p_x$."
+  },
+  {
+   "id": "li-curtate-future-lifetime-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/curtate-future-lifetime.html"
+   ],
+   "week": 1,
+   "q": "If a life aged $x$ has curtate future lifetime $K_x$, when is an end-of-year death payment made?",
+   "a": "At time $K_x+1$ years from age $x$."
+  },
+  {
+   "id": "li-expectation-of-life-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/expectation-of-life.html",
+    "Year-2/2a-Life-Insurance/curtate-future-lifetime.html"
+   ],
+   "week": 1,
+   "q": "How do complete and curtate expectations of life at age $x$ differ?",
+   "a": "The complete expectation $\\mathring e_x=\\mathbb{E}[T_x]$ includes the fractional final year of future lifetime $T_x$. The curtate expectation $e_x=\\mathbb{E}[K_x]$ counts only complete future years $K_x$."
+  },
+  {
+   "id": "li-expectation-of-life-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/expectation-of-life.html"
+   ],
+   "week": 1,
+   "q": "How do you calculate the complete expectation of life $\\mathring e_x$ from the probability ${}_tp_x$ of surviving $t$ years from age $x$?",
+   "a": "$\\displaystyle \\mathring e_x=\\int_0^{\\infty}{}_tp_x\\,\\mathrm{d}t$."
+  },
+  {
+   "id": "li-expectation-of-life-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/expectation-of-life.html",
+    "Year-2/2a-Life-Insurance/curtate-future-lifetime.html"
+   ],
+   "week": 1,
+   "q": "How do you calculate the $n$-year term curtate expectation of life at age $x$ from the $k$-year survival probabilities ${}_kp_x$, for positive integer $n$?",
+   "a": "$\\displaystyle \\mathbb{E}[\\min(K_x,n)]=\\sum_{k=1}^{n}{}_kp_x$, where $K_x$ is the number of complete future years lived."
+  },
+  {
+   "id": "li-force-of-mortality-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/force-of-mortality.html",
+    "Year-2/2a-Life-Insurance/future-lifetime.html"
+   ],
+   "week": 1,
+   "q": "Under an absolutely continuous lifetime model, how is the force of mortality $\\mu_{x+t}$ at attained age $x+t$ defined using the future-lifetime density $f_x$ and survivor function $S_x$ at age $x$?",
+   "a": "$\\displaystyle \\mu_{x+t}=\\frac{f_x(t)}{S_x(t)}=-\\frac{\\mathrm{d}}{\\mathrm{d}t}\\log S_x(t)$, where $S_x(t)>0$ and the derivative exists."
+  },
+  {
+   "id": "li-force-of-mortality-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/force-of-mortality.html"
+   ],
+   "week": 1,
+   "q": "Why can the force of mortality exceed one?",
+   "a": "It is a death rate per unit of time among survivors, not a probability. Only after multiplying it by a short duration does it approximate a death probability."
+  },
+  {
+   "id": "li-force-of-mortality-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/force-of-mortality.html",
+    "Year-2/2a-Life-Insurance/actuarial-survival-probabilities.html"
+   ],
+   "week": 1,
+   "q": "How do you obtain the $t$-year survival probability ${}_tp_x$ at age $x$ from the force of mortality $\\mu_{x+s}$ at attained age $x+s$?",
+   "a": "$\\displaystyle {}_tp_x=\\exp\\left(-\\int_0^t\\mu_{x+s}\\,\\mathrm{d}s\\right)$."
+  },
+  {
+   "id": "li-future-lifetime-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/future-lifetime.html"
+   ],
+   "week": 1,
+   "q": "What does the future lifetime $T_x$ of a life aged $x\\geq0$ represent?",
+   "a": "It is the remaining time until death, conditional on being alive at age $x$. It is a continuous random variable under the absolutely continuous lifetime assumption."
+  },
+  {
+   "id": "li-future-lifetime-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/future-lifetime.html"
+   ],
+   "week": 1,
+   "q": "Let $S_0(y)$ be the probability of surviving from birth to age $y$. For $S_0(x)>0$, what is the probability that a life aged $x$ survives another $t\\geq0$ years?",
+   "a": "$\\displaystyle \\mathbb{P}(T_x>t)=\\frac{S_0(x+t)}{S_0(x)}$, where $T_x$ is the future lifetime at age $x$."
+  },
+  {
+   "id": "li-future-lifetime-4",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/future-lifetime.html",
+    "Year-2/2a-Life-Insurance/force-of-mortality.html"
+   ],
+   "week": 1,
+   "q": "Under what mortality assumption is the distribution of future lifetime $T_x$ independent of the current age $x$?",
+   "a": "Under a constant force of mortality. This is the memoryless property."
+  },
+  {
+   "id": "li-makeham-mortality-law-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/makeham-mortality-law.html"
+   ],
+   "week": 1,
+   "q": "State Makeham's law for the force of mortality $\\mu_y$ at age $y\\geq0$, including the parameter restrictions for the standard increasing-age model.",
+   "a": "$\\mu_y=A+Bc^y$, where $A\\geq0$, $B>0$ and $c>1$ are constants."
+  },
+  {
+   "id": "li-makeham-mortality-law-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/makeham-mortality-law.html"
+   ],
+   "week": 1,
+   "q": "In Makeham's force of mortality $\\mu_y=A+Bc^y$ at age $y$, what does the constant term $A$ represent?",
+   "a": "It represents an age-independent background mortality rate, alongside the exponentially increasing age component $Bc^y$."
+  },
+  {
+   "id": "li-makeham-mortality-law-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/makeham-mortality-law.html",
+    "Year-2/2a-Life-Insurance/force-of-mortality.html"
+   ],
+   "week": 1,
+   "q": "Under Makeham's force of mortality $\\mu_y=A+Bc^y$ at age $y$, with $A\\geq0$, $B>0$ and $c>1$, what is the probability ${}_tp_x$ of surviving $t$ years from age $x$?",
+   "a": "$\\displaystyle {}_tp_x=\\exp\\left[-At-\\frac{Bc^x(c^t-1)}{\\log c}\\right]$, where $\\log$ is the natural logarithm."
+  },
+  {
+   "id": "li-constant-force-interpolation-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/constant-force-interpolation.html",
+    "Year-2/2a-Life-Insurance/force-of-mortality.html"
+   ],
+   "week": 2,
+   "q": "What does constant-force interpolation assume about mortality between integer ages $x$ and $x+1$?",
+   "a": "The force of mortality satisfies $\\mu_{x+s}=\\mu_x^*$ for $0\\leq s<1$, where $\\mu_x^*$ is constant within that year. Different years may have different forces."
+  },
+  {
+   "id": "li-constant-force-interpolation-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/constant-force-interpolation.html"
+   ],
+   "week": 2,
+   "q": "Under constant-force interpolation, what force $\\mu_x^*$ matches a one-year survival probability $p_x>0$ at integer age $x$?",
+   "a": "$\\mu_x^*=-\\log p_x$."
+  },
+  {
+   "id": "li-constant-force-interpolation-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/constant-force-interpolation.html",
+    "Year-2/2a-Life-Insurance/actuarial-survival-probabilities.html"
+   ],
+   "week": 2,
+   "q": "Under constant-force interpolation, what is the probability ${}_tp_{x+s}$ of surviving $t$ years from age $x+s$, given annual survival $p_x>0$ at integer age $x$ and $s,t\\geq0$ with $s+t\\leq1$?",
+   "a": "${}_tp_{x+s}=p_x^t$. The entire survival interval lies within the same year of age."
+  },
+  {
+   "id": "li-life-table-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/life-table.html"
+   ],
+   "week": 2,
+   "q": "What does a life table record for a hypothetical cohort?",
+   "a": "It records the number of survivors $l_x$ at each age $x$. The chosen initial cohort size is called the radix."
+  },
+  {
+   "id": "li-life-table-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/life-table.html",
+    "Year-2/2a-Life-Insurance/actuarial-survival-probabilities.html"
+   ],
+   "week": 2,
+   "q": "In a life table with $l_x>0$ survivors at age $x$ and $l_{x+t}$ survivors at age $x+t$, what is the $t$-year survival probability ${}_tp_x$?",
+   "a": "$\\displaystyle {}_tp_x=\\frac{l_{x+t}}{l_x}$."
+  },
+  {
+   "id": "li-life-table-4",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/life-table.html"
+   ],
+   "week": 2,
+   "q": "What additional assumption is needed to calculate survival probabilities at fractional ages from a life table containing only integer-age entries?",
+   "a": "An interpolation assumption specifying survival between consecutive integer ages."
+  },
+  {
+   "id": "li-select-and-ultimate-mortality-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/select-and-ultimate-mortality.html"
+   ],
+   "week": 2,
+   "q": "What does $q_{[x]+s}$ represent in a select mortality model?",
+   "a": "The one-year death probability of a life selected at age $x$ and observed $s$ years later, at attained age $x+s$."
+  },
+  {
+   "id": "li-select-and-ultimate-mortality-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/select-and-ultimate-mortality.html"
+   ],
+   "week": 2,
+   "q": "For a life selected at age $x$, when does the model use ultimate mortality if the select period is $r$ years?",
+   "a": "At durations $s\\geq r$, the one-year death probability is $q_{[x]+s}=q_{x+s}$, depending only on attained age."
+  },
+  {
+   "id": "li-select-and-ultimate-mortality-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/select-and-ultimate-mortality.html"
+   ],
+   "week": 2,
+   "q": "How do you calculate the probability ${}_kp_{[x]}$ of surviving $k$ whole years from selection at age $x$, given the annual death probabilities $q_{[x]+j}$ at durations $j$?",
+   "a": "${}_kp_{[x]}=\\prod_{j=0}^{k-1}(1-q_{[x]+j})$. Use ultimate rates once the select period ends."
+  },
+  {
+   "id": "li-uniform-distribution-of-deaths-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/uniform-distribution-of-deaths.html"
+   ],
+   "week": 2,
+   "q": "What does the uniform distribution of deaths assumption imply for the probability ${}_sq_x$ of dying within $s$ years from integer age $x$, given the annual death probability $q_x$?",
+   "a": "${}_sq_x=sq_x$ for $0\\leq s\\leq1$."
+  },
+  {
+   "id": "li-uniform-distribution-of-deaths-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/uniform-distribution-of-deaths.html"
+   ],
+   "week": 2,
+   "q": "Under the uniform distribution of deaths in every subsequent year, what is the conditional distribution of the fraction $R_x=T_x-K_x$ given $K_x$, where $T_x$ is future lifetime at age $x$ and $K_x$ is its whole-year part?",
+   "a": "It is uniform on $(0,1)$ regardless of $K_x$. Thus $R_x$ and $K_x$ are independent."
+  },
+  {
+   "id": "li-uniform-distribution-of-deaths-4",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/uniform-distribution-of-deaths.html"
+   ],
+   "week": 2,
+   "q": "Why does the force of mortality increase within a year under the uniform distribution of deaths when the annual death probability $q_x$ at integer age $x$ is positive?",
+   "a": "At fraction $s$ of the year, the force is $\\mu_{x+s}=\\frac{q_x}{1-sq_x}$. The numerator is constant while the positive denominator decreases."
+  },
+  {
+   "id": "li-actuarial-present-value-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/actuarial-present-value.html"
+   ],
+   "week": 3,
+   "q": "What is the actuarial present value (APV) of an insurance cash flow with integrable random present value $Z$?",
+   "a": "$\\operatorname{APV}=\\mathbb{E}[Z]$. Discount each possible payment first, then average over the mortality model."
+  },
+  {
+   "id": "li-actuarial-present-value-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/actuarial-present-value.html"
+   ],
+   "week": 3,
+   "q": "For a life aged $x$, what is the actuarial present value of a nonnegative benefit $b(t)$ paid at death at time $t$, given future lifetime density $f_x(t)$ and annual discount factor $v$?",
+   "a": "$\\displaystyle \\int_0^\\infty b(t)v^tf_x(t)\\,\\mathrm{d}t$."
+  },
+  {
+   "id": "li-actuarial-present-value-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/actuarial-present-value.html"
+   ],
+   "week": 3,
+   "q": "What is the actuarial present value of payments $b_k$ at fixed times $t_k$, each conditional on a life aged $x$ surviving to that time? Let $v$ be the annual discount factor and ${}_{t_k}p_x$ the corresponding survival probability.",
+   "a": "$\\displaystyle \\sum_k b_kv^{t_k}{}_{t_k}p_x$."
+  },
+  {
+   "id": "li-insurance-payment-frequency-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/insurance-payment-frequency.html"
+   ],
+   "week": 3,
+   "q": "For a life aged $x$ with future lifetime $T_x$, when is a death benefit paid if settlement occurs at the end of the $1/m$-year interval of death, where $m$ is a positive integer?",
+   "a": "The single payment occurs at $\\tau_m=\\lceil mT_x\\rceil/m$."
+  },
+  {
+   "id": "li-insurance-payment-frequency-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/insurance-payment-frequency.html",
+    "Year-2/2a-Life-Insurance/interest-and-discounting.html"
+   ],
+   "week": 3,
+   "q": "Under the uniform distribution of deaths in every year and annual effective interest $i>0$, how does the actuarial present value $A_x^{(m)}$ of a unit whole life benefit settled at the next $1/m$-year boundary relate to its annual-settlement value $A_x$ for a life aged $x$?",
+   "a": "$A_x^{(m)}=\\frac{i}{i^{(m)}}A_x$, where $i^{(m)}=m((1+i)^{1/m}-1)$ is the equivalent nominal interest rate for $m$ periods per year."
+  },
+  {
+   "id": "li-insurance-payment-frequency-4",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/insurance-payment-frequency.html",
+    "Year-2/2a-Life-Insurance/whole-life-insurance.html"
+   ],
+   "week": 3,
+   "q": "At nonnegative interest, what happens to the actuarial present value $A_x^{(m)}$ of a unit whole life death benefit for a life aged $x$ as the settlement frequency $m$ tends to infinity?",
+   "a": "$A_x^{(m)}\\to\\bar A_x$, the actuarial present value for immediate payment at death."
+  },
+  {
+   "id": "li-interest-and-discounting-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/interest-and-discounting.html"
+   ],
+   "week": 3,
+   "q": "At annual effective compound interest $i>-1$, what is the present value of a unit payment due in $t\\geq0$ years?",
+   "a": "$v^t=(1+i)^{-t}$, where $v=(1+i)^{-1}$ is the annual discount factor."
+  },
+  {
+   "id": "li-interest-and-discounting-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/interest-and-discounting.html"
+   ],
+   "week": 3,
+   "q": "How is the annual discount rate $d$ related to the annual effective interest rate $i>-1$?",
+   "a": "$d=\\frac{i}{1+i}$. It measures the interest deducted at the start of the year on a unit amount repayable at the end."
+  },
+  {
+   "id": "li-interest-and-discounting-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/interest-and-discounting.html"
+   ],
+   "week": 3,
+   "q": "What constant force of interest $\\delta$ is equivalent to an annual effective interest rate $i>-1$?",
+   "a": "$\\delta=\\log(1+i)$, where $\\log$ is the natural logarithm."
+  },
+  {
+   "id": "li-interest-and-discounting-4",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/interest-and-discounting.html"
+   ],
+   "week": 3,
+   "q": "How do you obtain the effective interest rate for $h$ years from an annual effective compound interest rate $i>-1$?",
+   "a": "The effective rate is $(1+i)^h-1$. The accumulation factor must be compounded over the period."
+  },
+  {
+   "id": "li-pure-endowment-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/pure-endowment.html"
+   ],
+   "week": 3,
+   "q": "When does a unit pure endowment with maturity $n\\geq0$ pay its benefit to a life aged $x$?",
+   "a": "It pays $1$ at time $n$ only if $T_x>n$, where $T_x$ is the future lifetime of the life aged $x$. Otherwise it pays nothing."
+  },
+  {
+   "id": "li-pure-endowment-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/pure-endowment.html",
+    "Year-2/2a-Life-Insurance/actuarial-present-value.html"
+   ],
+   "week": 3,
+   "q": "What is the actuarial present value ${}_nE_x$ of a unit pure endowment for a life aged $x$, given annual discount factor $v$ and $n$-year survival probability ${}_np_x$?",
+   "a": "${}_nE_x=v^n{}_np_x$."
+  },
+  {
+   "id": "li-pure-endowment-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/pure-endowment.html"
+   ],
+   "week": 3,
+   "q": "What is the variance of the random present value $Z$ of an $n$-year pure endowment with benefit $B$, annual discount factor $v$ and survival probability ${}_np_x$ for a life aged $x$?",
+   "a": "$\\operatorname{Var}(Z)=B^2v^{2n}{}_np_x(1-{}_np_x)$. The present value is a scaled Bernoulli variable."
+  },
+  {
+   "id": "li-term-life-insurance-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/term-life-insurance.html"
+   ],
+   "week": 3,
+   "q": "Which deaths trigger a benefit under an $n$-year term insurance for a life aged $x$?",
+   "a": "Only deaths with future lifetime $T_x\\in[0,n)$ trigger payment. Survival to the end of the term gives no benefit."
+  },
+  {
+   "id": "li-term-life-insurance-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/term-life-insurance.html"
+   ],
+   "week": 3,
+   "q": "What is the random present value $Z$ of a unit $n$-year term insurance with annual settlement, where $n$ is an integer, $K_x$ is the curtate future lifetime at age $x$ and $v$ is the annual discount factor?",
+   "a": "$Z=v^{K_x+1}$ if $K_x<n$, and $Z=0$ otherwise."
+  },
+  {
+   "id": "li-term-life-insurance-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/term-life-insurance.html"
+   ],
+   "week": 3,
+   "q": "What is the actuarial present value of a unit $n$-year term insurance payable immediately at death under constant force of mortality $\\lambda>0$ and constant force of interest $\\delta\\geq0$?",
+   "a": "$\\displaystyle \\frac{\\lambda}{\\lambda+\\delta}\\big(1-\\mathrm{e}^{-(\\lambda+\\delta)n}\\big)$."
+  },
+  {
+   "id": "li-whole-life-insurance-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/whole-life-insurance.html",
+    "Year-2/2a-Life-Insurance/actuarial-present-value.html"
+   ],
+   "week": 3,
+   "q": "How do you express the actuarial present value $\\bar A_x$ of a unit whole life benefit paid immediately at death using annual discount factor $v$, survival probability ${}_tp_x$ from age $x$ for $t$ years and force of mortality $\\mu_{x+t}$ at age $x+t$?",
+   "a": "$\\displaystyle \\bar A_x=\\int_0^\\infty v^t{}_tp_x\\mu_{x+t}\\,\\mathrm{d}t$."
+  },
+  {
+   "id": "li-whole-life-insurance-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/whole-life-insurance.html"
+   ],
+   "week": 3,
+   "q": "What is the actuarial present value $A_x$ of a unit whole life benefit paid at the end of the year of death? Let $v$ be the annual discount factor, ${}_kp_x$ the probability of surviving $k$ years from age $x$ and $q_{x+k}$ the annual death probability at age $x+k$.",
+   "a": "$\\displaystyle A_x=\\sum_{k=0}^\\infty v^{k+1}{}_kp_xq_{x+k}$."
+  },
+  {
+   "id": "li-whole-life-insurance-4",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/whole-life-insurance.html",
+    "Year-2/2a-Life-Insurance/interest-and-discounting.html"
+   ],
+   "week": 3,
+   "q": "Why is the actuarial present value of a whole life benefit paid immediately at death at least as large as for end-of-year settlement when interest is nonnegative?",
+   "a": "Immediate settlement is never later than annual settlement. At nonnegative interest, paying earlier cannot reduce the present value for any lifetime."
+  },
+  {
+   "id": "li-annuity-certain-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/annuity-certain.html"
+   ],
+   "week": 4,
+   "q": "What is an annuity certain?",
+   "a": "An annuity that makes specified payments independently of survival."
+  },
+  {
+   "id": "li-annuity-certain-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/annuity-certain.html"
+   ],
+   "week": 4,
+   "q": "What is the present value of an annuity-due certain making $n$ annual unit payments, starting at time zero, with annual discount factor $v$?",
+   "a": "$\\displaystyle \\ddot a_{\\angl{n}}=\\sum_{k=0}^{n-1}v^k=\\frac{1-v^n}{d}$, where $k$ is the payment time in years and $d=1-v\\ne0$ for the closed form."
+  },
+  {
+   "id": "li-annuity-certain-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/annuity-certain.html"
+   ],
+   "week": 4,
+   "q": "Why does an annuity-immediate certain have a present value equal to the corresponding annuity-due value multiplied by the annual discount factor $v$?",
+   "a": "Every payment occurs one year later, so each discounted payment acquires one additional factor of $v$."
+  },
+  {
+   "id": "li-deferred-life-insurance-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/deferred-life-insurance.html"
+   ],
+   "week": 4,
+   "q": "Which deaths are covered by whole life insurance deferred $u$ years?",
+   "a": "Only deaths occurring strictly after duration $u$. The insured must survive the waiting period."
+  },
+  {
+   "id": "li-deferred-life-insurance-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/deferred-life-insurance.html"
+   ],
+   "week": 4,
+   "q": "How do you express the actuarial present value of unit whole life insurance deferred $u$ years and paid at death, for a life aged $x$, using the whole life value at age $x+u$, assuming ${}_up_x>0$?",
+   "a": "${}_{u|}\\bar A_x={}_uE_x\\bar A_{x+u}$, where $\\bar A_{x+u}$ is the whole life value at age $x+u$ and ${}_uE_x=v^u{}_up_x$ combines the annual discount factor $v$ with the $u$-year survival probability ${}_up_x$."
+  },
+  {
+   "id": "li-deferred-life-insurance-4",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/deferred-life-insurance.html"
+   ],
+   "week": 4,
+   "q": "How can the actuarial present value of whole life insurance be split according to whether death occurs within the first $u$ years or later?",
+   "a": "It equals the actuarial present value of $u$-year term insurance plus that of whole life insurance deferred $u$ years."
+  },
+  {
+   "id": "li-endowment-insurance-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/endowment-insurance.html"
+   ],
+   "week": 4,
+   "q": "What is the present value $Z$ of a unit $n$-year endowment insurance with annual death settlement, for integer $n$, curtate future lifetime $K_x$ and annual discount factor $v$?",
+   "a": "$Z=v^{\\min(K_x+1,n)}$, since payment occurs at the end of the death year or at maturity, whichever comes first."
+  },
+  {
+   "id": "li-endowment-insurance-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/endowment-insurance.html"
+   ],
+   "week": 4,
+   "q": "Which two actuarial present values add up to the value of an $n$-year unit endowment insurance?",
+   "a": "The actuarial present value of an $n$-year unit term insurance and the pure endowment value ${}_nE_x$, which values a unit payment on survival from age $x$ to age $x+n$."
+  },
+  {
+   "id": "li-endowment-insurance-4",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/endowment-insurance.html",
+    "Year-2/2a-Life-Insurance/insurance-present-value-variance.html"
+   ],
+   "week": 4,
+   "q": "Why can you generally not obtain the variance of an endowment insurance present value by simply adding the variances of its death and survival components?",
+   "a": "The components pay on disjoint events, so their product is zero and their covariance is generally negative. The variance calculation must include the covariance term."
+  },
+  {
+   "id": "li-insurance-present-value-variance-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/insurance-present-value-variance.html"
+   ],
+   "week": 4,
+   "q": "Why can the second moment of a unit insurance benefit paid once be calculated by doubling the force of interest $\\delta$?",
+   "a": "Squaring the discount factor at payment time $\\tau$ gives $\\mathrm{e}^{-2\\delta\\tau}$. The covered event and mortality model remain unchanged."
+  },
+  {
+   "id": "li-insurance-present-value-variance-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/insurance-present-value-variance.html"
+   ],
+   "week": 4,
+   "q": "If the annual effective interest rate is $i$, which annual effective rate corresponds to doubling the force of interest for a second-moment calculation?",
+   "a": "$(1+i)^2-1$."
+  },
+  {
+   "id": "li-insurance-present-value-variance-4",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/insurance-present-value-variance.html",
+    "Year-2/2a-Life-Insurance/varying-life-insurance-benefits.html"
+   ],
+   "week": 4,
+   "q": "When calculating the second moment of a discounted death benefit whose amount varies with payment time, what must be squared?",
+   "a": "Both the benefit function and the discount factor must be squared."
+  },
+  {
+   "id": "li-life-insurance-recursions-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/life-insurance-recursions.html"
+   ],
+   "week": 4,
+   "q": "State the first-year valuation recursion for the actuarial present value $A_x$ of annual-settlement unit whole life insurance at age $x$. Let $v$ be the annual discount factor and $q_x$ the probability of death within one year.",
+   "a": "$A_x=vq_x+vp_xA_{x+1}$, where $p_x=1-q_x$ is the one-year survival probability and $A_{x+1}$ is the remaining whole life value at age $x+1$."
+  },
+  {
+   "id": "li-life-insurance-recursions-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/life-insurance-recursions.html",
+    "Year-2/2a-Life-Insurance/endowment-insurance.html"
+   ],
+   "week": 4,
+   "q": "State the first-year recursion for the actuarial present value $A_{x:\\angl{n}}$ of annual-settlement unit endowment insurance at age $x$ with $n\\geq1$ years remaining. Let $v$ be the annual discount factor and $q_x$ the one-year death probability.",
+   "a": "$A_{x:\\angl{n}}=v[q_x+p_xA_{x+1:\\angl{n-1}}]$, where $p_x=1-q_x$ and the remaining endowment after survival has one fewer year. The terminal value is $A_{x:\\angl{0}}=1$."
+  },
+  {
+   "id": "li-life-insurance-recursions-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/life-insurance-recursions.html",
+    "Year-2/2a-Life-Insurance/endowment-insurance.html"
+   ],
+   "week": 4,
+   "q": "Why do annual unit endowment insurance and annual unit term insurance have different terminal values in backward valuation?",
+   "a": "At zero remaining term, the endowment pays one unit immediately on survival, giving terminal value $1$. Term insurance has no survival payment, giving terminal value $0$."
+  },
+  {
+   "id": "li-varying-life-insurance-benefits-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/varying-life-insurance-benefits.html"
+   ],
+   "week": 4,
+   "q": "How is the present value of a varying death benefit paid immediately at death defined for a life aged $x$?",
+   "a": "$Z=b(T_x)v^{T_x}$, where $T_x$ is the future lifetime, $v$ is the annual discount factor and $b(t)\\geq0$ is the deterministic benefit payable at time $t$."
+  },
+  {
+   "id": "li-varying-life-insurance-benefits-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/varying-life-insurance-benefits.html"
+   ],
+   "week": 4,
+   "q": "What is a compound reversionary bonus in life insurance?",
+   "a": "It increases the insured benefit by a fixed proportion at specified vesting dates, when each bonus becomes a guaranteed part of the benefit."
+  },
+  {
+   "id": "li-varying-life-insurance-benefits-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/varying-life-insurance-benefits.html"
+   ],
+   "week": 4,
+   "q": "A unit base benefit earns a compound bonus at rate $j\\geq0$ on each completed anniversary and is paid at the end of the year of death. What is its present value, with curtate future lifetime $K_x$ and annual discount factor $v$?",
+   "a": "$Z=v^{K_x+1}(1+j)^{K_x}$. There are $K_x$ vested bonuses, but payment occurs at time $K_x+1$."
+  },
+  {
+   "id": "li-continuous-life-annuity-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/continuous-life-annuity.html"
+   ],
+   "week": 5,
+   "q": "How do you express the actuarial present value $\\bar a_x$ of a continuous unit-rate whole life annuity for a life aged $x$ using the annual discount factor $v$ and survival probability ${}_tp_x$ to time $t$?",
+   "a": "$\\displaystyle \\bar a_x=\\int_0^\\infty v^t{}_tp_x\\,\\mathrm{d}t$."
+  },
+  {
+   "id": "li-continuous-life-annuity-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/continuous-life-annuity.html"
+   ],
+   "week": 5,
+   "q": "What is the actuarial present value of a continuous unit-rate whole life annuity for a life aged $x$ under constant force of mortality $\\lambda>0$ and constant force of interest $\\delta\\geq0$?",
+   "a": "$\\displaystyle \\bar a_x=\\frac{1}{\\lambda+\\delta}$."
+  },
+  {
+   "id": "li-continuous-life-annuity-4",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/continuous-life-annuity.html"
+   ],
+   "week": 5,
+   "q": "Why does the actuarial present value of a continuous unit-rate whole life annuity equal the complete expectation of life at zero interest?",
+   "a": "Without discounting, the present value equals the future lifetime $T_x$ of the annuitant aged $x$. Its expectation is therefore $\\mathbb{E}[T_x]$."
+  },
+  {
+   "id": "li-life-annuity-payment-frequency-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/life-annuity-payment-frequency.html"
+   ],
+   "week": 5,
+   "q": "What is the actuarial present value of a unit-rate whole life annuity-due payable $m$ times a year to a life aged $x$, given annual discount factor $v$ and survival probability ${}_tp_x$ to time $t$?",
+   "a": "$\\displaystyle \\ddot a_x^{(m)}=\\frac{1}{m}\\sum_{k=0}^\\infty v^{k/m}{}_{k/m}p_x$, where $k$ indexes instalments starting at zero."
+  },
+  {
+   "id": "li-life-annuity-payment-frequency-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/life-annuity-payment-frequency.html"
+   ],
+   "week": 5,
+   "q": "How does the actuarial present value $a_x^{(m)}$ of a unit-rate whole life annuity-immediate payable $m$ times a year at age $x$ relate to the corresponding annuity-due value $\\ddot a_x^{(m)}$?",
+   "a": "$a_x^{(m)}=\\ddot a_x^{(m)}-1/m$, because the immediate version omits the time-zero instalment."
+  },
+  {
+   "id": "li-life-annuity-payment-frequency-4",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/life-annuity-payment-frequency.html"
+   ],
+   "week": 5,
+   "q": "Why can the same annual life table give different values for a life annuity payable several times a year?",
+   "a": "Fractional payment dates require survival probabilities between integer ages. A uniform distribution of deaths interpolates linearly, whereas a constant force of mortality within each year interpolates exponentially."
+  },
+  {
+   "id": "li-temporary-life-annuity-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/temporary-life-annuity.html"
+   ],
+   "week": 5,
+   "q": "What is the actuarial present value of a unit $n$-year temporary life annuity-due for a life aged $x$, given annual discount factor $v$ and $k$-year survival probabilities ${}_kp_x$?",
+   "a": "$\\displaystyle \\ddot a_{x:\\angl{n}}=\\sum_{k=0}^{n-1}v^k{}_kp_x$."
+  },
+  {
+   "id": "li-temporary-life-annuity-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/temporary-life-annuity.html"
+   ],
+   "week": 5,
+   "q": "Why does the actuarial present value of a unit $n$-year temporary life annuity-due exceed that of the matching immediate version by $1-{}_nE_x$, where ${}_nE_x$ is the pure endowment factor for a life aged $x$?",
+   "a": "The payments at times $1,\\ldots,n-1$ coincide. The due version adds a certain unit at time zero and omits the survival-contingent payment at time $n$, worth ${}_nE_x$ at issue."
+  },
+  {
+   "id": "li-temporary-life-annuity-4",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/temporary-life-annuity.html"
+   ],
+   "week": 5,
+   "q": "For a life aged $x$, how is the actuarial present value $\\ddot a_{x:\\angl{n}}$ of a unit $n$-year temporary life annuity-due related to the annual-settlement endowment insurance value $A_{x:\\angl{n}}$?",
+   "a": "$d\\ddot a_{x:\\angl{n}}=1-A_{x:\\angl{n}}$, where $d=1-v\\ne 0$ and $v$ is the annual discount factor."
+  },
+  {
+   "id": "li-whole-life-annuity-due-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/whole-life-annuity-due.html"
+   ],
+   "week": 5,
+   "q": "What is the present value $Y$ of a unit annual whole life annuity-due for a life aged $x$ with realized curtate future lifetime $K_x$ and annual discount factor $v$?",
+   "a": "$\\displaystyle Y=\\sum_{k=0}^{K_x}v^k$. For $d=1-v\\ne 0$, this equals $\\frac{1-v^{K_x+1}}{d}$, and at zero interest it equals $K_x+1$."
+  },
+  {
+   "id": "li-whole-life-annuity-due-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/whole-life-annuity-due.html"
+   ],
+   "week": 5,
+   "q": "What is the actuarial present value of a unit annual whole life annuity-due for a life aged $x$, given annual discount factor $v$ and $k$-year survival probabilities ${}_kp_x$?",
+   "a": "$\\displaystyle \\ddot a_x=\\sum_{k=0}^{\\infty}v^k{}_kp_x$."
+  },
+  {
+   "id": "li-whole-life-annuity-due-4",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/whole-life-annuity-due.html"
+   ],
+   "week": 5,
+   "q": "For a life aged $x$, what identity links the actuarial present values $A_x$ of unit whole life insurance with annual settlement and $\\ddot a_x$ of a unit annual whole life annuity-due?",
+   "a": "$A_x+d\\ddot a_x=1$, where $d=1-v\\ne 0$ and $v$ is the annual discount factor."
+  },
+  {
+   "id": "li-whole-life-annuity-immediate-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/whole-life-annuity-immediate.html",
+    "Year-2/2a-Life-Insurance/whole-life-annuity-due.html"
+   ],
+   "week": 5,
+   "q": "How do you obtain the actuarial present value $a_x$ of a unit annual whole life annuity-immediate from the matching annuity-due value $\\ddot a_x$ for a life aged $x$?",
+   "a": "$a_x=\\ddot a_x-1$, because the immediate version omits exactly the certain payment at time zero."
+  },
+  {
+   "id": "li-whole-life-annuity-immediate-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/whole-life-annuity-immediate.html",
+    "Year-2/2a-Life-Insurance/whole-life-annuity-due.html"
+   ],
+   "week": 5,
+   "q": "Why is multiplying the actuarial present value of a whole life annuity-due by the annual discount factor generally wrong for valuing the matching annuity-immediate?",
+   "a": "Shifting every payment one year later retains its earlier survival condition. The shifted stream therefore includes a final payment after death."
+  },
+  {
+   "id": "li-whole-life-annuity-immediate-4",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/whole-life-annuity-immediate.html",
+    "Year-2/2a-Life-Insurance/whole-life-annuity-due.html"
+   ],
+   "week": 5,
+   "q": "Why do the present values of matching unit annual whole life annuities-due and immediate have the same variance?",
+   "a": "Their present values differ by the deterministic initial payment of one unit. Subtracting a constant leaves variance unchanged."
+  },
+  {
+   "id": "li-deferred-life-annuity-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/deferred-life-annuity.html"
+   ],
+   "week": 6,
+   "q": "When does a unit annual life annuity-due deferred for an integer $u\\geq 0$ years make payments?",
+   "a": "The first payment is at time $u$ conditional on survival. Annual payments then continue while the annuitant lives."
+  },
+  {
+   "id": "li-deferred-life-annuity-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/deferred-life-annuity.html",
+    "Year-2/2a-Life-Insurance/whole-life-annuity-due.html"
+   ],
+   "week": 6,
+   "q": "For a life aged $x$ with positive probability of surviving $u$ years, how do you factorize the actuarial present value of a unit annual life annuity-due deferred $u$ years?",
+   "a": "${}_{u|}\\ddot a_x={}_uE_x\\ddot a_{x+u}$, where ${}_uE_x$ discounts and allows for survival to time $u$, and $\\ddot a_{x+u}$ is the whole life annuity-due value at age $x+u$."
+  },
+  {
+   "id": "li-deferred-life-annuity-4",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/deferred-life-annuity.html",
+    "Year-2/2a-Life-Insurance/temporary-life-annuity.html",
+    "Year-2/2a-Life-Insurance/whole-life-annuity-due.html"
+   ],
+   "week": 6,
+   "q": "How can you value a unit annual life annuity-due deferred $u$ years for a life aged $x$ by removing payments from a whole life annuity-due, for a positive integer $u$?",
+   "a": "${}_{u|}\\ddot a_x=\\ddot a_x-\\ddot a_{x:\\angl{u}}$. Subtract the actuarial present value of the $u$-year temporary annuity-due from that of the whole life annuity-due."
+  },
+  {
+   "id": "li-guaranteed-life-annuity-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/guaranteed-life-annuity.html"
+   ],
+   "week": 6,
+   "q": "Which payments of an annual life annuity-due with an $n$-year guarantee depend on survival?",
+   "a": "Payments at times $0,\\ldots,n-1$ are certain and continue to the designated recipient after early death. Payments from time $n$ onwards require survival."
+  },
+  {
+   "id": "li-guaranteed-life-annuity-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/guaranteed-life-annuity.html",
+    "Year-2/2a-Life-Insurance/deferred-life-annuity.html"
+   ],
+   "week": 6,
+   "q": "What is the actuarial present value of a unit annual life annuity-due with an $n$-year guarantee for a life aged $x$?",
+   "a": "$\\ddot a_{\\angl{n}}+{}_{n|}\\ddot a_x$, where the first term values $n$ certain payments and the second values a life annuity-due deferred $n$ years."
+  },
+  {
+   "id": "li-guaranteed-life-annuity-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/guaranteed-life-annuity.html",
+    "Year-2/2a-Life-Insurance/temporary-life-annuity.html"
+   ],
+   "week": 6,
+   "q": "How does death during the first $n$ years affect an $n$-year temporary life annuity-due compared with a life annuity-due with an $n$-year guarantee?",
+   "a": "The temporary annuity stops on death. Under the guarantee, any remaining guaranteed payments go to the designated recipient."
+  },
+  {
+   "id": "li-life-insurance-equivalence-principle-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/life-insurance-equivalence-principle.html"
+   ],
+   "week": 6,
+   "q": "What equation determines a gross level premium $P$ under the equivalence principle if $Z$, $H$ and $Y$ are the present values of benefits, expenses and a unit premium stream?",
+   "a": "$P\\mathbb{E}[Y]=\\mathbb{E}[Z+H]$."
+  },
+  {
+   "id": "li-life-insurance-equivalence-principle-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/life-insurance-equivalence-principle.html"
+   ],
+   "week": 6,
+   "q": "What does ‘net’ mean when calculating a net level life insurance premium?",
+   "a": "Expenses and loadings are excluded. Expected discounted premium income balances expected discounted benefits alone."
+  },
+  {
+   "id": "li-life-insurance-equivalence-principle-4",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/life-insurance-equivalence-principle.html",
+    "Year-2/2a-Life-Insurance/whole-life-annuity-due.html"
+   ],
+   "week": 6,
+   "q": "What is the annual net premium for a unit whole life death benefit with annual settlement, payable in advance while the life aged $x$ survives?",
+   "a": "$P=\\frac{A_x}{\\ddot a_x}$, where $A_x$ is the actuarial present value of the death benefit and $\\ddot a_x$ is that of a unit whole life annuity-due."
+  },
+  {
+   "id": "li-varying-life-annuity-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/varying-life-annuity.html"
+   ],
+   "week": 6,
+   "q": "What does a varying life annuity pay at a scheduled payment time $t_k$?",
+   "a": "A predetermined amount $b_k\\geq 0$ if the annuitant survives to $t_k$; otherwise nothing."
+  },
+  {
+   "id": "li-varying-life-annuity-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/varying-life-annuity.html"
+   ],
+   "week": 6,
+   "q": "What is the actuarial present value of a varying life annuity paying amounts $b_k$ at times $t_k$ on survival, given annual discount factor $v$ and survival probabilities ${}_{t_k}p_x$ for a life aged $x$?",
+   "a": "$\\displaystyle \\sum_k b_kv^{t_k}{}_{t_k}p_x$."
+  },
+  {
+   "id": "li-varying-life-annuity-4",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/varying-life-annuity.html"
+   ],
+   "week": 6,
+   "q": "For a life aged $x$, what is the probability of surviving to both annuity payment dates $t_j$ and $t_k$, given that ${}_tp_x$ denotes survival probability to time $t$?",
+   "a": "${}_{\\max(t_j,t_k)}p_x$. Survival to the later date implies survival to the earlier date, so the two survival indicators cannot generally be treated as independent."
+  },
+  {
+   "id": "li-future-loss-random-variable-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/future-loss-random-variable.html"
+   ],
+   "week": 7,
+   "q": "For a policy in force at duration $t$, what is the gross future loss $L_t^g$ if $Z_t$, $H_t$ and $Y_t$ are the time-$t$ present values of future benefits, expenses and premium income?",
+   "a": "$L_t^g=Z_t+H_t-Y_t$."
+  },
+  {
+   "id": "li-future-loss-random-variable-2",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/future-loss-random-variable.html"
+   ],
+   "week": 7,
+   "q": "What does a negative gross future loss mean for the insurer?",
+   "a": "It means a future surplus. The present value of future premium income exceeds that of future benefits and expenses combined."
+  },
+  {
+   "id": "li-future-loss-random-variable-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/future-loss-random-variable.html"
+   ],
+   "week": 7,
+   "q": "Under the usual insurance timing convention, when is future loss measured relative to a benefit and a premium due at duration $t$?",
+   "a": "After any benefit at $t$ but before the premium at $t$. Annuity timing must be specified separately."
+  },
+  {
+   "id": "li-prospective-policy-value-1",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/prospective-policy-value.html"
+   ],
+   "week": 7,
+   "q": "What is the prospective gross policy value at duration $t$?",
+   "a": "The expected time-$t$ present value of future benefits and expenses minus that of future premiums, conditional on the policy being in force at $t$."
+  },
+  {
+   "id": "li-prospective-policy-value-3",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/prospective-policy-value.html"
+   ],
+   "week": 7,
+   "q": "How does a net policy value differ from a gross policy value?",
+   "a": "It omits expenses and uses the corresponding net premium."
+  },
+  {
+   "id": "li-prospective-policy-value-4",
+   "concepts": [
+    "Year-2/2a-Life-Insurance/prospective-policy-value.html"
+   ],
+   "week": 7,
+   "q": "When does the equivalence principle guarantee a zero prospective policy value at issue?",
+   "a": "When the valuation assumptions match those used to calculate the equivalence premium."
+  }
+ ]
+}

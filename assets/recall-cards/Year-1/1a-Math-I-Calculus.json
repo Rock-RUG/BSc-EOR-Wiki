@@ -1,0 +1,3830 @@
+{
+ "schemaVersion": 1,
+ "course": "Year-1/1a-Math-I-Calculus",
+ "cards": [
+  {
+   "id": "m1c-addition-and-sum-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/addition-and-sum.html"
+   ],
+   "week": 1,
+   "q": "What is the difference between addition and a sum?",
+   "a": "Addition is the operation that combines two numbers $a$ and $b$. Their sum is the resulting number $a+b$."
+  },
+  {
+   "id": "m1c-addition-and-sum-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/addition-and-sum.html"
+   ],
+   "week": 1,
+   "q": "Why can the terms of a finite sum be reordered and regrouped without changing its value?",
+   "a": "Commutativity allows the terms to be reordered, and associativity allows them to be regrouped."
+  },
+  {
+   "id": "m1c-complement-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/complement.html",
+    "Year-1/1a-Math-I-Calculus/difference-set.html"
+   ],
+   "week": 1,
+   "q": "Given a fixed universal set $U$ and $A\\subseteq U$, what is the complement of $A$?",
+   "a": "$A^{\\complement}=U\\setminus A=\\{x\\in U\\colon x\\notin A\\}$."
+  },
+  {
+   "id": "m1c-complement-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/complement.html"
+   ],
+   "week": 1,
+   "q": "For sets $A,B\\subseteq U$ with universal set $U$, how do De Morgan's laws distribute a complement over a union or intersection?",
+   "a": "$$\n\\begin{aligned}\n(A\\cup B)^{\\complement}&=A^{\\complement}\\cap B^{\\complement},\\\\\n(A\\cap B)^{\\complement}&=A^{\\complement}\\cup B^{\\complement}.\n\\end{aligned}\n$$"
+  },
+  {
+   "id": "m1c-complement-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/complement.html",
+    "Year-1/1a-Math-I-Calculus/disjoint-sets.html"
+   ],
+   "week": 1,
+   "q": "For sets $A,B\\subseteq U$ with universal set $U$, how can disjointness be expressed using the complement of $B$?",
+   "a": "$A$ and $B$ are disjoint if and only if $A\\subseteq B^{\\complement}$."
+  },
+  {
+   "id": "m1c-difference-set-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/difference-set.html"
+   ],
+   "week": 1,
+   "q": "For sets $A$ and $B$, when does an element $x$ belong to the difference set $A\\setminus B$?",
+   "a": "Exactly when $x\\in A$ and $x\\notin B$. There is no requirement that $B\\subseteq A$."
+  },
+  {
+   "id": "m1c-difference-set-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/difference-set.html",
+    "Year-1/1a-Math-I-Calculus/empty-set.html"
+   ],
+   "week": 1,
+   "q": "For sets $A$ and $B$, when is $A\\setminus B$ empty?",
+   "a": "$A\\setminus B=\\varnothing$ if and only if $A\\subseteq B$, because every element of $A$ is then removed."
+  },
+  {
+   "id": "m1c-difference-set-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/difference-set.html",
+    "Year-1/1a-Math-I-Calculus/finite-and-infinite-sets.html"
+   ],
+   "week": 1,
+   "q": "For finite sets $A$ and $B$, how do you calculate the number of elements in $A\\setminus B$?",
+   "a": "$|A\\setminus B|=|A|-|A\\cap B|$. Only elements of $B$ that also belong to $A$ are removed."
+  },
+  {
+   "id": "m1c-disjoint-sets-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/disjoint-sets.html",
+    "Year-1/1a-Math-I-Calculus/empty-set.html"
+   ],
+   "week": 1,
+   "q": "What does it mean for two sets $A$ and $B$ to be disjoint?",
+   "a": "They have no common elements, that is, $A\\cap B=\\varnothing$."
+  },
+  {
+   "id": "m1c-disjoint-sets-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/disjoint-sets.html",
+    "Year-1/1a-Math-I-Calculus/finite-and-infinite-sets.html"
+   ],
+   "week": 1,
+   "q": "How many elements are in the union of two disjoint finite sets $A$ and $B$?",
+   "a": "$|A\\cup B|=|A|+|B|$, because no element is counted twice."
+  },
+  {
+   "id": "m1c-disjoint-sets-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/disjoint-sets.html"
+   ],
+   "week": 1,
+   "q": "Why does an empty common intersection of three sets fail to guarantee pairwise disjointness?",
+   "a": "Pairwise disjointness requires every pair to have empty intersection. The sets $\\{1,2\\}$, $\\{2,3\\}$ and $\\{1,3\\}$ have no element common to all three, yet every pair shares an element."
+  },
+  {
+   "id": "m1c-empty-set-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/empty-set.html"
+   ],
+   "week": 1,
+   "q": "What is the empty set $\\varnothing$?",
+   "a": "It is the set containing no elements."
+  },
+  {
+   "id": "m1c-empty-set-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/empty-set.html"
+   ],
+   "week": 1,
+   "q": "Why is $\\varnothing$ a subset of every set $A$?",
+   "a": "There is no element of $\\varnothing$ that could fail to belong to $A$. Hence every element of $\\varnothing$ belongs to $A$."
+  },
+  {
+   "id": "m1c-empty-set-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/empty-set.html"
+   ],
+   "week": 1,
+   "q": "Why is $\\{\\varnothing\\}$ different from $\\varnothing$?",
+   "a": "The set $\\{\\varnothing\\}$ has exactly one element, the empty set itself. The set $\\varnothing$ has no elements."
+  },
+  {
+   "id": "m1c-exponentiation-and-power-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/exponentiation-and-power.html"
+   ],
+   "week": 1,
+   "q": "For a nonzero real number $x$ and a positive integer $n$, what does $x^{-n}$ mean?",
+   "a": "$x^{-n}=\\frac{1}{x^n}$. A negative exponent gives the reciprocal of the corresponding positive power."
+  },
+  {
+   "id": "m1c-exponentiation-and-power-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/exponentiation-and-power.html"
+   ],
+   "week": 1,
+   "q": "What value does the algebraic convention assign to $x^0$ for a real number $x$, including $x=0$?",
+   "a": "$x^0=1$, including $0^0=1$."
+  },
+  {
+   "id": "m1c-exponentiation-and-power-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/exponentiation-and-power.html"
+   ],
+   "week": 1,
+   "q": "Why can the power-of-a-power law fail for a negative real base?",
+   "a": "An even power can remove the sign before a root is taken. For $x=-8$, $(x^2)^{1/6}=2$, whereas $x^{2\\cdot(1/6)}=x^{1/3}=-2$."
+  },
+  {
+   "id": "m1c-factorial-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/factorial.html"
+   ],
+   "week": 1,
+   "q": "How is the factorial $n!$ defined for a natural number $n$?",
+   "a": "For $n\\geq1$, $n!$ is the product of all positive natural numbers up to $n$. By definition, $0!=1$."
+  },
+  {
+   "id": "m1c-factorial-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/factorial.html"
+   ],
+   "week": 1,
+   "q": "Why are there $n!$ possible orderings of $n$ distinct objects?",
+   "a": "There are $n$ choices for the first position, $n-1$ for the second, and so on down to $1$ for the last. Multiplying the numbers of choices gives $n!$."
+  },
+  {
+   "id": "m1c-factorial-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/factorial.html"
+   ],
+   "week": 1,
+   "q": "For integers $0\\leq k\\leq n$, how is the binomial coefficient $\\binom{n}{k}$ expressed using factorials?",
+   "a": "$\\displaystyle\\binom{n}{k}=\\frac{n!}{k!(n-k)!}$."
+  },
+  {
+   "id": "m1c-finite-and-infinite-sets-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/finite-and-infinite-sets.html"
+   ],
+   "week": 1,
+   "q": "What distinguishes a finite set $A$ from an infinite set?",
+   "a": "A set $A$ is finite if it has exactly $n$ distinct elements for some natural number $n$, including $0$. We write $|A|=n$. Otherwise, $A$ is infinite."
+  },
+  {
+   "id": "m1c-finite-and-infinite-sets-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/finite-and-infinite-sets.html"
+   ],
+   "week": 1,
+   "q": "Why can no finite list $a_1,\\ldots,a_n$ of natural numbers contain every natural number?",
+   "a": "The natural number $a_1+\\cdots+a_n+1$ is greater than every number in the list, so the list misses it."
+  },
+  {
+   "id": "m1c-intersection-of-sets-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/intersection-of-sets.html"
+   ],
+   "week": 1,
+   "q": "For sets $A$ and $B$, when does an element $x$ belong to $A\\cap B$?",
+   "a": "When $x\\in A$ and $x\\in B$."
+  },
+  {
+   "id": "m1c-intersection-of-sets-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/intersection-of-sets.html",
+    "Year-1/1a-Math-I-Calculus/subset.html"
+   ],
+   "week": 1,
+   "q": "For sets $A$ and $B$, under exactly what condition does $A\\cap B=A$ hold?",
+   "a": "If and only if $A\\subseteq B$. Every element of $A$ then also belongs to $B$."
+  },
+  {
+   "id": "m1c-intersection-of-sets-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/intersection-of-sets.html"
+   ],
+   "week": 1,
+   "q": "What is the intersection of any set $A$ with the empty set?",
+   "a": "$A\\cap\\varnothing=\\varnothing$, because no element belongs to the empty set."
+  },
+  {
+   "id": "m1c-mathematical-induction-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/mathematical-induction.html",
+    "Year-1/1a-Math-I-Calculus/natural-number.html"
+   ],
+   "week": 1,
+   "q": "What must you prove by mathematical induction to establish a statement $P(n)$ for every $n\\in\\mathbb{N}$?",
+   "a": "Prove the base case $P(0)$ and show that $P(k)$ implies $P(k+1)$ for every $k\\in\\mathbb{N}$."
+  },
+  {
+   "id": "m1c-mathematical-induction-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/mathematical-induction.html"
+   ],
+   "week": 1,
+   "q": "In an induction proof of a statement $P(n)$ about natural numbers, what may you assume as the inductive hypothesis?",
+   "a": "Assume $P(k)$ for an arbitrary but fixed natural number $k$. Assuming $P(n)$ for every natural number $n$ would assume the conclusion."
+  },
+  {
+   "id": "m1c-mathematical-induction-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/mathematical-induction.html"
+   ],
+   "week": 1,
+   "q": "Why does proving the inductive step alone fail to establish a statement $P(n)$ for every natural number $n$?",
+   "a": "The step only shows that truth passes from one natural number to the next. Without a base case, there is no established starting point."
+  },
+  {
+   "id": "m1c-mathematical-induction-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/mathematical-induction.html"
+   ],
+   "week": 1,
+   "q": "How do you adapt induction to prove a statement $P(n)$ for every integer $n\\geq n_0$, where $n_0$ is a fixed integer?",
+   "a": "Prove $P(n_0)$ and show that $P(k)$ implies $P(k+1)$ for every integer $k\\geq n_0$."
+  },
+  {
+   "id": "m1c-multiplication-and-product-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/multiplication-and-product.html"
+   ],
+   "week": 1,
+   "q": "How can you interpret the product $a\\times b$ of two natural numbers as repeated addition?",
+   "a": "Add $a$ copies of $b$. For example, $3\\times4=4+4+4$."
+  },
+  {
+   "id": "m1c-multiplication-and-product-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/multiplication-and-product.html"
+   ],
+   "week": 1,
+   "q": "How does multiplication distribute over addition for real numbers $a$, $b$ and $c$?",
+   "a": "$a(b+c)=ab+ac$."
+  },
+  {
+   "id": "m1c-natural-number-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/natural-number.html"
+   ],
+   "week": 1,
+   "q": "How do the sets of natural numbers $\\mathbb{N}$ and positive natural numbers $\\mathbb{N}^+$ differ?",
+   "a": "$\\mathbb{N}=\\{0,1,2,3,\\ldots\\}$ and $\\mathbb{N}^+=\\{1,2,3,\\ldots\\}$. Only $\\mathbb{N}$ contains $0$."
+  },
+  {
+   "id": "m1c-natural-number-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/natural-number.html"
+   ],
+   "week": 1,
+   "q": "Under the Peano axioms, what follows if two natural numbers $n$ and $m$ have the same successor?",
+   "a": "$n=m$. Two different natural numbers cannot share a successor."
+  },
+  {
+   "id": "m1c-natural-number-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/natural-number.html",
+    "Year-1/1a-Math-I-Calculus/mathematical-induction.html"
+   ],
+   "week": 1,
+   "q": "What does the induction axiom rule out in the description of natural numbers by zero and the successor operation?",
+   "a": "It rules out extra elements that cannot be reached from $0$ by finitely many successor steps."
+  },
+  {
+   "id": "m1c-proper-subset-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/proper-subset.html",
+    "Year-1/1a-Math-I-Calculus/subset.html"
+   ],
+   "week": 1,
+   "q": "For sets $A$ and $B$, what does $A\\subsetneq B$ mean?",
+   "a": "Every element of $A$ belongs to $B$, and at least one element of $B$ does not belong to $A$."
+  },
+  {
+   "id": "m1c-proper-subset-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/proper-subset.html",
+    "Year-1/1a-Math-I-Calculus/natural-number.html"
+   ],
+   "week": 1,
+   "q": "Which element shows that the positive natural numbers $\\mathbb{N}^+$ form a proper subset of the natural numbers $\\mathbb{N}$?",
+   "a": "The element $0$, since $0\\in\\mathbb{N}$ and $0\\notin\\mathbb{N}^+$."
+  },
+  {
+   "id": "m1c-proper-subset-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/proper-subset.html"
+   ],
+   "week": 1,
+   "q": "For finite sets $A$ and $B$, what does $A\\subsetneq B$ imply about their numbers of elements?",
+   "a": "$|A|<|B|$, where $|A|$ and $|B|$ denote the numbers of elements in the two sets."
+  },
+  {
+   "id": "m1c-set-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/set.html"
+   ],
+   "week": 1,
+   "q": "What is a set?",
+   "a": "An unordered collection of objects. Repeating an object does not change the set."
+  },
+  {
+   "id": "m1c-set-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/set.html",
+    "Year-1/1a-Math-I-Calculus/subset.html"
+   ],
+   "week": 1,
+   "q": "How can you prove that two sets $A$ and $B$ are equal using inclusions?",
+   "a": "Prove $A\\subseteq B$ and $B\\subseteq A$. Together these show that the sets have exactly the same elements."
+  },
+  {
+   "id": "m1c-set-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/set.html",
+    "Year-1/1a-Math-I-Calculus/subset.html"
+   ],
+   "week": 1,
+   "q": "Why is $\\{1\\}$ a subset of $\\{1,2\\}$ but not an element of it?",
+   "a": "Its only element, $1$, belongs to $\\{1,2\\}$. The elements of $\\{1,2\\}$ are the numbers $1$ and $2$, so neither is the set $\\{1\\}$."
+  },
+  {
+   "id": "m1c-singleton-set-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/singleton-set.html"
+   ],
+   "week": 1,
+   "q": "What is a singleton set?",
+   "a": "A set containing exactly one element."
+  },
+  {
+   "id": "m1c-singleton-set-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/singleton-set.html",
+    "Year-1/1a-Math-I-Calculus/subset.html"
+   ],
+   "week": 1,
+   "q": "For an object $a$ and a set $B$, when is the singleton $\\{a\\}$ a subset of $B$?",
+   "a": "$\\{a\\}\\subseteq B$ if and only if $a\\in B$."
+  },
+  {
+   "id": "m1c-subset-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/subset.html"
+   ],
+   "week": 1,
+   "q": "For sets $A$ and $B$, what does $A\\subseteq B$ mean?",
+   "a": "Every element of $A$ is also an element of $B$. Equality is allowed."
+  },
+  {
+   "id": "m1c-subset-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/subset.html"
+   ],
+   "week": 1,
+   "q": "How can you disprove the claim that a set $A$ is a subset of a set $B$?",
+   "a": "Find one element $x\\in A$ such that $x\\notin B$."
+  },
+  {
+   "id": "m1c-union-of-sets-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/union-of-sets.html"
+   ],
+   "week": 1,
+   "q": "When does an element $x$ belong to the union $A\\cup B$ of two sets $A$ and $B$?",
+   "a": "When $x\\in A$ or $x\\in B$ or both. An element belonging to both sets appears only once."
+  },
+  {
+   "id": "m1c-union-of-sets-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/union-of-sets.html"
+   ],
+   "week": 1,
+   "q": "For two sets $A$ and $B$, when does $A\\cup B=B$ hold?",
+   "a": "If and only if $A\\subseteq B$."
+  },
+  {
+   "id": "m1c-union-of-sets-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/union-of-sets.html"
+   ],
+   "week": 1,
+   "q": "How do you calculate the number of elements in the union of two finite sets $A$ and $B$?",
+   "a": "$|A\\cup B|=|A|+|B|-|A\\cap B|$. Subtracting the overlap corrects for counting its elements twice."
+  },
+  {
+   "id": "m1c-absolute-value-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/absolute-value.html"
+   ],
+   "week": 2,
+   "q": "How is the absolute value $|x|$ of a real number $x$ defined?",
+   "a": "$|x|=x$ if $x\\geq0$, and $|x|=-x$ if $x<0$."
+  },
+  {
+   "id": "m1c-absolute-value-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/absolute-value.html"
+   ],
+   "week": 2,
+   "q": "How is the distance $d(x,y)$ between two real numbers $x$ and $y$ defined?",
+   "a": "$d(x,y)=|x-y|$."
+  },
+  {
+   "id": "m1c-absolute-value-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/absolute-value.html",
+    "Year-1/1a-Math-I-Calculus/inequality.html"
+   ],
+   "week": 2,
+   "q": "For a real number $a$ and $\\delta>0$, which interval consists of all real numbers $x$ satisfying $|x-a|<\\delta$?",
+   "a": "$(a-\\delta,a+\\delta)$. These are the points at distance strictly less than $\\delta$ from $a$."
+  },
+  {
+   "id": "m1c-bounded-sequence-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/bounded-sequence.html"
+   ],
+   "week": 2,
+   "q": "What does it mean for a real sequence $(a_n)_{n=1}^{\\infty}$ to be bounded?",
+   "a": "There exists a real number $M\\geq0$ such that $|a_i|\\leq M$ for every index $i\\geq1$."
+  },
+  {
+   "id": "m1c-bounded-sequence-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/bounded-sequence.html"
+   ],
+   "week": 2,
+   "q": "Why does finding a separate bound $M$ for each term $a_i$ of a real sequence fail to establish boundedness?",
+   "a": "Every term admits its own bound $M=|a_i|$. Boundedness requires one fixed bound that works for every index."
+  },
+  {
+   "id": "m1c-bounded-sequence-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/bounded-sequence.html"
+   ],
+   "week": 2,
+   "q": "Give an example of a bounded real sequence that does not converge.",
+   "a": "$a_n=(-1)^n$ for integers $n\\geq1$. Its terms alternate between $-1$ and $1$, so $|a_n|=1$ throughout."
+  },
+  {
+   "id": "m1c-cauchy-sequence-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/cauchy-sequence.html"
+   ],
+   "week": 2,
+   "q": "What does it mean for a real sequence $(a_n)_{n=1}^{\\infty}$ to be a Cauchy sequence?",
+   "a": "For every $\\varepsilon>0$, there exists an integer $N\\geq1$ such that $|a_j-a_k|<\\varepsilon$ for all indices $j,k\\geq N$."
+  },
+  {
+   "id": "m1c-cauchy-sequence-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/cauchy-sequence.html"
+   ],
+   "week": 2,
+   "q": "State the Cauchy criterion for convergence of a real sequence.",
+   "a": "A sequence of real numbers converges if and only if it is a Cauchy sequence. This equivalence relies on the completeness of $\\mathbb{R}$."
+  },
+  {
+   "id": "m1c-division-and-quotient-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/division-and-quotient.html"
+   ],
+   "week": 2,
+   "q": "How is the quotient $x/y$ of two real numbers $x$ and $y$ defined using multiplication?",
+   "a": "$x/y=x\\times y^{-1}$, where $y\\neq0$ and $y^{-1}$ is the reciprocal of $y$."
+  },
+  {
+   "id": "m1c-division-and-quotient-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/division-and-quotient.html"
+   ],
+   "week": 2,
+   "q": "Why is division by zero undefined for every real numerator $x$?",
+   "a": "A quotient $q=x/0$ would have to satisfy $q\\cdot0=x$. There is no solution when $x\\neq0$, and every real number is a solution when $x=0$."
+  },
+  {
+   "id": "m1c-division-and-quotient-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/division-and-quotient.html"
+   ],
+   "week": 2,
+   "q": "Give a counterexample showing that division of real numbers is not associative.",
+   "a": "$(8/4)/2=1$, whereas $8/(4/2)=4$."
+  },
+  {
+   "id": "m1c-finite-sequence-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/finite-sequence.html"
+   ],
+   "week": 2,
+   "q": "What is a finite sequence?",
+   "a": "An ordered list of finitely many entries with a first and a last term. Order and repetition both matter."
+  },
+  {
+   "id": "m1c-finite-sequence-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/finite-sequence.html"
+   ],
+   "week": 2,
+   "q": "How many terms does the finite sequence $(a_i)_{i=m}^{n}$ have, where $m\\leq n$ are integers?",
+   "a": "$n-m+1$ terms, since both endpoint indices are included."
+  },
+  {
+   "id": "m1c-inequality-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/inequality.html"
+   ],
+   "week": 2,
+   "q": "How do strict and weak inequalities between real numbers differ?",
+   "a": "Strict inequalities ($<$ and $>$) exclude equality. Weak inequalities ($\\leq$ and $\\geq$) allow equality."
+  },
+  {
+   "id": "m1c-inequality-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/inequality.html"
+   ],
+   "week": 2,
+   "q": "For real numbers $a$ and $b$, how is $a<b$ defined in terms of their difference?",
+   "a": "$a<b$ if and only if $a-b$ is negative."
+  },
+  {
+   "id": "m1c-inequality-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/inequality.html"
+   ],
+   "week": 2,
+   "q": "Why does multiplying both sides of a strict inequality by a negative real number reverse its direction?",
+   "a": "Multiplication by a negative number reverses the sign of the difference between the two sides. Thus if $a<b$ and $c<0$, then $ac>bc$."
+  },
+  {
+   "id": "m1c-infinity-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/infinity.html"
+   ],
+   "week": 2,
+   "q": "What does $n\\to\\infty$ mean for a sequence index $n$?",
+   "a": "The index $n$ eventually exceeds every real bound. Infinity describes unbounded growth and is not a real number."
+  },
+  {
+   "id": "m1c-infinity-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/infinity.html"
+   ],
+   "week": 2,
+   "q": "Why is there no single value for $\\infty-\\infty$?",
+   "a": "Two quantities growing without bound can have different differences. As $n\\to\\infty$, $(n+5)-n=5$, while $2n-n=n$ grows without bound."
+  },
+  {
+   "id": "m1c-infinity-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/infinity.html"
+   ],
+   "week": 2,
+   "q": "Give an example of an infinite set of real numbers that is bounded.",
+   "a": "$\\{1/n\\colon n\\geq1\\}$, where $n$ ranges over the positive integers. It has infinitely many elements, all between $0$ and $1$."
+  },
+  {
+   "id": "m1c-integer-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/integer.html"
+   ],
+   "week": 2,
+   "q": "Which numbers belong to the set of integers $\\mathbb{Z}$?",
+   "a": "The positive and negative whole numbers together with zero, so $\\mathbb{Z}=\\{\\ldots,-2,-1,0,1,2,\\ldots\\}$."
+  },
+  {
+   "id": "m1c-integer-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/integer.html"
+   ],
+   "week": 2,
+   "q": "Under which of the four basic arithmetic operations are the integers closed?",
+   "a": "Addition, subtraction and multiplication. Division can give a non-integer, for example $1\\div 2=\\frac{1}{2}$."
+  },
+  {
+   "id": "m1c-irrational-number-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/irrational-number.html",
+    "Year-1/1a-Math-I-Calculus/rational-number.html"
+   ],
+   "week": 2,
+   "q": "What is an irrational number?",
+   "a": "A real number that cannot be written as $\\frac{p}{q}$ for integers $p$ and $q$ with $q\\neq0$."
+  },
+  {
+   "id": "m1c-irrational-number-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/irrational-number.html"
+   ],
+   "week": 2,
+   "q": "What characterizes the decimal expansion of an irrational number?",
+   "a": "It never terminates and is never eventually periodic."
+  },
+  {
+   "id": "m1c-irrational-number-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/irrational-number.html"
+   ],
+   "week": 2,
+   "q": "Give a counterexample showing that irrational numbers are not closed under multiplication.",
+   "a": "The number $\\sqrt{2}$ is irrational, but $\\sqrt{2}\\cdot\\sqrt{2}=2$ is rational."
+  },
+  {
+   "id": "m1c-negation-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/negation.html"
+   ],
+   "week": 2,
+   "q": "What defines the negation $-x$ of an integer $x$?",
+   "a": "It is the unique integer satisfying $x+(-x)=0$."
+  },
+  {
+   "id": "m1c-negation-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/negation.html"
+   ],
+   "week": 2,
+   "q": "Why can the negation $-x$ of a real number $x$ be positive?",
+   "a": "Negation reverses the sign of a nonzero number. For example, if $x=-3$, then $-x=3$."
+  },
+  {
+   "id": "m1c-negation-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/negation.html"
+   ],
+   "week": 2,
+   "q": "If real numbers $x$ and $y$ satisfy $x<y$, how are their negations ordered?",
+   "a": "Negation reverses order, so $-x>-y$."
+  },
+  {
+   "id": "m1c-rational-number-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/rational-number.html"
+   ],
+   "week": 2,
+   "q": "What is a rational number?",
+   "a": "A number of the form $\\frac{a}{b}$, where $a$ and $b$ are integers and $b\\neq0$."
+  },
+  {
+   "id": "m1c-rational-number-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/rational-number.html"
+   ],
+   "week": 2,
+   "q": "For integers $a,b,c,d$ with $b,d\\neq0$, when do $\\frac{a}{b}$ and $\\frac{c}{d}$ represent the same rational number?",
+   "a": "They represent the same rational number if and only if $ad=bc$."
+  },
+  {
+   "id": "m1c-rational-number-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/rational-number.html"
+   ],
+   "week": 2,
+   "q": "How can you construct a rational number strictly between two rational numbers $p<q$?",
+   "a": "Take their midpoint $\\frac{p+q}{2}$, which is rational and lies strictly between them."
+  },
+  {
+   "id": "m1c-real-number-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/real-number.html"
+   ],
+   "week": 2,
+   "q": "How is completeness of the real numbers $\\mathbb{R}$ expressed in terms of least upper bounds?",
+   "a": "Every nonempty subset of $\\mathbb{R}$ that is bounded above has exactly one least upper bound in $\\mathbb{R}$."
+  },
+  {
+   "id": "m1c-real-number-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/real-number.html",
+    "Year-1/1a-Math-I-Calculus/irrational-number.html"
+   ],
+   "week": 2,
+   "q": "Give an example of a gap in the rational number line that the real numbers fill.",
+   "a": "The positive number $\\sqrt{2}$ is real, but no rational number has square $2$."
+  },
+  {
+   "id": "m1c-real-number-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/real-number.html"
+   ],
+   "week": 2,
+   "q": "What does it mean that the rational numbers are dense in the real numbers?",
+   "a": "Between any two distinct real numbers lies a rational number."
+  },
+  {
+   "id": "m1c-real-number-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/real-number.html"
+   ],
+   "week": 2,
+   "q": "State the Archimedean property for positive real numbers $x$ and $\\varepsilon$.",
+   "a": "There exists a positive integer $M$ such that $M\\varepsilon>x$."
+  },
+  {
+   "id": "m1c-reciprocal-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/reciprocal.html"
+   ],
+   "week": 2,
+   "q": "What defines the reciprocal $x^{-1}$ of a nonzero rational number $x$?",
+   "a": "It is the unique rational number satisfying $x\\,x^{-1}=1$."
+  },
+  {
+   "id": "m1c-reciprocal-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/reciprocal.html"
+   ],
+   "week": 2,
+   "q": "Why does zero have no reciprocal?",
+   "a": "For every real number $y$, we have $0\\cdot y=0$, so no $y$ can satisfy $0\\cdot y=1$."
+  },
+  {
+   "id": "m1c-reciprocal-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/reciprocal.html"
+   ],
+   "week": 2,
+   "q": "If real numbers $x$ and $y$ satisfy $0<x<y$, how are their reciprocals ordered?",
+   "a": "Taking reciprocals reverses the order of positive numbers, so $x^{-1}>y^{-1}$."
+  },
+  {
+   "id": "m1c-sequence-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/sequence.html"
+   ],
+   "week": 2,
+   "q": "For an integer $m$, how is a sequence $(a_n)_{n\\geq m}$ defined as a function?",
+   "a": "It is a function $n\\mapsto a_n$ assigning exactly one term $a_n$ to each integer $n$ in $\\{m,m+1,m+2,\\ldots\\}$."
+  },
+  {
+   "id": "m1c-sequence-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/sequence.html"
+   ],
+   "week": 2,
+   "q": "What information is lost when the sequence $(1,-1,1,-1,\\ldots)$ is replaced by its set of values?",
+   "a": "The order and repetitions are lost. The set $\\{-1,1\\}$ has only two elements, although the sequence has infinitely many terms."
+  },
+  {
+   "id": "m1c-subtraction-and-difference-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/subtraction-and-difference.html",
+    "Year-1/1a-Math-I-Calculus/negation.html"
+   ],
+   "week": 2,
+   "q": "How is subtraction $x-y$ defined using addition and negation for integers $x$ and $y$?",
+   "a": "$x-y=x+(-y)$, where $-y$ is the additive inverse of $y$."
+  },
+  {
+   "id": "m1c-subtraction-and-difference-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/subtraction-and-difference.html"
+   ],
+   "week": 2,
+   "q": "How does exchanging two integers $x$ and $y$ affect their difference?",
+   "a": "It negates the difference, so $y-x=-(x-y)$."
+  },
+  {
+   "id": "m1c-subtraction-and-difference-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/subtraction-and-difference.html"
+   ],
+   "week": 2,
+   "q": "Give a numerical counterexample showing that subtraction is not associative.",
+   "a": "$(5-3)-1=1$, whereas $5-(3-1)=3$."
+  },
+  {
+   "id": "m1c-triangle-inequality-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/triangle-inequality.html"
+   ],
+   "week": 2,
+   "q": "State the triangle inequality for two real numbers $x$ and $y$.",
+   "a": "$|x+y|\\leq |x|+|y|$."
+  },
+  {
+   "id": "m1c-triangle-inequality-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/triangle-inequality.html"
+   ],
+   "week": 2,
+   "q": "When does equality hold in the triangle inequality for real numbers $x$ and $y$?",
+   "a": "Exactly when $xy\\geq 0$, including when either number is zero."
+  },
+  {
+   "id": "m1c-triangle-inequality-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/triangle-inequality.html"
+   ],
+   "week": 2,
+   "q": "How can you bound the distance between real numbers $x$ and $z$ using a third real number $y$?",
+   "a": "$|x-z|\\leq |x-y|+|y-z|$, since $x-z=(x-y)+(y-z)$."
+  },
+  {
+   "id": "m1c-triangle-inequality-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/triangle-inequality.html"
+   ],
+   "week": 2,
+   "q": "State the reverse triangle inequality for real numbers $x$ and $y$.",
+   "a": "$\\bigl||x|-|y|\\bigr|\\leq |x-y|$."
+  },
+  {
+   "id": "m1c-trichotomy-of-real-numbers-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/trichotomy-of-real-numbers.html"
+   ],
+   "week": 2,
+   "q": "What does trichotomy state about any two real numbers $x$ and $y$?",
+   "a": "Exactly one of $x<y$, $x=y$ or $x>y$ holds."
+  },
+  {
+   "id": "m1c-trichotomy-of-real-numbers-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/trichotomy-of-real-numbers.html"
+   ],
+   "week": 2,
+   "q": "What is the negation of $x<y$ for real numbers $x$ and $y$?",
+   "a": "$x\\geq y$, because equality remains possible."
+  },
+  {
+   "id": "m1c-eulers-number-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/eulers-number.html",
+    "Year-1/1a-Math-I-Calculus/limit-of-a-sequence.html"
+   ],
+   "week": 3,
+   "q": "Which sequence limit defines Euler's number $\\mathrm{e}$?",
+   "a": "$\\displaystyle \\mathrm{e}=\\lim_{n\\to\\infty}\\left(1+\\frac{1}{n}\\right)^n$."
+  },
+  {
+   "id": "m1c-eulers-number-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/eulers-number.html",
+    "Year-1/1a-Math-I-Calculus/limit-laws-for-sequences.html"
+   ],
+   "week": 3,
+   "q": "Why does $1+\\frac{1}{n}\\to 1$ fail to imply that $\\left(1+\\frac{1}{n}\\right)^n\\to 1$?",
+   "a": "The exponent grows with $n$. The product limit law applies to a fixed number of factors, whereas here the number of factors also grows."
+  },
+  {
+   "id": "m1c-eulers-number-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/eulers-number.html"
+   ],
+   "week": 3,
+   "q": "For a fixed real number $r$, what is $\\displaystyle \\lim_{n\\to\\infty}\\left(1+\\frac{r}{n}\\right)^n$?",
+   "a": "$\\mathrm{e}^r$, where $\\mathrm{e}$ is Euler's number."
+  },
+  {
+   "id": "m1c-extended-real-number-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/extended-real-number.html"
+   ],
+   "week": 3,
+   "q": "What is the extended real number system $\\overline{\\mathbb{R}}$?",
+   "a": "$\\overline{\\mathbb{R}}=\\mathbb{R}\\cup\\{-\\infty,+\\infty\\}$, ordered so that $-\\infty<x<+\\infty$ for every real $x$."
+  },
+  {
+   "id": "m1c-extended-real-number-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/extended-real-number.html"
+   ],
+   "week": 3,
+   "q": "What is the supremum in $\\overline{\\mathbb{R}}$ of a nonempty set of real numbers that is unbounded above?",
+   "a": "Its supremum is $+\\infty$."
+  },
+  {
+   "id": "m1c-extended-real-number-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/extended-real-number.html",
+    "Year-1/1a-Math-I-Calculus/limit-laws-for-sequences.html"
+   ],
+   "week": 3,
+   "q": "Why is $(+\\infty)-(+\\infty)$ undefined?",
+   "a": "Two sequences tending to $+\\infty$ can have very different differences. For example, $(n+1)-n=1$, whereas $2n-n=n\\to+\\infty$ as $n\\to\\infty$."
+  },
+  {
+   "id": "m1c-infimum-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/infimum.html",
+    "Year-1/1a-Math-I-Calculus/lower-bound.html"
+   ],
+   "week": 3,
+   "q": "What is the infimum of a nonempty set $E\\subseteq\\mathbb{R}$ that is bounded below?",
+   "a": "The infimum, denoted by $\\inf E$, is the greatest lower bound of $E$."
+  },
+  {
+   "id": "m1c-infimum-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/infimum.html",
+    "Year-1/1a-Math-I-Calculus/lower-bound.html"
+   ],
+   "week": 3,
+   "q": "Given a lower bound $m$ of a nonempty set $E\\subseteq\\mathbb{R}$, what $\\varepsilon$-condition establishes that $m=\\inf E$?",
+   "a": "For every $\\varepsilon>0$, there exists an $x\\in E$ such that $x<m+\\varepsilon$. Thus no number larger than $m$ is a lower bound."
+  },
+  {
+   "id": "m1c-infimum-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/infimum.html"
+   ],
+   "week": 3,
+   "q": "When is the infimum of a nonempty, bounded-below set $E\\subseteq\\mathbb{R}$ also its minimum?",
+   "a": "Exactly when $\\inf E\\in E$. For example, $(0,1)$ has infimum $0$ but no minimum."
+  },
+  {
+   "id": "m1c-limit-laws-for-sequences-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/limit-laws-for-sequences.html"
+   ],
+   "week": 3,
+   "q": "If real sequences satisfy $a_n\\to x$ and $b_n\\to y$ for real $x,y$, how do sums, differences and products behave under limits?",
+   "a": "$a_n\\pm b_n\\to x\\pm y$ and $a_nb_n\\to xy$."
+  },
+  {
+   "id": "m1c-limit-laws-for-sequences-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/limit-laws-for-sequences.html"
+   ],
+   "week": 3,
+   "q": "State the quotient limit law for real sequences $a_n\\to x$ and $b_n\\to y$, including the denominator conditions.",
+   "a": "If $y\\neq 0$ and $b_n\\neq 0$ for all sufficiently large $n$, then $\\displaystyle \\frac{a_n}{b_n}\\to\\frac{x}{y}$."
+  },
+  {
+   "id": "m1c-limit-laws-for-sequences-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/limit-laws-for-sequences.html"
+   ],
+   "week": 3,
+   "q": "If real sequences satisfy $a_n\\to x$ and $b_n\\to y$ for real $x,y$, how do limits pass through maximum and minimum?",
+   "a": "$\\max\\{a_n,b_n\\}\\to\\max\\{x,y\\}$ and $\\min\\{a_n,b_n\\}\\to\\min\\{x,y\\}$."
+  },
+  {
+   "id": "m1c-limit-laws-for-sequences-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/limit-laws-for-sequences.html",
+    "Year-1/1a-Math-I-Calculus/limit-of-a-sequence.html"
+   ],
+   "week": 3,
+   "q": "Give an example of two divergent real sequences whose sum converges.",
+   "a": "Take $a_n=(-1)^n$ and $b_n=(-1)^{n+1}$. Both oscillate, but $a_n+b_n=0$ for every $n$."
+  },
+  {
+   "id": "m1c-limit-of-a-sequence-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/limit-of-a-sequence.html"
+   ],
+   "week": 3,
+   "q": "What is the $\\varepsilon$-$N$ definition of convergence of a real sequence $(a_n)$ to $L\\in\\mathbb{R}$?",
+   "a": "For every $\\varepsilon>0$, there exists an integer $N\\geq 1$ such that $|a_n-L|<\\varepsilon$ for every $n\\geq N$."
+  },
+  {
+   "id": "m1c-limit-of-a-sequence-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/limit-of-a-sequence.html"
+   ],
+   "week": 3,
+   "q": "Why does $a_n=(-1)^n$ fail to converge to $1$, even though infinitely many terms equal $1$?",
+   "a": "For $\\varepsilon=1$, every tail contains a term equal to $-1$, whose distance from $1$ is $2$. No starting index keeps all later terms within the tolerance."
+  },
+  {
+   "id": "m1c-limit-of-a-sequence-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/limit-of-a-sequence.html"
+   ],
+   "week": 3,
+   "q": "Why does changing finitely many terms of a sequence leave its convergence and limit unchanged?",
+   "a": "The definition concerns only the tail of the sequence. For each tolerance, the starting index can be chosen beyond all changed terms."
+  },
+  {
+   "id": "m1c-lower-bound-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/lower-bound.html"
+   ],
+   "week": 3,
+   "q": "When is a real number $m$ a lower bound for a set $E\\subseteq\\mathbb{R}$?",
+   "a": "When $x\\geq m$ for every $x\\in E$. The number $m$ need not belong to $E$."
+  },
+  {
+   "id": "m1c-lower-bound-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/lower-bound.html"
+   ],
+   "week": 3,
+   "q": "Why can a set of real numbers never have exactly one lower bound?",
+   "a": "If $m$ is a lower bound, every real number less than $m$ is also a lower bound."
+  },
+  {
+   "id": "m1c-maximum-of-a-set-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/maximum-of-a-set.html"
+   ],
+   "week": 3,
+   "q": "For a set $E\\subseteq\\mathbb{R}$, when is $x=\\max E$?",
+   "a": "When $x\\in E$ and $x\\geq y$ for every $y\\in E$."
+  },
+  {
+   "id": "m1c-maximum-of-a-set-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/maximum-of-a-set.html",
+    "Year-1/1a-Math-I-Calculus/supremum.html"
+   ],
+   "week": 3,
+   "q": "When does a set $E\\subseteq\\mathbb{R}$ with a supremum have a maximum?",
+   "a": "If and only if $\\sup E\\in E$. In that case, $\\max E=\\sup E$."
+  },
+  {
+   "id": "m1c-maximum-of-a-set-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/maximum-of-a-set.html"
+   ],
+   "week": 3,
+   "q": "How can you show that the open interval $(0,1)$ has no maximum?",
+   "a": "For every $x\\in(0,1)$, the midpoint $\\tfrac{1}{2}(x+1)$ also belongs to $(0,1)$ and is larger than $x$."
+  },
+  {
+   "id": "m1c-minimum-of-a-set-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/minimum-of-a-set.html"
+   ],
+   "week": 3,
+   "q": "For a set $E\\subseteq\\mathbb{R}$, when is $x=\\min E$?",
+   "a": "When $x\\in E$ and $x\\leq y$ for every $y\\in E$."
+  },
+  {
+   "id": "m1c-minimum-of-a-set-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/minimum-of-a-set.html"
+   ],
+   "week": 3,
+   "q": "Why does $S=\\{1,\\tfrac{1}{2},\\tfrac{1}{3},\\dots\\}$ have no minimum?",
+   "a": "Its infimum is $0$, but $0\\notin S$. The greatest lower bound is never attained."
+  },
+  {
+   "id": "m1c-minimum-of-a-set-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/minimum-of-a-set.html"
+   ],
+   "week": 3,
+   "q": "If $A\\subseteq B\\subseteq\\mathbb{R}$ and both sets have a minimum, how do their minima compare?",
+   "a": "$\\min B\\leq\\min A$, because $\\min A$ is an element of $B$."
+  },
+  {
+   "id": "m1c-monotone-convergence-theorem-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/monotone-convergence-theorem.html",
+    "Year-1/1a-Math-I-Calculus/supremum.html"
+   ],
+   "week": 3,
+   "q": "State the monotone convergence theorem for an increasing real sequence $(a_n)_{n\\geq1}$ with a finite upper bound $M$.",
+   "a": "The sequence converges, and $\\displaystyle\\lim_{n\\to\\infty}a_n=\\sup_{n\\geq1}a_n\\leq M$."
+  },
+  {
+   "id": "m1c-monotone-convergence-theorem-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/monotone-convergence-theorem.html",
+    "Year-1/1a-Math-I-Calculus/supremum.html",
+    "Year-1/1a-Math-I-Calculus/monotone-sequence.html"
+   ],
+   "week": 3,
+   "q": "An increasing real sequence $(a_n)$ has real supremum $s$. Why do all sufficiently late terms exceed $s-\\varepsilon$ for any $\\varepsilon>0$?",
+   "a": "Since $s-\\varepsilon$ is not an upper bound, some term $a_N$ exceeds it. Monotonicity gives $a_n\\geq a_N>s-\\varepsilon$ for every $n\\geq N$."
+  },
+  {
+   "id": "m1c-monotone-convergence-theorem-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/monotone-convergence-theorem.html"
+   ],
+   "week": 3,
+   "q": "Why does solving the equation obtained by taking limits in a recursion fail to establish convergence on its own?",
+   "a": "The equation only identifies possible limits. For example, $a_1=2$ and $a_{n+1}=2a_n-1$ give the candidate limit $1$, yet the sequence is unbounded and diverges."
+  },
+  {
+   "id": "m1c-monotone-sequence-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/monotone-sequence.html"
+   ],
+   "week": 3,
+   "q": "What conditions on consecutive terms make a sequence $(a_n)_{n\\geq1}$ monotone?",
+   "a": "Either $a_{n+1}\\geq a_n$ for every $n\\geq1$ (increasing) or $a_{n+1}\\leq a_n$ for every $n\\geq1$ (decreasing)."
+  },
+  {
+   "id": "m1c-monotone-sequence-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/monotone-sequence.html"
+   ],
+   "week": 3,
+   "q": "What extra condition makes an increasing sequence $(a_n)_{n\\geq1}$ strictly increasing?",
+   "a": "Every step must satisfy $a_{n+1}>a_n$. Equal consecutive terms are excluded."
+  },
+  {
+   "id": "m1c-monotone-sequence-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/monotone-sequence.html"
+   ],
+   "week": 3,
+   "q": "Give an example of a convergent real sequence that is neither increasing nor decreasing.",
+   "a": "The sequence $a_n=\\frac{(-1)^n}{n}$ for $n\\geq1$ converges to $0$ but alternates in sign."
+  },
+  {
+   "id": "m1c-n-th-root-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/n-th-root.html",
+    "Year-1/1a-Math-I-Calculus/supremum.html"
+   ],
+   "week": 3,
+   "q": "For a real number $x\\geq0$ and a positive integer $n$, how is the principal $n$-th root defined using a supremum?",
+   "a": "$x^{1/n}=\\sup\\{y\\in\\mathbb{R}\\colon y\\geq0\\text{ and }y^n\\leq x\\}$."
+  },
+  {
+   "id": "m1c-n-th-root-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/n-th-root.html"
+   ],
+   "week": 3,
+   "q": "How does the real domain of the $n$-th root depend on whether the positive integer $n$ is even or odd?",
+   "a": "For even $n$, the domain is $[0,+\\infty)$. For odd $n$, it is all of $\\mathbb{R}$."
+  },
+  {
+   "id": "m1c-n-th-root-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/n-th-root.html"
+   ],
+   "week": 3,
+   "q": "For a real number $x$, what does $\\sqrt{x^2}$ simplify to?",
+   "a": "$\\sqrt{x^2}=|x|$, because the principal square root is nonnegative."
+  },
+  {
+   "id": "m1c-squeeze-theorem-for-sequences-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/squeeze-theorem-for-sequences.html"
+   ],
+   "week": 3,
+   "q": "State the squeeze theorem for three real sequences $(a_n)$, $(b_n)$ and $(c_n)$.",
+   "a": "If $a_n\\leq b_n\\leq c_n$ for all sufficiently large $n$ and both outer sequences converge to the same limit $L$, then $b_n\\to L$."
+  },
+  {
+   "id": "m1c-squeeze-theorem-for-sequences-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/squeeze-theorem-for-sequences.html"
+   ],
+   "week": 3,
+   "q": "Give a divergent sequence trapped between two convergent sequences with different limits.",
+   "a": "The sequence $b_n=1+(-1)^n$ lies between the constant sequences $0$ and $2$ but alternates between these two values."
+  },
+  {
+   "id": "m1c-squeeze-theorem-for-sequences-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/squeeze-theorem-for-sequences.html"
+   ],
+   "week": 3,
+   "q": "How can you use a bound on the absolute error to prove that a real sequence $(b_n)$ converges to a number $L$?",
+   "a": "Show that $|b_n-L|\\leq d_n$ for all sufficiently large $n$, where $d_n\\to0$. Then $L-d_n\\leq b_n\\leq L+d_n$, so $b_n\\to L$."
+  },
+  {
+   "id": "m1c-subsequence-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/subsequence.html",
+    "Year-1/1a-Math-I-Calculus/monotone-sequence.html"
+   ],
+   "week": 3,
+   "q": "What is a subsequence of a sequence $(a_n)_{n\\geq m}$?",
+   "a": "A sequence $(a_{n_k})_{k\\geq1}$ obtained by selecting terms at integer indices satisfying $m\\leq n_1<n_2<n_3<\\cdots$."
+  },
+  {
+   "id": "m1c-subsequence-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/subsequence.html"
+   ],
+   "week": 3,
+   "q": "If a sequence $(a_n)$ converges to $L$, what follows for every subsequence $(a_{n_k})$?",
+   "a": "Every subsequence converges to the same limit $L$."
+  },
+  {
+   "id": "m1c-subsequence-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/subsequence.html"
+   ],
+   "week": 3,
+   "q": "Why is one convergent subsequence insufficient to establish convergence of the whole sequence?",
+   "a": "For example, $a_n=(-1)^n$ has the constant even-indexed subsequence $a_{2k}=1$ for $k\\geq1$, yet the whole sequence diverges."
+  },
+  {
+   "id": "m1c-supremum-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/supremum.html"
+   ],
+   "week": 3,
+   "q": "What is the supremum of a nonempty set $E\\subseteq\\mathbb{R}$ that is bounded above?",
+   "a": "It is the least upper bound of $E$, denoted by $\\sup E$. It bounds every element from above, and no smaller number does."
+  },
+  {
+   "id": "m1c-supremum-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/supremum.html"
+   ],
+   "week": 3,
+   "q": "Given an upper bound $u$ of a nonempty set $E\\subseteq\\mathbb{R}$, what $\\varepsilon$-condition proves that $u=\\sup E$?",
+   "a": "For every $\\varepsilon>0$, there exists $x\\in E$ such that $x>u-\\varepsilon$."
+  },
+  {
+   "id": "m1c-upper-bound-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/upper-bound.html"
+   ],
+   "week": 3,
+   "q": "When is a real number $M$ an upper bound for a set $E\\subseteq\\mathbb{R}$?",
+   "a": "When $x\\leq M$ for every $x\\in E$."
+  },
+  {
+   "id": "m1c-upper-bound-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/upper-bound.html"
+   ],
+   "week": 3,
+   "q": "What extra condition makes an upper bound $M$ of a set $E\\subseteq\\mathbb{R}$ its maximum?",
+   "a": "The upper bound must belong to the set, so $M\\in E$."
+  },
+  {
+   "id": "m1c-upper-bound-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/upper-bound.html"
+   ],
+   "week": 3,
+   "q": "Why can a set $E\\subseteq\\mathbb{R}$ never have exactly one upper bound?",
+   "a": "If $M$ is an upper bound, every real number greater than $M$ is also an upper bound."
+  },
+  {
+   "id": "m1c-bijection-and-inverse-function-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/bijection-and-inverse-function.html"
+   ],
+   "week": 4,
+   "q": "What two properties must a function $f\\colon X\\to Y$ have to be bijective?",
+   "a": "It must be both injective and surjective."
+  },
+  {
+   "id": "m1c-bijection-and-inverse-function-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/bijection-and-inverse-function.html"
+   ],
+   "week": 4,
+   "q": "For a bijection $f\\colon X\\to Y$ and $y\\in Y$, what does $f^{-1}(y)$ denote?",
+   "a": "The unique $x\\in X$ such that $f(x)=y$."
+  },
+  {
+   "id": "m1c-bijection-and-inverse-function-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/bijection-and-inverse-function.html",
+    "Year-1/1a-Math-I-Calculus/composition-of-functions.html"
+   ],
+   "week": 4,
+   "q": "What identities hold when a bijection $f\\colon X\\to Y$ is composed with its inverse in either order?",
+   "a": "$f^{-1}(f(x))=x$ for every $x\\in X$, and $f(f^{-1}(y))=y$ for every $y\\in Y$."
+  },
+  {
+   "id": "m1c-bounded-function-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/bounded-function.html"
+   ],
+   "week": 4,
+   "q": "When is a function $f\\colon X\\to\\mathbb{R}$, with $X\\subseteq\\mathbb{R}$, bounded?",
+   "a": "There exists a real number $M\\geq0$ such that $|f(x)|\\leq M$ for every $x\\in X$."
+  },
+  {
+   "id": "m1c-bounded-function-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/bounded-function.html"
+   ],
+   "week": 4,
+   "q": "If $m\\leq f(x)\\leq U$ throughout the domain of a real-valued function $f$, what bound can you give for $|f(x)|$?",
+   "a": "$|f(x)|\\leq\\max\\{|m|,|U|\\}$, where $m$ and $U$ are the given lower and upper bounds."
+  },
+  {
+   "id": "m1c-bounded-function-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/bounded-function.html"
+   ],
+   "week": 4,
+   "q": "Give an example of a bounded function that has no largest value.",
+   "a": "Take $f(x)=x$ on $(0,1)$. Its values are bounded above by $1$, but they approach $1$ without reaching it."
+  },
+  {
+   "id": "m1c-bounded-set-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/bounded-set.html"
+   ],
+   "week": 4,
+   "q": "What does it mean for a set $X\\subseteq\\mathbb{R}$ to be bounded?",
+   "a": "There exists a real number $M>0$ such that $X\\subseteq[-M,M]$."
+  },
+  {
+   "id": "m1c-bounded-set-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/bounded-set.html"
+   ],
+   "week": 4,
+   "q": "Give an example showing that a bounded set need not be finite.",
+   "a": "The interval $[0,1]$ is infinite but bounded, since it lies inside $[-1,1]$."
+  },
+  {
+   "id": "m1c-bounded-set-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/bounded-set.html"
+   ],
+   "week": 4,
+   "q": "For a nonempty bounded set $X\\subseteq\\mathbb{R}$, which two bounds always exist even when $X$ has no maximum or minimum?",
+   "a": "Its supremum and its infimum. For example, $(0,1)$ has supremum $1$ and infimum $0$ but neither a maximum nor a minimum."
+  },
+  {
+   "id": "m1c-cartesian-coordinate-system-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/cartesian-coordinate-system.html"
+   ],
+   "week": 4,
+   "q": "How does a Cartesian coordinate system specify a point in the plane?",
+   "a": "By an ordered pair of real numbers giving its signed distances from two fixed perpendicular oriented axes."
+  },
+  {
+   "id": "m1c-cartesian-coordinate-system-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/cartesian-coordinate-system.html"
+   ],
+   "week": 4,
+   "q": "For sets $A$ and $B$, what is their Cartesian product $A\\times B$?",
+   "a": "$A\\times B=\\{(x,y)\\colon x\\in A,\\ y\\in B\\}$."
+  },
+  {
+   "id": "m1c-cartesian-coordinate-system-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/cartesian-coordinate-system.html"
+   ],
+   "week": 4,
+   "q": "What is the distance between two points $(x_1,y_1)$ and $(x_2,y_2)$ in the Cartesian plane?",
+   "a": "$\\sqrt{(x_1-x_2)^2+(y_1-y_2)^2}$."
+  },
+  {
+   "id": "m1c-codomain-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/codomain.html"
+   ],
+   "week": 4,
+   "q": "For a function $f\\colon X\\to Y$, how does the codomain differ from the range?",
+   "a": "The codomain is the specified set $Y$ in which all outputs must lie. The range $f(X)$ consists of the outputs actually attained and may be a proper subset of $Y$."
+  },
+  {
+   "id": "m1c-codomain-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/codomain.html"
+   ],
+   "week": 4,
+   "q": "With domain $\\mathbb{R}$, how does changing the codomain of $f(x)=x^2$ from $\\mathbb{R}$ to $[0,\\infty)$ affect surjectivity?",
+   "a": "The function becomes surjective because its range is exactly $[0,\\infty)$. With codomain $\\mathbb{R}$, negative numbers are never reached."
+  },
+  {
+   "id": "m1c-composition-of-functions-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/composition-of-functions.html"
+   ],
+   "week": 4,
+   "q": "For functions $f\\colon X\\to Y$ and $g\\colon W\\to Z$, how is their composition $g\\circ f$ defined when every output of $f$ lies in $W$?",
+   "a": "$g\\circ f\\colon X\\to Z$ is given by $(g\\circ f)(x)=g(f(x))$. Apply $f$ first, then $g$."
+  },
+  {
+   "id": "m1c-composition-of-functions-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/composition-of-functions.html",
+    "Year-1/1a-Math-I-Calculus/codomain.html"
+   ],
+   "week": 4,
+   "q": "For functions $f\\colon X\\to Y$ and $g\\colon W\\to Z$, what condition makes $g\\circ f$ defined on all of $X$?",
+   "a": "The range of $f$ must satisfy $f(X)\\subseteq W$. The declared codomain $Y$ need not equal $W$."
+  },
+  {
+   "id": "m1c-composition-of-functions-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/composition-of-functions.html"
+   ],
+   "week": 4,
+   "q": "For real functions $f(x)=x^2$ and $g(x)=\\sin x$, how do the two orders of composition differ?",
+   "a": "$(g\\circ f)(x)=\\sin(x^2)$, whereas $(f\\circ g)(x)=(\\sin x)^2$."
+  },
+  {
+   "id": "m1c-constant-function-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/constant-function.html"
+   ],
+   "week": 4,
+   "q": "What makes a function $f$ constant on its domain $X$?",
+   "a": "There is a fixed number $c$ such that $f(x)=c$ for every $x\\in X$."
+  },
+  {
+   "id": "m1c-constant-function-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/constant-function.html"
+   ],
+   "week": 4,
+   "q": "When is a constant function injective?",
+   "a": "Exactly when its domain contains at most one point. Otherwise, two distinct inputs give the same output."
+  },
+  {
+   "id": "m1c-dirichlet-function-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/dirichlet-function.html",
+    "Year-1/1a-Math-I-Calculus/indicator-function.html"
+   ],
+   "week": 4,
+   "q": "How is the Dirichlet function defined on $\\mathbb{R}$?",
+   "a": "It is the indicator function of $\\mathbb{Q}$. It takes the value $1$ at rational inputs and $0$ at irrational inputs."
+  },
+  {
+   "id": "m1c-dirichlet-function-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/dirichlet-function.html"
+   ],
+   "week": 4,
+   "q": "Why is the Dirichlet function discontinuous at every real number?",
+   "a": "Every neighbourhood of every real number contains both rational and irrational numbers, so the function takes both values $0$ and $1$ arbitrarily close to each point."
+  },
+  {
+   "id": "m1c-dirichlet-function-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/dirichlet-function.html"
+   ],
+   "week": 4,
+   "q": "What does the Dirichlet function show about whether boundedness guarantees Riemann integrability?",
+   "a": "Boundedness alone is insufficient. The Dirichlet function is bounded but is not Riemann integrable on any nondegenerate bounded interval."
+  },
+  {
+   "id": "m1c-domain-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/domain.html"
+   ],
+   "week": 4,
+   "q": "What is the domain of a function?",
+   "a": "The specified set of allowed inputs of the function."
+  },
+  {
+   "id": "m1c-domain-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/domain.html"
+   ],
+   "week": 4,
+   "q": "When a function is given only by a formula, what is the usual convention for choosing its domain?",
+   "a": "Take the largest set of real numbers on which the formula makes sense."
+  },
+  {
+   "id": "m1c-domain-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/domain.html"
+   ],
+   "week": 4,
+   "q": "What must the values of a function $f$ satisfy for the composition $g\\circ f$ with a function $g$ to be defined?",
+   "a": "Every value $f(x)$ must lie in the domain of $g$."
+  },
+  {
+   "id": "m1c-endpoint-and-bounded-interval-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/endpoint-and-bounded-interval.html"
+   ],
+   "week": 4,
+   "q": "When is an interval in $\\mathbb{R}$ called bounded?",
+   "a": "When it is contained in $[u,v]$ for some real numbers $u\\leq v$."
+  },
+  {
+   "id": "m1c-endpoint-and-bounded-interval-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/endpoint-and-bounded-interval.html"
+   ],
+   "week": 4,
+   "q": "For an interval with real endpoints $a<b$, which numbers $x$ are interior points?",
+   "a": "Exactly those satisfying $a<x<b$, regardless of whether the endpoints belong to the interval."
+  },
+  {
+   "id": "m1c-endpoint-and-bounded-interval-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/endpoint-and-bounded-interval.html"
+   ],
+   "week": 4,
+   "q": "Give an example of an interval with an endpoint that does not belong to it.",
+   "a": "The interval $(0,1]$ has left endpoint $0$, but $0\\notin(0,1]$."
+  },
+  {
+   "id": "m1c-exponential-function-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/exponential-function.html"
+   ],
+   "week": 4,
+   "q": "What is the general form of an exponential function of a real variable $x$?",
+   "a": "$f(x)=ab^x$, where $a$ is a constant factor and $b>0$ is a fixed base."
+  },
+  {
+   "id": "m1c-exponential-function-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/exponential-function.html"
+   ],
+   "week": 4,
+   "q": "For an exponential function $f(x)=ab^x$ with constant $a$ and base $b>0$, how does increasing $x$ by $1$ change the output?",
+   "a": "It multiplies the output by $b$, so $f(x+1)=b\\,f(x)$."
+  },
+  {
+   "id": "m1c-exponential-function-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/exponential-function.html"
+   ],
+   "week": 4,
+   "q": "How does the positive base $b$ determine the behaviour of $b^x$ as $x$ increases?",
+   "a": "For $b>1$ it grows, for $0<b<1$ it decays, and for $b=1$ it is constant."
+  },
+  {
+   "id": "m1c-function-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/function.html"
+   ],
+   "week": 4,
+   "q": "What must a rule do to define a function $f\\colon X\\to Y$ between sets $X$ and $Y$?",
+   "a": "It must assign to every input $x\\in X$ exactly one output $f(x)\\in Y$."
+  },
+  {
+   "id": "m1c-function-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/function.html",
+    "Year-1/1a-Math-I-Calculus/domain.html"
+   ],
+   "week": 4,
+   "q": "What three pieces of information specify a function?",
+   "a": "Its domain, its codomain and its assignment rule."
+  },
+  {
+   "id": "m1c-function-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/function.html"
+   ],
+   "week": 4,
+   "q": "When are two functions $f,g\\colon X\\to Y$ with the same domain $X$ and codomain $Y$ equal?",
+   "a": "When $f(x)=g(x)$ for every $x\\in X$."
+  },
+  {
+   "id": "m1c-graph-of-a-function-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/graph-of-a-function.html"
+   ],
+   "week": 4,
+   "q": "What is the graph of a function $f\\colon X\\to\\mathbb{R}$ with $X\\subseteq\\mathbb{R}$?",
+   "a": "The set of points\n\n$$\n\\{(x,f(x))\\in\\mathbb{R}^2\\colon x\\in X\\}.\n$$"
+  },
+  {
+   "id": "m1c-graph-of-a-function-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/graph-of-a-function.html",
+    "Year-1/1a-Math-I-Calculus/function.html"
+   ],
+   "week": 4,
+   "q": "What is the vertical line test for a plane curve to be the graph of a function with domain $X\\subseteq\\mathbb{R}$?",
+   "a": "Each vertical line $x=c$ must meet the curve exactly once if $c\\in X$ and never if $c\\notin X$."
+  },
+  {
+   "id": "m1c-graph-of-a-function-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/graph-of-a-function.html"
+   ],
+   "week": 4,
+   "q": "How can you tell from the graph of a real-valued function of one real variable whether it is injective?",
+   "a": "The function is injective if and only if every horizontal line meets its graph at most once."
+  },
+  {
+   "id": "m1c-identity-function-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/identity-function.html"
+   ],
+   "week": 4,
+   "q": "What is the identity function on a set $X$?",
+   "a": "It is the function $\\operatorname{id}_X\\colon X\\to X$ defined by $\\operatorname{id}_X(x)=x$ for every $x\\in X$."
+  },
+  {
+   "id": "m1c-identity-function-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/identity-function.html"
+   ],
+   "week": 4,
+   "q": "For a function $f\\colon X\\to Y$, what are the composition laws for the identity functions on $X$ and $Y$?",
+   "a": "$f\\circ\\operatorname{id}_X=f$ and $\\operatorname{id}_Y\\circ f=f$."
+  },
+  {
+   "id": "m1c-identity-function-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/identity-function.html",
+    "Year-1/1a-Math-I-Calculus/function.html"
+   ],
+   "week": 4,
+   "q": "Why is $j\\colon[0,1]\\to\\mathbb{R}$ defined by $j(x)=x$ not an identity function?",
+   "a": "Its codomain $\\mathbb{R}$ differs from its domain $[0,1]$. An identity function must have the same set as its domain and codomain."
+  },
+  {
+   "id": "m1c-indicator-function-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/indicator-function.html"
+   ],
+   "week": 4,
+   "q": "For a subset $A$ of a set $X$, how is the indicator function $\\indicator_A$ defined for $x\\in X$?",
+   "a": "$\\indicator_A(x)=1$ if $x\\in A$ and $\\indicator_A(x)=0$ if $x\\notin A$."
+  },
+  {
+   "id": "m1c-indicator-function-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/indicator-function.html"
+   ],
+   "week": 4,
+   "q": "For subsets $A,B$ of a set $X$, how do you express the indicator of their intersection using their individual indicators?",
+   "a": "$\\indicator_{A\\cap B}=\\indicator_A\\indicator_B$."
+  },
+  {
+   "id": "m1c-indicator-function-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/indicator-function.html"
+   ],
+   "week": 4,
+   "q": "For subsets $A,B$ of a set $X$, how do you express the indicator of their union using their individual indicators?",
+   "a": "$\\indicator_{A\\cup B}=\\indicator_A+\\indicator_B-\\indicator_A\\indicator_B$. The product corrects for counting members of both sets twice."
+  },
+  {
+   "id": "m1c-injective-function-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/injective-function.html"
+   ],
+   "week": 4,
+   "q": "What does it mean for a function $f\\colon X\\to Y$ to be injective?",
+   "a": "For all $x,y\\in X$, $f(x)=f(y)$ implies $x=y$. Different inputs always give different outputs."
+  },
+  {
+   "id": "m1c-injective-function-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/injective-function.html"
+   ],
+   "week": 4,
+   "q": "Why is $f(x)=x^2$ not injective on $\\mathbb{R}$?",
+   "a": "The distinct inputs $-1$ and $1$ give the same output, since $(-1)^2=1^2$."
+  },
+  {
+   "id": "m1c-injective-function-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/injective-function.html",
+    "Year-1/1a-Math-I-Calculus/monotone-function.html"
+   ],
+   "week": 4,
+   "q": "Why is every strictly monotone real-valued function on a subset of $\\mathbb{R}$ injective?",
+   "a": "Any two distinct inputs can be ordered, and strict monotonicity forces their outputs to be different."
+  },
+  {
+   "id": "m1c-interval-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/interval.html"
+   ],
+   "week": 4,
+   "q": "What property characterizes an interval among subsets of $\\mathbb{R}$?",
+   "a": "Whenever two numbers belong to the subset, every real number between them belongs to it too."
+  },
+  {
+   "id": "m1c-interval-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/interval.html"
+   ],
+   "week": 4,
+   "q": "For real numbers $a<b$, how do you express the half-open interval $[a,b)$ using inequalities?",
+   "a": "$[a,b)=\\{x\\in\\mathbb{R}\\colon a\\leq x<b\\}$. The left endpoint is included and the right endpoint is excluded."
+  },
+  {
+   "id": "m1c-interval-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/interval.html"
+   ],
+   "week": 4,
+   "q": "Why do $-\\infty$ and $+\\infty$ always take round brackets in interval notation?",
+   "a": "Neither is a real number, so neither can belong to an interval of real numbers."
+  },
+  {
+   "id": "m1c-logarithm-and-logarithmic-function-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/logarithm-and-logarithmic-function.html"
+   ],
+   "week": 4,
+   "q": "For $x>0$ and a base $b>0$ with $b\\neq1$, what is $\\log_b x$?",
+   "a": "It is the unique real exponent $y$ such that $b^y=x$."
+  },
+  {
+   "id": "m1c-logarithm-and-logarithmic-function-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/logarithm-and-logarithmic-function.html"
+   ],
+   "week": 4,
+   "q": "Why is $1$ excluded as a logarithm base?",
+   "a": "Since $1^y=1$ for every real $y$, the equation $1^y=x$ has no solution for $x\\neq1$ and infinitely many solutions for $x=1$."
+  },
+  {
+   "id": "m1c-logarithm-and-logarithmic-function-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/logarithm-and-logarithmic-function.html"
+   ],
+   "week": 4,
+   "q": "For $x,y>0$ and $b>0$ with $b\\neq1$, state the product law for logarithms.",
+   "a": "$\\log_b(xy)=\\log_b x+\\log_b y$."
+  },
+  {
+   "id": "m1c-logarithm-and-logarithmic-function-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/logarithm-and-logarithmic-function.html"
+   ],
+   "week": 4,
+   "q": "For $x>0$, $\\alpha\\in\\mathbb{R}$ and $b>0$ with $b\\neq1$, state the power law for logarithms.",
+   "a": "$\\log_b(x^\\alpha)=\\alpha\\log_b x$."
+  },
+  {
+   "id": "m1c-monomial-and-power-function-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/monomial-and-power-function.html"
+   ],
+   "week": 4,
+   "q": "How do the permitted exponents differ between a monomial and a general power function $f(x)=ax^k$ with real coefficient $a$?",
+   "a": "A monomial requires $k$ to be a natural number. A general power function allows $k$ to be any real number."
+  },
+  {
+   "id": "m1c-monomial-and-power-function-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/monomial-and-power-function.html"
+   ],
+   "week": 4,
+   "q": "Why does the zero monomial have no assigned degree?",
+   "a": "Every natural exponent $k$ gives the same function $f(x)=0x^k$, so there is no unique exponent to identify as its degree."
+  },
+  {
+   "id": "m1c-monomial-and-power-function-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/monomial-and-power-function.html"
+   ],
+   "week": 4,
+   "q": "What distinguishes a power function $x^k$ from an exponential function $b^x$?",
+   "a": "In $x^k$, the variable $x$ is the base and the exponent $k$ is fixed. In $b^x$, the base $b$ is fixed and $x$ is the exponent."
+  },
+  {
+   "id": "m1c-monotone-function-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/monotone-function.html"
+   ],
+   "week": 4,
+   "q": "For $f\\colon X\\to\\mathbb{R}$ with $X\\subseteq\\mathbb{R}$, how does increasing differ from strictly increasing?",
+   "a": "For all $x,y\\in X$ with $x<y$, increasing requires $f(x)\\leq f(y)$, whereas strictly increasing requires $f(x)<f(y)$."
+  },
+  {
+   "id": "m1c-monotone-function-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/monotone-function.html"
+   ],
+   "week": 4,
+   "q": "Why is $f(x)=1/x$ not decreasing on its whole domain, even though it is decreasing on each side of zero?",
+   "a": "The inputs $-1<1$ give $f(-1)=-1<1=f(1)$, violating the condition that a larger input must never give a larger output."
+  },
+  {
+   "id": "m1c-monotone-function-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/monotone-function.html"
+   ],
+   "week": 4,
+   "q": "For a differentiable function $f$ on an open interval $I$, what derivative condition characterizes nondecreasing behaviour?",
+   "a": "$f$ is nondecreasing on $I$ if and only if $f'(x)\\geq0$ for every $x\\in I$."
+  },
+  {
+   "id": "m1c-monotone-function-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/monotone-function.html"
+   ],
+   "week": 4,
+   "q": "Give a counterexample to the claim that a strictly increasing differentiable function must have a positive derivative everywhere.",
+   "a": "The function $f(x)=x^3$ is strictly increasing on $\\mathbb{R}$, yet $f'(0)=0$."
+  },
+  {
+   "id": "m1c-periodic-function-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/periodic-function.html"
+   ],
+   "week": 4,
+   "q": "For $f\\colon D\\to\\mathbb{R}$ with $D\\subseteq\\mathbb{R}$, what makes a number $T>0$ a period of $f$?",
+   "a": "For every $x\\in D$, both $x+T$ and $x-T$ belong to $D$, and $f(x+T)=f(x)$."
+  },
+  {
+   "id": "m1c-periodic-function-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/periodic-function.html"
+   ],
+   "week": 4,
+   "q": "Why does a constant function on $\\mathbb{R}$ have no fundamental period?",
+   "a": "Every positive number is a period, so there is no smallest positive period."
+  },
+  {
+   "id": "m1c-polynomial-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/polynomial.html",
+    "Year-1/1a-Math-I-Calculus/monomial-and-power-function.html"
+   ],
+   "week": 4,
+   "q": "What is a polynomial in one real variable $x$?",
+   "a": "A finite sum of monomials $a_kx^k$, where each coefficient $a_k$ is real and each exponent $k$ is a nonnegative integer."
+  },
+  {
+   "id": "m1c-polynomial-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/polynomial.html"
+   ],
+   "week": 4,
+   "q": "How do you determine the degree of a nonzero polynomial?",
+   "a": "Combine like terms and take the largest exponent whose coefficient is nonzero."
+  },
+  {
+   "id": "m1c-polynomial-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/polynomial.html"
+   ],
+   "week": 4,
+   "q": "If a real number $c$ is a zero of a polynomial $P$, what factorization follows?",
+   "a": "$P(x)=(x-c)Q(x)$ for some polynomial $Q$."
+  },
+  {
+   "id": "m1c-polynomial-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/polynomial.html"
+   ],
+   "week": 4,
+   "q": "How many distinct real zeros can a nonzero polynomial of degree $n$ have at most?",
+   "a": "At most $n$ distinct real zeros."
+  },
+  {
+   "id": "m1c-range-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/range.html"
+   ],
+   "week": 4,
+   "q": "What is the range, or image, of a function $f\\colon X\\to Y$?",
+   "a": "The set $\\{f(x)\\colon x\\in X\\}$ of outputs that actually occur. It is a subset of the codomain $Y$."
+  },
+  {
+   "id": "m1c-range-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/range.html"
+   ],
+   "week": 4,
+   "q": "When does the range of a function $f\\colon X\\to Y$ equal its codomain $Y$?",
+   "a": "Exactly when $f$ is surjective, meaning that every $y\\in Y$ is reached by some $x\\in X$."
+  },
+  {
+   "id": "m1c-range-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/range.html",
+    "Year-1/1a-Math-I-Calculus/interval.html"
+   ],
+   "week": 4,
+   "q": "What is the range of $f\\colon\\mathbb{R}\\to\\mathbb{R}$ given by $f(x)=x^2$?",
+   "a": "$[0,+\\infty)$. Every square is nonnegative, and every $y\\geq0$ is reached at $x=\\sqrt{y}$."
+  },
+  {
+   "id": "m1c-rational-function-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/rational-function.html"
+   ],
+   "week": 4,
+   "q": "What is a rational function?",
+   "a": "A function of the form $f(x)=\\frac{P(x)}{Q(x)}$, where $P$ and $Q$ are polynomials and $Q$ is not the zero polynomial."
+  },
+  {
+   "id": "m1c-rational-function-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/rational-function.html"
+   ],
+   "week": 4,
+   "q": "Why does cancelling the common factor in $f(x)=\\frac{x^2-1}{x-1}$ leave $x=1$ outside the domain?",
+   "a": "The original denominator vanishes at $x=1$. The simplified expression $x+1$ agrees with $f(x)$ only for $x\\neq1$."
+  },
+  {
+   "id": "m1c-rational-function-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/rational-function.html"
+   ],
+   "week": 4,
+   "q": "How do the degrees of the numerator $P$ and denominator $Q$ determine the behaviour of $f(x)=\\frac{P(x)}{Q(x)}$ as $|x|\\to\\infty$?",
+   "a": "- If $\\deg P<\\deg Q$, then $f(x)\\to0$.\n- If $\\deg P=\\deg Q$, then $f(x)$ approaches the ratio of the leading coefficients of $P$ and $Q$.\n- If $\\deg P>\\deg Q$, then $|f(x)|\\to+\\infty$."
+  },
+  {
+   "id": "m1c-surjective-function-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/surjective-function.html"
+   ],
+   "week": 4,
+   "q": "When is a function $f\\colon X\\to Y$ surjective?",
+   "a": "For every $y\\in Y$, there exists at least one $x\\in X$ such that $f(x)=y$."
+  },
+  {
+   "id": "m1c-surjective-function-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/surjective-function.html"
+   ],
+   "week": 4,
+   "q": "Why does changing the codomain of $f(x)=x^2$ from $\\mathbb{R}$ to $[0,+\\infty)$ make it surjective when the domain is $\\mathbb{R}$?",
+   "a": "Its range is $[0,+\\infty)$. Every nonnegative real number is attained, whereas negative real numbers are never attained."
+  },
+  {
+   "id": "m1c-surjective-function-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/surjective-function.html"
+   ],
+   "week": 4,
+   "q": "Let $f\\colon X\\to Y$ and $g\\colon Y\\to Z$. If $g\\circ f$ is surjective, which of the two functions must be surjective?",
+   "a": "The outer function $g$ must be surjective because every $z\\in Z$ is a value $g(f(x))$ for some $x\\in X$. The inner function $f$ need not be surjective."
+  },
+  {
+   "id": "m1c-trigonometric-functions-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/trigonometric-functions.html"
+   ],
+   "week": 4,
+   "q": "How are $\\cos x$ and $\\sin x$ defined using the unit circle?",
+   "a": "Rotate $(1,0)$ counterclockwise through $x$ radians. The resulting point has horizontal coordinate $\\cos x$ and vertical coordinate $\\sin x$."
+  },
+  {
+   "id": "m1c-trigonometric-functions-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/trigonometric-functions.html"
+   ],
+   "week": 4,
+   "q": "How is $\\tan x$ defined in terms of sine and cosine, including its domain restriction?",
+   "a": "$\\tan x=\\frac{\\sin x}{\\cos x}$ for all real $x$ with $\\cos x\\neq0$."
+  },
+  {
+   "id": "m1c-trigonometric-functions-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/trigonometric-functions.html"
+   ],
+   "week": 4,
+   "q": "What identity follows from the fact that $(\\cos x,\\sin x)$ lies on the unit circle for every real angle $x$?",
+   "a": "$\\cos^2 x+\\sin^2 x=1$."
+  },
+  {
+   "id": "m1c-trigonometric-functions-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/trigonometric-functions.html"
+   ],
+   "week": 4,
+   "q": "Why does the tangent function have period $\\pi$?",
+   "a": "Tangent is the slope of the line through the origin and the corresponding point on the unit circle. A rotation through $\\pi$ radians gives the opposite point on the same line, leaving the slope unchanged."
+  },
+  {
+   "id": "m1c-zero-of-a-function-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/zero-of-a-function.html"
+   ],
+   "week": 4,
+   "q": "What is a zero of a function $f$?",
+   "a": "An input $x$ in the domain of $f$ such that $f(x)=0$."
+  },
+  {
+   "id": "m1c-zero-of-a-function-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/zero-of-a-function.html",
+    "Year-1/1a-Math-I-Calculus/rational-function.html"
+   ],
+   "week": 4,
+   "q": "Why is $x=0$ not a zero of $f(x)=\\frac{1}{x}$?",
+   "a": "The denominator vanishes at $x=0$, so $0$ lies outside the domain of $f$."
+  },
+  {
+   "id": "m1c-zero-of-a-function-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/zero-of-a-function.html"
+   ],
+   "week": 4,
+   "q": "How can solving an equation $f(x)=g(x)$ be expressed as a zero problem?",
+   "a": "Find the zeros of the difference $f-g$, that is, solve $f(x)-g(x)=0$."
+  },
+  {
+   "id": "m1c-continuity-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/continuity.html"
+   ],
+   "week": 5,
+   "q": "State the $\\varepsilon$-$\\delta$ definition of continuity of $f\\colon X\\to\\mathbb{R}$ at $x_0\\in X$.",
+   "a": "For every $\\varepsilon>0$ there exists $\\delta>0$ such that, for every $x\\in X$,\n\n$$\n|x-x_0|<\\delta\\implies|f(x)-f(x_0)|<\\varepsilon.\n$$"
+  },
+  {
+   "id": "m1c-continuity-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/continuity.html"
+   ],
+   "week": 5,
+   "q": "If $x_0\\in X$ is a limit point of $X$, what limit condition is equivalent to continuity of $f\\colon X\\to\\mathbb{R}$ at $x_0$?",
+   "a": "$\\displaystyle\\lim_{x\\to x_0}f(x)=f(x_0)$. At an endpoint, use the corresponding one-sided limit."
+  },
+  {
+   "id": "m1c-continuity-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/continuity.html",
+    "Year-1/1a-Math-I-Calculus/rational-function.html"
+   ],
+   "week": 5,
+   "q": "Why is $f(x)=1/x$ continuous on its natural domain despite having two separate pieces in its graph?",
+   "a": "It is continuous at every point of $\\mathbb{R}\\setminus\\{0\\}$. Continuity on a domain requires checking only points belonging to that domain."
+  },
+  {
+   "id": "m1c-continuity-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/continuity.html"
+   ],
+   "week": 5,
+   "q": "Suppose $\\displaystyle\\lim_{x\\to x_0}g(x)=L$. Under what condition on $f$ can you pass the limit through $f$ in $f(g(x))$?",
+   "a": "If $f$ is continuous at $L$, then $\\displaystyle\\lim_{x\\to x_0}f(g(x))=f(L)$."
+  },
+  {
+   "id": "m1c-divergence-to-infinity-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/divergence-to-infinity.html"
+   ],
+   "week": 5,
+   "q": "Let $f$ be defined on a punctured neighbourhood of $x_0$. What does $\\displaystyle\\lim_{x\\to x_0}f(x)=+\\infty$ mean formally?",
+   "a": "For every $M\\in\\mathbb{R}$ there exists $\\delta>0$ such that\n\n$$\n0<|x-x_0|<\\delta\\implies f(x)>M.\n$$"
+  },
+  {
+   "id": "m1c-divergence-to-infinity-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/divergence-to-infinity.html"
+   ],
+   "week": 5,
+   "q": "When does a sequence $(a_n)_{n=1}^{\\infty}$ diverge to $-\\infty$?",
+   "a": "For every $M\\in\\mathbb{R}$ there exists an index $N\\geq1$ such that $a_n<M$ for all $n\\geq N$."
+  },
+  {
+   "id": "m1c-divergence-to-infinity-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/divergence-to-infinity.html"
+   ],
+   "week": 5,
+   "q": "Give an example of a sequence that is unbounded above but does not diverge to $+\\infty$.",
+   "a": "Take $a_n=n$ for even positive integers $n$ and $a_n=0$ for odd positive integers $n$. Infinitely many terms equal $0$, so the terms do not eventually exceed the threshold $M=0$."
+  },
+  {
+   "id": "m1c-extreme-value-theorem-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/extreme-value-theorem.html"
+   ],
+   "week": 5,
+   "q": "State the extreme value theorem for a real-valued function on an interval.",
+   "a": "If $a<b$ are real numbers and $f\\colon[a,b]\\to\\mathbb{R}$ is continuous on $[a,b]$, then $f$ attains both a global maximum and a global minimum on $[a,b]$."
+  },
+  {
+   "id": "m1c-extreme-value-theorem-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/extreme-value-theorem.html"
+   ],
+   "week": 5,
+   "q": "Give an example showing why the extreme value theorem requires a closed interval to guarantee a maximum.",
+   "a": "The continuous function $f(x)=x$ on $(0,1)$ approaches its supremum $1$ without attaining it, so it has no maximum."
+  },
+  {
+   "id": "m1c-extreme-value-theorem-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/extreme-value-theorem.html",
+    "Year-1/1a-Math-I-Calculus/continuity.html"
+   ],
+   "week": 5,
+   "q": "Give an example showing how dropping continuity can destroy the guarantee of a maximum on $[0,1]$.",
+   "a": "Let $f(x)=x$ for $0\\leq x<1$ and $f(1)=0$. The jump at $1$ leaves the supremum $1$ unattained."
+  },
+  {
+   "id": "m1c-floor-and-ceiling-functions-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/floor-and-ceiling-functions.html"
+   ],
+   "week": 5,
+   "q": "What are the floor and ceiling of a real number $x$?",
+   "a": "The floor $\\lfloor x\\rfloor$ is the largest integer less than or equal to $x$. The ceiling $\\lceil x\\rceil$ is the smallest integer greater than or equal to $x$."
+  },
+  {
+   "id": "m1c-floor-and-ceiling-functions-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/floor-and-ceiling-functions.html"
+   ],
+   "week": 5,
+   "q": "Why is $\\lfloor-2.5\\rfloor$ different from truncating $-2.5$ towards zero?",
+   "a": "The floor rounds towards $-\\infty$, giving $-3$. Truncation towards zero gives $-2$."
+  },
+  {
+   "id": "m1c-floor-and-ceiling-functions-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/floor-and-ceiling-functions.html"
+   ],
+   "week": 5,
+   "q": "How can the ceiling of a real number $x$ be expressed using the floor function?",
+   "a": "$\\lceil x\\rceil=-\\lfloor-x\\rfloor$."
+  },
+  {
+   "id": "m1c-floor-and-ceiling-functions-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/floor-and-ceiling-functions.html",
+    "Year-1/1a-Math-I-Calculus/continuity.html"
+   ],
+   "week": 5,
+   "q": "Why is the floor function right-continuous but not left-continuous at an integer $n$?",
+   "a": "The right-hand limit is $n=\\lfloor n\\rfloor$, whereas the left-hand limit is $n-1$."
+  },
+  {
+   "id": "m1c-global-extremum-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/global-extremum.html"
+   ],
+   "week": 5,
+   "q": "When does a function $f$ on a domain $X\\subseteq\\mathbb{R}$ attain a global maximum at $x_{\\mathrm{max}}\\in X$?",
+   "a": "When $f(x_{\\mathrm{max}})\\geq f(x)$ for every $x\\in X$."
+  },
+  {
+   "id": "m1c-global-extremum-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/global-extremum.html"
+   ],
+   "week": 5,
+   "q": "How does a global minimum differ from a local minimum?",
+   "a": "A global minimum is the lowest value attained over the whole domain. A local minimum compares values only at nearby inputs."
+  },
+  {
+   "id": "m1c-global-extremum-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/global-extremum.html"
+   ],
+   "week": 5,
+   "q": "Why does the bounded function $f(x)=x$ on $(0,1)$ have no global maximum?",
+   "a": "Its supremum is $1$, but the function never attains that value."
+  },
+  {
+   "id": "m1c-horizontal-asymptote-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/horizontal-asymptote.html",
+    "Year-1/1a-Math-I-Calculus/limit-at-infinity.html"
+   ],
+   "week": 5,
+   "q": "For $L\\in\\mathbb{R}$, when is the line $y=L$ a horizontal asymptote of $y=f(x)$?",
+   "a": "When $\\lim_{x\\to+\\infty}f(x)=L$ or $\\lim_{x\\to-\\infty}f(x)=L$. Either direction suffices."
+  },
+  {
+   "id": "m1c-horizontal-asymptote-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/horizontal-asymptote.html"
+   ],
+   "week": 5,
+   "q": "What horizontal asymptotes does $f(x)=\\frac{x}{\\sqrt{x^2+1}}$ have?",
+   "a": "The line $y=1$ as $x\\to+\\infty$ and the line $y=-1$ as $x\\to-\\infty$."
+  },
+  {
+   "id": "m1c-horizontal-asymptote-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/horizontal-asymptote.html"
+   ],
+   "week": 5,
+   "q": "Why can a curve cross a horizontal asymptote repeatedly?",
+   "a": "Only the vertical distance from the curve to the line must tend to zero. The curve need not stay on one side."
+  },
+  {
+   "id": "m1c-intermediate-value-theorem-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/intermediate-value-theorem.html"
+   ],
+   "week": 5,
+   "q": "State the intermediate value theorem for a continuous function $f\\colon[a,b]\\to\\mathbb{R}$ with $a<b$.",
+   "a": "For every $y$ between $\\min\\{f(a),f(b)\\}$ and $\\max\\{f(a),f(b)\\}$, there exists at least one $c\\in[a,b]$ such that $f(c)=y$."
+  },
+  {
+   "id": "m1c-intermediate-value-theorem-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/intermediate-value-theorem.html"
+   ],
+   "week": 5,
+   "q": "For a continuous function $f\\colon[a,b]\\to\\mathbb{R}$, what condition on $f(a)$ and $f(b)$ guarantees a zero of $f$ in $[a,b]$ by the intermediate value theorem?",
+   "a": "The endpoint values $f(a)$ and $f(b)$ have opposite signs."
+  },
+  {
+   "id": "m1c-intermediate-value-theorem-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/intermediate-value-theorem.html"
+   ],
+   "week": 5,
+   "q": "How does the signum function on $[-1,1]$ illustrate why continuity is needed in the intermediate value theorem?",
+   "a": "It takes the endpoint values $-1$ and $1$ but skips the intermediate value $\\tfrac{1}{2}$."
+  },
+  {
+   "id": "m1c-intermediate-value-theorem-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/intermediate-value-theorem.html"
+   ],
+   "week": 5,
+   "q": "Why does continuity of $f(x)=1/x$ on $[-1,1]\\setminus\\{0\\}$ fail to guarantee a zero despite opposite endpoint signs?",
+   "a": "The domain has a gap at $0$. The intermediate value theorem requires continuity on the entire interval $[-1,1]$."
+  },
+  {
+   "id": "m1c-limit-at-a-point-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/limit-at-a-point.html"
+   ],
+   "week": 5,
+   "q": "Let $x_0$ be a limit point of $X\\subseteq\\mathbb{R}$ and $f\\colon X\\to\\mathbb{R}$. Define $\\lim_{x\\to x_0}f(x)=L$ for $L\\in\\mathbb{R}$ using $\\varepsilon$ and $\\delta$.",
+   "a": "For every $\\varepsilon>0$ there exists $\\delta>0$ such that, for every $x\\in X$,\n\n$$\n0<|x-x_0|<\\delta\\implies |f(x)-L|<\\varepsilon.\n$$"
+  },
+  {
+   "id": "m1c-limit-at-a-point-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/limit-at-a-point.html"
+   ],
+   "week": 5,
+   "q": "Why does changing $f(x_0)$ leave the limit of $f(x)$ as $x\\to x_0$ unchanged?",
+   "a": "The condition $0<|x-x_0|$ excludes $x=x_0$ from the limit test. The function need not even be defined there."
+  },
+  {
+   "id": "m1c-limit-at-a-point-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/limit-at-a-point.html"
+   ],
+   "week": 5,
+   "q": "Why must $x_0$ be a limit point of the domain when defining the limit of a function at $x_0$?",
+   "a": "Otherwise some punctured neighbourhood of $x_0$ contains no points of the domain. The limit condition would then hold vacuously for every proposed limit $L$, so the limit would not be unique."
+  },
+  {
+   "id": "m1c-limit-at-infinity-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/limit-at-infinity.html"
+   ],
+   "week": 5,
+   "q": "Suppose $f$ is real-valued and defined on $(M_0,+\\infty)$ for some $M_0\\in\\mathbb{R}$. Define $\\lim_{x\\to+\\infty}f(x)=L$ for $L\\in\\mathbb{R}$.",
+   "a": "For every $\\varepsilon>0$ there exists $M\\geq M_0$ such that\n\n$$\nx>M\\implies |f(x)-L|<\\varepsilon.\n$$"
+  },
+  {
+   "id": "m1c-limit-at-infinity-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/limit-at-infinity.html"
+   ],
+   "week": 5,
+   "q": "Why does convergence of $f(n)$ along positive integers $n$ fail to guarantee convergence of $f(x)$ as $x\\to+\\infty$?",
+   "a": "Integer inputs can miss oscillations between them. For example, $f(x)=\\sin(\\pi x)$ satisfies $f(n)=0$ for every integer $n$ but has no limit as $x\\to+\\infty$."
+  },
+  {
+   "id": "m1c-limit-laws-for-functions-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/limit-laws-for-functions.html"
+   ],
+   "week": 5,
+   "q": "Suppose $f$ and $g$ are defined on a punctured neighbourhood of $x_0$ and have finite limits $L$ and $M$ there. Which operations pass directly through the limit without further conditions?",
+   "a": "Sums, differences, products, maxima and minima. Apply the same operation to $L$ and $M$."
+  },
+  {
+   "id": "m1c-limit-laws-for-functions-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/limit-laws-for-functions.html"
+   ],
+   "week": 5,
+   "q": "Suppose $f$ and $g$ are defined on a punctured neighbourhood of $x_0$ with finite limits $L$ and $M$ there. State the quotient limit law.",
+   "a": "If $M\\neq0$, then $\\displaystyle\\lim_{x\\to x_0}\\frac{f(x)}{g(x)}=\\frac{L}{M}$."
+  },
+  {
+   "id": "m1c-limit-laws-for-functions-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/limit-laws-for-functions.html"
+   ],
+   "week": 5,
+   "q": "Give an example of two functions whose sum has a limit at $0$ although neither function does.",
+   "a": "The signum function $\\operatorname{sgn}(x)$ and its negative $-\\operatorname{sgn}(x)$ both lack a limit at $0$, but their sum is identically zero."
+  },
+  {
+   "id": "m1c-one-sided-continuity-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/one-sided-continuity.html",
+    "Year-1/1a-Math-I-Calculus/one-sided-limit.html"
+   ],
+   "week": 5,
+   "q": "Let $f$ be defined on $[x_0,x_0+r)$ for some $r>0$. What one-sided limit condition defines right-continuity at $x_0$?",
+   "a": "The right-hand limit must exist and satisfy $\\displaystyle\\lim_{x\\to x_0^+}f(x)=f(x_0)$."
+  },
+  {
+   "id": "m1c-one-sided-continuity-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/one-sided-continuity.html"
+   ],
+   "week": 5,
+   "q": "If $f$ is defined on a neighbourhood of $x_0$, when is it continuous at $x_0$ in terms of one-sided continuity?",
+   "a": "It is continuous at $x_0$ if and only if it is both left-continuous and right-continuous there."
+  },
+  {
+   "id": "m1c-one-sided-continuity-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/one-sided-continuity.html"
+   ],
+   "week": 5,
+   "q": "For a function $f$ defined on $[a,b]$ with $a<b$, when is $f$ continuous at the left endpoint $a$?",
+   "a": "Exactly when $f$ is right-continuous at $a$. Only points to the right of $a$ belong to the domain near $a$."
+  },
+  {
+   "id": "m1c-one-sided-limit-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/one-sided-limit.html"
+   ],
+   "week": 5,
+   "q": "Let $f$ be real-valued and defined on $(x_0,x_0+r)$ for some $r>0$. Define its right-hand limit $L\\in\\mathbb{R}$ at $x_0$ using $\\varepsilon$ and $\\delta$.",
+   "a": "For every $\\varepsilon>0$ there exists $0<\\delta\\leq r$ such that\n\n$$\nx_0<x<x_0+\\delta\\implies |f(x)-L|<\\varepsilon.\n$$"
+  },
+  {
+   "id": "m1c-one-sided-limit-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/one-sided-limit.html",
+    "Year-1/1a-Math-I-Calculus/limit-at-a-point.html"
+   ],
+   "week": 5,
+   "q": "If $f$ is defined on both sides of $x_0$, when does its finite two-sided limit at $x_0$ exist?",
+   "a": "It exists if and only if both one-sided limits exist as real numbers and are equal. Their common value is the two-sided limit."
+  },
+  {
+   "id": "m1c-one-sided-limit-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/one-sided-limit.html"
+   ],
+   "week": 5,
+   "q": "Why does the signum function have no two-sided limit at $0$?",
+   "a": "Its left-hand limit is $-1$ and its right-hand limit is $1$. The two limits differ."
+  },
+  {
+   "id": "m1c-punctured-neighbourhood-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/punctured-neighbourhood.html"
+   ],
+   "week": 5,
+   "q": "What is the punctured neighbourhood of $x_0\\in\\mathbb{R}$ with radius $r>0$?",
+   "a": "$\\{x\\in\\mathbb{R}\\colon 0<|x-x_0|<r\\}$. It is the open interval $(x_0-r,x_0+r)$ with its centre removed."
+  },
+  {
+   "id": "m1c-punctured-neighbourhood-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/punctured-neighbourhood.html"
+   ],
+   "week": 5,
+   "q": "When is $x_0\\in\\mathbb{R}$ a limit point of $X\\subseteq\\mathbb{R}$?",
+   "a": "Every punctured neighbourhood of $x_0$ must contain a point of $X$. The point $x_0$ itself need not belong to $X$."
+  },
+  {
+   "id": "m1c-punctured-neighbourhood-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/punctured-neighbourhood.html"
+   ],
+   "week": 5,
+   "q": "Why is every integer $n$ an isolated point of $\\mathbb{Z}$?",
+   "a": "The punctured neighbourhood of $n$ with radius $\\tfrac{1}{2}$ contains no integer. Hence $n$ belongs to $\\mathbb{Z}$ but is not a limit point of it."
+  },
+  {
+   "id": "m1c-signum-function-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/signum-function.html"
+   ],
+   "week": 5,
+   "q": "How is the signum function $\\operatorname{sgn}(x)$ defined for real $x$?",
+   "a": "$$\n\\operatorname{sgn}(x)=\\begin{cases}1,&x>0,\\\\0,&x=0,\\\\-1,&x<0.\\end{cases}\n$$"
+  },
+  {
+   "id": "m1c-signum-function-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/signum-function.html"
+   ],
+   "week": 5,
+   "q": "How can you express a real number $x$ as the product of its sign and magnitude?",
+   "a": "$x=\\operatorname{sgn}(x)\\,|x|$. This also holds at $x=0$."
+  },
+  {
+   "id": "m1c-signum-function-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/signum-function.html",
+    "Year-1/1a-Math-I-Calculus/singularity.html"
+   ],
+   "week": 5,
+   "q": "Why can no choice of $\\operatorname{sgn}(0)$ make the signum function continuous at $0$?",
+   "a": "The left-hand limit is $-1$ and the right-hand limit is $1$. These unequal finite limits give a jump, regardless of the value at $0$."
+  },
+  {
+   "id": "m1c-singularity-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/singularity.html",
+    "Year-1/1a-Math-I-Calculus/punctured-neighbourhood.html"
+   ],
+   "week": 5,
+   "q": "When is a point $x_0$ a singularity of a function $f$?",
+   "a": "The function $f$ is undefined or fails to be continuous at $x_0$, while being defined and continuous throughout some punctured neighbourhood of $x_0$."
+  },
+  {
+   "id": "m1c-singularity-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/singularity.html"
+   ],
+   "week": 5,
+   "q": "When is a singularity of $f$ at $x_0$ removable?",
+   "a": "The finite limit $L=\\lim_{x\\to x_0}f(x)$ exists, but $f(x_0)$ is missing or differs from $L$. Setting $f(x_0)=L$ restores continuity."
+  },
+  {
+   "id": "m1c-singularity-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/singularity.html"
+   ],
+   "week": 5,
+   "q": "How do the one-sided limits of $f$ at $x_0$ characterize a jump singularity?",
+   "a": "Both one-sided limits exist and are finite, but they are unequal:\n\n$$\n\\lim_{x\\to x_0^-}f(x)\\neq\\lim_{x\\to x_0^+}f(x).\n$$"
+  },
+  {
+   "id": "m1c-squeeze-theorem-for-functions-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/squeeze-theorem-for-functions.html"
+   ],
+   "week": 5,
+   "q": "State the squeeze theorem for functions $g$, $f$ and $h$ as $x\\to x_0$.",
+   "a": "Suppose $g(x)\\leq f(x)\\leq h(x)$ for all $x$ sufficiently close to $x_0$, except possibly at $x_0$. If $g(x)$ and $h(x)$ both tend to the same finite value $L$, then $f(x)\\to L$."
+  },
+  {
+   "id": "m1c-squeeze-theorem-for-functions-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/squeeze-theorem-for-functions.html"
+   ],
+   "week": 5,
+   "q": "Why does $-1\\leq\\sin(1/x)\\leq1$ for $x\\neq0$ fail to establish a limit as $x\\to0$?",
+   "a": "The bounding functions have different limits, $-1$ and $1$. Boundedness alone does not force convergence."
+  },
+  {
+   "id": "m1c-squeeze-theorem-for-functions-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/squeeze-theorem-for-functions.html"
+   ],
+   "week": 5,
+   "q": "If $u$ is bounded and $v(x)\\to0$ as $x\\to x_0$, why must $u(x)v(x)\\to0$?",
+   "a": "For some constant $K$ with $|u(x)|\\leq K$, we have $0\\leq|u(x)v(x)|\\leq K|v(x)|$. The upper bound tends to $0$, so the squeeze theorem applies."
+  },
+  {
+   "id": "m1c-vertical-asymptote-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/vertical-asymptote.html",
+    "Year-1/1a-Math-I-Calculus/singularity.html"
+   ],
+   "week": 5,
+   "q": "When is the line $x=x_0$, with $x_0\\in\\mathbb{R}$, a vertical asymptote of $y=f(x)$?",
+   "a": "At least one one-sided limit of $f$ at $x_0$ must be $+\\infty$ or $-\\infty$. The two sides need not diverge with the same sign."
+  },
+  {
+   "id": "m1c-vertical-asymptote-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/vertical-asymptote.html"
+   ],
+   "week": 5,
+   "q": "Why does $f(x)=\\frac{1}{x}\\sin\\frac{1}{x}$ have no vertical asymptote at $x=0$ despite being unbounded there?",
+   "a": "It oscillates between large positive and large negative values. Neither one-sided limit is $+\\infty$ or $-\\infty$."
+  },
+  {
+   "id": "m1c-vertical-asymptote-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/vertical-asymptote.html"
+   ],
+   "week": 5,
+   "q": "How do you locate the vertical asymptotes of a rational function $p/q$ when the polynomials $p$ and $q$ have no common factor?",
+   "a": "They are precisely the lines $x=x_0$ where $q(x_0)=0$."
+  },
+  {
+   "id": "m1c-chain-rule-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/chain-rule.html"
+   ],
+   "week": 6,
+   "q": "For $X,Y\\subseteq\\mathbb{R}$, $f\\colon X\\to Y$, $g\\colon Y\\to\\mathbb{R}$ and $x\\in X$, state the chain rule with its differentiability conditions.",
+   "a": "If $f$ is differentiable at $x$ and $g$ is differentiable at $f(x)$, then $g\\circ f$ is differentiable at $x$, with $(g\\circ f)'(x)=g'(f(x))f'(x)$."
+  },
+  {
+   "id": "m1c-chain-rule-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/chain-rule.html"
+   ],
+   "week": 6,
+   "q": "What is the derivative of $f(x)=\\mathrm{e}^{-x^2}$ with respect to $x$?",
+   "a": "$f'(x)=-2x\\,\\mathrm{e}^{-x^2}$. The factor $-2x$ comes from differentiating the inner function $-x^2$."
+  },
+  {
+   "id": "m1c-chain-rule-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/chain-rule.html",
+    "Year-1/1a-Math-I-Calculus/derivative-and-differentiability.html"
+   ],
+   "week": 6,
+   "q": "Give an example where a composition is differentiable at $0$ although the outer function is not differentiable at the inner function's value there.",
+   "a": "Take $f(x)=x^2$ and $g(u)=|u|$. Although $g$ is not differentiable at $f(0)=0$, the composition $g(f(x))=|x^2|=x^2$ is differentiable at $0$."
+  },
+  {
+   "id": "m1c-critical-point-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/critical-point.html"
+   ],
+   "week": 6,
+   "q": "What is a critical point of a function $f\\colon X\\to\\mathbb{R}$?",
+   "a": "A point $x_0\\in X$ where $f'(x_0)=0$ or $f'(x_0)$ is undefined."
+  },
+  {
+   "id": "m1c-critical-point-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/critical-point.html",
+    "Year-1/1a-Math-I-Calculus/derivative-and-differentiability.html"
+   ],
+   "week": 6,
+   "q": "Why is $0$ a critical point of $f(x)=|x|$ but not a stationary point?",
+   "a": "The function is defined at $0$, but $f'(0)$ does not exist. A stationary point requires the derivative to exist and equal zero."
+  },
+  {
+   "id": "m1c-critical-point-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/critical-point.html"
+   ],
+   "week": 6,
+   "q": "Which points must be checked when finding the global extrema of a continuous function $f$ on $[a,b]$?",
+   "a": "Check all interior critical points and both endpoints $a$ and $b$. Critical points are candidates and need not be extrema."
+  },
+  {
+   "id": "m1c-derivative-and-differentiability-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/derivative-and-differentiability.html"
+   ],
+   "week": 6,
+   "q": "For $f\\colon X\\to\\mathbb{R}$ with $X\\subseteq\\mathbb{R}$, what does differentiability at an interior point $x_0$ mean in terms of an increment $h$?",
+   "a": "The two-sided limit\n\n$$\nf'(x_0)=\\lim_{h\\to0}\\frac{f(x_0+h)-f(x_0)}{h}\n$$\n\nmust exist as a finite real number."
+  },
+  {
+   "id": "m1c-derivative-and-differentiability-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/derivative-and-differentiability.html"
+   ],
+   "week": 6,
+   "q": "What is the geometric meaning of the derivative $f'(x_0)$ of a function $f$?",
+   "a": "It is the slope of the tangent line to the graph at $(x_0,f(x_0))$, obtained as the limit of secant slopes."
+  },
+  {
+   "id": "m1c-derivative-and-differentiability-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/derivative-and-differentiability.html"
+   ],
+   "week": 6,
+   "q": "Why does differentiability of $f$ at $x_0$ imply continuity there?",
+   "a": "For $x\\neq x_0$,\n\n$$\nf(x)-f(x_0)=\\frac{f(x)-f(x_0)}{x-x_0}(x-x_0).\n$$\n\nThe quotient tends to the finite derivative $f'(x_0)$ and the other factor tends to $0$, so $f(x)\\to f(x_0)$."
+  },
+  {
+   "id": "m1c-derivative-and-differentiability-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/derivative-and-differentiability.html"
+   ],
+   "week": 6,
+   "q": "Why is the continuous function $f(x)=\\sqrt[3]{x}$ not differentiable at $0$?",
+   "a": "Its difference quotient $1/\\sqrt[3]{x^2}$ tends to $+\\infty$ as $x\\to0$. Differentiability requires a finite limit."
+  },
+  {
+   "id": "m1c-differential-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/differential.html"
+   ],
+   "week": 6,
+   "q": "For a function $f$ differentiable at $x$, what is its differential for an input increment $\\mathrm{d}x$?",
+   "a": "$\\mathrm{d}f(x)=f'(x)\\,\\mathrm{d}x$."
+  },
+  {
+   "id": "m1c-differential-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/differential.html"
+   ],
+   "week": 6,
+   "q": "How does the differential $\\mathrm{d}f$ of a differentiable function $f$ at $x$ differ from its actual change $\\Delta f$ over an increment $\\mathrm{d}x$?",
+   "a": "$\\mathrm{d}f$ is the change predicted by the tangent line, whereas $\\Delta f=f(x+\\mathrm{d}x)-f(x)$ is the actual change. They agree for every increment only when $f$ is linear."
+  },
+  {
+   "id": "m1c-differential-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/differential.html"
+   ],
+   "week": 6,
+   "q": "If $f$ is differentiable at $x_0$, what is the linear approximation to $f(x)$ for $x$ close to $x_0$?",
+   "a": "$f(x)\\approx f(x_0)+f'(x_0)(x-x_0)$."
+  },
+  {
+   "id": "m1c-differentiation-rules-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/differentiation-rules.html"
+   ],
+   "week": 6,
+   "q": "State the power rule for $f(x)=x^p$ with an arbitrary real exponent $p$, including the restriction on $x$.",
+   "a": "For $x>0$, $f'(x)=p\\,x^{p-1}$."
+  },
+  {
+   "id": "m1c-differentiation-rules-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/differentiation-rules.html"
+   ],
+   "week": 6,
+   "q": "If $f$ and $g$ are differentiable at $x$ and $a,b$ are real constants, what is the derivative of $af+bg$ at $x$?",
+   "a": "$(af+bg)'(x)=af'(x)+bg'(x)$."
+  },
+  {
+   "id": "m1c-differentiation-rules-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/differentiation-rules.html"
+   ],
+   "week": 6,
+   "q": "State the product rule for functions $f$ and $g$ differentiable at $x$.",
+   "a": "The product $fg$ is differentiable at $x$, with $(fg)'(x)=f'(x)g(x)+f(x)g'(x)$."
+  },
+  {
+   "id": "m1c-differentiation-rules-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/differentiation-rules.html"
+   ],
+   "week": 6,
+   "q": "State the quotient rule for functions $f$ and $g$ differentiable at $x$, including the condition on the denominator.",
+   "a": "If $g(x)\\neq0$, then $f/g$ is differentiable at $x$, with\n\n$$\n\\left(\\frac{f}{g}\\right)'(x)=\\frac{f'(x)g(x)-f(x)g'(x)}{g(x)^2}.\n$$"
+  },
+  {
+   "id": "m1c-first-order-condition-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/first-order-condition.html",
+    "Year-1/1a-Math-I-Calculus/stationary-point.html"
+   ],
+   "week": 6,
+   "q": "State the first-order necessary condition for a local extremum of a function $f$ at an interior point $x_0$ of its domain.",
+   "a": "If $f$ is differentiable at $x_0$ and has a local maximum or minimum there, then $f'(x_0)=0$."
+  },
+  {
+   "id": "m1c-first-order-condition-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/first-order-condition.html",
+    "Year-1/1a-Math-I-Calculus/one-sided-derivative.html"
+   ],
+   "week": 6,
+   "q": "Why must the derivative of a differentiable function $f$ vanish at an interior local maximum $x_0$?",
+   "a": "The difference quotient is nonnegative to the left of $x_0$ and nonpositive to the right. Both one-sided limits equal $f'(x_0)$, so their common value must be zero."
+  },
+  {
+   "id": "m1c-first-order-condition-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/first-order-condition.html",
+    "Year-1/1a-Math-I-Calculus/stationary-point.html"
+   ],
+   "week": 6,
+   "q": "Give a counterexample showing that $f'(x_0)=0$ is insufficient for a local extremum of $f$ at $x_0$.",
+   "a": "For $f(x)=x^3$, we have $f'(0)=0$, but $f$ takes both negative and positive values arbitrarily close to $0$."
+  },
+  {
+   "id": "m1c-local-extremum-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/local-extremum.html"
+   ],
+   "week": 6,
+   "q": "For a function $f$ with domain $X\\subseteq\\mathbb{R}$, when is $x_{\\mathrm{max}}\\in X$ a local maximum point?",
+   "a": "There exists some $\\varepsilon>0$ such that $f(x_{\\mathrm{max}})\\geq f(x)$ for every $x\\in X$ with $|x-x_{\\mathrm{max}}|<\\varepsilon$."
+  },
+  {
+   "id": "m1c-local-extremum-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/local-extremum.html"
+   ],
+   "week": 6,
+   "q": "Why is every point of the domain of a constant function both a local maximum and a local minimum point?",
+   "a": "The defining inequalities allow equality. Every nearby function value equals the value at the point, so both inequalities hold."
+  },
+  {
+   "id": "m1c-local-extremum-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/local-extremum.html"
+   ],
+   "week": 6,
+   "q": "Why can an endpoint of a function's domain be a local extremum?",
+   "a": "The definition compares the function value only with nearby values at points belonging to the domain. At an endpoint, these points may lie on just one side."
+  },
+  {
+   "id": "m1c-one-sided-derivative-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/one-sided-derivative.html"
+   ],
+   "week": 6,
+   "q": "Suppose $f$ is defined on $[x_0,x_0+r)$ for some $r>0$. How is its right derivative at $x_0$ defined?",
+   "a": "The right derivative is the finite limit\n\n$$\nf'_+(x_0)=\\lim_{x\\to x_0^+}\\frac{f(x)-f(x_0)}{x-x_0}.\n$$"
+  },
+  {
+   "id": "m1c-one-sided-derivative-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/one-sided-derivative.html"
+   ],
+   "week": 6,
+   "q": "What condition on the one-sided derivatives is necessary and sufficient for $f$ to be differentiable at an interior point $x_0$?",
+   "a": "Both one-sided derivatives must exist and satisfy $f'_-(x_0)=f'_+(x_0)$."
+  },
+  {
+   "id": "m1c-one-sided-derivative-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/one-sided-derivative.html"
+   ],
+   "week": 6,
+   "q": "Why can taking $\\lim_{x\\to x_0^+}f'(x)$ fail to give the right derivative of $f$ at $x_0$?",
+   "a": "The right derivative is a limit of difference quotients based at $x_0$. That limit can exist even when the derivative function $f'(x)$ has no right-hand limit."
+  },
+  {
+   "id": "m1c-stationary-point-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/stationary-point.html"
+   ],
+   "week": 6,
+   "q": "What makes a point $x_0$ in the domain of a differentiable function $f$ a stationary point?",
+   "a": "$f'(x_0)=0$. The tangent to the graph at $(x_0,f(x_0))$ is horizontal."
+  },
+  {
+   "id": "m1c-stationary-point-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/stationary-point.html"
+   ],
+   "week": 6,
+   "q": "Give an example of a function with a stationary point but no zeros.",
+   "a": "For $f(x)=x^2+1$, we have $f'(0)=0$, while $f(x)>0$ for every $x\\in\\mathbb{R}$."
+  },
+  {
+   "id": "m1c-inverse-function-theorem-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/inverse-function-theorem.html"
+   ],
+   "week": 7,
+   "q": "Let $f\\colon X\\to Y$ be invertible between open real intervals, with $y=f(x)$. State the inverse function theorem for differentiability at $y$.",
+   "a": "If $f$ is differentiable at $x$, $f'(x)\\neq0$ and $f^{-1}$ is continuous at $y$, then $f^{-1}$ is differentiable at $y$, with\n\n$$\n(f^{-1})'(y)=\\frac{1}{f'(x)}=\\frac{1}{f'(f^{-1}(y))}.\n$$"
+  },
+  {
+   "id": "m1c-inverse-function-theorem-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/inverse-function-theorem.html"
+   ],
+   "week": 7,
+   "q": "Why does the inverse of $f(x)=x^3$ fail to be differentiable at $0$?",
+   "a": "Since $f'(0)=0$, the graph of $f$ has a horizontal tangent at $0$. Reflection in the line $y=x$ gives the cube root a vertical tangent there."
+  },
+  {
+   "id": "m1c-inverse-function-theorem-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/inverse-function-theorem.html"
+   ],
+   "week": 7,
+   "q": "For an invertible function $f$ with $y=f(x)$, what role does continuity of $f^{-1}$ at $y$ play in the inverse function theorem?",
+   "a": "It ensures that $f^{-1}(y+k)\\to x$ as the increment $k\\to0$. This allows the inverse's difference quotients to be related to reciprocal difference quotients of $f$ near $x$."
+  },
+  {
+   "id": "m1c-inverse-trigonometric-functions-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/inverse-trigonometric-functions.html"
+   ],
+   "week": 7,
+   "q": "For $x\\in[-1,1]$, how is $\\arcsin x$ defined?",
+   "a": "It is the unique angle $y\\in[-\\pi/2,\\pi/2]$ such that $\\sin y=x$."
+  },
+  {
+   "id": "m1c-inverse-trigonometric-functions-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/inverse-trigonometric-functions.html"
+   ],
+   "week": 7,
+   "q": "For $x\\in[-1,1]$, how is $\\arccos x$ defined?",
+   "a": "It is the unique angle $y\\in[0,\\pi]$ such that $\\cos y=x$."
+  },
+  {
+   "id": "m1c-inverse-trigonometric-functions-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/inverse-trigonometric-functions.html"
+   ],
+   "week": 7,
+   "q": "For $x\\in\\mathbb{R}$, how is $\\arctan x$ defined?",
+   "a": "It is the unique angle $y\\in(-\\pi/2,\\pi/2)$ such that $\\tan y=x$."
+  },
+  {
+   "id": "m1c-inverse-trigonometric-functions-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/inverse-trigonometric-functions.html",
+    "Year-1/1a-Math-I-Calculus/inverse-function-theorem.html"
+   ],
+   "week": 7,
+   "q": "For $-1<x<1$, how does the inverse function theorem give the derivative of $\\arcsin x$?",
+   "a": "Writing $y=\\arcsin x$, we have $\\cos y>0$, so\n\n$$\n(\\arcsin)'(x)=\\frac{1}{\\cos y}=\\frac{1}{\\sqrt{1-x^2}}.\n$$"
+  },
+  {
+   "id": "m1c-mean-value-theorem-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/mean-value-theorem.html"
+   ],
+   "week": 7,
+   "q": "State the mean value theorem for a function $f\\colon [a,b]\\to\\mathbb{R}$ with $a<b$.",
+   "a": "If $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$, then there exists $c\\in(a,b)$ such that\n\n$$\nf'(c)=\\frac{f(b)-f(a)}{b-a}.\n$$"
+  },
+  {
+   "id": "m1c-mean-value-theorem-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/mean-value-theorem.html"
+   ],
+   "week": 7,
+   "q": "Let $f\\colon[0,1]\\to\\mathbb{R}$ with $f(x)=x$ for $0\\leq x<1$ and $f(1)=0$. Why does the conclusion of the mean value theorem fail for $f$?",
+   "a": "The function is not continuous at $1$, so the theorem does not apply. The secant slope is $0$, but $f'(x)=1$ throughout $(0,1)$."
+  },
+  {
+   "id": "m1c-mean-value-theorem-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/mean-value-theorem.html"
+   ],
+   "week": 7,
+   "q": "Suppose $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$ with $|f'|\\leq M$. What bound follows for $|f(b)-f(a)|$?",
+   "a": "$|f(b)-f(a)|\\leq M|b-a|$."
+  },
+  {
+   "id": "m1c-mean-value-theorem-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/mean-value-theorem.html"
+   ],
+   "week": 7,
+   "q": "If $f,g$ are continuous on $[a,b]$ and differentiable on $(a,b)$ with $f'=g'$ there, how are $f$ and $g$ related?",
+   "a": "$f=g+C$ on $[a,b]$ for some constant $C$."
+  },
+  {
+   "id": "m1c-rolles-theorem-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/rolles-theorem.html"
+   ],
+   "week": 7,
+   "q": "State Rolle’s theorem for a function $f\\colon [a,b]\\to\\mathbb{R}$ with $a<b$.",
+   "a": "If $f$ is continuous on $[a,b]$, differentiable on $(a,b)$ and satisfies $f(a)=f(b)$, then there exists $c\\in(a,b)$ such that $f'(c)=0$."
+  },
+  {
+   "id": "m1c-rolles-theorem-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/rolles-theorem.html"
+   ],
+   "week": 7,
+   "q": "Why does $f(x)=|x|$ on $[-1,1]$ fail to satisfy the conclusion of Rolle’s theorem despite equal endpoint values?",
+   "a": "The function is not differentiable at $0$, and its derivative is either $-1$ or $1$ everywhere else. There is no horizontal tangent."
+  },
+  {
+   "id": "m1c-rolles-theorem-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/rolles-theorem.html"
+   ],
+   "week": 7,
+   "q": "Why can a differentiable function $f$ have at most one zero on an interval where $f'$ never vanishes?",
+   "a": "Two distinct zeros of $f$ would force a zero of $f'$ strictly between them by Rolle’s theorem."
+  },
+  {
+   "id": "m1c-asymptotic-equivalence-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/asymptotic-equivalence.html"
+   ],
+   "week": 8,
+   "q": "For functions $f$ and $g$ defined near $a$, what does $f(x)\\sim g(x)$ as $x\\to a$ mean?",
+   "a": "We require $g(x)\\neq0$ sufficiently near $a$ and\n\n$$\n\\lim_{x\\to a}\\frac{f(x)}{g(x)}=1.\n$$"
+  },
+  {
+   "id": "m1c-asymptotic-equivalence-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/asymptotic-equivalence.html"
+   ],
+   "week": 8,
+   "q": "Give an example of two asymptotically equivalent functions whose difference tends to infinity.",
+   "a": "As $x\\to+\\infty$, $x^2+x\\sim x^2$, although their difference is $x\\to+\\infty$."
+  },
+  {
+   "id": "m1c-asymptotic-equivalence-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/asymptotic-equivalence.html"
+   ],
+   "week": 8,
+   "q": "If $f(a)=0$ and $f'(a)\\neq0$, what linear expression is asymptotically equivalent to $f(x)$ as $x\\to a$?",
+   "a": "$f(x)\\sim f'(a)(x-a)$ as $x\\to a$."
+  },
+  {
+   "id": "m1c-asymptotic-equivalence-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/asymptotic-equivalence.html"
+   ],
+   "week": 8,
+   "q": "Why is replacing $\\sin x$ by its asymptotic equivalent $x$ unsafe in $\\sin x-x$ as $x\\to0$?",
+   "a": "The leading terms cancel. The substitution gives $0$, whereas $\\sin x-x\\sim-\\frac{x^3}{6}$."
+  },
+  {
+   "id": "m1c-indeterminate-form-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/indeterminate-form.html"
+   ],
+   "week": 8,
+   "q": "What makes a symbolic form in a limit indeterminate?",
+   "a": "The limits of the individual terms do not uniquely determine the value or divergence of the whole expression."
+  },
+  {
+   "id": "m1c-indeterminate-form-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/indeterminate-form.html"
+   ],
+   "week": 8,
+   "q": "What are the seven typical indeterminate forms?",
+   "a": "$$\n\\frac{0}{0},\\quad\\frac{\\infty}{\\infty},\\quad 0\\times\\infty,\\quad\\infty-\\infty,\\quad 0^0,\\quad 1^\\infty,\\quad\\infty^0.\n$$"
+  },
+  {
+   "id": "m1c-indeterminate-form-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/indeterminate-form.html"
+   ],
+   "week": 8,
+   "q": "How can you rewrite a power $f(x)^{g(x)}$ with positive base to analyse an indeterminate power form?",
+   "a": "Write $f(x)^{g(x)}=\\mathrm{e}^{g(x)\\ln f(x)}$. The exponent then has the indeterminate product form $0\\times\\infty$."
+  },
+  {
+   "id": "m1c-lhopitals-rule-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/lhopitals-rule.html",
+    "Year-1/1a-Math-I-Calculus/indeterminate-form.html"
+   ],
+   "week": 8,
+   "q": "State L’Hôpital’s rule for $f(x)/g(x)$ as $x$ approaches a finite or infinite point $a$ through an interval.",
+   "a": "Suppose $f,g$ are differentiable sufficiently near $a$, with $g'(x)\\neq0$, and either both functions tend to $0$ or both absolute values tend to $\\infty$. If $\\lim_{x\\to a}\\frac{f'(x)}{g'(x)}=L$ for finite or infinite $L$, then $\\lim_{x\\to a}\\frac{f(x)}{g(x)}=L$."
+  },
+  {
+   "id": "m1c-lhopitals-rule-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/lhopitals-rule.html"
+   ],
+   "week": 8,
+   "q": "What does L’Hôpital’s rule tell you about the limit of $f(x)/g(x)$ if $f'(x)/g'(x)$ has no limit?",
+   "a": "The rule gives no conclusion. The original quotient may still have a limit."
+  },
+  {
+   "id": "m1c-lhopitals-rule-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/lhopitals-rule.html"
+   ],
+   "week": 8,
+   "q": "Why would using L’Hôpital’s rule to establish $\\lim_{x\\to0}\\frac{\\sin x}{x}=1$ be circular?",
+   "a": "Establishing the derivative of $\\sin x$ already requires this limit."
+  },
+  {
+   "id": "m1c-convexity-and-concavity-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/convexity-and-concavity.html"
+   ],
+   "week": 9,
+   "q": "What inequality defines convexity of a function $f\\colon E\\to\\mathbb{R}$ on an interval $E$?",
+   "a": "For all $x_1,x_2\\in E$ and every $0<\\alpha<1$,\n\n$$\nf((1-\\alpha)x_1+\\alpha x_2)\\leq(1-\\alpha)f(x_1)+\\alpha f(x_2).\n$$"
+  },
+  {
+   "id": "m1c-convexity-and-concavity-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/convexity-and-concavity.html"
+   ],
+   "week": 9,
+   "q": "How does the graph of a strictly concave function compare with a chord joining two distinct points of its graph?",
+   "a": "Strictly between the two points, the graph lies strictly above the chord."
+  },
+  {
+   "id": "m1c-convexity-and-concavity-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/convexity-and-concavity.html",
+    "Year-1/1a-Math-I-Calculus/higher-order-derivative.html"
+   ],
+   "week": 9,
+   "q": "What is the complete second-derivative criterion for convexity and concavity of a twice differentiable function $f$ on $(a,b)$?",
+   "a": "The function is convex if and only if $f''\\geq0$ throughout $(a,b)$, and concave if and only if $f''\\leq0$ throughout $(a,b)$."
+  },
+  {
+   "id": "m1c-convexity-and-concavity-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/convexity-and-concavity.html"
+   ],
+   "week": 9,
+   "q": "Give a counterexample to the claim that a strictly convex function must have a strictly positive second derivative everywhere.",
+   "a": "$f(x)=x^4$ is strictly convex on $\\mathbb{R}$, although $f''(0)=0$."
+  },
+  {
+   "id": "m1c-differentiability-class-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/differentiability-class.html",
+    "Year-1/1a-Math-I-Calculus/higher-order-derivative.html"
+   ],
+   "week": 9,
+   "q": "For an open interval $X$ and an integer $k\\geq0$, what does $f\\in C^k(X)$ mean?",
+   "a": "Every derivative $f^{(i)}$ for $i=0,\\ldots,k$ exists and is continuous on $X$, where $f^{(0)}=f$."
+  },
+  {
+   "id": "m1c-differentiability-class-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/differentiability-class.html"
+   ],
+   "week": 9,
+   "q": "What endpoint condition is required for a function to belong to $C^k([a,b])$, where $k\\geq0$ is an integer?",
+   "a": "$f$ must be continuous on $[a,b]$, and each derivative $f^{(i)}$ with $1\\le i\\le k$, computed on $(a,b)$, must extend continuously to both endpoints."
+  },
+  {
+   "id": "m1c-differentiability-class-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/differentiability-class.html"
+   ],
+   "week": 9,
+   "q": "Why is $f(x)=x^2\\sin(1/x)$ for $x\\neq0$, with $f(0)=0$, differentiable everywhere but outside $C^1(\\mathbb{R})$?",
+   "a": "Although $f'(0)=0$, the derivative $f'(x)=2x\\sin(1/x)-\\cos(1/x)$ for $x\\neq0$ has no limit as $x\\to0$. Thus $f'$ is discontinuous at $0$."
+  },
+  {
+   "id": "m1c-higher-order-derivative-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/higher-order-derivative.html"
+   ],
+   "week": 9,
+   "q": "How is the $k$th derivative $f^{(k)}$ of a function $f$ defined recursively for integers $k\\geq1$?",
+   "a": "Set $f^{(0)}=f$ and $f^{(k)}=\\left(f^{(k-1)}\\right)'$ whenever the derivative exists."
+  },
+  {
+   "id": "m1c-higher-order-derivative-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/higher-order-derivative.html"
+   ],
+   "week": 9,
+   "q": "What is the difference between $f^{(2)}$ and $f^2$ for a function $f$?",
+   "a": "$f^{(2)}=f''$ is the second derivative, while $f^2=f\\cdot f$ is the square of the function."
+  },
+  {
+   "id": "m1c-higher-order-derivative-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/higher-order-derivative.html",
+    "Year-1/1a-Math-I-Calculus/differentiability-class.html"
+   ],
+   "week": 9,
+   "q": "What does it mean for a function to be smooth on an open interval $I$?",
+   "a": "It has derivatives of every order at every point of $I$, so it belongs to $C^\\infty(I)$."
+  },
+  {
+   "id": "m1c-inflection-point-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/inflection-point.html"
+   ],
+   "week": 9,
+   "q": "Let $f$ be defined on an interval with interior point $x_0$. When is $(x_0,f(x_0))$ an inflection point?",
+   "a": "When the graph changes from convex to concave or from concave to convex at $x_0$."
+  },
+  {
+   "id": "m1c-inflection-point-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/inflection-point.html"
+   ],
+   "week": 9,
+   "q": "If $f$ is twice differentiable at an inflection point $(x_0,f(x_0))$, what must hold for its second derivative?",
+   "a": "$f''(x_0)=0$."
+  },
+  {
+   "id": "m1c-inflection-point-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/inflection-point.html"
+   ],
+   "week": 9,
+   "q": "Why does $f''(x_0)=0$ alone fail to establish an inflection point?",
+   "a": "For $f(x)=x^4$, we have $f''(0)=0$, but the graph is convex on both sides of $0$."
+  },
+  {
+   "id": "m1c-second-order-condition-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/second-order-condition.html"
+   ],
+   "week": 9,
+   "q": "How does the second-order condition classify an interior stationary point $x_0$ of a function $f$ that is twice differentiable there?",
+   "a": "If $f''(x_0)<0$, then $x_0$ is a local maximum point. If $f''(x_0)>0$, then $x_0$ is a local minimum point."
+  },
+  {
+   "id": "m1c-second-order-condition-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/second-order-condition.html"
+   ],
+   "week": 9,
+   "q": "Why is the second-order condition inconclusive when $f'(x_0)=f''(x_0)=0$?",
+   "a": "At $0$, both $x^3$ and $x^4$ have vanishing first and second derivatives. Yet $x^3$ has no extremum there, while $x^4$ has a minimum."
+  },
+  {
+   "id": "m1c-second-order-condition-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/second-order-condition.html"
+   ],
+   "week": 9,
+   "q": "Why does $f''(x_0)>0$ imply a local minimum at an interior stationary point $x_0$?",
+   "a": "Since $f'(x_0)=0$, the quotient $\\frac{f'(x)}{x-x_0}$ tends to $f''(x_0)>0$. Thus $f'$ is negative just to the left and positive just to the right of $x_0$."
+  },
+  {
+   "id": "m1c-alternating-series-test-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/alternating-series-test.html",
+    "Year-1/1a-Math-I-Calculus/alternating-series.html"
+   ],
+   "week": 10,
+   "q": "Under what conditions on the positive term sizes $a_n$ does the alternating series test guarantee convergence of $\\sum_{n=0}^{\\infty}(-1)^n a_n$?",
+   "a": "The sequence $(a_n)$ must be nonincreasing from some index onwards and satisfy $a_n\\to0$."
+  },
+  {
+   "id": "m1c-alternating-series-test-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/alternating-series-test.html"
+   ],
+   "week": 10,
+   "q": "For an alternating series with term sizes $a_n$ nonincreasing to $0$, how large can the error be after summing through index $n$?",
+   "a": "$|S-s_n|\\leq a_{n+1}$, where $S$ is the series sum and $s_n$ is the partial sum through index $n$."
+  },
+  {
+   "id": "m1c-alternating-series-test-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/alternating-series-test.html"
+   ],
+   "week": 10,
+   "q": "Why can an alternating series diverge even when its term sizes tend to $0$?",
+   "a": "Without eventual monotonicity the cancellation can be unbalanced. For example, the term sizes $1,1,\\frac{1}{2},\\frac{1}{4},\\frac{1}{3},\\frac{1}{9},\\ldots$ give consecutive pairs with sum $\\frac{1}{k}-\\frac{1}{k^2}$ for $k=1,2,\\ldots$, and the series diverges."
+  },
+  {
+   "id": "m1c-alternating-series-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/alternating-series.html"
+   ],
+   "week": 10,
+   "q": "What is an alternating series?",
+   "a": "A series whose terms change sign at every step. It can start with either a positive or a negative term."
+  },
+  {
+   "id": "m1c-alternating-series-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/alternating-series.html"
+   ],
+   "week": 10,
+   "q": "Give an example showing that alternating signs alone do not guarantee convergence.",
+   "a": "The series $\\sum_{n=0}^{\\infty}(-1)^n$ alternates in sign but diverges."
+  },
+  {
+   "id": "m1c-alternating-series-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/alternating-series.html",
+    "Year-1/1a-Math-I-Calculus/harmonic-series.html"
+   ],
+   "week": 10,
+   "q": "Give an example of an alternating series that converges although the series of its absolute values diverges.",
+   "a": "The alternating harmonic series $1-\\frac{1}{2}+\\frac{1}{3}-\\cdots$ converges to $\\ln 2$, while the harmonic series $\\sum_{n=1}^{\\infty}\\frac{1}{n}$ diverges."
+  },
+  {
+   "id": "m1c-arithmetic-series-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/arithmetic-series.html"
+   ],
+   "week": 10,
+   "q": "What is the $n$-th term of an arithmetic sequence with first term $a$ and common difference $d$?",
+   "a": "$a_n=a+(n-1)d$, because there are $n-1$ increments from the first term."
+  },
+  {
+   "id": "m1c-arithmetic-series-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/arithmetic-series.html"
+   ],
+   "week": 10,
+   "q": "What is the sum of the first $n$ terms of an arithmetic sequence with first term $a$ and common difference $d$?",
+   "a": "$$\n\\sum_{i=1}^{n}(a+(i-1)d)=\\frac{n(2a+(n-1)d)}{2}.\n$$"
+  },
+  {
+   "id": "m1c-arithmetic-series-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/arithmetic-series.html"
+   ],
+   "week": 10,
+   "q": "Why does adding an arithmetic series to a copy written in reverse order simplify the sum?",
+   "a": "Every pair has the same sum, equal to the first term plus the last term. The two copies together therefore give $n$ such pairs, where $n$ is the number of terms."
+  },
+  {
+   "id": "m1c-comparison-test-for-series-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/comparison-test-for-series.html"
+   ],
+   "week": 10,
+   "q": "State the comparison test for two series $\\sum_{n=1}^{\\infty}a_n$ and $\\sum_{n=1}^{\\infty}b_n$ with $0\\leq a_n\\leq b_n$ for every $n$.",
+   "a": "If $\\sum b_n$ converges, then $\\sum a_n$ converges. If $\\sum a_n$ diverges, then $\\sum b_n$ diverges."
+  },
+  {
+   "id": "m1c-comparison-test-for-series-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/comparison-test-for-series.html"
+   ],
+   "week": 10,
+   "q": "Why does the comparison test require nonnegative terms when proving convergence from an upper bound?",
+   "a": "Nonnegativity makes the partial sums increasing, so an upper bound ensures convergence. Without it, $a_n=-1\\leq b_n=0$ gives a divergent series below a convergent one."
+  },
+  {
+   "id": "m1c-comparison-test-for-series-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/comparison-test-for-series.html",
+    "Year-1/1a-Math-I-Calculus/harmonic-series.html"
+   ],
+   "week": 10,
+   "q": "What can the comparison test conclude about $\\sum_{n=1}^{\\infty}a_n$ if $0\\leq a_n\\leq\\frac{1}{n}$ for every $n$?",
+   "a": "Nothing about convergence. The divergent harmonic series bounds both the convergent series $\\sum_{n=1}^{\\infty}\\frac{1}{n^2}$ and the divergent series $\\sum_{n=1}^{\\infty}\\frac{1}{2n}$ from above."
+  },
+  {
+   "id": "m1c-finite-series-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/finite-series.html"
+   ],
+   "week": 10,
+   "q": "How is the finite series $\\sum_{i=1}^{n}a_i$ defined recursively for real numbers $a_1,\\ldots,a_n$?",
+   "a": "Set $S_0=0$ and $S_k=S_{k-1}+a_k$ for $k=1,\\ldots,n$. The finite series equals $S_n$."
+  },
+  {
+   "id": "m1c-finite-series-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/finite-series.html"
+   ],
+   "week": 10,
+   "q": "What is the linearity rule for a finite sum of $\\alpha a_i+\\beta b_i$, where $\\alpha$ and $\\beta$ are constants?",
+   "a": "$$\n\\sum_{i=1}^{n}(\\alpha a_i+\\beta b_i)=\\alpha\\sum_{i=1}^{n}a_i+\\beta\\sum_{i=1}^{n}b_i.\n$$"
+  },
+  {
+   "id": "m1c-finite-series-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/finite-series.html"
+   ],
+   "week": 10,
+   "q": "For real numbers $b_0,\\ldots,b_n$, why does the sum $\\sum_{i=1}^{n}(b_i-b_{i-1})$ telescope?",
+   "a": "Each intermediate term $b_1,\\ldots,b_{n-1}$ is added once and subtracted once, leaving $b_n-b_0$."
+  },
+  {
+   "id": "m1c-harmonic-series-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/harmonic-series.html"
+   ],
+   "week": 10,
+   "q": "What is the harmonic series?",
+   "a": "The infinite sum of the reciprocals of the positive integers, $\\displaystyle\\sum_{n=1}^{\\infty}\\frac{1}{n}$."
+  },
+  {
+   "id": "m1c-harmonic-series-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/harmonic-series.html"
+   ],
+   "week": 10,
+   "q": "What does the harmonic series demonstrate about the condition that the terms of a series tend to zero?",
+   "a": "The condition is necessary but insufficient for convergence. Although $1/n\\to0$, the harmonic series diverges to $+\\infty$."
+  },
+  {
+   "id": "m1c-harmonic-series-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/harmonic-series.html"
+   ],
+   "week": 10,
+   "q": "Why does each block of the harmonic series from $n=2^{j-1}+1$ to $n=2^j$ contribute at least $\\frac{1}{2}$ for every positive integer $j$?",
+   "a": "The block contains $2^{j-1}$ terms, each at least $\\frac{1}{2^j}$. Their sum is therefore at least $\\frac{2^{j-1}}{2^j}=\\frac{1}{2}$."
+  },
+  {
+   "id": "m1c-infinite-series-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/infinite-series.html"
+   ],
+   "week": 10,
+   "q": "What does it mean for an infinite series $\\sum_{n=1}^{\\infty}a_n$ to converge to $L\\in\\mathbb{R}$?",
+   "a": "Its partial sums $S_N=\\sum_{n=1}^N a_n$ satisfy $\\lim_{N\\to\\infty}S_N=L$."
+  },
+  {
+   "id": "m1c-infinite-series-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/infinite-series.html"
+   ],
+   "week": 10,
+   "q": "Why must the terms $a_n$ of a convergent series $\\sum_{n=1}^{\\infty}a_n$ tend to zero?",
+   "a": "Writing $S_n$ for the partial sums and $L$ for their limit, we have $a_n=S_n-S_{n-1}\\to L-L=0$."
+  },
+  {
+   "id": "m1c-length-of-an-interval-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/length-of-an-interval.html"
+   ],
+   "week": 10,
+   "q": "What is the length $|I|$ of a bounded interval $I$ with real endpoints $a<b$?",
+   "a": "$|I|=b-a$, regardless of whether either endpoint belongs to $I$."
+  },
+  {
+   "id": "m1c-length-of-an-interval-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/length-of-an-interval.html"
+   ],
+   "week": 10,
+   "q": "What length is assigned to a singleton or the empty set?",
+   "a": "Both have length $0$."
+  },
+  {
+   "id": "m1c-partition-and-regular-subdivision-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/partition-and-regular-subdivision.html"
+   ],
+   "week": 10,
+   "q": "What is a partition of a closed interval $[a,b]$ with $a<b$?",
+   "a": "A finite ordered set $P=\\{x_0,x_1,\\ldots,x_n\\}$ of cut points satisfying $a=x_0<x_1<\\cdots<x_n=b$."
+  },
+  {
+   "id": "m1c-partition-and-regular-subdivision-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/partition-and-regular-subdivision.html",
+    "Year-1/1a-Math-I-Calculus/length-of-an-interval.html"
+   ],
+   "week": 10,
+   "q": "How is the mesh of a partition $P=\\{x_0,\\ldots,x_n\\}$ with increasing cut points defined?",
+   "a": "It is the length of the widest subinterval, $\\lVert P\\rVert=\\max_{1\\leq i\\leq n}(x_i-x_{i-1})$."
+  },
+  {
+   "id": "m1c-partition-and-regular-subdivision-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/partition-and-regular-subdivision.html"
+   ],
+   "week": 10,
+   "q": "How do you construct the regular subdivision of $[a,b]$ into $n$ pieces?",
+   "a": "Use $n$ equal subintervals of length $\\Delta x=\\frac{b-a}{n}$, with cut points $x_i=a+i\\Delta x$ for $i=0,\\ldots,n$."
+  },
+  {
+   "id": "m1c-partition-and-regular-subdivision-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/partition-and-regular-subdivision.html"
+   ],
+   "week": 10,
+   "q": "Why need the mesh of a partition of $[a,b]$ not tend to zero as the number of pieces increases?",
+   "a": "New cut points may all lie in the right half. If the left half remains a single piece, the mesh stays at least $\\frac{b-a}{2}$."
+  },
+  {
+   "id": "m1c-riemann-integral-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/riemann-integral.html",
+    "Year-1/1a-Math-I-Calculus/riemann-sum.html"
+   ],
+   "week": 10,
+   "q": "When does a bounded function $f\\colon[a,b]\\to\\mathbb{R}$ have Riemann integral $s\\in\\mathbb{R}$, in terms of tagged sums?",
+   "a": "For every $\\varepsilon>0$ there exists $\\delta>0$ such that every partition $P$ of mesh $\\lVert P\\rVert<\\delta$ and every choice of tags give a Riemann sum $S(f,P)$ satisfying $|S(f,P)-s|<\\varepsilon$."
+  },
+  {
+   "id": "m1c-riemann-integral-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/riemann-integral.html",
+    "Year-1/1a-Math-I-Calculus/riemann-sum.html"
+   ],
+   "week": 10,
+   "q": "What criterion using upper and lower sums characterizes Riemann integrability of a bounded function $f$ on $[a,b]$?",
+   "a": "For every $\\varepsilon>0$ there must exist a partition $P$ of $[a,b]$ whose upper sum $U(f,P)$ and lower sum $L(f,P)$ satisfy $U(f,P)-L(f,P)<\\varepsilon$."
+  },
+  {
+   "id": "m1c-riemann-integral-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/riemann-integral.html"
+   ],
+   "week": 10,
+   "q": "Why is the Dirichlet function, equal to $1$ at rational points and $0$ at irrational points, not Riemann integrable on $[0,1]$?",
+   "a": "On every partition, rational tags give sum $1$ and irrational tags give sum $0$. The tagged sums cannot approach a common limit."
+  },
+  {
+   "id": "m1c-riemann-integral-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/riemann-integral.html"
+   ],
+   "week": 10,
+   "q": "Why does unboundedness of a function $f$ on $[a,b]$ prevent Riemann integrability?",
+   "a": "Every partition has a subinterval on which $|f|$ is unbounded. Choosing a tag there can make the absolute value of the Riemann sum arbitrarily large."
+  },
+  {
+   "id": "m1c-riemann-sum-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/riemann-sum.html"
+   ],
+   "week": 10,
+   "q": "What is the Riemann sum for bounded $f$ on $[a,b]$ with partition $P=\\{x_0,\\ldots,x_n\\}$ and tags $x_i^*\\in[x_{i-1},x_i]$?",
+   "a": "$$\nS(f,P)=\\sum_{i=1}^n f(x_i^*)(x_i-x_{i-1}).\n$$"
+  },
+  {
+   "id": "m1c-riemann-sum-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/riemann-sum.html"
+   ],
+   "week": 10,
+   "q": "How do the tag choices for left and right Riemann sums differ on a regular subdivision with subintervals $[x_{i-1},x_i]$?",
+   "a": "The left sum uses $x_i^*=x_{i-1}$ and the right sum uses $x_i^*=x_i$ as the tag in each subinterval."
+  },
+  {
+   "id": "m1c-riemann-sum-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/riemann-sum.html"
+   ],
+   "week": 10,
+   "q": "How are the rectangle heights chosen for the upper and lower Riemann sums of a bounded function $f$?",
+   "a": "On each subinterval $J_i$, the upper sum uses $\\sup_{x\\in J_i}f(x)$ and the lower sum uses $\\inf_{x\\in J_i}f(x)$. These values need not be attained."
+  },
+  {
+   "id": "m1c-antiderivative-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/antiderivative.html"
+   ],
+   "week": 11,
+   "q": "When is a function $F\\colon I\\to\\mathbb{R}$ an antiderivative of $f\\colon I\\to\\mathbb{R}$ on an interval $I$?",
+   "a": "$F'(x)=f(x)$ at every interior point of $I$, with the corresponding one-sided derivative equal to $f(x)$ at each included endpoint."
+  },
+  {
+   "id": "m1c-antiderivative-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/antiderivative.html"
+   ],
+   "week": 11,
+   "q": "If $F$ is one antiderivative of $f$ on an interval $I$, what are all the antiderivatives of $f$ on $I$?",
+   "a": "They are precisely the functions $F+C$, where $C\\in\\mathbb{R}$ is constant."
+  },
+  {
+   "id": "m1c-antiderivative-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/antiderivative.html",
+    "Year-1/1a-Math-I-Calculus/riemann-integral.html"
+   ],
+   "week": 11,
+   "q": "Give an example of a Riemann integrable function that has no antiderivative on its interval.",
+   "a": "The signum function on $[-1,1]$. Continuity would force an antiderivative to have the form $|x|+C$ for a constant $C$, which is not differentiable at $0$."
+  },
+  {
+   "id": "m1c-definite-integral-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/definite-integral.html"
+   ],
+   "week": 11,
+   "q": "For Riemann integrable $f$ and fixed limits $a<b$, why is $\\int_a^b f(x)\\,\\mathrm{d}x$ independent of $x$?",
+   "a": "The integration variable $x$ is a dummy variable. The integral is a real number whose value is unchanged if $x$ is renamed."
+  },
+  {
+   "id": "m1c-definite-integral-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/definite-integral.html"
+   ],
+   "week": 11,
+   "q": "How do you interpret the definite integral $\\int_a^b f(x)\\,\\mathrm{d}x$ geometrically when an integrable function $f$ changes sign and $a<b$?",
+   "a": "It is the area above the $x$-axis minus the area below the $x$-axis over $[a,b]$."
+  },
+  {
+   "id": "m1c-definite-integral-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/definite-integral.html"
+   ],
+   "week": 11,
+   "q": "How can you split the definite integral of an integrable function $f$ over $[a,b]$ at a point $a<c<b$?",
+   "a": "$$\n\\int_a^b f(x)\\,\\mathrm{d}x=\\int_a^c f(x)\\,\\mathrm{d}x+\\int_c^b f(x)\\,\\mathrm{d}x.\n$$"
+  },
+  {
+   "id": "m1c-fundamental-theorem-of-calculus-part-1-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/fundamental-theorem-of-calculus-part-1.html",
+    "Year-1/1a-Math-I-Calculus/definite-integral.html"
+   ],
+   "week": 11,
+   "q": "For Riemann integrable $f$ on $[a,b]$, what does the first part of the fundamental theorem of calculus say about $F(x)=\\int_a^x f(t)\\,\\mathrm{d}t$?",
+   "a": "$F$ is continuous on $[a,b]$. At every $x_0\\in(a,b)$ where $f$ is continuous, $F$ is differentiable and $F'(x_0)=f(x_0)$."
+  },
+  {
+   "id": "m1c-fundamental-theorem-of-calculus-part-1-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/fundamental-theorem-of-calculus-part-1.html"
+   ],
+   "week": 11,
+   "q": "On $[0,2]$, let $f(1)=1$ and $f(x)=0$ elsewhere. Why does $F(x)=\\int_0^x f(t)\\,\\mathrm{d}t$ fail to satisfy $F'(1)=f(1)$?",
+   "a": "The value at a single point leaves $F$ identically zero. Hence $F'(1)=0$, whereas $f(1)=1$."
+  },
+  {
+   "id": "m1c-fundamental-theorem-of-calculus-part-1-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/fundamental-theorem-of-calculus-part-1.html"
+   ],
+   "week": 11,
+   "q": "For continuous $f$ on $[a,b]$ and differentiable $g,h$ taking values in $[a,b]$, how do you differentiate $\\int_{g(x)}^{h(x)}f(t)\\,\\mathrm{d}t$?",
+   "a": "$$\n\\frac{\\mathrm{d}}{\\mathrm{d}x}\\int_{g(x)}^{h(x)}f(t)\\,\\mathrm{d}t=h'(x)f(h(x))-g'(x)f(g(x)).\n$$"
+  },
+  {
+   "id": "m1c-fundamental-theorem-of-calculus-part-2-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/fundamental-theorem-of-calculus-part-2.html"
+   ],
+   "week": 11,
+   "q": "State the Fundamental Theorem of Calculus Part 2, including its hypotheses.",
+   "a": "Let $a<b$. If $f$ is Riemann integrable on $[a,b]$ and $F$ is an antiderivative of $f$ on $[a,b]$, then\n\n$$\n\\int_a^b f(x)\\,\\mathrm{d}x=F(b)-F(a).\n$$"
+  },
+  {
+   "id": "m1c-fundamental-theorem-of-calculus-part-2-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/fundamental-theorem-of-calculus-part-2.html"
+   ],
+   "week": 11,
+   "q": "Why can you not use $F(x)=x^2/2$ to evaluate $\\int_{-1}^{2}|x|\\,\\mathrm{d}x$ by subtracting endpoint values?",
+   "a": "For $x<0$, $F'(x)=x\\ne|x|$. An antiderivative must work on the whole interval."
+  },
+  {
+   "id": "m1c-fundamental-theorem-of-calculus-part-2-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/fundamental-theorem-of-calculus-part-2.html"
+   ],
+   "week": 11,
+   "q": "If $F$ is an antiderivative of $f$ on $[a,b]$, why can a Riemann sum for any partition be made exactly equal to $F(b)-F(a)$?",
+   "a": "The mean value theorem supplies a tag $c_i$ in each subinterval $[x_{i-1},x_i]$ such that $f(c_i)(x_i-x_{i-1})=F(x_i)-F(x_{i-1})$. Summing these differences gives a telescoping sum."
+  },
+  {
+   "id": "m1c-indefinite-integral-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/indefinite-integral.html"
+   ],
+   "week": 11,
+   "q": "What is the indefinite integral $\\int f(x)\\,\\mathrm{d}x$ of a function $f$?",
+   "a": "It is the set of all antiderivatives of $f$. On an interval it is $F(x)+C$, where $F$ is any one antiderivative of $f$ and $C$ is an arbitrary constant."
+  },
+  {
+   "id": "m1c-indefinite-integral-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/indefinite-integral.html"
+   ],
+   "week": 11,
+   "q": "Why does a single constant $C$ in $\\ln|x|+C$ fail to describe every antiderivative of $1/x$ on $\\mathbb{R}\\setminus\\{0\\}$?",
+   "a": "The domain consists of two disjoint open intervals, $(-\\infty,0)$ and $(0,\\infty)$. The additive constant can be chosen independently on each interval."
+  },
+  {
+   "id": "m1c-indefinite-integral-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/indefinite-integral.html"
+   ],
+   "week": 11,
+   "q": "Why do $\\sin^2 x+C$ and $-\\cos^2 x+C$, with arbitrary constant $C$, describe the same family of antiderivatives?",
+   "a": "Their nonconstant parts differ by the constant $\\sin^2 x+\\cos^2 x=1$, which can be absorbed into $C$."
+  },
+  {
+   "id": "m1c-integrand-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/integrand.html"
+   ],
+   "week": 11,
+   "q": "What is the integrand of an integral?",
+   "a": "It is the function being integrated. For example, in $\\int_0^1 x^2\\,\\mathrm{d}x$ the integrand is $x^2$."
+  },
+  {
+   "id": "m1c-integrand-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/integrand.html"
+   ],
+   "week": 11,
+   "q": "What role does the integrand play in a Riemann sum?",
+   "a": "Its values at the chosen points give the heights of the rectangles. Each height is multiplied by the corresponding subinterval width."
+  },
+  {
+   "id": "m1c-comparison-test-for-improper-integrals-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/comparison-test-for-improper-integrals.html"
+   ],
+   "week": 12,
+   "q": "State the direct comparison test for two improper integrals with the same single improper endpoint.",
+   "a": "Suppose $f$ and $g$ are Riemann integrable on every finite closed subinterval away from that endpoint and $0\\leq f(x)\\leq g(x)$ near it. Convergence of the integral of $g$ implies convergence of that of $f$. Divergence of the integral of $f$ implies divergence of that of $g$."
+  },
+  {
+   "id": "m1c-comparison-test-for-improper-integrals-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/comparison-test-for-improper-integrals.html"
+   ],
+   "week": 12,
+   "q": "State the limit comparison test for improper integrals of positive integrands $f$ and $g$ with the same single improper endpoint.",
+   "a": "If $\\frac{f(x)}{g(x)}\\to c$ at the improper endpoint for some $0<c<+\\infty$, then the two improper integrals converge or diverge together."
+  },
+  {
+   "id": "m1c-comparison-test-for-improper-integrals-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/comparison-test-for-improper-integrals.html"
+   ],
+   "week": 12,
+   "q": "What sufficient condition guarantees convergence of an improper integral of a sign-changing function $h$ with a single improper endpoint?",
+   "a": "Absolute convergence. If $h$ is Riemann integrable on every finite closed subinterval away from that endpoint and the improper integral of $|h|$ converges, then the improper integral of $h$ converges."
+  },
+  {
+   "id": "m1c-gamma-function-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/gamma-function.html",
+    "Year-1/1a-Math-I-Calculus/improper-integral.html"
+   ],
+   "week": 12,
+   "q": "How is the gamma function defined by an improper integral, including its domain?",
+   "a": "For real $x>0$,\n\n$$\n\\Gamma(x)=\\int_0^{+\\infty}t^{x-1}\\mathrm{e}^{-t}\\,\\mathrm{d}t.\n$$"
+  },
+  {
+   "id": "m1c-gamma-function-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/gamma-function.html"
+   ],
+   "week": 12,
+   "q": "How is $\\Gamma(n)$ related to the factorial for an integer $n\\geq1$?",
+   "a": "$\\Gamma(n)=(n-1)!$. For example, $\\Gamma(5)=4!=24$."
+  },
+  {
+   "id": "m1c-improper-integral-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/improper-integral.html"
+   ],
+   "week": 12,
+   "q": "What makes an integral improper?",
+   "a": "The interval of integration is unbounded, or the integrand becomes unbounded near an endpoint or an interior point."
+  },
+  {
+   "id": "m1c-improper-integral-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/improper-integral.html"
+   ],
+   "week": 12,
+   "q": "How is an improper integral with a single problematic endpoint defined?",
+   "a": "Take the limit of ordinary definite integrals as the truncated endpoint approaches the problematic endpoint. Use a limit at infinity for an infinite endpoint and a one-sided limit for a finite singularity."
+  },
+  {
+   "id": "m1c-improper-integral-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/improper-integral.html"
+   ],
+   "week": 12,
+   "q": "When does an improper integral with several problematic points converge?",
+   "a": "Split the integral so that each piece has only one problematic point. Every piece must have a finite limit independently."
+  },
+  {
+   "id": "m1c-integral-test-for-convergence-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/integral-test-for-convergence.html",
+    "Year-1/1a-Math-I-Calculus/improper-integral.html"
+   ],
+   "week": 12,
+   "q": "State the integral test for convergence of a series $\\sum_{n=1}^{\\infty}f(n)$, including the conditions on $f$.",
+   "a": "If $f$ is continuous, nonnegative and nonincreasing on $[1,\\infty)$, then $\\sum_{n=1}^{\\infty}f(n)$ and $\\int_1^\\infty f(x)\\,\\mathrm{d}x$ converge or diverge together."
+  },
+  {
+   "id": "m1c-integral-test-for-convergence-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/integral-test-for-convergence.html"
+   ],
+   "week": 12,
+   "q": "Give a continuous nonnegative function on $[1,\\infty)$ showing why the integral test needs the nonincreasing condition.",
+   "a": "Take $f(x)=\\sin^2(\\pi x)$. Every integer value $f(n)$ is zero, so the series converges, while $\\int_1^\\infty\\sin^2(\\pi x)\\,\\mathrm{d}x$ diverges."
+  },
+  {
+   "id": "m1c-integral-test-for-convergence-4",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/integral-test-for-convergence.html"
+   ],
+   "week": 12,
+   "q": "For continuous, nonnegative, nonincreasing $f$ on $[1,\\infty)$, what happens to $\\sum_{i=1}^n f(i)-\\int_1^n f(x)\\,\\mathrm{d}x$ as $n\\to\\infty$?",
+   "a": "The difference converges to a finite limit, even when the series and the improper integral both diverge. The limit need not be zero."
+  },
+  {
+   "id": "m1c-integration-by-parts-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/integration-by-parts.html"
+   ],
+   "week": 12,
+   "q": "State the integration by parts formula for a definite integral, including its hypotheses.",
+   "a": "If $f$ and $g$ are differentiable on $[a,b]$ with Riemann integrable derivatives, then\n\n$$\n\\int_a^b f(x)g'(x)\\,\\mathrm{d}x=f(b)g(b)-f(a)g(a)-\\int_a^b f'(x)g(x)\\,\\mathrm{d}x.\n$$"
+  },
+  {
+   "id": "m1c-integration-by-parts-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/integration-by-parts.html",
+    "Year-1/1a-Math-I-Calculus/fundamental-theorem-of-calculus-part-2.html"
+   ],
+   "week": 12,
+   "q": "How does the product rule yield the integration by parts formula for $\\int_a^b f(x)g'(x)\\,\\mathrm{d}x$?",
+   "a": "Integrate $(fg)'=f'g+fg'$ over $[a,b]$. The fundamental theorem of calculus gives $f(b)g(b)-f(a)g(a)$ for the integral of $(fg)'$, and rearranging isolates the integral of $fg'$."
+  },
+  {
+   "id": "m1c-integration-by-parts-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/integration-by-parts.html"
+   ],
+   "week": 12,
+   "q": "How should you choose $f$ and $g'$ when integrating $\\int x\\mathrm{e}^x\\,\\mathrm{d}x$ by parts to simplify the remaining integral?",
+   "a": "Choose $f(x)=x$ and $g'(x)=\\mathrm{e}^x$. Differentiating $x$ gives $1$, so the remaining integrand is simply $\\mathrm{e}^x$."
+  },
+  {
+   "id": "m1c-integration-by-substitution-type-1-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/integration-by-substitution-type-1.html"
+   ],
+   "week": 12,
+   "q": "State the definite integral substitution rule for $t=g(x)$, including its continuity assumptions.",
+   "a": "Let $g$ be continuously differentiable on $[\\alpha,\\beta]$ and $f$ continuous on an interval containing the range of $g$. Then\n\n$$\n\\int_\\alpha^\\beta f(g(x))g'(x)\\,\\mathrm{d}x=\\int_{g(\\alpha)}^{g(\\beta)}f(t)\\,\\mathrm{d}t.\n$$"
+  },
+  {
+   "id": "m1c-integration-by-substitution-type-1-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/integration-by-substitution-type-1.html"
+   ],
+   "week": 12,
+   "q": "Why does substitution $t=g(x)$ work even when $g$ is not invertible?",
+   "a": "If $F$ is an antiderivative of the continuous function $f$, the chain rule gives $(F\\circ g)'(x)=f(g(x))g'(x)$. The fundamental theorem of calculus then gives the substitution formula without using an inverse."
+  },
+  {
+   "id": "m1c-integration-by-substitution-type-1-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/integration-by-substitution-type-1.html"
+   ],
+   "week": 12,
+   "q": "Why does $t=x^2$ fail to turn $\\int\\cos(x^2)\\,\\mathrm{d}x$ directly into $\\int\\cos t\\,\\mathrm{d}t$?",
+   "a": "The required derivative factor $2x$ is missing, since $\\mathrm{d}t=2x\\,\\mathrm{d}x$."
+  },
+  {
+   "id": "m1c-integration-by-substitution-type-2-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/integration-by-substitution-type-2.html"
+   ],
+   "week": 12,
+   "q": "State the definite integral substitution rule for $x=\\varphi(t)$, including its endpoint and continuity conditions.",
+   "a": "Let $\\varphi$ be continuously differentiable on $[\\alpha,\\beta]$, with $\\varphi(\\alpha)=a$ and $\\varphi(\\beta)=b$, and let $f$ be continuous on an interval containing the entire range of $\\varphi$. Then\n\n$$\n\\int_a^b f(x)\\,\\mathrm{d}x=\\int_\\alpha^\\beta f(\\varphi(t))\\varphi'(t)\\,\\mathrm{d}t.\n$$"
+  },
+  {
+   "id": "m1c-integration-by-substitution-type-2-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/integration-by-substitution-type-2.html",
+    "Year-1/1a-Math-I-Calculus/integration-by-substitution-type-1.html"
+   ],
+   "week": 12,
+   "q": "When is type 2 substitution particularly useful compared with type 1 substitution?",
+   "a": "When no matching derivative factor appears in the integrand, but writing $x=\\varphi(t)$ simplifies an awkward expression and introduces the derivative factor $\\varphi'(t)$."
+  },
+  {
+   "id": "m1c-integration-by-substitution-type-2-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/integration-by-substitution-type-2.html"
+   ],
+   "week": 12,
+   "q": "Under the substitution $x=\\sin t$, why must the sign of $\\cos t$ be checked when simplifying $\\sqrt{1-x^2}$?",
+   "a": "Because $\\sqrt{1-\\sin^2t}=|\\cos t|$. This equals $\\cos t$ only where $\\cos t\\geq 0$."
+  },
+  {
+   "id": "m1c-p-series-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/p-series.html"
+   ],
+   "week": 12,
+   "q": "What is the $p$-series for a real number $p$?",
+   "a": "It is the infinite series $\\displaystyle\\sum_{n=1}^{\\infty}\\frac{1}{n^p}$."
+  },
+  {
+   "id": "m1c-p-series-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/p-series.html"
+   ],
+   "week": 12,
+   "q": "For which real values of $p$ does the $p$-series converge?",
+   "a": "It converges if and only if $p>1$. The boundary case $p=1$ is the divergent harmonic series."
+  },
+  {
+   "id": "m1c-p-test-1",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/p-test.html"
+   ],
+   "week": 12,
+   "q": "For $a>0$, when does the improper integral $\\displaystyle\\int_a^{+\\infty}t^{-p}\\,\\mathrm{d}t$ converge?",
+   "a": "It converges if and only if $p>1$."
+  },
+  {
+   "id": "m1c-p-test-2",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/p-test.html"
+   ],
+   "week": 12,
+   "q": "For $a>0$, when does the improper integral $\\displaystyle\\int_0^a t^{-p}\\,\\mathrm{d}t$ converge?",
+   "a": "It converges if and only if $p<1$."
+  },
+  {
+   "id": "m1c-p-test-3",
+   "concepts": [
+    "Year-1/1a-Math-I-Calculus/p-test.html"
+   ],
+   "week": 12,
+   "q": "Why does $\\displaystyle\\int_0^\\infty t^{-p}\\,\\mathrm{d}t$ diverge for every real $p$?",
+   "a": "Convergence near $0$ requires $p<1$, while convergence at infinity requires $p>1$. No real $p$ satisfies both conditions."
+  }
+ ]
+}

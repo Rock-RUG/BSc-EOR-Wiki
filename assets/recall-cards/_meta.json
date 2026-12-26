@@ -1,0 +1,7895 @@
+{
+ "schemaVersion": 1,
+ "about": "Recall cards per course; written only by tools/recall_cards.py. courses: file, name, code, card count, unit (Week/Lecture) and last week. concepts: cards (n), page title (t) and the course files that hold them (c) per concept page.",
+ "courses": {
+  "Year-1/1a-Math-I-Calculus": {
+   "file": "Year-1/1a-Math-I-Calculus.json",
+   "name": "Math I: Calculus",
+   "code": "M1",
+   "cards": 417,
+   "unit": "Lecture",
+   "weeks": 12,
+   "sha256": "7b240bfe8474bcd8"
+  },
+  "Year-1/1a-OR-Modelling": {
+   "file": "Year-1/1a-OR-Modelling.json",
+   "name": "OR Modelling",
+   "code": "ORM",
+   "cards": 428,
+   "unit": "Week",
+   "weeks": 6,
+   "sha256": "1c460ed372baa77d"
+  },
+  "Year-1/1b-Math-II-Linear-Algebra": {
+   "file": "Year-1/1b-Math-II-Linear-Algebra.json",
+   "name": "Math II: Linear Algebra",
+   "code": "M2",
+   "cards": 473,
+   "unit": "Week",
+   "weeks": 6,
+   "sha256": "137c29fd3ef131ce"
+  },
+  "Year-1/1b-Probability-Theory-for-EOR": {
+   "file": "Year-1/1b-Probability-Theory-for-EOR.json",
+   "name": "Probability Theory for EOR",
+   "code": "PT",
+   "cards": 221,
+   "unit": "Week",
+   "weeks": 7,
+   "sha256": "4e602afe86780231"
+  },
+  "Year-1/1b-Programming-for-EOR": {
+   "file": "Year-1/1b-Programming-for-EOR.json",
+   "name": "Programming for EOR",
+   "code": "PROG",
+   "cards": 194,
+   "unit": "Week",
+   "weeks": 5,
+   "sha256": "ac9f6bc8254ff4fa"
+  },
+  "Year-1/2a-Math-III-Analysis": {
+   "file": "Year-1/2a-Math-III-Analysis.json",
+   "name": "Math III: Analysis",
+   "code": "M3",
+   "cards": 214,
+   "unit": "Lecture",
+   "weeks": 12,
+   "sha256": "2744583c95779a25"
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus": {
+   "file": "Year-1/2b-Math-IV-Multivariate-Calculus.json",
+   "name": "Math IV: Multivariate Calculus",
+   "code": "M4",
+   "cards": 150,
+   "unit": "Week",
+   "weeks": 7,
+   "sha256": "63d34d2915325992"
+  },
+  "Year-1/2b-Probability-Distributions": {
+   "file": "Year-1/2b-Probability-Distributions.json",
+   "name": "Probability Distributions",
+   "code": "PD",
+   "cards": 122,
+   "unit": "Week",
+   "weeks": 8,
+   "sha256": "388a9b2663b0514a"
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra": {
+   "file": "Year-2/1a-Math-V-Advanced-Linear-Algebra.json",
+   "name": "Math V: Advanced Linear Algebra",
+   "code": "M5",
+   "cards": 94,
+   "unit": "Week",
+   "weeks": 7,
+   "sha256": "4611db1285d11183"
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization": {
+   "file": "Year-2/1b-Math-VI-Convexity-and-Optimization.json",
+   "name": "Math VI: Convexity and Optimization",
+   "code": "M6",
+   "cards": 226,
+   "unit": "Week",
+   "weeks": 7,
+   "sha256": "996d0858e0555939"
+  },
+  "Year-2/1b-Stochastic-Operations-Research": {
+   "file": "Year-2/1b-Stochastic-Operations-Research.json",
+   "name": "Stochastic Operations Research",
+   "code": "SOR",
+   "cards": 320,
+   "unit": "Week",
+   "weeks": 7,
+   "sha256": "e863100ad2f38bc7"
+  },
+  "Year-2/2a-Life-Insurance": {
+   "file": "Year-2/2a-Life-Insurance.json",
+   "name": "Life Insurance",
+   "code": "LI",
+   "cards": 101,
+   "unit": "Lecture",
+   "weeks": 7,
+   "sha256": "e1822a740683bcfb"
+  },
+  "Year-2/2b-Game-Theory": {
+   "file": "Year-2/2b-Game-Theory.json",
+   "name": "Game Theory",
+   "code": "GT",
+   "cards": 181,
+   "unit": "Lecture",
+   "weeks": 7,
+   "sha256": "d1aa9068b26e25d5"
+  },
+  "Year-2/2b-Risk-Insurance": {
+   "file": "Year-2/2b-Risk-Insurance.json",
+   "name": "Risk Insurance",
+   "code": "RI",
+   "cards": 139,
+   "unit": "Lecture",
+   "weeks": 14,
+   "sha256": "cf678eecd8feee45"
+  },
+  "Year-3/2a-Stochastic-Models": {
+   "file": "Year-3/2a-Stochastic-Models.json",
+   "name": "Stochastic Models",
+   "code": "SM",
+   "cards": 13,
+   "unit": "Week",
+   "weeks": 0,
+   "sha256": "3c03132ab215d8bf"
+  }
+ },
+ "concepts": {
+  "Year-1/1a-Math-I-Calculus/absolute-value.html": {
+   "n": 3,
+   "t": "Absolute Value",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/addition-and-sum.html": {
+   "n": 2,
+   "t": "Addition and Sum",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/alternating-series-test.html": {
+   "n": 3,
+   "t": "Alternating Series Test",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/alternating-series.html": {
+   "n": 4,
+   "t": "Alternating Series",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/antiderivative.html": {
+   "n": 3,
+   "t": "Antiderivative",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/arithmetic-series.html": {
+   "n": 3,
+   "t": "Arithmetic Series",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/asymptotic-equivalence.html": {
+   "n": 4,
+   "t": "Asymptotic Equivalence",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/bijection-and-inverse-function.html": {
+   "n": 3,
+   "t": "Bijection and Inverse Function",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/bounded-function.html": {
+   "n": 3,
+   "t": "Bounded Function",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/bounded-sequence.html": {
+   "n": 3,
+   "t": "Bounded Sequence",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/bounded-set.html": {
+   "n": 3,
+   "t": "Bounded Set",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/cartesian-coordinate-system.html": {
+   "n": 3,
+   "t": "Cartesian Coordinate System",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/cauchy-sequence.html": {
+   "n": 2,
+   "t": "Cauchy Sequence",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/chain-rule.html": {
+   "n": 3,
+   "t": "Chain Rule",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/codomain.html": {
+   "n": 3,
+   "t": "Codomain",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/comparison-test-for-improper-integrals.html": {
+   "n": 3,
+   "t": "Comparison Test for Improper Integrals",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/comparison-test-for-series.html": {
+   "n": 3,
+   "t": "Comparison Test for Series",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/complement.html": {
+   "n": 3,
+   "t": "Complement",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/composition-of-functions.html": {
+   "n": 4,
+   "t": "Composition of Functions",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/constant-function.html": {
+   "n": 2,
+   "t": "Constant Function",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/continuity.html": {
+   "n": 6,
+   "t": "Continuity",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/convexity-and-concavity.html": {
+   "n": 4,
+   "t": "Convexity and Concavity",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/critical-point.html": {
+   "n": 3,
+   "t": "Critical Point",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/definite-integral.html": {
+   "n": 4,
+   "t": "Definite Integral",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/derivative-and-differentiability.html": {
+   "n": 6,
+   "t": "Derivative and Differentiability",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/difference-set.html": {
+   "n": 4,
+   "t": "Difference Set",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/differentiability-class.html": {
+   "n": 4,
+   "t": "Differentiability Class",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/differential.html": {
+   "n": 3,
+   "t": "Differential",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/differentiation-rules.html": {
+   "n": 4,
+   "t": "Differentiation Rules",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/dirichlet-function.html": {
+   "n": 3,
+   "t": "Dirichlet Function",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/disjoint-sets.html": {
+   "n": 4,
+   "t": "Disjoint Sets",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/divergence-to-infinity.html": {
+   "n": 3,
+   "t": "Divergence to Infinity",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/division-and-quotient.html": {
+   "n": 3,
+   "t": "Division and Quotient",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/domain.html": {
+   "n": 4,
+   "t": "Domain",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/empty-set.html": {
+   "n": 5,
+   "t": "Empty Set",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/endpoint-and-bounded-interval.html": {
+   "n": 3,
+   "t": "Endpoint and Bounded Interval",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/eulers-number.html": {
+   "n": 3,
+   "t": "Euler's Number",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/exponential-function.html": {
+   "n": 3,
+   "t": "Exponential Function",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/exponentiation-and-power.html": {
+   "n": 3,
+   "t": "Exponentiation and Power",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/extended-real-number.html": {
+   "n": 3,
+   "t": "Extended Real Number",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/extreme-value-theorem.html": {
+   "n": 3,
+   "t": "Extreme Value Theorem",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/factorial.html": {
+   "n": 3,
+   "t": "Factorial",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/finite-and-infinite-sets.html": {
+   "n": 4,
+   "t": "Finite and Infinite Sets",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/finite-sequence.html": {
+   "n": 2,
+   "t": "Finite Sequence",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/finite-series.html": {
+   "n": 3,
+   "t": "Finite Series",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/first-order-condition.html": {
+   "n": 3,
+   "t": "First-Order Condition",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/floor-and-ceiling-functions.html": {
+   "n": 4,
+   "t": "Floor and Ceiling Functions",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/function.html": {
+   "n": 5,
+   "t": "Function",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/fundamental-theorem-of-calculus-part-1.html": {
+   "n": 3,
+   "t": "Fundamental Theorem of Calculus Part 1",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/fundamental-theorem-of-calculus-part-2.html": {
+   "n": 4,
+   "t": "Fundamental Theorem of Calculus Part 2",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/gamma-function.html": {
+   "n": 2,
+   "t": "Gamma Function",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/geometric-series.html": {
+   "n": 1,
+   "t": "Geometric Series",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/global-extremum.html": {
+   "n": 3,
+   "t": "Global Extremum",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/graph-of-a-function.html": {
+   "n": 3,
+   "t": "Graph of a Function",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/harmonic-series.html": {
+   "n": 5,
+   "t": "Harmonic Series",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/higher-order-derivative.html": {
+   "n": 5,
+   "t": "Higher-Order Derivative",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/horizontal-asymptote.html": {
+   "n": 3,
+   "t": "Horizontal Asymptote",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/identity-function.html": {
+   "n": 3,
+   "t": "Identity Function",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/improper-integral.html": {
+   "n": 5,
+   "t": "Improper Integral",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/indefinite-integral.html": {
+   "n": 3,
+   "t": "Indefinite Integral",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/indeterminate-form.html": {
+   "n": 4,
+   "t": "Indeterminate Form",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/indicator-function.html": {
+   "n": 4,
+   "t": "Indicator Function",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/inequality.html": {
+   "n": 4,
+   "t": "Inequality",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/infimum.html": {
+   "n": 3,
+   "t": "Infimum",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/infinite-series.html": {
+   "n": 2,
+   "t": "Infinite Series",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/infinity.html": {
+   "n": 3,
+   "t": "Infinity",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/inflection-point.html": {
+   "n": 3,
+   "t": "Inflection Point",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/injective-function.html": {
+   "n": 3,
+   "t": "Injective Function",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/integer.html": {
+   "n": 2,
+   "t": "Integer",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/integral-test-for-convergence.html": {
+   "n": 3,
+   "t": "Integral Test for Convergence",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/integrand.html": {
+   "n": 2,
+   "t": "Integrand",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/integration-by-parts.html": {
+   "n": 3,
+   "t": "Integration by Parts",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/integration-by-substitution-type-1.html": {
+   "n": 4,
+   "t": "Integration by Substitution Type 1",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/integration-by-substitution-type-2.html": {
+   "n": 3,
+   "t": "Integration by Substitution Type 2",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/intermediate-value-theorem.html": {
+   "n": 4,
+   "t": "Intermediate Value Theorem",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/intersection-of-sets.html": {
+   "n": 3,
+   "t": "Intersection of Sets",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/interval.html": {
+   "n": 4,
+   "t": "Interval",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/inverse-function-theorem.html": {
+   "n": 4,
+   "t": "Inverse Function Theorem",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/inverse-trigonometric-functions.html": {
+   "n": 4,
+   "t": "Inverse Trigonometric Functions",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/irrational-number.html": {
+   "n": 4,
+   "t": "Irrational Number",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/length-of-an-interval.html": {
+   "n": 3,
+   "t": "Length of an Interval",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/lhopitals-rule.html": {
+   "n": 3,
+   "t": "L'Hôpital's Rule",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/limit-at-a-point.html": {
+   "n": 4,
+   "t": "Limit at a Point",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/limit-at-infinity.html": {
+   "n": 3,
+   "t": "Limit at Infinity",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/limit-laws-for-functions.html": {
+   "n": 3,
+   "t": "Limit Laws for Functions",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/limit-laws-for-sequences.html": {
+   "n": 6,
+   "t": "Limit Laws for Sequences",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/limit-of-a-sequence.html": {
+   "n": 5,
+   "t": "Limit of a Sequence",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/local-extremum.html": {
+   "n": 3,
+   "t": "Local Extremum",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/logarithm-and-logarithmic-function.html": {
+   "n": 4,
+   "t": "Logarithm and Logarithmic Function",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/lower-bound.html": {
+   "n": 4,
+   "t": "Lower Bound",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/mathematical-induction.html": {
+   "n": 5,
+   "t": "Mathematical Induction",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/maximum-of-a-set.html": {
+   "n": 3,
+   "t": "Maximum of a Set",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/mean-value-theorem.html": {
+   "n": 4,
+   "t": "Mean Value Theorem",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/minimum-of-a-set.html": {
+   "n": 3,
+   "t": "Minimum of a Set",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/monomial-and-power-function.html": {
+   "n": 4,
+   "t": "Monomial and Power Function",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/monotone-convergence-theorem.html": {
+   "n": 3,
+   "t": "Monotone Convergence Theorem",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/monotone-function.html": {
+   "n": 5,
+   "t": "Monotone Function",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/monotone-sequence.html": {
+   "n": 5,
+   "t": "Monotone Sequence",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/multiplication-and-product.html": {
+   "n": 2,
+   "t": "Multiplication and Product",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/n-th-root.html": {
+   "n": 3,
+   "t": "$n$-th Root",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/natural-number.html": {
+   "n": 5,
+   "t": "Natural Number",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/negation.html": {
+   "n": 4,
+   "t": "Negation",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/one-sided-continuity.html": {
+   "n": 3,
+   "t": "One-Sided Continuity",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/one-sided-derivative.html": {
+   "n": 4,
+   "t": "One-Sided Derivative",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/one-sided-limit.html": {
+   "n": 4,
+   "t": "One-Sided Limit",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/p-series.html": {
+   "n": 2,
+   "t": "$p$-series",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/p-test.html": {
+   "n": 3,
+   "t": "$p$-test",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/partition-and-regular-subdivision.html": {
+   "n": 4,
+   "t": "Partition of an Interval",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/periodic-function.html": {
+   "n": 2,
+   "t": "Periodic Function",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/polynomial.html": {
+   "n": 4,
+   "t": "Polynomial",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/proper-subset.html": {
+   "n": 3,
+   "t": "Proper Subset",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/punctured-neighbourhood.html": {
+   "n": 4,
+   "t": "Punctured Neighbourhood",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/range.html": {
+   "n": 3,
+   "t": "Range and Image",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/rational-function.html": {
+   "n": 5,
+   "t": "Rational Function",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/rational-number.html": {
+   "n": 4,
+   "t": "Rational Number",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/real-number.html": {
+   "n": 4,
+   "t": "Real Number",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/reciprocal.html": {
+   "n": 3,
+   "t": "Reciprocal",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/riemann-integral.html": {
+   "n": 5,
+   "t": "Riemann Integral",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/riemann-sum.html": {
+   "n": 5,
+   "t": "Riemann Sum",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/rolles-theorem.html": {
+   "n": 3,
+   "t": "Rolle’s Theorem",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/second-order-condition.html": {
+   "n": 3,
+   "t": "Second-Order Condition",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/sequence.html": {
+   "n": 2,
+   "t": "Sequence",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/set.html": {
+   "n": 3,
+   "t": "Set",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/signum-function.html": {
+   "n": 3,
+   "t": "Signum Function",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/singleton-set.html": {
+   "n": 2,
+   "t": "Singleton Set",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/singularity.html": {
+   "n": 5,
+   "t": "Singularity",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/squeeze-theorem-for-functions.html": {
+   "n": 3,
+   "t": "Squeeze Theorem for Functions",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/squeeze-theorem-for-sequences.html": {
+   "n": 3,
+   "t": "Squeeze Theorem for Sequences",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/stationary-point.html": {
+   "n": 4,
+   "t": "Stationary Point",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/subsequence.html": {
+   "n": 3,
+   "t": "Subsequence",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/subset.html": {
+   "n": 7,
+   "t": "Subset",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/subtraction-and-difference.html": {
+   "n": 3,
+   "t": "Subtraction and Difference",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/supremum.html": {
+   "n": 6,
+   "t": "Supremum",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/surjective-function.html": {
+   "n": 3,
+   "t": "Surjective Function",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/triangle-inequality.html": {
+   "n": 4,
+   "t": "Triangle Inequality",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/trichotomy-of-real-numbers.html": {
+   "n": 2,
+   "t": "Trichotomy of Real Numbers",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/trigonometric-functions.html": {
+   "n": 4,
+   "t": "Trigonometric Functions",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/union-of-sets.html": {
+   "n": 3,
+   "t": "Union of Sets",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/upper-bound.html": {
+   "n": 3,
+   "t": "Upper Bound",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/vertical-asymptote.html": {
+   "n": 3,
+   "t": "Vertical Asymptote",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-Math-I-Calculus/zero-of-a-function.html": {
+   "n": 3,
+   "t": "Zero of a Function",
+   "c": [
+    "Year-1/1a-Math-I-Calculus"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/algorithm.html": {
+   "n": 2,
+   "t": "Algorithm",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/ambulance-location-model.html": {
+   "n": 3,
+   "t": "Ambulance Location Model",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/artificial-variable.html": {
+   "n": 3,
+   "t": "Artificial Variable",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/assignment-cost-transformation.html": {
+   "n": 3,
+   "t": "Assignment Cost Transformation",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/assignment-problem.html": {
+   "n": 6,
+   "t": "Assignment Problem",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/augmented-form.html": {
+   "n": 3,
+   "t": "Augmented Form",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/augmenting-path-algorithm.html": {
+   "n": 4,
+   "t": "Augmenting Path Algorithm",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/augmenting-path.html": {
+   "n": 4,
+   "t": "Augmenting Path",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/basic-feasible-solution.html": {
+   "n": 3,
+   "t": "Basic Feasible Solution",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/basic-solution.html": {
+   "n": 4,
+   "t": "Basic Solution",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/basic-variable.html": {
+   "n": 3,
+   "t": "Basic Variable",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/bin-packing-problem.html": {
+   "n": 3,
+   "t": "Bin Packing Problem",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/binary-integer-program.html": {
+   "n": 3,
+   "t": "Binary Integer Program",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/binary-variable.html": {
+   "n": 5,
+   "t": "Binary Variable",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/bipartite-matching.html": {
+   "n": 4,
+   "t": "Bipartite Matching",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/branch-and-bound-pruning.html": {
+   "n": 3,
+   "t": "Branch-and-Bound Pruning",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/branch-and-bound.html": {
+   "n": 4,
+   "t": "Branch-and-Bound",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/bus-scheduling-model.html": {
+   "n": 3,
+   "t": "Bus Scheduling Model",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/capacity-expansion-model.html": {
+   "n": 3,
+   "t": "Capacity Expansion Model",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/chinese-postman-problem.html": {
+   "n": 4,
+   "t": "Chinese Postman Problem",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/classical-eoq-model.html": {
+   "n": 3,
+   "t": "Classical Economic Order Quantity Model",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/connected-network.html": {
+   "n": 3,
+   "t": "Connected Network",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/constraint.html": {
+   "n": 6,
+   "t": "Constraint",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/contingent-decisions.html": {
+   "n": 3,
+   "t": "Contingent Decisions",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/continuous-newsvendor-rule.html": {
+   "n": 4,
+   "t": "Continuous Newsvendor Rule",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/convex-combination-of-optimal-solutions.html": {
+   "n": 3,
+   "t": "Convex Combination of Optimal Solutions",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/corner-point-optimality.html": {
+   "n": 4,
+   "t": "Corner Point Optimality",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/corner-point.html": {
+   "n": 5,
+   "t": "Corner Point",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/critical-ratio.html": {
+   "n": 5,
+   "t": "Critical Ratio",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/cycle.html": {
+   "n": 2,
+   "t": "Cycle",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/decision-variable.html": {
+   "n": 3,
+   "t": "Decision Variable",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/degeneracy.html": {
+   "n": 4,
+   "t": "Degeneracy",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/diet-problem.html": {
+   "n": 3,
+   "t": "Diet Problem",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/dijkstra-prim-method.html": {
+   "n": 3,
+   "t": "Dijkstra-Prim Method",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/directed-network.html": {
+   "n": 2,
+   "t": "Directed Network",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/discrete-newsvendor-rule.html": {
+   "n": 5,
+   "t": "Discrete Newsvendor Rule",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/dummy-assignment.html": {
+   "n": 3,
+   "t": "Dummy Assignment",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/dynamic-lot-size-model.html": {
+   "n": 4,
+   "t": "Dynamic Lot-Size Model",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/dynamic-programming.html": {
+   "n": 6,
+   "t": "Dynamic Programming",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/economic-order-quantity.html": {
+   "n": 7,
+   "t": "Economic Order Quantity",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/effective-lead-time.html": {
+   "n": 4,
+   "t": "Effective Lead Time",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/either-or-constraints.html": {
+   "n": 5,
+   "t": "Either-Or Constraints",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/entering-variable-rule.html": {
+   "n": 3,
+   "t": "Entering Variable Rule",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/eoq-with-lead-times.html": {
+   "n": 4,
+   "t": "Economic Order Quantity with Lead Times",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/eoq-with-planned-shortages.html": {
+   "n": 4,
+   "t": "Economic Order Quantity with Planned Shortages",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/eoq-with-price-breaks.html": {
+   "n": 3,
+   "t": "Economic Order Quantity with Price Breaks",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/euclidean-network.html": {
+   "n": 3,
+   "t": "Euclidean Network",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/euler-network-characterization.html": {
+   "n": 5,
+   "t": "Euler Network Characterization",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/euler-tour-algorithm.html": {
+   "n": 3,
+   "t": "Euler Tour Algorithm",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/euler-tour.html": {
+   "n": 5,
+   "t": "Euler Tour",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/excel-sensitivity-report.html": {
+   "n": 3,
+   "t": "Excel Sensitivity Report",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/excel-solver-for-linear-programming.html": {
+   "n": 3,
+   "t": "Excel Solver for Linear Programming",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/feasible-region.html": {
+   "n": 5,
+   "t": "Feasible Region",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/feasible-solution.html": {
+   "n": 4,
+   "t": "Feasible Solution",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/finite-value-constraint.html": {
+   "n": 3,
+   "t": "Finite-Value Constraint",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/first-fit-heuristic.html": {
+   "n": 3,
+   "t": "First-Fit Heuristic",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/forbidden-assignment.html": {
+   "n": 3,
+   "t": "Forbidden Assignment",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/giapetto-production-model.html": {
+   "n": 4,
+   "t": "Giapetto Production Model",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/graphical-integer-programming.html": {
+   "n": 2,
+   "t": "Graphical Integer Programming",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/graphical-method.html": {
+   "n": 3,
+   "t": "Graphical Method",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/heuristic.html": {
+   "n": 4,
+   "t": "Heuristic",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/holding-cost.html": {
+   "n": 5,
+   "t": "Holding Cost",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/hungarian-algorithm.html": {
+   "n": 5,
+   "t": "Hungarian Algorithm",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/incumbent-solution.html": {
+   "n": 3,
+   "t": "Incumbent Solution",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/infeasible-linear-program.html": {
+   "n": 2,
+   "t": "Infeasible Linear Program",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/integer-linear-programming.html": {
+   "n": 5,
+   "t": "Integer Linear Programming",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/inventory-policy.html": {
+   "n": 3,
+   "t": "Inventory Policy",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/job-sequencing-model.html": {
+   "n": 2,
+   "t": "Job Sequencing Model",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/k-out-of-n-constraints.html": {
+   "n": 3,
+   "t": "K-Out-of-N Constraints",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/konigsberg-bridge-problem.html": {
+   "n": 3,
+   "t": "Königsberg Bridge Problem",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/kruskal-method.html": {
+   "n": 3,
+   "t": "Kruskal Method",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/linear-program-formulation.html": {
+   "n": 3,
+   "t": "Linear Program Formulation",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/linear-programming.html": {
+   "n": 3,
+   "t": "Linear Programming",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/lot-size-bellman-recursion.html": {
+   "n": 3,
+   "t": "Lot-Size Bellman Recursion",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/lp-relaxation.html": {
+   "n": 5,
+   "t": "Linear Programming Relaxation",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/maximum-flow-linear-program.html": {
+   "n": 3,
+   "t": "Maximum Flow Linear Program",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/maximum-flow-problem.html": {
+   "n": 4,
+   "t": "Maximum Flow Problem",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/minimization-to-maximization.html": {
+   "n": 3,
+   "t": "Minimization-to-Maximization Transformation",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/minimum-ratio-test.html": {
+   "n": 3,
+   "t": "Minimum-Ratio Test",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/minimum-spanning-tree.html": {
+   "n": 3,
+   "t": "Minimum Spanning Tree",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/minimum-weight-perfect-matching.html": {
+   "n": 3,
+   "t": "Minimum-Weight Perfect Matching",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/minimum-zero-cover.html": {
+   "n": 6,
+   "t": "Minimum Zero Cover",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/mixed-integer-program.html": {
+   "n": 3,
+   "t": "Mixed Integer Program",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/model-parameter.html": {
+   "n": 2,
+   "t": "Model Parameter",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/multiple-optimal-solutions.html": {
+   "n": 2,
+   "t": "Multiple Optimal Solutions",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/mutually-exclusive-decisions.html": {
+   "n": 2,
+   "t": "Mutually Exclusive Decisions",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/negative-rhs-transformation.html": {
+   "n": 3,
+   "t": "Negative Right-Hand Side Transformation",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/network.html": {
+   "n": 3,
+   "t": "Network",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/newsvendor-model.html": {
+   "n": 3,
+   "t": "Newsvendor Model",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/newsvendor-price-sensitivity.html": {
+   "n": 3,
+   "t": "Newsvendor Price Sensitivity",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/nonbasic-variable.html": {
+   "n": 3,
+   "t": "Nonbasic Variable",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/nonconvex-region-modelling.html": {
+   "n": 3,
+   "t": "Nonconvex Region Modelling",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/nonnegativity-constraint.html": {
+   "n": 3,
+   "t": "Nonnegativity Constraint",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/normal-demand-distribution.html": {
+   "n": 3,
+   "t": "Normal Demand Distribution",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/objective-coefficient-range.html": {
+   "n": 4,
+   "t": "Objective Coefficient Range",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/objective-function.html": {
+   "n": 6,
+   "t": "Objective Function",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/objective-line.html": {
+   "n": 3,
+   "t": "Objective Line",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/operations-research.html": {
+   "n": 2,
+   "t": "Operations Research",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/optimal-solution.html": {
+   "n": 6,
+   "t": "Optimal Solution",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/optimization-bounds.html": {
+   "n": 4,
+   "t": "Optimization Bounds",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/optimization-model.html": {
+   "n": 1,
+   "t": "Optimization Model",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/or-study-cycle.html": {
+   "n": 3,
+   "t": "Operations Research Study Cycle",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/ordering-cycle.html": {
+   "n": 2,
+   "t": "Ordering Cycle",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/overage-cost.html": {
+   "n": 3,
+   "t": "Overage Cost",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/parity-constraint.html": {
+   "n": 2,
+   "t": "Parity Constraint",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/path.html": {
+   "n": 4,
+   "t": "Path in a Network",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/positive-part.html": {
+   "n": 4,
+   "t": "Positive Part",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/price-break-indifference-quantity.html": {
+   "n": 3,
+   "t": "Price-Break Indifference Quantity",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/production-inventory-model.html": {
+   "n": 3,
+   "t": "Production-Inventory Model",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/project-longest-path-model.html": {
+   "n": 3,
+   "t": "Project Longest Path Model",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/project-selection-model.html": {
+   "n": 3,
+   "t": "Project Selection Model",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/purchasing-cost.html": {
+   "n": 4,
+   "t": "Purchasing Cost",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/pure-integer-program.html": {
+   "n": 3,
+   "t": "Pure Integer Program",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/reduced-cost.html": {
+   "n": 4,
+   "t": "Reduced Cost",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/relaxation.html": {
+   "n": 4,
+   "t": "Relaxation",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/residual-network.html": {
+   "n": 3,
+   "t": "Residual Network",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/rhs-sensitivity-range.html": {
+   "n": 3,
+   "t": "Right-Hand Side Sensitivity Range",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/rounding-heuristic.html": {
+   "n": 3,
+   "t": "Rounding Heuristic",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/sensitivity-analysis.html": {
+   "n": 3,
+   "t": "Sensitivity Analysis",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/setup-cost.html": {
+   "n": 3,
+   "t": "Setup Cost",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/shadow-price.html": {
+   "n": 3,
+   "t": "Shadow Price in Linear Programming",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/shortage-cost.html": {
+   "n": 3,
+   "t": "Shortage Cost",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/shortest-path-algorithm.html": {
+   "n": 3,
+   "t": "Shortest Path Algorithm",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/shortest-path-binary-formulation.html": {
+   "n": 3,
+   "t": "Shortest Path Binary Formulation",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/shortest-path-problem.html": {
+   "n": 5,
+   "t": "Shortest Path Problem",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/silver-meal-heuristic.html": {
+   "n": 3,
+   "t": "Silver-Meal Heuristic",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/simplex-method.html": {
+   "n": 5,
+   "t": "Simplex Method",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/simplex-optimality-test.html": {
+   "n": 3,
+   "t": "Simplex Optimality Test",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/simplex-pivot.html": {
+   "n": 4,
+   "t": "Simplex Pivot",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/simplex-tableau.html": {
+   "n": 5,
+   "t": "Simplex Tableau",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/slack-variable.html": {
+   "n": 5,
+   "t": "Slack Variable",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/spanning-tree.html": {
+   "n": 3,
+   "t": "Spanning Tree",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/surplus-variable.html": {
+   "n": 3,
+   "t": "Surplus Variable",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/task-quota-assignment.html": {
+   "n": 3,
+   "t": "Task Quota Assignment",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/transportation-problem.html": {
+   "n": 3,
+   "t": "Transportation Problem",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/tree.html": {
+   "n": 3,
+   "t": "Tree",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/two-phase-method.html": {
+   "n": 4,
+   "t": "Two-Phase Method",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/unbounded-linear-program.html": {
+   "n": 3,
+   "t": "Unbounded Linear Program",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/underage-cost.html": {
+   "n": 2,
+   "t": "Underage Cost",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/undirected-network.html": {
+   "n": 3,
+   "t": "Undirected Network",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/uniform-demand-distribution.html": {
+   "n": 3,
+   "t": "Uniform Demand Distribution",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/unrestricted-variable-transformation.html": {
+   "n": 3,
+   "t": "Unrestricted Variable Transformation",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/vehicle-routing-problem.html": {
+   "n": 3,
+   "t": "Vehicle Routing Problem",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/vertex-degree.html": {
+   "n": 3,
+   "t": "Vertex Degree",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/weibull-demand-distribution.html": {
+   "n": 3,
+   "t": "Weibull Demand Distribution",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/zero-cost-matching-via-maximum-flow.html": {
+   "n": 3,
+   "t": "Zero-Cost Matching via Maximum Flow",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1a-OR-Modelling/zero-inventory-ordering-property.html": {
+   "n": 3,
+   "t": "Zero-Inventory Ordering Property",
+   "c": [
+    "Year-1/1a-OR-Modelling"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/abelian-group.html": {
+   "n": 2,
+   "t": "Abelian Group",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/adjugate-matrix.html": {
+   "n": 3,
+   "t": "Adjugate Matrix",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/affine-combination.html": {
+   "n": 4,
+   "t": "Affine Combination",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/affine-subspace.html": {
+   "n": 3,
+   "t": "Affine Subspace",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/aleph-null.html": {
+   "n": 3,
+   "t": "Aleph Null",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/algebraic-multiplicity.html": {
+   "n": 4,
+   "t": "Algebraic and Geometric Multiplicity",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/algebraic-structure.html": {
+   "n": 1,
+   "t": "Algebraic Structure",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/algebraically-closed-field.html": {
+   "n": 3,
+   "t": "Algebraically Closed Field",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/angle-between-vectors.html": {
+   "n": 4,
+   "t": "Angle Between Vectors",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/argument-of-a-complex-number.html": {
+   "n": 4,
+   "t": "Argument of a Complex Number",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/associativity.html": {
+   "n": 3,
+   "t": "Associativity",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/augmented-matrix.html": {
+   "n": 3,
+   "t": "Augmented Matrix",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/basis.html": {
+   "n": 3,
+   "t": "Basis",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/binary-operation.html": {
+   "n": 3,
+   "t": "Binary Operation",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/block-matrix.html": {
+   "n": 3,
+   "t": "Block Matrix",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/cantors-diagonal-argument.html": {
+   "n": 3,
+   "t": "Cantor's Diagonal Argument",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/cantors-theorem.html": {
+   "n": 3,
+   "t": "Cantor's Theorem",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/cardinality-of-the-continuum.html": {
+   "n": 3,
+   "t": "Cardinality of the Continuum",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/cardinality.html": {
+   "n": 4,
+   "t": "Cardinality",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/cartesian-product.html": {
+   "n": 3,
+   "t": "Cartesian Product",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/cauchy-schwarz-inequality.html": {
+   "n": 3,
+   "t": "Cauchy-Schwarz Inequality",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/change-of-basis.html": {
+   "n": 3,
+   "t": "Change of Basis",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/characteristic-polynomial.html": {
+   "n": 4,
+   "t": "Characteristic Polynomial",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/cofactor-expansion.html": {
+   "n": 4,
+   "t": "Cofactor Expansion",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/commutativity.html": {
+   "n": 3,
+   "t": "Commutativity",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/complex-absolute-value.html": {
+   "n": 2,
+   "t": "Complex Absolute Value",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/complex-addition.html": {
+   "n": 2,
+   "t": "Complex Addition",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/complex-conjugate-root-theorem.html": {
+   "n": 4,
+   "t": "Complex Conjugate Root Theorem",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/complex-conjugate.html": {
+   "n": 3,
+   "t": "Complex Conjugate",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/complex-division.html": {
+   "n": 3,
+   "t": "Complex Division",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/complex-multiplication.html": {
+   "n": 3,
+   "t": "Complex Multiplication",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/complex-negation.html": {
+   "n": 3,
+   "t": "Complex Negation",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/complex-nth-roots.html": {
+   "n": 3,
+   "t": "Complex nth Roots",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/complex-number.html": {
+   "n": 3,
+   "t": "Complex Number",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/complex-plane-cartesian-coordinate-system.html": {
+   "n": 2,
+   "t": "Cartesian Representation of Complex Numbers",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/complex-plane-polar-coordinate-system.html": {
+   "n": 3,
+   "t": "Polar Representation of Complex Numbers",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/complex-quadratic-equations.html": {
+   "n": 4,
+   "t": "Quadratic Equations over the Complex Numbers",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/complex-reciprocal.html": {
+   "n": 2,
+   "t": "Complex Reciprocal",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/complex-subtraction.html": {
+   "n": 2,
+   "t": "Complex Subtraction",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/composition-of-linear-maps.html": {
+   "n": 3,
+   "t": "Product of Linear Maps",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/continuum-hypothesis.html": {
+   "n": 2,
+   "t": "Continuum Hypothesis",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/coordinate.html": {
+   "n": 2,
+   "t": "Coordinate",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/countable-and-uncountable-sets.html": {
+   "n": 3,
+   "t": "Countable and Uncountable Sets",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/cramers-rule.html": {
+   "n": 4,
+   "t": "Cramer's Rule",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/de-moivres-formula.html": {
+   "n": 4,
+   "t": "De Moivre's Formula",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/definite-matrix.html": {
+   "n": 3,
+   "t": "Definite Matrix",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/definiteness-and-eigenvalues.html": {
+   "n": 4,
+   "t": "Definiteness and Eigenvalues",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/determinant.html": {
+   "n": 4,
+   "t": "Determinant",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/diagonal-matrix.html": {
+   "n": 3,
+   "t": "Diagonal Matrix",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/diagonalizable-matrix.html": {
+   "n": 4,
+   "t": "Diagonalizable Matrix",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/diagonalization.html": {
+   "n": 4,
+   "t": "Diagonalization",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/dimension.html": {
+   "n": 3,
+   "t": "Dimension",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/direct-sum.html": {
+   "n": 3,
+   "t": "Direct Sum",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/distance-between-point-and-line.html": {
+   "n": 3,
+   "t": "Distance Between a Point and a Line",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/distance-between-point-and-plane.html": {
+   "n": 4,
+   "t": "Distance Between a Point and a Plane",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/distinct-eigenvalues-theorem.html": {
+   "n": 3,
+   "t": "Distinct Eigenvalues Theorem",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/distributivity.html": {
+   "n": 3,
+   "t": "Distributivity",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/eigenbasis.html": {
+   "n": 3,
+   "t": "Eigenbasis",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/eigenvalue-and-eigenvector.html": {
+   "n": 4,
+   "t": "Eigenvalue and Eigenvector",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/eigenvalue-root-theorem.html": {
+   "n": 4,
+   "t": "Eigenvalue-Root Theorem",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/elementary-matrix.html": {
+   "n": 4,
+   "t": "Elementary Matrix",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/elementary-row-operation.html": {
+   "n": 4,
+   "t": "Elementary Row Operation",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/equivalence-relation.html": {
+   "n": 3,
+   "t": "Equivalence Relation",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/equivalent-systems-of-equations.html": {
+   "n": 3,
+   "t": "Equivalent Systems of Equations",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/euclidean-distance.html": {
+   "n": 2,
+   "t": "Euclidean Distance",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/euclidean-space.html": {
+   "n": 3,
+   "t": "Euclidean Space",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/eulers-formula.html": {
+   "n": 2,
+   "t": "Euler's Formula",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/field.html": {
+   "n": 4,
+   "t": "Field",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/finite-dimensional-vector-space.html": {
+   "n": 2,
+   "t": "Finite-Dimensional Vector Space",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/function-space.html": {
+   "n": 4,
+   "t": "Function Space",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/fundamental-theorem-of-algebra.html": {
+   "n": 3,
+   "t": "Fundamental Theorem of Algebra",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/fundamental-theorem-of-linear-maps.html": {
+   "n": 3,
+   "t": "Fundamental Theorem of Linear Maps",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/gauss-jordan-elimination.html": {
+   "n": 3,
+   "t": "Gauss-Jordan Elimination",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/generalized-eigenspace.html": {
+   "n": 4,
+   "t": "Generalized Eigenspace",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/generalized-eigenvector.html": {
+   "n": 3,
+   "t": "Generalized Eigenvector",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/geometric-linear-transformations.html": {
+   "n": 4,
+   "t": "Geometric Linear Transformations",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/gram-schmidt-procedure.html": {
+   "n": 3,
+   "t": "Gram–Schmidt Procedure",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/group.html": {
+   "n": 2,
+   "t": "Group",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/homogeneous-system.html": {
+   "n": 3,
+   "t": "Homogeneous and Inhomogeneous Systems",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/hyperplane.html": {
+   "n": 4,
+   "t": "Hyperplane",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/idempotent-matrix.html": {
+   "n": 4,
+   "t": "Idempotent Matrix",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/identity-element.html": {
+   "n": 3,
+   "t": "Identity Element",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/identity-matrix.html": {
+   "n": 2,
+   "t": "Identity Matrix",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/imaginary-unit.html": {
+   "n": 3,
+   "t": "Imaginary Unit",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/inner-product.html": {
+   "n": 2,
+   "t": "Inner Product",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/invariant-subspace.html": {
+   "n": 4,
+   "t": "Invariant Subspace",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/inverse-element.html": {
+   "n": 3,
+   "t": "Inverse Element",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/inverse-matrix.html": {
+   "n": 4,
+   "t": "Inverse and Singular Matrices",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/jordan-block.html": {
+   "n": 4,
+   "t": "Jordan Blocks and Chains",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/jordan-normal-form.html": {
+   "n": 4,
+   "t": "Jordan Normal Form",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/kernel.html": {
+   "n": 3,
+   "t": "Kernel",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/linear-combination.html": {
+   "n": 2,
+   "t": "Linear Combination",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/linear-dependence-lemma.html": {
+   "n": 4,
+   "t": "Linear Dependence Lemma",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/linear-independence.html": {
+   "n": 4,
+   "t": "Linear Dependence and Independence",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/linear-map.html": {
+   "n": 4,
+   "t": "Linear Map",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/linear-operator.html": {
+   "n": 2,
+   "t": "Linear Operator",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/linear-span.html": {
+   "n": 3,
+   "t": "Linear Span",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/lu-decomposition.html": {
+   "n": 2,
+   "t": "LU Decomposition",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/main-diagonal.html": {
+   "n": 2,
+   "t": "Matrix Diagonals",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/matrix-addition.html": {
+   "n": 2,
+   "t": "Matrix Addition",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/matrix-product.html": {
+   "n": 3,
+   "t": "Matrix Product",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/matrix-representation-of-a-linear-map.html": {
+   "n": 2,
+   "t": "Matrix Representation of a Linear Map",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/matrix-scalar-multiplication.html": {
+   "n": 2,
+   "t": "Matrix Scalar Multiplication",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/matrix.html": {
+   "n": 2,
+   "t": "Matrix",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/monoid.html": {
+   "n": 3,
+   "t": "Monoid",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/normal-vector.html": {
+   "n": 4,
+   "t": "Normal Vector",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/origin.html": {
+   "n": 2,
+   "t": "Origin",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/orthogonal-matrix.html": {
+   "n": 3,
+   "t": "Orthogonal Matrix",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/orthogonal-projection.html": {
+   "n": 4,
+   "t": "Orthogonal Projection",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/orthogonal-vectors.html": {
+   "n": 4,
+   "t": "Orthogonal Vectors",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/orthonormal-basis.html": {
+   "n": 3,
+   "t": "Orthonormal Basis",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/parametric-representation-of-a-line.html": {
+   "n": 3,
+   "t": "Parametric Representations of Lines and Planes",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/permutation-matrix.html": {
+   "n": 4,
+   "t": "Permutation Matrix",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/permutation.html": {
+   "n": 4,
+   "t": "Permutation",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/pivot.html": {
+   "n": 3,
+   "t": "Pivot",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/plane.html": {
+   "n": 4,
+   "t": "Plane",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/point-normal-equation-of-a-plane.html": {
+   "n": 3,
+   "t": "Point-Normal Equation of a Plane",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/polar-coordinate-system.html": {
+   "n": 3,
+   "t": "Polar Coordinate System",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/polynomial-arithmetic-over-a-field.html": {
+   "n": 4,
+   "t": "Polynomial Arithmetic over a Field",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/polynomial-greatest-common-divisor.html": {
+   "n": 4,
+   "t": "Polynomial Greatest Common Divisor",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/polynomial-interpolation.html": {
+   "n": 4,
+   "t": "Polynomial Interpolation",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/polynomial-long-division.html": {
+   "n": 4,
+   "t": "Polynomial Long Division",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/power-set.html": {
+   "n": 3,
+   "t": "Power Set",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/quadratic-form.html": {
+   "n": 4,
+   "t": "Quadratic Form",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/range-of-a-linear-map.html": {
+   "n": 3,
+   "t": "Range of a Linear Map",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/rank.html": {
+   "n": 4,
+   "t": "Rank",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/real-coordinate-space.html": {
+   "n": 3,
+   "t": "Real Coordinate Space",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/real-spectral-theorem.html": {
+   "n": 4,
+   "t": "Spectral Theorem for Real Symmetric Matrices",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/ring.html": {
+   "n": 3,
+   "t": "Ring",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/root-of-a-polynomial.html": {
+   "n": 3,
+   "t": "Root of a Polynomial",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/row-echelon-form.html": {
+   "n": 4,
+   "t": "Row Echelon and Reduced Row Echelon Form",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/scalar-multiplication.html": {
+   "n": 3,
+   "t": "Scalar Multiplication",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/semigroup.html": {
+   "n": 2,
+   "t": "Semigroup",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/similarity-transformation.html": {
+   "n": 3,
+   "t": "Similarity Transformation",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/skew-lines.html": {
+   "n": 2,
+   "t": "Skew Lines",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/solution-set.html": {
+   "n": 3,
+   "t": "Solution Set",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/spanning-list.html": {
+   "n": 3,
+   "t": "Spanning List",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/standard-form-of-a-linear-system.html": {
+   "n": 2,
+   "t": "Standard Form of a Linear System",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/subspace.html": {
+   "n": 3,
+   "t": "Subspace",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/sum-of-subspaces.html": {
+   "n": 3,
+   "t": "Sum of Subspaces",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/symmetric-group.html": {
+   "n": 3,
+   "t": "Symmetric Group",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/symmetric-matrix.html": {
+   "n": 2,
+   "t": "Symmetric Matrix",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/system-of-linear-equations.html": {
+   "n": 3,
+   "t": "System of Linear Equations",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/trace.html": {
+   "n": 3,
+   "t": "Trace",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/transpose.html": {
+   "n": 2,
+   "t": "Transpose",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/triangle-inequality-vector-norm.html": {
+   "n": 3,
+   "t": "Triangle Inequality for Vector Norms",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/upper-triangular-matrix.html": {
+   "n": 3,
+   "t": "Triangular Matrix",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/vector-addition.html": {
+   "n": 2,
+   "t": "Vector Addition",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/vector-norm.html": {
+   "n": 4,
+   "t": "Euclidean Norm",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/vector-space.html": {
+   "n": 3,
+   "t": "Vector Space",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/vector.html": {
+   "n": 3,
+   "t": "Vector",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Math-II-Linear-Algebra/zero-vector.html": {
+   "n": 3,
+   "t": "Zero Vector",
+   "c": [
+    "Year-1/1b-Math-II-Linear-Algebra"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/absolutely-continuous-distribution.html": {
+   "n": 2,
+   "t": "Absolutely Continuous Distribution",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/arrival-rate.html": {
+   "n": 4,
+   "t": "Arrival Rate",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/axioms-of-probability.html": {
+   "n": 3,
+   "t": "Axioms of Probability",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/bayes-rule.html": {
+   "n": 4,
+   "t": "Bayes Rule",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/bernoulli-distribution.html": {
+   "n": 5,
+   "t": "Bernoulli Distribution",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/binomial-coefficient.html": {
+   "n": 3,
+   "t": "Binomial Coefficient",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/binomial-distribution.html": {
+   "n": 8,
+   "t": "Binomial Distribution",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/birthday-problem.html": {
+   "n": 2,
+   "t": "Birthday Problem",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/combination.html": {
+   "n": 3,
+   "t": "Combination",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/complement-of-an-event.html": {
+   "n": 4,
+   "t": "Complement of an Event",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/conditional-expectation.html": {
+   "n": 3,
+   "t": "Conditional Expectation Given an Event",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/conditional-independence.html": {
+   "n": 2,
+   "t": "Conditional Independence",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/conditional-probability.html": {
+   "n": 5,
+   "t": "Conditional Probability",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/conditional-variance.html": {
+   "n": 3,
+   "t": "Conditional Variance Given an Event",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/continuous-random-variable.html": {
+   "n": 9,
+   "t": "Continuous Random Variable",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/counting.html": {
+   "n": 1,
+   "t": "Counting",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/cumulative-distribution-function.html": {
+   "n": 9,
+   "t": "Cumulative Distribution Function",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/discrete-random-variable.html": {
+   "n": 12,
+   "t": "Discrete Random Variable",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/discrete-uniform-distribution.html": {
+   "n": 3,
+   "t": "Discrete Uniform Distribution",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/disjoint-events.html": {
+   "n": 3,
+   "t": "Disjoint Events",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/distribution.html": {
+   "n": 3,
+   "t": "Distribution",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/event.html": {
+   "n": 2,
+   "t": "Event",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/expectation.html": {
+   "n": 18,
+   "t": "Expectation",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/exponential-distribution.html": {
+   "n": 8,
+   "t": "Exponential Distribution",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/first-success-distribution.html": {
+   "n": 5,
+   "t": "First Success Distribution",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/folded-normal-distribution.html": {
+   "n": 2,
+   "t": "Folded Normal Distribution",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/function-of-a-random-variable.html": {
+   "n": 3,
+   "t": "Function of a Random Variable",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/fundamental-bridge.html": {
+   "n": 2,
+   "t": "Fundamental Bridge",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/generated-event.html": {
+   "n": 3,
+   "t": "Generated Event",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/geometric-distribution.html": {
+   "n": 6,
+   "t": "Geometric Distribution",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/half-life.html": {
+   "n": 4,
+   "t": "Half-Life",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/hypergeometric-distribution.html": {
+   "n": 3,
+   "t": "Hypergeometric Distribution",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/iid-random-variables.html": {
+   "n": 2,
+   "t": "Independent and Identically Distributed Random Variables",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/inclusion-exclusion-principle.html": {
+   "n": 3,
+   "t": "Inclusion-Exclusion Principle",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/independent-events.html": {
+   "n": 5,
+   "t": "Independent Events",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/independent-random-variables.html": {
+   "n": 6,
+   "t": "Independent Random Variables",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/indicator-random-variable.html": {
+   "n": 5,
+   "t": "Indicator Random Variable",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/law-of-total-probability.html": {
+   "n": 4,
+   "t": "Law of Total Probability",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/linearity-of-expectation.html": {
+   "n": 3,
+   "t": "Linearity of Expectation",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/lognormal-distribution.html": {
+   "n": 3,
+   "t": "Lognormal Distribution",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/lotus.html": {
+   "n": 7,
+   "t": "Law of the Unconscious Statistician",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/median.html": {
+   "n": 3,
+   "t": "Median",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/memoryless-property.html": {
+   "n": 4,
+   "t": "Memoryless Property",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/minimum-of-independent-exponentials.html": {
+   "n": 3,
+   "t": "Minimum of Independent Exponentials",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/mixture-distribution.html": {
+   "n": 3,
+   "t": "Mixture Distribution",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/mode.html": {
+   "n": 3,
+   "t": "Mode",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/monotonicity-of-expectation.html": {
+   "n": 3,
+   "t": "Monotonicity of Expectation",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/multiplication-rule.html": {
+   "n": 3,
+   "t": "Multiplication Rule for Counting",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/naive-probability.html": {
+   "n": 3,
+   "t": "Naive Probability",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/negative-binomial-distribution.html": {
+   "n": 4,
+   "t": "Negative Binomial Distribution",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/normal-distribution.html": {
+   "n": 3,
+   "t": "Normal Distribution",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/order-statistic.html": {
+   "n": 3,
+   "t": "Order Statistic",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/outcome.html": {
+   "n": 1,
+   "t": "Outcome",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/partition.html": {
+   "n": 3,
+   "t": "Partition of a Set",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/permutation.html": {
+   "n": 3,
+   "t": "k-Permutation",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/point-mass.html": {
+   "n": 2,
+   "t": "Point Mass",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/poisson-distribution.html": {
+   "n": 8,
+   "t": "Poisson Distribution",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/poisson-process.html": {
+   "n": 2,
+   "t": "Poisson Process",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/probability-density-function.html": {
+   "n": 10,
+   "t": "Probability Density Function",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/probability-function.html": {
+   "n": 3,
+   "t": "Probability Function",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/probability-mass-function.html": {
+   "n": 14,
+   "t": "Probability Mass Function",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/prosecutors-fallacy.html": {
+   "n": 2,
+   "t": "Prosecutor's Fallacy",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/quantile-function.html": {
+   "n": 3,
+   "t": "Quantile Function",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/random-interval.html": {
+   "n": 2,
+   "t": "Random Interval",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/random-variable.html": {
+   "n": 3,
+   "t": "Random Variable",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/rayleigh-distribution.html": {
+   "n": 3,
+   "t": "Rayleigh Distribution",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/sample-moment.html": {
+   "n": 2,
+   "t": "Sample Moment",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/sample-space.html": {
+   "n": 3,
+   "t": "Sample Space",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/sample-standard-deviation.html": {
+   "n": 3,
+   "t": "Sample Standard Deviation",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/sample-variance.html": {
+   "n": 3,
+   "t": "Sample Variance",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/sampling-with-and-without-replacement.html": {
+   "n": 4,
+   "t": "Sampling With and Without Replacement",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/skewness-and-kurtosis.html": {
+   "n": 3,
+   "t": "Skewness and Kurtosis",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/standard-normal-distribution.html": {
+   "n": 1,
+   "t": "Standard Normal Distribution",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/standardization.html": {
+   "n": 2,
+   "t": "Standardization",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/standardized-moment.html": {
+   "n": 3,
+   "t": "Standardized Moment",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/stars-and-bars.html": {
+   "n": 3,
+   "t": "Stars and Bars",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/stochastic-process.html": {
+   "n": 3,
+   "t": "Stochastic Process",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/sum-of-independent-random-variables.html": {
+   "n": 4,
+   "t": "Sum of Independent Random Variables",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/summary-measures-of-a-distribution.html": {
+   "n": 3,
+   "t": "Summary Measures of a Distribution",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/support-of-a-random-variable.html": {
+   "n": 6,
+   "t": "Support of a Random Variable",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/symmetric-distribution.html": {
+   "n": 3,
+   "t": "Symmetric Distribution",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/symmetry-of-iid-continuous-random-variables.html": {
+   "n": 4,
+   "t": "Symmetry of i.i.d. Continuous Random Variables",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/transformation-of-a-continuous-random-variable.html": {
+   "n": 3,
+   "t": "Transformation of a Continuous Random Variable",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/uniform-distribution.html": {
+   "n": 6,
+   "t": "Uniform Distribution",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/unimodal-and-multimodal-distribution.html": {
+   "n": 3,
+   "t": "Unimodal and Multimodal Distribution",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/union-and-intersection-of-events.html": {
+   "n": 2,
+   "t": "Union and Intersection of Events",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/universality-of-the-uniform.html": {
+   "n": 3,
+   "t": "Universality of the Uniform and Realizability of Distribution Functions",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Probability-Theory-for-EOR/variance-and-standard-deviation.html": {
+   "n": 13,
+   "t": "Variance and Standard Deviation",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR",
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/atomic-data-types.html": {
+   "n": 4,
+   "t": "Atomic Data Types",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/atomic-vector.html": {
+   "n": 3,
+   "t": "Atomic Vector",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/break-next-and-repeat.html": {
+   "n": 4,
+   "t": "break, next and repeat",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/checking-distributions-by-simulation.html": {
+   "n": 3,
+   "t": "Checking Distributions by Simulation",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/comparison-operators.html": {
+   "n": 4,
+   "t": "Comparison Operators",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/contingency-table.html": {
+   "n": 3,
+   "t": "Contingency Table",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/counting-with-logical-vectors.html": {
+   "n": 4,
+   "t": "Counting with Logical Vectors",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/data-frame.html": {
+   "n": 4,
+   "t": "Data Frame",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/default-arguments-in-functions.html": {
+   "n": 3,
+   "t": "Default Arguments in Your Own Functions",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/distribution-functions-rdpq.html": {
+   "n": 4,
+   "t": "The r, d, p, q Distribution Functions",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/dplyr-verbs.html": {
+   "n": 4,
+   "t": "Core dplyr Verbs",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/factor.html": {
+   "n": 4,
+   "t": "Factor",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/for-loop.html": {
+   "n": 4,
+   "t": "for Loop",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/function-arguments.html": {
+   "n": 4,
+   "t": "Function Arguments and Defaults",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/function-call.html": {
+   "n": 4,
+   "t": "Function Call",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/function-environment.html": {
+   "n": 3,
+   "t": "Function Environment",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/ggplot2-geoms.html": {
+   "n": 4,
+   "t": "Choosing a Plot Type in ggplot2",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/ggplot2-grammar-of-graphics.html": {
+   "n": 3,
+   "t": "ggplot2 and the Grammar of Graphics",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/grouped-summaries.html": {
+   "n": 4,
+   "t": "Grouped Summaries",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/if-else-statement.html": {
+   "n": 4,
+   "t": "if–else Statement",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/ifelse-function.html": {
+   "n": 3,
+   "t": "Vectorized ifelse()",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/list-subsetting.html": {
+   "n": 3,
+   "t": "Single and Double Brackets",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/logical-operators.html": {
+   "n": 4,
+   "t": "Logical Operators",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/logical-subsetting.html": {
+   "n": 4,
+   "t": "Logical Subsetting",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/loops-versus-vectorization.html": {
+   "n": 2,
+   "t": "Loops versus Vectorization",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/matrices-in-r.html": {
+   "n": 4,
+   "t": "Matrices in R",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/matrix-algebra-in-r.html": {
+   "n": 4,
+   "t": "Matrix Algebra in R",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/membership-operator.html": {
+   "n": 4,
+   "t": "Membership Operator %in%",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/missing-values.html": {
+   "n": 4,
+   "t": "Missing Values",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/monte-carlo-simulation.html": {
+   "n": 3,
+   "t": "Monte Carlo Simulation",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/multivariate-optimization-with-optim.html": {
+   "n": 3,
+   "t": "Optimization with optim()",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/object-and-assignment.html": {
+   "n": 3,
+   "t": "Object and Assignment",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/one-dimensional-optimization.html": {
+   "n": 4,
+   "t": "One-Dimensional Optimization with optimize()",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/pipe-operator.html": {
+   "n": 4,
+   "t": "Pipe Operator",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/r-and-rstudio.html": {
+   "n": 4,
+   "t": "R and RStudio",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/r-list.html": {
+   "n": 3,
+   "t": "List",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/r-packages.html": {
+   "n": 3,
+   "t": "Packages",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/random-sampling-with-sample.html": {
+   "n": 4,
+   "t": "Random Sampling with sample()",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/random-seed.html": {
+   "n": 3,
+   "t": "Random Seed",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/reading-and-writing-csv-files.html": {
+   "n": 3,
+   "t": "Reading and Writing CSV Files",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/recursive-function.html": {
+   "n": 3,
+   "t": "Recursive Function",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/relational-joins.html": {
+   "n": 3,
+   "t": "Relational Joins",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/rep-function.html": {
+   "n": 3,
+   "t": "Repeating Values with rep()",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/return-values.html": {
+   "n": 4,
+   "t": "Return Values",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/sequences-with-colon-and-seq.html": {
+   "n": 4,
+   "t": "Sequences with : and seq()",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/solving-linear-systems-in-r.html": {
+   "n": 3,
+   "t": "Solving Linear Systems in R",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/subsetting-by-position.html": {
+   "n": 4,
+   "t": "Subsetting by Position",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/summary-statistics-in-r.html": {
+   "n": 4,
+   "t": "Summary Statistics in R",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/tibble.html": {
+   "n": 3,
+   "t": "Tibble",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/tidy-data-and-pivoting.html": {
+   "n": 4,
+   "t": "Pivoting Between Wide and Long Data",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/type-coercion.html": {
+   "n": 3,
+   "t": "Type Coercion",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/vector-recycling.html": {
+   "n": 3,
+   "t": "Vector Recycling",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/vectorized-operations.html": {
+   "n": 3,
+   "t": "Vectorized Operations",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/while-loop.html": {
+   "n": 4,
+   "t": "while Loop",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/1b-Programming-for-EOR/writing-functions.html": {
+   "n": 3,
+   "t": "Writing Functions",
+   "c": [
+    "Year-1/1b-Programming-for-EOR"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/accumulation-point.html": {
+   "n": 5,
+   "t": "Accumulation Point in a Metric Space",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/adherent-point-and-closure-of-a-set.html": {
+   "n": 3,
+   "t": "Adherent Point and Closure of a Set",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/affine-transformation-and-linearity.html": {
+   "n": 3,
+   "t": "Affine Map",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/big-o-and-little-o-notations.html": {
+   "n": 5,
+   "t": "Big-$O$ and Little-$o$ Notations",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/bolzano-weierstrass-theorem.html": {
+   "n": 3,
+   "t": "Bolzano-Weierstrass Theorem",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/boundary-of-a-set.html": {
+   "n": 6,
+   "t": "Boundary of a Set",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/bounded-set-in-a-metric-space.html": {
+   "n": 5,
+   "t": "Bounded Set in a Metric Space",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/cauchy-sequence-in-a-metric-space.html": {
+   "n": 5,
+   "t": "Cauchy Sequence in a Metric Space",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/closed-metric-ball.html": {
+   "n": 3,
+   "t": "Closed Metric Ball",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/compact-set.html": {
+   "n": 3,
+   "t": "Compact Set",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/complete-metric-space.html": {
+   "n": 4,
+   "t": "Complete Metric Space",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/connected-and-disconnected-sets.html": {
+   "n": 5,
+   "t": "Connected and Disconnected Sets",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/continuity-between-metric-spaces.html": {
+   "n": 6,
+   "t": "Continuity between Metric Spaces",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/convergence-in-a-metric-space.html": {
+   "n": 4,
+   "t": "Convergence in a Metric Space",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/convergence-of-power-series.html": {
+   "n": 3,
+   "t": "Convergence of Power Series",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/cover.html": {
+   "n": 4,
+   "t": "Cover",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/directional-derivative.html": {
+   "n": 6,
+   "t": "Directional Derivative",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/discrete-metric.html": {
+   "n": 4,
+   "t": "Discrete Metric",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/equivalent-formulation-of-continuity.html": {
+   "n": 4,
+   "t": "Equivalent Formulation of Continuity",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/equivalent-norms.html": {
+   "n": 3,
+   "t": "Equivalent Norms",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/exterior-of-a-set.html": {
+   "n": 4,
+   "t": "Exterior of a Set",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/extreme-value-theorem-generalized-version.html": {
+   "n": 3,
+   "t": "Extreme Value Theorem on Compact Sets",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/function-between-spaces.html": {
+   "n": 3,
+   "t": "Function between Spaces",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/gradient.html": {
+   "n": 5,
+   "t": "Gradient",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/heine-borel-theorem.html": {
+   "n": 2,
+   "t": "Heine-Borel Theorem",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/heine-cantor-theorem.html": {
+   "n": 3,
+   "t": "Heine-Cantor Theorem",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/homogeneous-function.html": {
+   "n": 4,
+   "t": "Homogeneous Function",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/homogeneous-polynomial.html": {
+   "n": 3,
+   "t": "Homogeneous Polynomial",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/image-and-preimage.html": {
+   "n": 5,
+   "t": "Image and Preimage of a Set",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/infinite-series-of-functions.html": {
+   "n": 4,
+   "t": "Infinite Series of Functions",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/interior-of-a-set.html": {
+   "n": 6,
+   "t": "Interior of a Set",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/intermediate-value-theorem-generalized-version.html": {
+   "n": 4,
+   "t": "Intermediate Value Theorem on Connected Sets",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/jacobian-matrix.html": {
+   "n": 4,
+   "t": "Jacobian Matrix",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/level-set-and-level-curve.html": {
+   "n": 4,
+   "t": "Level Set and Level Curve",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/limit-superior-and-limit-inferior.html": {
+   "n": 3,
+   "t": "Limit Superior and Limit Inferior",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/maximum-norm.html": {
+   "n": 4,
+   "t": "Maximum Norm",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/metric-and-metric-space.html": {
+   "n": 4,
+   "t": "Metric and Metric Space",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/monomial-on-rn.html": {
+   "n": 5,
+   "t": "Monomial on $\\mathbb{R}^n$",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/norm-and-normed-vector-space.html": {
+   "n": 4,
+   "t": "Norm and Normed Vector Space",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/normal-convergence.html": {
+   "n": 3,
+   "t": "Normal Convergence",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/open-and-closed-sets-in-a-metric-space.html": {
+   "n": 6,
+   "t": "Open and Closed Sets in a Metric Space",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/open-metric-ball.html": {
+   "n": 7,
+   "t": "Open Metric Ball",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/p-norm-and-p-metric.html": {
+   "n": 5,
+   "t": "$p$-norm and $p$-metric",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/partial-derivative.html": {
+   "n": 5,
+   "t": "Partial Derivative",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/path-connectedness.html": {
+   "n": 3,
+   "t": "Path-Connectedness",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/path.html": {
+   "n": 3,
+   "t": "Path in a Metric Space",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/pointwise-convergence.html": {
+   "n": 3,
+   "t": "Pointwise Convergence",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/polynomial-on-rn.html": {
+   "n": 3,
+   "t": "Polynomial on $\\mathbb{R}^n$",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/power-series.html": {
+   "n": 6,
+   "t": "Power Series",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/radius-and-interval-of-convergence.html": {
+   "n": 5,
+   "t": "Radius and Interval of Convergence",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/ratio-test.html": {
+   "n": 4,
+   "t": "Ratio Test",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/real-analytic-function.html": {
+   "n": 3,
+   "t": "Real Analytic Function",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/root-test.html": {
+   "n": 3,
+   "t": "Root Test",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/sequentially-compact-set.html": {
+   "n": 3,
+   "t": "Sequentially Compact Set",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/strongly-equivalent-metrics.html": {
+   "n": 4,
+   "t": "Strongly Equivalent Metrics",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/taxicab-metric.html": {
+   "n": 3,
+   "t": "Taxicab Metric",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/taylor-polynomial.html": {
+   "n": 4,
+   "t": "Taylor Polynomial",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/taylor-series.html": {
+   "n": 1,
+   "t": "Taylor Series",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/taylors-theorem.html": {
+   "n": 4,
+   "t": "Taylor's Theorem",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/topologically-equivalent-metrics.html": {
+   "n": 3,
+   "t": "Topologically Equivalent Metrics",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/topology-and-topological-space.html": {
+   "n": 3,
+   "t": "Topology and Topological Space",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/total-derivative-as-a-linear-transformation.html": {
+   "n": 6,
+   "t": "Total Derivative as a Linear Map",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/uniform-continuity-between-metric-spaces.html": {
+   "n": 4,
+   "t": "Uniform Continuity between Metric Spaces",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/uniform-continuity.html": {
+   "n": 6,
+   "t": "Uniform Continuity",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/uniform-convergence.html": {
+   "n": 9,
+   "t": "Uniform Convergence",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/uniform-norm.html": {
+   "n": 4,
+   "t": "Uniform Norm",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/union-and-intersection-of-closed-sets.html": {
+   "n": 3,
+   "t": "Union and Intersection of Closed Sets",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/union-and-intersection-of-open-sets.html": {
+   "n": 3,
+   "t": "Union and Intersection of Open Sets",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/weierstrass-approximation-theorem.html": {
+   "n": 3,
+   "t": "Weierstrass Approximation Theorem",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/weierstrass-function.html": {
+   "n": 3,
+   "t": "Weierstrass Function",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2a-Math-III-Analysis/weierstrass-m-test.html": {
+   "n": 3,
+   "t": "Weierstrass $M$-test",
+   "c": [
+    "Year-1/2a-Math-III-Analysis"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/binding-and-nonbinding-constraints.html": {
+   "n": 4,
+   "t": "Binding and Nonbinding Constraints",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/bordered-hessian-matrix.html": {
+   "n": 5,
+   "t": "Bordered Hessian Matrix",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/bordered-matrix-test.html": {
+   "n": 4,
+   "t": "Bordered Matrix Test",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/chain-rule-on-a-curve.html": {
+   "n": 3,
+   "t": "Chain Rule on a Curve",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/complementary-slackness.html": {
+   "n": 5,
+   "t": "Complementary Slackness",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/convex-and-concave-functions-on-rn.html": {
+   "n": 5,
+   "t": "Convex and Concave Functions on $\\mathbb{R}^n$",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/convex-set-in-rn.html": {
+   "n": 4,
+   "t": "Convex Set in $\\mathbb{R}^n$",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/envelope-theorem-for-constrained-optimization.html": {
+   "n": 4,
+   "t": "Envelope Theorem for Constrained Optimization",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/exogenous-and-endogenous-variables.html": {
+   "n": 3,
+   "t": "Exogenous and Endogenous Variables",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/general-method-of-lagrange.html": {
+   "n": 3,
+   "t": "General Method of Lagrange",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/global-maximum-and-minimum.html": {
+   "n": 4,
+   "t": "Global Maximum and Minimum on $\\mathbb{R}^n$",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/hessian-matrix.html": {
+   "n": 5,
+   "t": "Hessian Matrix",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/hessian-test-for-convexity-and-concavity.html": {
+   "n": 4,
+   "t": "Hessian Test for Convexity and Concavity",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/higher-order-partial-derivative.html": {
+   "n": 5,
+   "t": "Higher-Order Partial Derivative",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/higher-order-symmetry-of-partials.html": {
+   "n": 4,
+   "t": "Higher-Order Symmetry of Partials",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/implicit-function-theorem.html": {
+   "n": 5,
+   "t": "Implicit Function Theorem",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/independent-linear-constraint-system.html": {
+   "n": 4,
+   "t": "Independent Linear Constraint System",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/jacobian-rank-local-behavior-theorem.html": {
+   "n": 3,
+   "t": "Jacobian Rank Local Behaviour Theorem",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/kuhn-tucker-conditions-with-nonnegativity-constraints.html": {
+   "n": 3,
+   "t": "Kuhn-Tucker Conditions with Nonnegativity Constraints",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/kuhn-tucker-lagrangian.html": {
+   "n": 4,
+   "t": "Kuhn-Tucker Lagrangian",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/lagrange-multiplier.html": {
+   "n": 4,
+   "t": "Lagrange Multiplier",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/lagrangian-function.html": {
+   "n": 4,
+   "t": "Lagrangian Function",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/left-and-right-inverses.html": {
+   "n": 4,
+   "t": "Left and Right Inverses",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/local-injectivity-surjectivity-and-bijectivity.html": {
+   "n": 8,
+   "t": "Local Injectivity, Surjectivity, and Bijectivity",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/local-maximum-and-minimum.html": {
+   "n": 3,
+   "t": "Local Maximum and Minimum on $\\mathbb{R}^n$",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/method-of-lagrange-for-constrained-minimization.html": {
+   "n": 2,
+   "t": "Method of Lagrange for Constrained Minimization",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/method-of-lagrange-for-equality-constraints.html": {
+   "n": 2,
+   "t": "Method of Lagrange for Equality Constraints",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/method-of-lagrange-for-inequality-constrained-maximization.html": {
+   "n": 3,
+   "t": "Method of Lagrange for Inequality-Constrained Maximization",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/method-of-lagrange-for-mixed-constraints.html": {
+   "n": 4,
+   "t": "Method of Lagrange for Mixed Constraints",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/multivariable-chain-rule.html": {
+   "n": 4,
+   "t": "Multivariable Chain Rule",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/multivariable-inverse-function-theorem.html": {
+   "n": 4,
+   "t": "Multivariable Inverse Function Theorem",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/multivariate-taylor-approximations.html": {
+   "n": 3,
+   "t": "Multivariate Taylor Approximations",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/nondegenerate-constraint-qualification.html": {
+   "n": 7,
+   "t": "Nondegenerate Constraint Qualification",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/parametric-constrained-optimization-problem.html": {
+   "n": 3,
+   "t": "Parametric Constrained Optimization Problem",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/partial-jacobians.html": {
+   "n": 5,
+   "t": "Partial Jacobians",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/principal-minors-and-sylvesters-criterion.html": {
+   "n": 4,
+   "t": "Principal Minors and Sylvester's Criterion",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/quadratic-form-on-a-constraint-set.html": {
+   "n": 5,
+   "t": "Quadratic Form on a Constraint Set",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/restriction-of-a-function.html": {
+   "n": 3,
+   "t": "Restriction of a Function",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/saddle-point.html": {
+   "n": 5,
+   "t": "Saddle Point",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/second-order-partial-derivative.html": {
+   "n": 5,
+   "t": "Second-Order Partial Derivative",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/second-order-sufficient-conditions-for-constrained-optimization.html": {
+   "n": 4,
+   "t": "Second-Order Sufficient Conditions for Constrained Optimization",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/shadow-price.html": {
+   "n": 4,
+   "t": "Shadow Price in Constrained Optimization",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/steepest-ascent-direction.html": {
+   "n": 3,
+   "t": "Steepest Ascent Direction",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/symmetry-of-second-derivatives.html": {
+   "n": 2,
+   "t": "Symmetry of Second Derivatives",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/tensor-contraction-for-taylor-terms.html": {
+   "n": 5,
+   "t": "Tensor Contraction for Taylor Terms",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/third-order-derivative-tensor.html": {
+   "n": 5,
+   "t": "Third-Order Derivative Tensor",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/twice-continuous-differentiability-on-rn.html": {
+   "n": 3,
+   "t": "Twice Continuous Differentiability on $\\mathbb{R}^n$",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/unconstrained-extrema-conditions.html": {
+   "n": 6,
+   "t": "Unconstrained Extrema Conditions",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/value-function.html": {
+   "n": 5,
+   "t": "Value Function",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Math-IV-Multivariate-Calculus/velocity-vector-of-a-curve.html": {
+   "n": 3,
+   "t": "Velocity Vector of a Curve",
+   "c": [
+    "Year-1/2b-Math-IV-Multivariate-Calculus"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/adams-law.html": {
+   "n": 1,
+   "t": "Adam’s Law: Total Expectation",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/almost-sure-convergence.html": {
+   "n": 1,
+   "t": "Almost-Sure Convergence",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/bayes-and-total-probability-four-forms.html": {
+   "n": 4,
+   "t": "Bayes and Total Probability: Four Forms",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/binomial-theorem.html": {
+   "n": 1,
+   "t": "Binomial Theorem",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/cauchy-schwarz-inequality.html": {
+   "n": 1,
+   "t": "Cauchy–Schwarz Inequality for Random Variables",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/central-limit-theorem.html": {
+   "n": 3,
+   "t": "Central Limit Theorem",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/chebyshev-inequality.html": {
+   "n": 1,
+   "t": "Chebyshev Inequality",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/chernoff-bound.html": {
+   "n": 1,
+   "t": "Chernoff Bound",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/chicken-egg-theorem.html": {
+   "n": 1,
+   "t": "Chicken–Egg Theorem",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/conditional-cumulative-distribution-function.html": {
+   "n": 1,
+   "t": "Conditional Cumulative Distribution Function",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/conditional-density-given-an-event.html": {
+   "n": 1,
+   "t": "Conditional Density Given an Event",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/conditional-expectation-and-independence.html": {
+   "n": 1,
+   "t": "Conditional Expectation and Independence",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/conditional-expectation-given-a-random-variable.html": {
+   "n": 2,
+   "t": "Conditional Expectation Given a Random Variable",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/conditional-probability-density-function.html": {
+   "n": 4,
+   "t": "Conditional Probability Density Function",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/conditional-probability-mass-function.html": {
+   "n": 1,
+   "t": "Conditional Probability Mass Function",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/conditional-variance-given-a-random-variable.html": {
+   "n": 1,
+   "t": "Conditional Variance Given a Random Variable",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/continuity-correction.html": {
+   "n": 1,
+   "t": "Continuity Correction",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/continuous-bayes-rule.html": {
+   "n": 5,
+   "t": "Continuous Bayes Rule",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/continuous-law-of-total-probability.html": {
+   "n": 1,
+   "t": "Continuous Law of Total Probability",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/convergence-in-distribution.html": {
+   "n": 1,
+   "t": "Convergence in Distribution",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/convergence-in-probability.html": {
+   "n": 1,
+   "t": "Convergence in Probability",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/convolution.html": {
+   "n": 2,
+   "t": "Convolution of Independent Random Variables",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/correlation.html": {
+   "n": 1,
+   "t": "Correlation",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/covariance.html": {
+   "n": 7,
+   "t": "Covariance",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/density-of-an-order-statistic.html": {
+   "n": 1,
+   "t": "Density of an Order Statistic",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/eves-law.html": {
+   "n": 2,
+   "t": "Eve’s Law: Total Variance",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/exponential-limit.html": {
+   "n": 1,
+   "t": "Exponential Limit",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/generalized-markov-inequality.html": {
+   "n": 1,
+   "t": "Generalized Markov Inequality",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/jensen-inequality.html": {
+   "n": 1,
+   "t": "Jensen Inequality",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/joint-cdf-discrete.html": {
+   "n": 2,
+   "t": "Joint Cumulative Distribution Function of Discrete Random Variables",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/joint-probability-density-function.html": {
+   "n": 4,
+   "t": "Joint Probability Density Function",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/joint-probability-mass-function.html": {
+   "n": 4,
+   "t": "Joint Probability Mass Function",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/law-of-total-expectation-partition.html": {
+   "n": 1,
+   "t": "Law of Total Expectation over a Partition",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/lotus-two-dimensional-continuous.html": {
+   "n": 1,
+   "t": "Two-Dimensional Law of the Unconscious Statistician for Continuous Variables",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/lotus-two-dimensional-discrete.html": {
+   "n": 1,
+   "t": "Two-Dimensional Law of the Unconscious Statistician for Discrete Variables",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/marginal-probability-density-function.html": {
+   "n": 1,
+   "t": "Marginal Probability Density Function",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/marginal-probability-mass-function.html": {
+   "n": 1,
+   "t": "Marginal Probability Mass Function",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/mgf-location-scale.html": {
+   "n": 1,
+   "t": "Location and Scale Property of the Moment Generating Function",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/mgf-of-an-independent-sum.html": {
+   "n": 1,
+   "t": "Moment Generating Function of an Independent Sum",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/mgf-uniqueness.html": {
+   "n": 1,
+   "t": "Uniqueness of Moment Generating Functions",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/moment-generating-function.html": {
+   "n": 5,
+   "t": "Moment Generating Function",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/moment.html": {
+   "n": 3,
+   "t": "Moment",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/moments-from-the-mgf.html": {
+   "n": 1,
+   "t": "Moments from the Moment Generating Function",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/multinomial-distribution.html": {
+   "n": 1,
+   "t": "Multinomial Distribution",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/normal-approximation-to-binomial.html": {
+   "n": 2,
+   "t": "Normal Approximation to the Binomial",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/poisson-merging.html": {
+   "n": 1,
+   "t": "Poisson Merging",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/poisson-splitting.html": {
+   "n": 2,
+   "t": "Poisson Splitting",
+   "c": [
+    "Year-1/2b-Probability-Distributions",
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/sample-mean.html": {
+   "n": 3,
+   "t": "Sample Mean",
+   "c": [
+    "Year-1/1b-Probability-Theory-for-EOR"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/strong-law-of-large-numbers.html": {
+   "n": 1,
+   "t": "Strong Law of Large Numbers",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/sum-of-two-iid-uniforms.html": {
+   "n": 1,
+   "t": "Sum of Two Independent Uniform Variables",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/survivor-function.html": {
+   "n": 1,
+   "t": "Survivor Function",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/taking-out-what-is-known.html": {
+   "n": 1,
+   "t": "Taking Out What Is Known",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/total-probability-with-extra-conditioning.html": {
+   "n": 1,
+   "t": "Total Probability with Extra Conditioning",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-1/2b-Probability-Distributions/weak-law-of-large-numbers.html": {
+   "n": 2,
+   "t": "Weak Law of Large Numbers",
+   "c": [
+    "Year-1/2b-Probability-Distributions"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/basis-of-solutions-difference-equation.html": {
+   "n": 3,
+   "t": "Basis of Solutions of a Difference Equation",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/characteristic-equation-differential-equation.html": {
+   "n": 3,
+   "t": "Characteristic Equation for a Differential Equation",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/characteristic-polynomial-difference-equation.html": {
+   "n": 3,
+   "t": "Characteristic Polynomial for a Difference Equation",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/complex-conjugate-eigenvalues.html": {
+   "n": 3,
+   "t": "Complex Conjugate Pair of Eigenvalues",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/difference-equation.html": {
+   "n": 2,
+   "t": "Difference Equation",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/differential-equation.html": {
+   "n": 3,
+   "t": "Differential Equation",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/equilibrium-differential-equation.html": {
+   "n": 3,
+   "t": "Equilibrium of a Differential Equation",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/first-order-differential-equation.html": {
+   "n": 2,
+   "t": "First-Order Differential Equation",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/first-order-linear-difference-equation.html": {
+   "n": 3,
+   "t": "First-Order Linear Difference Equation",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/fundamental-theorem-of-linear-algebra.html": {
+   "n": 4,
+   "t": "Fundamental Theorem of Linear Algebra",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/general-solution-linear-ode.html": {
+   "n": 3,
+   "t": "General Solution of a Linear Ordinary Differential Equation",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/generalized-inverse.html": {
+   "n": 4,
+   "t": "Generalized Inverse",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/higher-order-linear-difference-equation.html": {
+   "n": 2,
+   "t": "Higher-Order Linear Difference Equation",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/integrating-factor.html": {
+   "n": 3,
+   "t": "Integrating Factor",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/kronecker-product.html": {
+   "n": 3,
+   "t": "Kronecker Product",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/least-squares.html": {
+   "n": 4,
+   "t": "Least Squares",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/linear-vector-ode.html": {
+   "n": 3,
+   "t": "Linear Vector Ordinary Differential Equation",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/matrix-exponential.html": {
+   "n": 4,
+   "t": "Matrix Exponential",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/moore-penrose-inverse.html": {
+   "n": 3,
+   "t": "Moore-Penrose Inverse",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/orthogonal-complement.html": {
+   "n": 3,
+   "t": "Orthogonal Complement",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/particular-solution-linear-ode.html": {
+   "n": 2,
+   "t": "Particular Solution of an Inhomogeneous Linear Ordinary Differential Equation",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/row-space.html": {
+   "n": 3,
+   "t": "Row Space",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/second-order-differential-equation.html": {
+   "n": 3,
+   "t": "Second-Order Differential Equation",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/second-order-linear-difference-equation.html": {
+   "n": 2,
+   "t": "Second-Order Linear Difference Equation",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/singular-value-decomposition.html": {
+   "n": 4,
+   "t": "Singular Value Decomposition",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/singular-value.html": {
+   "n": 3,
+   "t": "Singular Value",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/stability-equilibrium.html": {
+   "n": 3,
+   "t": "Stability of an Equilibrium",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/stability-higher-order-ode.html": {
+   "n": 4,
+   "t": "Stability of Solutions of Higher-Order Ordinary Differential Equations",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/stability-linear-difference-system.html": {
+   "n": 3,
+   "t": "Stability of a System of Linear Difference Equations",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/stability-scalar-difference-equation.html": {
+   "n": 3,
+   "t": "Stability of a Scalar Difference Equation",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/system-of-differential-equations.html": {
+   "n": 3,
+   "t": "System of Differential Equations",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1a-Math-V-Advanced-Linear-Algebra/system-of-linear-difference-equations.html": {
+   "n": 3,
+   "t": "System of Linear Difference Equations",
+   "c": [
+    "Year-2/1a-Math-V-Advanced-Linear-Algebra"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/adding-or-removing-a-variable.html": {
+   "n": 3,
+   "t": "Adding or Removing a Variable",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/adjacent-corner-points.html": {
+   "n": 4,
+   "t": "Adjacent Corner Points",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/basis-matrix.html": {
+   "n": 4,
+   "t": "Basis and Basis Matrix",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/big-m-method.html": {
+   "n": 4,
+   "t": "Big-M Method",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/blands-rule.html": {
+   "n": 4,
+   "t": "Bland's Rule",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/changing-a-technology-coefficient.html": {
+   "n": 3,
+   "t": "Changing a Technology Coefficient",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/cone.html": {
+   "n": 4,
+   "t": "Cone",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/continuity-of-convex-functions.html": {
+   "n": 5,
+   "t": "Continuity of Convex Functions",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-combination.html": {
+   "n": 4,
+   "t": "Convex Combination",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-cone.html": {
+   "n": 4,
+   "t": "Convex Cone",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-hull-of-extreme-points.html": {
+   "n": 4,
+   "t": "Convex Hull of Extreme Points",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-hull.html": {
+   "n": 4,
+   "t": "Convex Hull",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/convex-optimization-problem.html": {
+   "n": 4,
+   "t": "Convex Optimization Problem",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/cycling.html": {
+   "n": 3,
+   "t": "Cycling",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/dual-linear-program.html": {
+   "n": 4,
+   "t": "Dual Linear Program",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/dual-of-the-dual.html": {
+   "n": 3,
+   "t": "Dual of the Dual",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/dual-solution-from-the-simplex-tableau.html": {
+   "n": 4,
+   "t": "Dual Solution from the Simplex Tableau",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/epigraph.html": {
+   "n": 4,
+   "t": "Epigraph",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/extrema-of-convex-functions-on-compact-sets.html": {
+   "n": 3,
+   "t": "Extrema of Convex Functions on Compact Sets",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/extreme-point.html": {
+   "n": 4,
+   "t": "Extreme Point",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/extreme-points-of-a-polyhedral-set.html": {
+   "n": 4,
+   "t": "Extreme Points of a Polyhedral Set",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/extreme-points-on-a-supporting-hyperplane.html": {
+   "n": 3,
+   "t": "Extreme Points on a Supporting Hyperplane",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/farkas-lemma.html": {
+   "n": 4,
+   "t": "Farkas' Lemma",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/finitely-generated-convex-cone.html": {
+   "n": 4,
+   "t": "Finitely Generated Convex Cone",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/halfspace.html": {
+   "n": 4,
+   "t": "Halfspace",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/hypograph.html": {
+   "n": 3,
+   "t": "Hypograph",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/improving-adjacent-corner-point.html": {
+   "n": 3,
+   "t": "Nonoptimal and Optimal Corner Points",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/interior-and-closure-of-a-convex-set.html": {
+   "n": 4,
+   "t": "Interior and Closure of a Convex Set",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/intersection-and-sum-of-convex-sets.html": {
+   "n": 3,
+   "t": "Intersection and Sum of Convex Sets",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/local-minimum-of-a-convex-function.html": {
+   "n": 4,
+   "t": "Local Minimum of a Convex Function",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/lp-complementary-slackness.html": {
+   "n": 4,
+   "t": "Complementary Slackness (Linear Programming)",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/lp-solution-cases.html": {
+   "n": 4,
+   "t": "Possible Outcomes of a Linear Program",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/lp-standard-form.html": {
+   "n": 4,
+   "t": "Standard Form of a Linear Program",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/minimum-and-separation.html": {
+   "n": 3,
+   "t": "Minimum Characterized by Separation",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/nearest-point-of-a-closed-convex-set.html": {
+   "n": 4,
+   "t": "Nearest Point of a Closed Convex Set",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/nonoptimality-and-reduced-costs.html": {
+   "n": 4,
+   "t": "Nonoptimality and Reduced Costs",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/normal-cone-of-a-polyhedral-set.html": {
+   "n": 4,
+   "t": "Normal Cone of a Polyhedral Set",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/normal-cone.html": {
+   "n": 4,
+   "t": "Normal Cone",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/objective-coefficient-ranging.html": {
+   "n": 4,
+   "t": "Objective Coefficient Ranging",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/one-sided-derivatives-and-convexity.html": {
+   "n": 4,
+   "t": "One-Sided Derivatives and Convexity",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/operations-preserving-convexity-of-functions.html": {
+   "n": 4,
+   "t": "Operations Preserving Convexity of Functions",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/optima-at-extreme-points.html": {
+   "n": 3,
+   "t": "Optima at Extreme Points",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/polar-cone.html": {
+   "n": 4,
+   "t": "Polar Cone",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/polyhedral-convex-cone.html": {
+   "n": 3,
+   "t": "Polyhedral Convex Cone",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/polyhedral-convex-set.html": {
+   "n": 4,
+   "t": "Polyhedral Convex Set",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/primal-dual-outcomes.html": {
+   "n": 3,
+   "t": "Possible Outcomes of a Primal–Dual Pair",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/primal-dual-transformation-scheme.html": {
+   "n": 4,
+   "t": "Primal–Dual Transformation Scheme",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/quasi-concave-function.html": {
+   "n": 3,
+   "t": "Quasi-Concave Function",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/quasi-convex-function.html": {
+   "n": 5,
+   "t": "Quasi-Convex Function",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/revised-simplex-algorithm.html": {
+   "n": 3,
+   "t": "Revised Simplex Algorithm",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/right-hand-side-ranging.html": {
+   "n": 4,
+   "t": "Right-Hand-Side Ranging",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/separating-hyperplane.html": {
+   "n": 3,
+   "t": "Separating Hyperplane",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/separation-of-a-point-and-a-closed-convex-set.html": {
+   "n": 4,
+   "t": "Separation of a Point and a Closed Convex Set",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/separation-of-disjoint-convex-sets.html": {
+   "n": 4,
+   "t": "Separation of Disjoint Convex Sets",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/set-of-minimizers-of-a-quasi-convex-function.html": {
+   "n": 4,
+   "t": "Set of Minimizers of a Quasi-Convex Function",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/simplex-tableau-in-matrix-form.html": {
+   "n": 4,
+   "t": "Simplex Tableau in Matrix Form",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/strictly-convex-function.html": {
+   "n": 4,
+   "t": "Strictly Convex Function",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/strong-duality.html": {
+   "n": 2,
+   "t": "Strong Duality",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/sublevel-sets-of-convex-functions.html": {
+   "n": 3,
+   "t": "Sublevel Sets of Convex Functions",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/supporting-hyperplane.html": {
+   "n": 3,
+   "t": "Supporting Hyperplane",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/supporting-hyperplanes-from-gradients.html": {
+   "n": 4,
+   "t": "Supporting Hyperplanes from Gradients",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Math-VI-Convexity-and-Optimization/weak-duality.html": {
+   "n": 4,
+   "t": "Weak Duality",
+   "c": [
+    "Year-2/1b-Math-VI-Convexity-and-Optimization"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/arrival-and-departure-rates.html": {
+   "n": 3,
+   "t": "Arrival and Departure Rates",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/arrival-average-performance.html": {
+   "n": 3,
+   "t": "Arrival-Average Performance",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/arrival-average-state-probability.html": {
+   "n": 3,
+   "t": "Arrival-Average State Probability",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/arrival-theorem.html": {
+   "n": 4,
+   "t": "Arrival Theorem",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/arrival-time-recursion.html": {
+   "n": 4,
+   "t": "Arrival-Time Recursion",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/availability.html": {
+   "n": 3,
+   "t": "Availability",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/balance-equations.html": {
+   "n": 3,
+   "t": "Balance Equations",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/balking.html": {
+   "n": 3,
+   "t": "Balking",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/base-stock-backlog.html": {
+   "n": 4,
+   "t": "Base-Stock Backlog",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/base-stock-inventory-distribution.html": {
+   "n": 4,
+   "t": "Base-Stock Inventory Distribution",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/base-stock-policy.html": {
+   "n": 3,
+   "t": "Base-Stock Policy",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/batch-arrival-queue.html": {
+   "n": 3,
+   "t": "Batch-Arrival Queue",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/batch-arrival-waiting-time.html": {
+   "n": 3,
+   "t": "Batch-Arrival Waiting Time",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/batch-formation-time.html": {
+   "n": 2,
+   "t": "Batch Formation Time",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/batch-rejection-policy.html": {
+   "n": 4,
+   "t": "Batch Rejection Policy",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/birth-death-queue.html": {
+   "n": 4,
+   "t": "Birth-Death Queue",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/busy-period.html": {
+   "n": 4,
+   "t": "Busy Period",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/closed-queueing-network.html": {
+   "n": 3,
+   "t": "Closed Queueing Network",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/closure.html": {
+   "n": 3,
+   "t": "Closure",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/conditional-uniform-arrival-times.html": {
+   "n": 4,
+   "t": "Conditional Uniform Arrival Times",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/conwip.html": {
+   "n": 4,
+   "t": "Constant Work in Process",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/counting-process.html": {
+   "n": 3,
+   "t": "Counting Process",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/cycle-service-level.html": {
+   "n": 3,
+   "t": "Cycle Service Level",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/departure-scv-approximation.html": {
+   "n": 3,
+   "t": "Approximation of the Departure Squared Coefficient of Variation",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/discrete-time-queue-recursion.html": {
+   "n": 3,
+   "t": "Discrete-Time Queue Recursion",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/economic-production-quantity.html": {
+   "n": 4,
+   "t": "Economic Production Quantity",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/erlang-b-model.html": {
+   "n": 4,
+   "t": "Erlang B Model",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/exponential-limit-of-uniform-spacings.html": {
+   "n": 4,
+   "t": "Exponential Limit of Uniform Spacings",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/fill-rate.html": {
+   "n": 4,
+   "t": "Fill Rate",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/finite-calling-population.html": {
+   "n": 4,
+   "t": "Finite Calling Population",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/hitting-time-recursion.html": {
+   "n": 3,
+   "t": "Hitting-Time Recursion",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/inventory-level.html": {
+   "n": 3,
+   "t": "Inventory Level",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/inventory-position.html": {
+   "n": 3,
+   "t": "Inventory Position",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/jackson-product-form.html": {
+   "n": 3,
+   "t": "Jackson Product Form",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/kendalls-notation.html": {
+   "n": 4,
+   "t": "Kendall's Notation",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/lambda-function.html": {
+   "n": 3,
+   "t": "Lambda Function",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/lead-time-demand.html": {
+   "n": 3,
+   "t": "Lead-Time Demand",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/level-crossing-equation.html": {
+   "n": 4,
+   "t": "Level-Crossing Equation",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/lindley-recursion.html": {
+   "n": 3,
+   "t": "Lindley Recursion",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/littles-law.html": {
+   "n": 4,
+   "t": "Little's Law",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/m-g-1-departure-epoch-chain.html": {
+   "n": 4,
+   "t": "M/G/1 Departure-Epoch Chain",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/m-m-1-k-queue.html": {
+   "n": 3,
+   "t": "M/M/1/K Queue",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/m-m-1-queue.html": {
+   "n": 4,
+   "t": "M/M/1 Queue",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/m-m-c-queue.html": {
+   "n": 4,
+   "t": "M/M/c Queue",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/m-m-infinity-queue.html": {
+   "n": 3,
+   "t": "M/M/Infinity Queue",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/mean-value-analysis.html": {
+   "n": 3,
+   "t": "Mean Value Analysis",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/memoization.html": {
+   "n": 3,
+   "t": "Memoization",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/n-policy.html": {
+   "n": 4,
+   "t": "N-Policy",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/non-preemptive-outage.html": {
+   "n": 3,
+   "t": "Non-Preemptive Outage",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/open-queueing-network.html": {
+   "n": 3,
+   "t": "Open Queueing Network",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/pasta.html": {
+   "n": 4,
+   "t": "Poisson Arrivals See Time Averages",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/pollaczek-khinchine-formula.html": {
+   "n": 4,
+   "t": "Pollaczek-Khinchine Formula",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/preemptive-outage-effective-service-time.html": {
+   "n": 4,
+   "t": "Preemptive-Outage Effective Service Time",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/q-r-average-cost.html": {
+   "n": 3,
+   "t": "(Q, r) Average Cost",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/q-r-policy.html": {
+   "n": 3,
+   "t": "(Q, r) Policy",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/q-r-uniform-inventory-position.html": {
+   "n": 3,
+   "t": "Uniform Inventory Position under a (Q, r) Policy",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/queue-drift.html": {
+   "n": 3,
+   "t": "Queue Drift",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/queue-length-conservation.html": {
+   "n": 3,
+   "t": "Queue-Length Conservation",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/queue-sample-path-simulation.html": {
+   "n": 4,
+   "t": "Queue Sample-Path Simulation",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/queueing-and-inventory-systems.html": {
+   "n": 3,
+   "t": "Queueing and Inventory Systems",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/quicksort.html": {
+   "n": 3,
+   "t": "Quicksort",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/rate-stability.html": {
+   "n": 3,
+   "t": "Rate Stability",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/ready-rate.html": {
+   "n": 3,
+   "t": "Ready Rate",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/remaining-service-time.html": {
+   "n": 3,
+   "t": "Remaining Service Time",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/renewal-reward-theorem.html": {
+   "n": 3,
+   "t": "Renewal Reward Theorem",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/routing-matrix.html": {
+   "n": 3,
+   "t": "Routing Matrix",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/running-and-hitting-costs.html": {
+   "n": 3,
+   "t": "Running and Hitting Costs",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/s-s-cost-recursion.html": {
+   "n": 2,
+   "t": "(s, S) Cost Recursion",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/s-s-policy.html": {
+   "n": 4,
+   "t": "(s, S) Policy",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/sakasegawa-formula.html": {
+   "n": 4,
+   "t": "Sakasegawa's Formula",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/scv-estimation-from-counts.html": {
+   "n": 3,
+   "t": "Estimating the Squared Coefficient of Variation from Counts",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/server-adjustment.html": {
+   "n": 4,
+   "t": "Server Adjustment",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/server-failure.html": {
+   "n": 3,
+   "t": "Server Failure",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/server-load.html": {
+   "n": 3,
+   "t": "Server Load",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/server-setup.html": {
+   "n": 4,
+   "t": "Server Setup",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/server-utilization.html": {
+   "n": 4,
+   "t": "Server Utilization",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/service-rate.html": {
+   "n": 3,
+   "t": "Service Rate",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/setup-effective-service-time.html": {
+   "n": 3,
+   "t": "Setup Effective Service Time",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/single-item-inventory-system.html": {
+   "n": 2,
+   "t": "Single-Item Inventory System",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/single-server-service-recursion.html": {
+   "n": 4,
+   "t": "Single-Server Service Recursion",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/sojourn-time.html": {
+   "n": 3,
+   "t": "Sojourn Time",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/squared-coefficient-of-variation.html": {
+   "n": 4,
+   "t": "Squared Coefficient of Variation",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/state-dependent-arrival-rate.html": {
+   "n": 3,
+   "t": "State-Dependent Arrival Rate",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/state-dependent-capacity.html": {
+   "n": 4,
+   "t": "State-Dependent Capacity",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/stationary-probability-recursion.html": {
+   "n": 4,
+   "t": "Stationary-Probability Recursion",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/t-s-cost-recursion.html": {
+   "n": 3,
+   "t": "(T, S) Cost Recursion",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/t-s-policy.html": {
+   "n": 3,
+   "t": "(T, S) Policy",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/t-s-s-policy.html": {
+   "n": 3,
+   "t": "(T, s, S) Policy",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/tandem-queue.html": {
+   "n": 4,
+   "t": "Tandem Queue",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/time-average-performance.html": {
+   "n": 3,
+   "t": "Time-Average Performance",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/time-average-state-probability.html": {
+   "n": 3,
+   "t": "Time-Average State Probability",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/traffic-equations.html": {
+   "n": 3,
+   "t": "Traffic Equations",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/visit-ratio.html": {
+   "n": 3,
+   "t": "Visit Ratio",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/waiting-time-admission-control.html": {
+   "n": 4,
+   "t": "Waiting-Time Admission Control",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/waiting-time.html": {
+   "n": 2,
+   "t": "Waiting Time",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/1b-Stochastic-Operations-Research/workload.html": {
+   "n": 3,
+   "t": "Workload",
+   "c": [
+    "Year-2/1b-Stochastic-Operations-Research"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/actuarial-present-value.html": {
+   "n": 5,
+   "t": "Actuarial Present Value",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/actuarial-survival-probabilities.html": {
+   "n": 8,
+   "t": "Actuarial Survival and Death Probabilities",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/annuity-certain.html": {
+   "n": 3,
+   "t": "Annuity Certain",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/constant-force-interpolation.html": {
+   "n": 3,
+   "t": "Constant Force Within a Year of Age",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/continuous-life-annuity.html": {
+   "n": 3,
+   "t": "Continuous Life Annuity",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/curtate-future-lifetime.html": {
+   "n": 5,
+   "t": "Curtate Future Lifetime",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/deferred-life-annuity.html": {
+   "n": 4,
+   "t": "Deferred Life Annuity",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/deferred-life-insurance.html": {
+   "n": 3,
+   "t": "Deferred Life Insurance",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/endowment-insurance.html": {
+   "n": 5,
+   "t": "Endowment Insurance",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/expectation-of-life.html": {
+   "n": 3,
+   "t": "Complete and Curtate Expectation of Life",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/force-of-mortality.html": {
+   "n": 6,
+   "t": "Force of Mortality",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/future-lifetime.html": {
+   "n": 5,
+   "t": "Future Lifetime",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/future-loss-random-variable.html": {
+   "n": 3,
+   "t": "Future Loss Random Variable",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/guaranteed-life-annuity.html": {
+   "n": 3,
+   "t": "Guaranteed Life Annuity",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/insurance-payment-frequency.html": {
+   "n": 3,
+   "t": "Death Benefits Payable at Fractional-Year Boundaries",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/insurance-present-value-variance.html": {
+   "n": 4,
+   "t": "Variance of an Insurance Present Value",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/interest-and-discounting.html": {
+   "n": 6,
+   "t": "Interest and Discounting",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/life-annuity-payment-frequency.html": {
+   "n": 3,
+   "t": "Life Annuities Payable Several Times a Year",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/life-insurance-equivalence-principle.html": {
+   "n": 3,
+   "t": "Equivalence Principle for Life Insurance Premiums",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/life-insurance-recursions.html": {
+   "n": 3,
+   "t": "Life Insurance Valuation Recursions",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/life-table.html": {
+   "n": 3,
+   "t": "Life Table",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/makeham-mortality-law.html": {
+   "n": 3,
+   "t": "Makeham's Mortality Law",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/prospective-policy-value.html": {
+   "n": 3,
+   "t": "Prospective Policy Value",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/pure-endowment.html": {
+   "n": 3,
+   "t": "Pure Endowment",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/select-and-ultimate-mortality.html": {
+   "n": 3,
+   "t": "Select and Ultimate Mortality",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/temporary-life-annuity.html": {
+   "n": 5,
+   "t": "Temporary Life Annuity",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/term-life-insurance.html": {
+   "n": 3,
+   "t": "Term Life Insurance",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/uniform-distribution-of-deaths.html": {
+   "n": 3,
+   "t": "Uniform Distribution of Deaths",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/varying-life-annuity.html": {
+   "n": 3,
+   "t": "Varying Life Annuity Payments",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/varying-life-insurance-benefits.html": {
+   "n": 4,
+   "t": "Varying Life Insurance Benefits",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/whole-life-annuity-due.html": {
+   "n": 9,
+   "t": "Whole Life Annuity Due",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/whole-life-annuity-immediate.html": {
+   "n": 3,
+   "t": "Whole Life Annuity Immediate",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2a-Life-Insurance/whole-life-insurance.html": {
+   "n": 4,
+   "t": "Whole Life Insurance",
+   "c": [
+    "Year-2/2a-Life-Insurance"
+   ]
+  },
+  "Year-2/2b-Game-Theory/adverse-selection.html": {
+   "n": 3,
+   "t": "Adverse Selection",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/backward-induction.html": {
+   "n": 3,
+   "t": "Backward Induction",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/battle-of-the-sexes.html": {
+   "n": 3,
+   "t": "Battle of the Sexes",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/bayes-rule-for-beliefs.html": {
+   "n": 3,
+   "t": "Bayes Rule for Beliefs",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/bayesian-game.html": {
+   "n": 2,
+   "t": "Bayesian Game",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/bayesian-nash-equilibrium.html": {
+   "n": 3,
+   "t": "Bayesian Nash Equilibrium",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/bertrand-duopoly.html": {
+   "n": 4,
+   "t": "Bertrand Duopoly",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/best-response-correspondence.html": {
+   "n": 3,
+   "t": "Best-Response Correspondence",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/best-response.html": {
+   "n": 3,
+   "t": "Best Response",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/chicken-game.html": {
+   "n": 3,
+   "t": "Chicken Game",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/common-knowledge.html": {
+   "n": 3,
+   "t": "Common Knowledge",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/common-prior.html": {
+   "n": 3,
+   "t": "Common Prior",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/common-value-auction.html": {
+   "n": 4,
+   "t": "Common-Value Auction",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/cournot-duopoly.html": {
+   "n": 4,
+   "t": "Cournot Duopoly",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/dutch-auction.html": {
+   "n": 2,
+   "t": "Dutch Auction",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/english-auction.html": {
+   "n": 3,
+   "t": "English Auction",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/equilibrium-path.html": {
+   "n": 3,
+   "t": "Equilibrium Path",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/expected-payoff-maximization.html": {
+   "n": 3,
+   "t": "Expected Payoff Maximization",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/extensive-form-game.html": {
+   "n": 3,
+   "t": "Extensive-Form Game",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/first-price-auction.html": {
+   "n": 5,
+   "t": "First-Price Auction",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/folk-theorem.html": {
+   "n": 3,
+   "t": "Folk Theorem",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/forward-induction.html": {
+   "n": 2,
+   "t": "Forward Induction",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/game-theory.html": {
+   "n": 2,
+   "t": "Game Theory",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/grim-trigger-strategy.html": {
+   "n": 4,
+   "t": "Grim Trigger Strategy",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/harsanyi-purification-theorem.html": {
+   "n": 2,
+   "t": "Harsanyi Purification Theorem",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/harsanyi-transformation.html": {
+   "n": 3,
+   "t": "Harsanyi Transformation",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/history.html": {
+   "n": 2,
+   "t": "History in a Multistage Game",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/indifference-principle-for-mixed-strategies.html": {
+   "n": 3,
+   "t": "Indifference Principle for Mixed Strategies",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/information-set.html": {
+   "n": 3,
+   "t": "Information Set",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/iterated-elimination-of-strictly-dominated-strategies.html": {
+   "n": 4,
+   "t": "Iterated Elimination of Strictly Dominated Strategies",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/market-for-lemons.html": {
+   "n": 3,
+   "t": "Market for Lemons",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/matching-pennies.html": {
+   "n": 3,
+   "t": "Matching Pennies",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/median-voter-theorem.html": {
+   "n": 3,
+   "t": "Median Voter Theorem",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/mixed-strategy.html": {
+   "n": 4,
+   "t": "Mixed Strategy",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/multistage-game.html": {
+   "n": 2,
+   "t": "Multistage Game",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/nash-equilibrium-in-mixed-strategies.html": {
+   "n": 3,
+   "t": "Nash Equilibrium in Mixed Strategies",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/nash-equilibrium.html": {
+   "n": 5,
+   "t": "Nash Equilibrium",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/nash-existence-theorem.html": {
+   "n": 3,
+   "t": "Nash Existence Theorem",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/normal-form-game.html": {
+   "n": 2,
+   "t": "Normal-Form Game",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/one-stage-deviation-principle.html": {
+   "n": 3,
+   "t": "One-Stage Deviation Principle",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/pareto-efficiency.html": {
+   "n": 3,
+   "t": "Pareto Efficiency",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/perfect-bayesian-equilibrium.html": {
+   "n": 3,
+   "t": "Perfect Bayesian Equilibrium",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/pooling-equilibrium.html": {
+   "n": 2,
+   "t": "Pooling Equilibrium",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/prisoners-dilemma.html": {
+   "n": 4,
+   "t": "Prisoner's Dilemma",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/private-value-auction.html": {
+   "n": 2,
+   "t": "Private-Value Auction",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/pure-strategy.html": {
+   "n": 3,
+   "t": "Pure Strategy",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/rational-agent.html": {
+   "n": 3,
+   "t": "Rational Agent",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/repeated-game.html": {
+   "n": 3,
+   "t": "Repeated Game",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/revenue-equivalence-theorem.html": {
+   "n": 4,
+   "t": "Revenue Equivalence Theorem",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/second-price-auction.html": {
+   "n": 5,
+   "t": "Second-Price Auction",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/separating-equilibrium.html": {
+   "n": 2,
+   "t": "Separating Equilibrium",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/sequential-rationality.html": {
+   "n": 3,
+   "t": "Sequential Rationality",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/signaling-game.html": {
+   "n": 2,
+   "t": "Signalling Game",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/stackelberg-competition.html": {
+   "n": 3,
+   "t": "Stackelberg Competition",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/stage-game.html": {
+   "n": 2,
+   "t": "Stage Game",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/static-game-of-complete-information.html": {
+   "n": 3,
+   "t": "Static Game of Complete Information",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/strategy-in-an-extensive-form-game.html": {
+   "n": 3,
+   "t": "Strategy in an Extensive-Form Game",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/strictly-dominant-strategy.html": {
+   "n": 4,
+   "t": "Strictly Dominant Strategy",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/strictly-dominated-strategy.html": {
+   "n": 3,
+   "t": "Strictly Dominated Strategy",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/subgame-perfect-nash-equilibrium.html": {
+   "n": 4,
+   "t": "Subgame-Perfect Nash Equilibrium",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/subgame.html": {
+   "n": 3,
+   "t": "Subgame",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/system-of-beliefs.html": {
+   "n": 2,
+   "t": "System of Beliefs",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/trigger-strategy.html": {
+   "n": 3,
+   "t": "Trigger Strategy",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/type.html": {
+   "n": 2,
+   "t": "Type",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/weakly-dominant-strategy.html": {
+   "n": 4,
+   "t": "Weakly Dominant Strategy",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Game-Theory/winner-s-curse.html": {
+   "n": 3,
+   "t": "Winner's Curse",
+   "c": [
+    "Year-2/2b-Game-Theory"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/absolute-risk-aversion.html": {
+   "n": 3,
+   "t": "Absolute Risk Aversion",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/bonus-malus-system.html": {
+   "n": 2,
+   "t": "Bonus-Malus System",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/bonus-malus-transition-matrix.html": {
+   "n": 3,
+   "t": "Bonus-Malus Transition Matrix",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/censored-loss-likelihood.html": {
+   "n": 3,
+   "t": "Likelihood for Censored Loss Data",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/coinsurance.html": {
+   "n": 2,
+   "t": "Coinsurance",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/collective-risk-model.html": {
+   "n": 3,
+   "t": "Collective Risk Model",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/compound-poisson-distribution.html": {
+   "n": 4,
+   "t": "Compound Poisson Distribution",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/compound-poisson-process.html": {
+   "n": 2,
+   "t": "Compound Poisson Process",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/compound-poisson-superposition.html": {
+   "n": 2,
+   "t": "Superposition of Compound Poisson Risks",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/compound-risk-distribution.html": {
+   "n": 3,
+   "t": "Compound Risk Distribution",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/convex-order.html": {
+   "n": 4,
+   "t": "Convex Order and More Dangerous Risks",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/cumulant-generating-function.html": {
+   "n": 3,
+   "t": "Cumulant Generating Function",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/expected-utility-and-risk-aversion.html": {
+   "n": 2,
+   "t": "Expected Utility and Risk Aversion",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/expected-value-premium-principle.html": {
+   "n": 3,
+   "t": "Expected Value Premium Principle",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/exponential-family.html": {
+   "n": 3,
+   "t": "Exponential Family",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/exponential-order.html": {
+   "n": 3,
+   "t": "Exponential Order",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/exponential-premium-principle.html": {
+   "n": 4,
+   "t": "Exponential Premium Principle",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/exposure-offset.html": {
+   "n": 2,
+   "t": "Exposure Offset in Claim-Frequency Models",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/franchise-deductible.html": {
+   "n": 2,
+   "t": "Franchise Deductible",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/generalised-linear-model.html": {
+   "n": 2,
+   "t": "Generalized Linear Model",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/grouped-data-likelihood.html": {
+   "n": 2,
+   "t": "Likelihood for Grouped Loss Data",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/hunger-for-bonus.html": {
+   "n": 2,
+   "t": "Hunger for Bonus",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/individual-risk-model.html": {
+   "n": 3,
+   "t": "Individual Risk Model",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/information-criteria-for-risk-models.html": {
+   "n": 3,
+   "t": "Information Criteria for Risk Models",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/insurance-indifference-premiums.html": {
+   "n": 3,
+   "t": "Insurance Indifference Premiums",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/loimaranta-efficiency.html": {
+   "n": 2,
+   "t": "Loimaranta Efficiency",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/loss-elimination-ratio.html": {
+   "n": 2,
+   "t": "Loss Elimination Ratio",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/maximum-claim-in-a-portfolio.html": {
+   "n": 2,
+   "t": "Maximum Claim in a Portfolio",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/maximum-likelihood-estimation.html": {
+   "n": 3,
+   "t": "Maximum Likelihood Estimation",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/mixed-discrete-continuous-loss.html": {
+   "n": 3,
+   "t": "Mixed Discrete and Continuous Loss Distribution",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/optimal-bonus-malus-relativities.html": {
+   "n": 3,
+   "t": "Optimal Bonus-Malus Relativities",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/ordinary-deductible.html": {
+   "n": 3,
+   "t": "Ordinary Deductible",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/overdispersion-in-count-models.html": {
+   "n": 4,
+   "t": "Overdispersion in Count Models",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/pareto-loss-model.html": {
+   "n": 3,
+   "t": "Pareto Loss Model",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/poisson-regression.html": {
+   "n": 3,
+   "t": "Poisson Regression",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/policy-limit.html": {
+   "n": 3,
+   "t": "Policy Limit",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/premium-principle-properties.html": {
+   "n": 3,
+   "t": "Premium Principles and Their Properties",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/probability-generating-function.html": {
+   "n": 4,
+   "t": "Probability Generating Function",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/rating-factors-and-interactions.html": {
+   "n": 3,
+   "t": "Rating Factors and Interactions in Insurance Generalized Linear Models",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/risk-orders-under-aggregation.html": {
+   "n": 3,
+   "t": "Risk Orders Under Aggregation",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/second-order-stochastic-dominance.html": {
+   "n": 3,
+   "t": "Second-Order Stochastic Dominance",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/single-crossing-order-criteria.html": {
+   "n": 3,
+   "t": "Crossing Criteria for Risk Orders",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/standard-deviation-premium-principle.html": {
+   "n": 2,
+   "t": "Standard Deviation Premium Principle",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/stationary-bonus-malus-premium.html": {
+   "n": 2,
+   "t": "Stationary Bonus-Malus Distribution and Premium",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/stochastic-order.html": {
+   "n": 3,
+   "t": "Stochastic Order",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/stop-loss-order.html": {
+   "n": 6,
+   "t": "Stop-Loss Order",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/stop-loss-separation-theorem.html": {
+   "n": 2,
+   "t": "Stop-Loss Separation Theorem",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/stop-loss-transform.html": {
+   "n": 4,
+   "t": "Stop-Loss Transform and Reinsurance",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/thicker-tailed-order.html": {
+   "n": 4,
+   "t": "Thicker-Tailed Comparison",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/truncated-loss-likelihood.html": {
+   "n": 3,
+   "t": "Likelihood for Truncated Loss Data",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/variance-premium-principle.html": {
+   "n": 3,
+   "t": "Variance Premium Principle",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-2/2b-Risk-Insurance/zero-utility-premium.html": {
+   "n": 3,
+   "t": "Zero-Utility Premium",
+   "c": [
+    "Year-2/2b-Risk-Insurance"
+   ]
+  },
+  "Year-3/2a-Stochastic-Models/aperiodicity.html": {
+   "n": 3,
+   "t": "Aperiodicity",
+   "c": [
+    "Year-3/2a-Stochastic-Models"
+   ]
+  },
+  "Year-3/2a-Stochastic-Models/irreducibility.html": {
+   "n": 3,
+   "t": "Irreducibility",
+   "c": [
+    "Year-3/2a-Stochastic-Models"
+   ]
+  },
+  "Year-3/2a-Stochastic-Models/markov-chain.html": {
+   "n": 3,
+   "t": "Markov Chain",
+   "c": [
+    "Year-3/2a-Stochastic-Models"
+   ]
+  },
+  "Year-3/2a-Stochastic-Models/stationary-distribution.html": {
+   "n": 6,
+   "t": "Stationary Distribution",
+   "c": [
+    "Year-3/2a-Stochastic-Models"
+   ]
+  }
+ }
+}
