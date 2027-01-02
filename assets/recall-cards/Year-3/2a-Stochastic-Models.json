@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "course": "Year-3/2a-Stochastic-Models",
+ "cards": [
+  {
+   "id": "sm-foundations-aperiodicity-1",
+   "concepts": [
+    "Year-3/2a-Stochastic-Models/aperiodicity.html"
+   ],
+   "week": 0,
+   "q": "Define the period $d(i)$ of a state $i$ of a time-homogeneous Markov chain with transition matrix $\\boldsymbol{P}$ (assume a return to $i$ is possible).",
+   "a": "$d(i)=\\gcd\\{n\\ge1\\colon(\\boldsymbol{P}^n)_{ii}>0\\}$, the greatest common divisor of the possible return times. The state is aperiodic when $d(i)=1$."
+  },
+  {
+   "id": "sm-foundations-aperiodicity-2",
+   "concepts": [
+    "Year-3/2a-Stochastic-Models/aperiodicity.html",
+    "Year-3/2a-Stochastic-Models/stationary-distribution.html"
+   ],
+   "week": 0,
+   "q": "State sufficient conditions on a Markov chain with transition matrix $\\boldsymbol{P}$ for $\\boldsymbol{\\alpha}\\boldsymbol{P}^n$ to converge to a stationary distribution $\\boldsymbol{\\pi}$ for every initial probability row vector $\\boldsymbol{\\alpha}$.",
+   "a": "A finite state space, irreducibility and aperiodicity. Then $\\boldsymbol{\\pi}$ is the unique stationary distribution and $\\boldsymbol{\\alpha}\\boldsymbol{P}^n\\to\\boldsymbol{\\pi}$ as $n\\to\\infty$."
+  },
+  {
+   "id": "sm-foundations-aperiodicity-3",
+   "concepts": [
+    "Year-3/2a-Stochastic-Models/aperiodicity.html"
+   ],
+   "week": 0,
+   "q": "In an irreducible Markov chain with transition probabilities $p_{ij}$, which simple sufficient condition guarantees aperiodicity?",
+   "a": "A positive self-transition $p_{ii}>0$ at one state gives period 1 at all states. The condition is sufficient, not necessary."
+  },
+  {
+   "id": "sm-foundations-irreducibility-1",
+   "concepts": [
+    "Year-3/2a-Stochastic-Models/irreducibility.html"
+   ],
+   "week": 0,
+   "q": "When is a time-homogeneous Markov chain with transition matrix $\\boldsymbol{P}$ irreducible?",
+   "a": "When every pair of states communicates: for all states $i$ and $j$, $(\\boldsymbol{P}^n)_{ij}>0$ for some integer $n\\ge0$, so each state is accessible from every other."
+  },
+  {
+   "id": "sm-foundations-irreducibility-2",
+   "concepts": [
+    "Year-3/2a-Stochastic-Models/irreducibility.html"
+   ],
+   "week": 0,
+   "q": "How can you check irreducibility of a finite Markov chain with transition probabilities $p_{ij}$ using a directed graph?",
+   "a": "Draw an arrow $i\\to j$ whenever $p_{ij}>0$. The chain is irreducible if and only if there is a directed path between every ordered pair of states; zero entries are allowed when a route through other states exists."
+  },
+  {
+   "id": "sm-foundations-irreducibility-3",
+   "concepts": [
+    "Year-3/2a-Stochastic-Models/irreducibility.html",
+    "Year-3/2a-Stochastic-Models/stationary-distribution.html"
+   ],
+   "week": 0,
+   "q": "What does irreducibility guarantee about the stationary distribution of a Markov chain with a finite state space?",
+   "a": "It is unique and puts positive probability on every state."
+  },
+  {
+   "id": "sm-foundations-markov-chain-1",
+   "concepts": [
+    "Year-3/2a-Stochastic-Models/markov-chain.html"
+   ],
+   "week": 0,
+   "q": "State the Markov property for a discrete-time stochastic process $(X_n)_{n\\ge0}$ on a finite or countable state space $S$.",
+   "a": "For every history with positive probability,\n\n$$\n\\mathbb{P}(X_{n+1}=j\\mid X_0=i_0,\\ldots,X_n=i)=\\mathbb{P}(X_{n+1}=j\\mid X_n=i).\n$$\n\nThe next state depends on the observed past only through the present state."
+  },
+  {
+   "id": "sm-foundations-markov-chain-2",
+   "concepts": [
+    "Year-3/2a-Stochastic-Models/markov-chain.html"
+   ],
+   "week": 0,
+   "q": "For a time-homogeneous Markov chain $(X_n)_{n\\ge0}$ with transition matrix $\\boldsymbol{P}=(p_{ij})$, what does the entry $(\\boldsymbol{P}^n)_{ij}$ of the $n$-th power mean?",
+   "a": "The $n$-step transition probability $\\mathbb{P}(X_n=j\\mid X_0=i)$: the probability of being in state $j$ after $n$ steps when starting in state $i$. The matrix product sums over all possible intermediate states."
+  },
+  {
+   "id": "sm-foundations-markov-chain-3",
+   "concepts": [
+    "Year-3/2a-Stochastic-Models/markov-chain.html"
+   ],
+   "week": 0,
+   "q": "Next year's insurance premium depends on the rating class and on how many consecutive claim-free years have elapsed. Why may the rating class alone fail as the state of a Markov chain?",
+   "a": "The state must retain all past information needed to predict the next transition. The claim-free count is such information, so include it in the state."
+  },
+  {
+   "id": "sm-foundations-stationary-distribution-1",
+   "concepts": [
+    "Year-3/2a-Stochastic-Models/stationary-distribution.html"
+   ],
+   "week": 0,
+   "q": "Define a stationary distribution of a time-homogeneous Markov chain with transition matrix $\\boldsymbol{P}$.",
+   "a": "A row vector $\\boldsymbol{\\pi}$ with $\\boldsymbol{\\pi}\\boldsymbol{P}=\\boldsymbol{\\pi}$, $\\pi_i\\ge0$ and $\\sum_i\\pi_i=1$, that is, a probability distribution on the states. Starting the chain with distribution $\\boldsymbol{\\pi}$ leaves its distribution unchanged at every later step."
+  },
+  {
+   "id": "sm-foundations-stationary-distribution-2",
+   "concepts": [
+    "Year-3/2a-Stochastic-Models/stationary-distribution.html"
+   ],
+   "week": 0,
+   "q": "How do you compute a stationary distribution $\\boldsymbol{\\pi}$ of a finite Markov chain with transition matrix $\\boldsymbol{P}$?",
+   "a": "Solve the linear system $\\boldsymbol{\\pi}(\\boldsymbol{P}-\\boldsymbol{I})=\\boldsymbol{0}$ together with the normalization equation $\\sum_i\\pi_i=1$; one balance equation may be replaced by the normalization equation. Then check that all entries are nonnegative."
+  },
+  {
+   "id": "sm-foundations-stationary-distribution-3",
+   "concepts": [
+    "Year-3/2a-Stochastic-Models/stationary-distribution.html"
+   ],
+   "week": 0,
+   "q": "Give a Markov chain that has a stationary distribution but does not converge to it from every starting state.",
+   "a": "Stationarity only says the distribution is preserved by a transition. The alternating chain with rows $(0,1)$ and $(1,0)$ has stationary distribution $(1/2,1/2)$, but started in state 0 it alternates forever."
+  },
+  {
+   "id": "sm-foundations-stationary-distribution-4",
+   "concepts": [
+    "Year-3/2a-Stochastic-Models/stationary-distribution.html"
+   ],
+   "week": 0,
+   "q": "What can you say about the existence of a stationary probability distribution on a finite state space, and on a countably infinite one?",
+   "a": "On a finite state space at least one stationary distribution exists. A countably infinite irreducible chain need not have a stationary probability distribution."
+  }
+ ]
+}
